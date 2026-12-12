@@ -1,0 +1,50 @@
+{
+    "name": "@punyts/stateui-2d",
+    "version": "0.1.0",
+    "publishConfig": {
+        "access": "public"
+    },
+    "type": "module",
+    "description": "StateUI's 2D graphics: shapes drawn in SVG and canvas, motion, shape drag, chart scenes, painting, raster pictures and diagram layout",
+    "main": "dist/index.js",
+    "module": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        },
+        "./*.js": {
+            "types": "./dist/*.d.ts",
+            "default": "./dist/*.js"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "clean": "node -e \"const fs=require('fs');for(const f of ['dist','.build-stamp',...fs.readdirSync('.').filter((n)=>n.endsWith('.tsbuildinfo'))])fs.rmSync(f,{recursive:true,force:true})\"",
+        "typecheck": "tsc -p tsconfig.build.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+        "build": "tsc -b tsconfig.build.json",
+        "test": "npm run test:run",
+        "test:run": "vitest run",
+        "test:watch": "vitest --watch",
+        "test:browser": "vitest run --config vitest.browser.config.ts",
+        "build:watch": "tsc -b tsconfig.build.json -w",
+        "dev": "npm run build:watch"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "Apache-2.0",
+    "dependencies": {
+        "@punyts/stateui-app": "^0.1.0"
+    },
+    "devDependencies": {
+        "@punyts/state": "^1.2.0",
+        "@vitest/browser-playwright": "^4.1.10",
+        "happy-dom": "^21.0.4",
+        "playwright": "^1.61.1",
+        "typescript": "^5.9.3",
+        "vitest": "^4.1.10"
+    }
+}
