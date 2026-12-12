@@ -1,7 +1,7 @@
 import type { JsonObject, JsonValue } from '@punyts/stateui-app/core';
 
 /** The 2D shape components a drawing draws, by component name */
-export const SHAPE_KINDS = ['rect', 'circle', 'ellipse', 'line', 'polyline', 'polygon', 'path', 'drawText', 'drawImage', 'drawGroup', 'drawRepeat'] as const;
+export const SHAPE_KINDS = ['rect', 'circle', 'ellipse', 'line', 'polyline', 'polygon', 'path', 'drawText', 'drawImage', 'drawGroup', 'drawRepeat', 'connector'] as const;
 
 export type ShapeKind = (typeof SHAPE_KINDS)[number];
 
@@ -34,6 +34,13 @@ export interface ShapeTree {
      * `isShapeAttr`); canvas writes only `role`, `tabindex` and `data-*` to the proxy of an interactive shape. No shape has such a property, so a node cannot set them: only a feeder can
      */
     readonly attrs?: Readonly<Record<string, string>>;
+    /**
+     * Set on the group `resolveConnectors` draws for a connector: the state paths of the shapes it joins, so a renderer
+     * redraws it when one of them moves
+     */
+    readonly follows?: readonly string[];
+    /** Set with `follows`: where the connector's ends are, in drawing units, `from` first; a drag of a loose end starts there */
+    readonly ends?: readonly (readonly [number, number])[];
 }
 
 /** A node of a drawing whose component is not a 2D shape; it is left out of the tree with everything below it */
@@ -88,6 +95,9 @@ const SHARED_PROPERTIES = [
     'hidden'
 ] as const;
 
+/** The shared properties a connector declares: the paint and interaction partials and `hidden`; a connector has no transform or motion */
+const CONNECTOR_SHARED = ['fill', 'stroke', 'strokeWidth', 'opacity', 'dash', 'cap', 'join', 'interactive', '_label', 'draggable', 'bounds', 'step', 'hidden'] as const;
+
 /**
  * The properties each 2D shape declares (its own and the partials'), node slots (`clip`, `row`) left out. A test
  * compares it with the built catalog, so it follows the `state.json` files
@@ -103,11 +113,12 @@ export const SHAPE_PROPERTIES: Readonly<Record<ShapeKind, readonly string[]>> = 
         path: ['d'],
         drawText: ['_text', 'anchor', 'baseline', 'font', 'fontSize', 'weight'],
         drawImage: ['src', 'raster', 'width', 'height', 'fit'],
-        drawGroup: [],
-        drawRepeat: ['records']
+        drawGroup: ['anchors', 'arrange'],
+        drawRepeat: ['records'],
+        connector: ['from', 'to', 'fromAnchor', 'toAnchor', 'route', 'waypoints', 'start', 'end', 'labelAt']
     };
     const all = {} as Record<ShapeKind, readonly string[]>;
-    for (const kind of SHAPE_KINDS) all[kind] = Object.freeze([...SHARED_PROPERTIES, ...own[kind]]);
+    for (const kind of SHAPE_KINDS) all[kind] = Object.freeze([...(kind === 'connector' ? CONNECTOR_SHARED : SHARED_PROPERTIES), ...own[kind]]);
     return Object.freeze(all);
 })();
 

@@ -11,6 +11,9 @@ import { createScheduler } from './scheduler.js';
 import { ANCHORS, BASELINES, CAPS, JOINS, ShapeReader, Unusable, contentBox } from './shapeReader.js';
 import { createTransitions, keyPath, settleMoves, styleReader, tokenNormalizer } from './transition.js';
 import { locateShape, shapeAttrs } from './tree.js';
+import { resolveDiagram } from '../connect/resolveConnectors.js';
+import { guideShapes, readSnap } from './snap.js';
+import type { Guide } from './snap.js';
 import type { ShapeKind, ShapeTree } from './tree.js';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
@@ -27,7 +30,8 @@ const TAGS: Readonly<Record<ShapeKind, string>> = {
     drawText: 'text',
     drawImage: 'image',
     drawGroup: 'g',
-    drawRepeat: 'g'
+    drawRepeat: 'g',
+    connector: 'g'
 };
 
 /** The SVG initial values of the paint attributes: a shape that keeps one writes nothing, so a group's value reaches it */
@@ -377,7 +381,8 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             const label = shape.properties._label;
             if (typeof label === 'string' && label !== '') attrs['aria-label'] = label;
             attrs['pointer-events'] = 'visiblePainted';
-            const axes = options.onMove === undefined ? [] : dragAxes(shape);
+            // A connector drags by its ends, not as a whole
+            const axes = options.onMove === undefined || shape.follows !== undefined ? [] : dragAxes(shape);
             if (axes.length > 0) attrs['data-draggable'] = axes.length === 2 ? 'both' : axes[0]!;
         }
         Object.assign(attrs, shapeAttrs(shape.attrs));
@@ -490,7 +495,12 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
         cancelFrame: (handle) => view?.cancelAnimationFrame(handle),
         onFrame(changed) {
             if (disposed) return;
-            tree = drag.apply(animations.decorate(transitions.current()));
+            tree = resolved(drag.apply(animations.decorate(transitions.current())));
+            // Connectors follow tweened shapes: the whole tree is synced
+            if (connected) {
+                sync();
+                return;
+            }
             for (const path of new Set([...[...changed].map(keyPath), ...animations.paths()])) {
                 const chain = locateShape(tree, path);
                 const shape = chain?.[chain.length - 1];
@@ -501,14 +511,71 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
     const transitions = createTransitions({ scheduler, read: styleReader(svg), normalize: tokenNormalizer(document) });
     const animations = createAnimations(scheduler);
 
-    /** Drags: a moved shape is redrawn alone (its element's attributes), from the tree with it moved */
+    /** The guide lines of a drag in progress, and whether the last sync drew some */
+    let guides: readonly Guide[] = [];
+    let shownGuides = false;
+    /** True while the tree drawn has connectors: a drag then syncs the whole tree, so they follow */
+    let connected = false;
+
+    /** The tree to draw for a tree of the feeder's: arranged, its connectors drawn, the guides of a drag on top */
+    const resolved = (next: readonly ShapeTree[]): readonly ShapeTree[] => {
+        const result = resolveDiagram(next);
+        connected = result.shapes !== next;
+        for (const problem of result.issues) issue(problem);
+        if (guides.length === 0) return result.shapes;
+        const matrix = svg.getScreenCTM();
+        return [...result.shapes, ...guideShapes(guides, matrix === null || matrix.a === 0 ? 1 : 1 / Math.abs(matrix.a))];
+    };
+
+    /** Writes the whole tree into the svg: the elements of shapes that are gone are dropped */
+    const sync = (): void => {
+        wanted = new Set();
+
+            collectPaths(tree, wanted);
+            seen = new Set();
+            loading = new Set();
+            interactive = new Map();
+            resolver.update({ paints: options.readProperty('paints'), paintsPath });
+            syncGradients();
+            syncViewBox();
+            place(svg, tree);
+            if (hovered !== undefined && !interactive.has(hovered)) hovered = undefined;
+            for (const path of [...drawn.keys()]) if (!seen.has(path)) drop(path);
+            // The pictures no shape uses any more are let go
+            images.sweep();
+            rasters.sweep();
+            for (const [path, clip] of clips) {
+                if (seen.has(path) && drawn.get(path)?.attrs['clip-path'] !== undefined) continue;
+                clip.element.remove();
+                clips.delete(path);
+            }
+            frame = undefined;
+    };
+
+    /**
+     * Drags: a moved shape is redrawn alone (its element's attributes), from the tree with it moved. When connectors follow
+     * it, or snapping draws guides, the whole tree is synced instead, so the routes and the guides move with it
+     */
     const drag = createShapeDrag({
         options: settleMoves(options, transitions),
         toDrawing,
+        snap: () => readSnap(options.readProperty('snap')),
+        pixelSize: () => {
+            const matrix = svg.getScreenCTM();
+            return matrix === null || matrix.a === 0 ? 1 : 1 / Math.abs(matrix.a);
+        },
+        guides(next) {
+            guides = next;
+        },
         show(next, path) {
             if (disposed) return;
-            tree = next;
-            const chain = locateShape(next, path);
+            tree = resolved(next);
+            if (connected || guides.length > 0 || shownGuides) {
+                shownGuides = guides.length > 0;
+                sync();
+                return;
+            }
+            const chain = locateShape(tree, path);
             const shape = chain?.[chain.length - 1];
             if (shape !== undefined) drawShape(shape);
         }
@@ -565,27 +632,8 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             // a changed value of a shape with `transition` starts at the value on screen, and a drag in progress keeps
             // its shape where the pointer has it
             scheduler.setReduced(options.reducedMotion());
-            tree = drag.apply(animations.follow(transitions.apply(next)));
-            wanted = new Set();
-            collectPaths(tree, wanted);
-            seen = new Set();
-            loading = new Set();
-            interactive = new Map();
-            resolver.update({ paints: options.readProperty('paints'), paintsPath });
-            syncGradients();
-            syncViewBox();
-            place(svg, tree);
-            if (hovered !== undefined && !interactive.has(hovered)) hovered = undefined;
-            for (const path of [...drawn.keys()]) if (!seen.has(path)) drop(path);
-            // The pictures no shape uses any more are let go
-            images.sweep();
-            rasters.sweep();
-            for (const [path, clip] of clips) {
-                if (seen.has(path) && drawn.get(path)?.attrs['clip-path'] !== undefined) continue;
-                clip.element.remove();
-                clips.delete(path);
-            }
-            frame = undefined;
+            tree = resolved(drag.apply(animations.follow(transitions.apply(next))));
+            sync();
         },
         hit(x: number, y: number): ShapeTree | undefined {
             return disposed ? undefined : hitTest(tree, x, y, { interactive: true });

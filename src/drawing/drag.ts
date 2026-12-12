@@ -1,7 +1,10 @@
 import { boundsAt, invert, multiply, shapeBounds, transformOf, IDENTITY } from './geometry.js';
 import type { Bounds, Matrix } from './geometry.js';
-import type { DrawingRendererOptions, ShapeMove } from './render.js';
+import type { ConnectorDrop, DrawingRendererOptions, ShapeMove } from './render.js';
+import { ALIGN_DISTANCE, ANCHOR_DISTANCE, nearestAnchor, snapMove } from './snap.js';
+import type { AnchorTarget, Guide, SnapOptions } from './snap.js';
 import { targetOf } from './rows.js';
+import { arrangeShapes } from '../diagram/arrange.js';
 import { locateShape } from './tree.js';
 import type { ShapeTree } from './tree.js';
 
@@ -194,12 +197,26 @@ const ARROWS: Readonly<Record<string, readonly [DragAxis, number]>> = { ArrowLef
  * Where an arrow key puts a draggable shape: `step` drawing units (default 1) along the key's axis, ten times that with
  * Shift, clamped by `bounds`. Undefined for a key that is not an arrow, or an axis the shape does not move on
  */
-export function stepMove(shape: ShapeTree, key: string, shift: boolean): DragValues | undefined {
+export function stepMove(shape: ShapeTree, key: string, shift: boolean, grid?: number, parent: Matrix = IDENTITY): DragValues | undefined {
     const arrow = ARROWS[key];
     if (arrow === undefined) return undefined;
     const [axis, direction] = arrow;
     if (!dragAxes(shape).includes(axis)) return undefined;
     const own = finite(shape.properties.step);
+    // A drawing's grid (in drawing units) sets the step, and the moved shape lands on the next line of it. Under a
+    // rotated or skewed parent the grid's lines are not along the shape's axes, so the step is the grid in its own units
+    if (grid !== undefined) {
+        const lines = shift ? 10 : 1;
+        const own = positionOf(shape);
+        const straight = Math.abs(parent[1]) < 1e-9 && Math.abs(parent[2]) < 1e-9 && parent[0] !== 0 && parent[3] !== 0;
+        const scale = straight ? (axis === 'x' ? parent[0] : parent[3]) : 1;
+        const offset = straight ? (axis === 'x' ? parent[4] : parent[5]) : 0;
+        const at = (offset + scale * own[axis]) / grid;
+        // The step is along the key's direction on screen, which a negative scale turns round
+        const onScreen = direction * Math.sign(scale);
+        const line = onScreen > 0 ? Math.floor(at + 1e-9) + lines : Math.ceil(at - 1e-9) - lines;
+        return clampMove(shape, { [axis]: clean((line * grid - offset) / scale) });
+    }
     const step = own !== undefined && own >= 0 ? own : DEFAULT_STEP;
     const at = positionOf(shape);
     return clampMove(shape, { [axis]: clean(at[axis] + direction * step * (shift ? 10 : 1)) });
@@ -241,10 +258,41 @@ export function lockUnlinkedCopies(shapes: readonly ShapeTree[]): { shapes: read
     return { shapes: result.some((shape, index) => shape !== shapes[index]) ? result : shapes, unlinked };
 }
 
+/**
+ * The end of a drawn connector a press at `at` (drawing units) grabs: the nearer of its two ends within `reach`, for
+ * a connector that is interactive and `draggable: "both"`; undefined otherwise
+ */
+export function connectorEnd(drawn: ShapeTree, at: { x: number; y: number }, reach: number): 'from' | 'to' | undefined {
+    if (drawn.properties.interactive !== true || drawn.properties.draggable !== 'both' || drawn.ends === undefined) return undefined;
+    const [from, to] = drawn.ends as [[number, number], [number, number]];
+    const near = (point: readonly [number, number]): number => Math.hypot(point[0] - at.x, point[1] - at.y);
+    const best = near(from) <= near(to) ? 'from' : 'to';
+    return near(best === 'from' ? from : to) <= reach ? best : undefined;
+}
+
+/** A connector with one end moved: to an anchor of a shape (by key path), or to a point in drawing units */
+export function withEnd(connector: ShapeTree, end: 'from' | 'to', target: AnchorTarget | undefined, point: readonly [number, number]): ShapeTree {
+    const properties = { ...connector.properties };
+    if (target === undefined) {
+        properties[end] = [point[0], point[1]];
+        delete properties[`${end}Anchor`];
+    } else {
+        properties[end] = target.shape;
+        properties[`${end}Anchor`] = target.anchor;
+    }
+    return { ...connector, properties };
+}
+
 /** What `createShapeDrag` needs of its renderer */
 export interface ShapeDragHost {
-    /** The renderer's `onMove` (the feeder writes) and `onEvent` (it raises `dragEnd`) */
-    readonly options: Pick<DrawingRendererOptions, 'onMove' | 'onEvent'>;
+    /** The renderer's `onMove` and `onConnect` (the feeder writes) and `onEvent` (it raises `dragEnd` and `connect`) */
+    readonly options: Pick<DrawingRendererOptions, 'onMove' | 'onEvent' | 'onConnect'>;
+    /** The drawing's `snap` (`readSnap`), asked when a drag starts; undefined for none */
+    snap?(): SnapOptions | undefined;
+    /** How many drawing units one CSS pixel is, for the snapping distances; 1 when not given */
+    pixelSize?(): number;
+    /** The guide lines to draw over the drawing until the next call; empty when the drag ends */
+    guides?(guides: readonly Guide[]): void;
     /** A pointer position in drawing units */
     toDrawing(event: MouseEvent): { x: number; y: number };
     /** Draws `tree` now or in the next frame: the base tree with the dragged shape moved, or the base tree again; `path` moved */
@@ -270,6 +318,15 @@ export interface ShapeDrag {
 }
 
 interface Session {
+    /** `move` for a shape, `end` for an end of a connector */
+    readonly mode: 'move' | 'end';
+    /** The end of a connector being dragged */
+    readonly end?: 'from' | 'to';
+    /** The snapping asked for when the drag started */
+    readonly snap?: SnapOptions;
+    /** Where a dragged connector end is: an anchor it snapped to, or a point in drawing units */
+    target?: AnchorTarget;
+    point?: [number, number];
     readonly path: string;
     readonly key: string;
     readonly pointerId: number;
@@ -298,6 +355,9 @@ interface Session {
  */
 export function createShapeDrag(host: ShapeDragHost): ShapeDrag {
     let base: readonly ShapeTree[] = [];
+    /** `base` as drawn, arranged groups placed: where anchors and the shapes to align with are */
+    let laid: readonly ShapeTree[] | undefined;
+    const drawnTree = (): readonly ShapeTree[] => (laid ??= arrangeShapes(base));
     let session: Session | undefined;
     let swallow = false;
 
@@ -309,7 +369,9 @@ export function createShapeDrag(host: ShapeDragHost): ShapeDrag {
 
     const moved = (): readonly ShapeTree[] => {
         const shape = current();
-        if (session?.values === undefined || shape === undefined || session.cancelled) return base;
+        if (session === undefined || shape === undefined || session.cancelled) return base;
+        if (session.mode === 'end') return session.point === undefined ? base : replaceShape(base, session.path, withEnd(shape, session.end as 'from' | 'to', session.target, session.point));
+        if (session.values === undefined) return base;
         return replaceShape(base, session.path, withPosition(shape, session.values));
     };
 
@@ -331,6 +393,7 @@ export function createShapeDrag(host: ShapeDragHost): ShapeDrag {
         if (active === undefined) return undefined;
         session = undefined;
         stopListening(active);
+        host.guides?.([]);
         if (active.moving && !active.cancelled) host.show(base, active.path);
         return active;
     };
@@ -339,6 +402,7 @@ export function createShapeDrag(host: ShapeDragHost): ShapeDrag {
     const cancel = (): void => {
         if (session === undefined) return;
         if (session.moving) swallow = true;
+        host.guides?.([]);
         if (session.moving && !session.cancelled) host.show(base, session.path);
         session.cancelled = true;
     };
@@ -352,8 +416,23 @@ export function createShapeDrag(host: ShapeDragHost): ShapeDrag {
             active.moving = true;
         }
         const point = host.toDrawing(event);
-        const values = dragTo(base, active.path, active.start, point.x - active.at.x, point.y - active.at.y);
+        const pixel = host.pixelSize?.() ?? 1;
+        if (active.mode === 'end') {
+            active.point = [point.x, point.y];
+            active.target = nearestAnchor(drawnTree(), active.point, ANCHOR_DISTANCE * pixel);
+            host.show(moved(), active.path);
+            return;
+        }
+        let values = dragTo(base, active.path, active.start, point.x - active.at.x, point.y - active.at.y);
         if (values === undefined) return;
+        if (active.snap !== undefined) {
+            const shape = current();
+            const snapped = shape === undefined ? undefined : snapMove(replaceShape(drawnTree(), active.path, withPosition(shape, values)), active.path, values, active.snap, ALIGN_DISTANCE * pixel, parentMatrix(drawnTree(), active.path));
+            if (snapped !== undefined) {
+                values = snapped.values;
+                host.guides?.(snapped.guides);
+            }
+        }
         active.values = values;
         host.show(moved(), active.path);
     };
@@ -362,9 +441,20 @@ export function createShapeDrag(host: ShapeDragHost): ShapeDrag {
         const active = session;
         if (active === undefined || event.pointerId !== active.pointerId) return;
         end();
-        if (!active.moving || active.cancelled || active.values === undefined) return;
-        swallow = true;
+        if (!active.moving || active.cancelled) return;
         const point = host.toDrawing(event);
+        if (active.mode === 'end') {
+            if (active.point === undefined) return;
+            swallow = true;
+            const drop: ConnectorDrop = active.target === undefined
+                ? { connector: active.path, key: active.key, end: active.end as 'from' | 'to', point: active.point }
+                : { connector: active.path, key: active.key, end: active.end as 'from' | 'to', shape: active.target.shape, anchor: active.target.anchor };
+            host.options.onConnect?.(drop);
+            host.options.onEvent({ name: 'connect', shape: active.path, key: active.key, x: point.x, y: point.y, end: drop.end, ...(drop.shape !== undefined && { target: drop.shape }), ...(drop.anchor !== undefined && { anchor: drop.anchor }) });
+            return;
+        }
+        if (active.values === undefined) return;
+        swallow = true;
         commit(active.path, active.key, active.values, point);
     };
 
@@ -391,6 +481,7 @@ export function createShapeDrag(host: ShapeDragHost): ShapeDrag {
     return {
         apply(next) {
             base = next;
+            laid = undefined;
             if (session !== undefined && current() === undefined) {
                 session.cancelled = true;
                 end();
@@ -399,10 +490,18 @@ export function createShapeDrag(host: ShapeDragHost): ShapeDrag {
         },
         pointerDown(event, shape, capture, listen) {
             swallow = false;
-            if (host.options.onMove === undefined || event.button !== 0 || dragAxes(shape).length === 0) return false;
-            if (session !== undefined) end();
+            if (event.button !== 0) return false;
             const at = host.toDrawing(event);
+            // A drawn connector (`follows` set) drags by its ends; any other draggable shape moves
+            const endName = shape.follows === undefined ? undefined : connectorEnd(shape, at, (host.pixelSize?.() ?? 1) * ANCHOR_DISTANCE * 2);
+            if (shape.follows !== undefined && (endName === undefined || host.options.onConnect === undefined)) return false;
+            if (shape.follows === undefined && (host.options.onMove === undefined || dragAxes(shape).length === 0)) return false;
+            if (session !== undefined) end();
+            const snap = host.snap?.();
             session = {
+                mode: endName === undefined ? 'move' : 'end',
+                ...(endName !== undefined && { end: endName }),
+                ...(snap !== undefined && { snap }),
                 path: shape.path,
                 key: shape.key,
                 pointerId: event.pointerId,
@@ -426,8 +525,9 @@ export function createShapeDrag(host: ShapeDragHost): ShapeDrag {
             return true;
         },
         key(event, shape) {
-            if (host.options.onMove === undefined || session !== undefined || event.altKey || event.ctrlKey || event.metaKey) return false;
-            const values = stepMove(shape, event.key, event.shiftKey);
+            // A connector moves by its ends, not by keys
+            if (host.options.onMove === undefined || session !== undefined || shape.follows !== undefined || event.altKey || event.ctrlKey || event.metaKey) return false;
+            const values = stepMove(shape, event.key, event.shiftKey, host.snap?.()?.grid, parentMatrix(drawnTree(), shape.path));
             if (values === undefined) return false;
             event.preventDefault();
             const box = boundsAt(replaceShape(base, shape.path, withPosition(shape, values)), shape.path);

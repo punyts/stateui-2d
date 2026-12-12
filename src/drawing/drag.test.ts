@@ -125,6 +125,23 @@ describe('stepMove', () => {
         expect(moves).toEqual([{ x: 22 }, { x: 18 }, { y: 10 }, { y: 31 }]);
     });
 
+    it('should step to the next grid line on either side, in drawing units under a scaled parent', () => {
+        // Arrange
+        const at = (x: number): ShapeTree => ({ ...square, properties: { ...square.properties, x } });
+
+        // Act
+        const moves = [
+            stepMove(at(6), 'ArrowRight', false, 10),
+            stepMove(at(4), 'ArrowLeft', false, 10),
+            stepMove(at(10), 'ArrowRight', false, 10),
+            stepMove(at(10), 'ArrowRight', true, 10),
+            stepMove(at(3), 'ArrowRight', false, 10, [2, 0, 0, 2, 0, 0])
+        ];
+
+        // Assert
+        expect(moves).toEqual([{ x: 10 }, { x: 0 }, { x: 20 }, { x: 110 }, { x: 5 }]);
+    });
+
     it('should give nothing for another key or an axis the shape does not move on, and clamp by bounds', () => {
         // Arrange
         const onlyX = { ...square, properties: { ...square.properties, draggable: 'x', bounds: { x: 0, y: 0, width: 31, height: 50 } } };

@@ -141,9 +141,10 @@ export function tokenNormalizer(document: Document): (css: string) => string | u
  * The options a renderer gives its drag (`createShapeDrag`): `onMove` puts the moved axes at their new values in the
  * transitions first, so the position the feeder writes is shown where the drag left it, never tweened from where it was
  */
-export function settleMoves(options: DrawingRendererOptions, transitions: Transitions): Pick<DrawingRendererOptions, 'onMove' | 'onEvent'> {
+export function settleMoves(options: DrawingRendererOptions, transitions: Transitions): Pick<DrawingRendererOptions, 'onMove' | 'onEvent' | 'onConnect'> {
     return {
         onEvent: (event) => options.onEvent(event),
+        ...(options.onConnect !== undefined && { onConnect: (drop) => options.onConnect?.(drop) }),
         onMove:
             options.onMove === undefined
                 ? undefined

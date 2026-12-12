@@ -128,9 +128,10 @@ describe('readShapeTree', () => {
 });
 
 describe('shape kinds and attrs', () => {
-    it('should name the eleven 2D shapes', () => {
+    it('should name the twelve 2D shapes', () => {
         // Assert
-        expect(SHAPE_KINDS).toHaveLength(11);
+        expect(SHAPE_KINDS).toHaveLength(12);
+        expect(isShapeKind('connector')).toBe(true);
         expect(isShapeKind('drawRepeat')).toBe(true);
         expect(isShapeKind('text')).toBe(false);
         expect(isShapeKind(3)).toBe(false);

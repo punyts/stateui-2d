@@ -7,3 +7,7 @@ export { createBandScale, createLinearScale, extentOf, niceTicks, stack, stackEx
 export type { BandOptions, BandScale, Extent, LinearScale, NiceTicks, StackedValue, TickFormatter } from './chart/scale.js';
 export { layoutTree } from './diagram/layoutTree.js';
 export type { LayoutTreeInput, LayoutTreeOptions, LayoutTreeOutput, PlacedEdge, PlacedNode, TreeLinkIn, TreeNodeIn } from './diagram/layoutTree.js';
+export { circle, grid, layered } from './diagram/layered.js';
+export type { CircleOptions, GridOptions, LayeredOptions, LayoutDirection, LayoutEdge, LayoutItem, LayoutPlace } from './diagram/layered.js';
+export { createOrthogonalRouter, elbow, nudge } from './connect/routes/orthogonal.js';
+export type { Box, OrthogonalOptions, OrthogonalRouter, Point, RouteEnd, Side } from './connect/routes/orthogonal.js';

@@ -12,6 +12,9 @@ import { createScheduler } from './scheduler.js';
 import { ANCHORS, BASELINES, CAPS, JOINS, ShapeReader, Unusable, contentBox } from './shapeReader.js';
 import { createTransitions, settleMoves, styleReader, tokenNormalizer } from './transition.js';
 import type { ShapeTree } from './tree.js';
+import { resolveDiagram } from '../connect/resolveConnectors.js';
+import { guideShapes, readSnap } from './snap.js';
+import type { Guide } from './snap.js';
 
 /** The highest pixel ratio the bitmap is drawn at; a denser screen scales it up */
 export const MAX_PIXEL_RATIO = 2;
@@ -332,6 +335,7 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
             }
             case 'drawText':
             case 'drawImage':
+            case 'connector':
                 return { path: undefined, closed: false };
         }
     };
@@ -684,7 +688,7 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
         cancelFrame: (handle) => view?.cancelAnimationFrame(handle),
         onFrame() {
             if (disposed) return;
-            tree = drag.apply(animations.decorate(transitions.current()));
+            tree = resolved(drag.apply(animations.decorate(transitions.current())));
             dirty = true;
             unschedule(view, onFrame);
             if (size !== undefined) draw();
@@ -694,8 +698,30 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
     const transitions = createTransitions({ scheduler, read: styleReader(canvas), normalize: tokenNormalizer(document) });
     const animations = createAnimations(scheduler);
 
+    /** The guide lines of a drag in progress */
+    let guides: readonly Guide[] = [];
+
+    /** How many drawing units one CSS pixel is */
+    const pixelSize = (): number => {
+        if (size === undefined) return 1;
+        const scale = Math.abs(viewportOf(size.width, size.height).scaleX);
+        return scale === 0 ? 1 : 1 / scale;
+    };
+
+    /** The tree to draw for a tree of the feeder's: arranged, its connectors drawn, the guides of a drag on top */
+    const resolved = (next: readonly ShapeTree[]): readonly ShapeTree[] => {
+        const result = resolveDiagram(next);
+        for (const problem of result.issues) issue(problem);
+        return guides.length === 0 ? result.shapes : [...result.shapes, ...guideShapes(guides, pixelSize())];
+    };
+
     const drag = createShapeDrag({
         options: settleMoves(options, transitions),
+        snap: () => readSnap(options.readProperty('snap')),
+        pixelSize,
+        guides(next) {
+            guides = next;
+        },
         toDrawing(event) {
             if (size === undefined) return { x: 0, y: 0 };
             const rect = canvas.getBoundingClientRect();
@@ -704,7 +730,7 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
         },
         show(next) {
             if (disposed) return;
-            tree = next;
+            tree = resolved(next);
             dirty = true;
             if (view !== null) schedule(view, onFrame);
         }
@@ -803,7 +829,7 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
             // Reduced motion is asked for each update; a changed value of a shape with `transition` starts at the
             // value on screen, and a drag in progress keeps its shape where the pointer has it
             scheduler.setReduced(options.reducedMotion());
-            tree = drag.apply(animations.follow(transitions.apply(next)));
+            tree = resolved(drag.apply(animations.follow(transitions.apply(next))));
             dirty = true;
             syncProxies();
             // A touch on a draggable shape drags it rather than scrolling the page

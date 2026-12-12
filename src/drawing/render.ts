@@ -10,7 +10,7 @@ export const RENDERERS = ['svg', 'canvas'] as const;
 export type RendererKind = (typeof RENDERERS)[number];
 
 /** The events a shape raises (`events` of every shape, as the `interaction` partial declares them) */
-export type ShapeEventName = 'press' | 'hover' | 'dragEnd';
+export type ShapeEventName = 'press' | 'hover' | 'dragEnd' | 'connect';
 
 /** What a renderer tells its feeder about a user action on a shape */
 export interface ShapeEvent {
@@ -22,6 +22,26 @@ export interface ShapeEvent {
     /** The pointer position in drawing units */
     readonly x: number;
     readonly y: number;
+    /** For `connect`: the end of the connector that was dropped */
+    readonly end?: 'from' | 'to';
+    /** For `connect` on an anchor: the key path of the shape it joins now, and the anchor */
+    readonly target?: string;
+    readonly anchor?: string;
+}
+
+/**
+ * Where a dragged end of a connector was dropped: on an anchor of a shape (`shape` is its key path from the drawing's
+ * `children`, `anchor` the anchor's name) or at a point in drawing units. The feeder writes `from` or `to` and
+ * `fromAnchor` or `toAnchor`; the renderer raises `connect` right after
+ */
+export interface ConnectorDrop {
+    /** The state path of the connector */
+    readonly connector: string;
+    readonly key: string;
+    readonly end: 'from' | 'to';
+    readonly shape?: string;
+    readonly anchor?: string;
+    readonly point?: readonly [number, number];
 }
 
 /**
@@ -92,6 +112,11 @@ export interface DrawingRendererOptions {
      * no shape is draggable
      */
     onMove?(move: ShapeMove): void;
+    /**
+     * Called when a dragged end of a connector (one that is interactive and `draggable: "both"`) is dropped, right
+     * before its `connect`. Without it a connector's ends do not drag
+     */
+    onConnect?(drop: ConnectorDrop): void;
     /**
      * The state path of the feeding node (`$.app.children.map`), so the problems of its `paints` carry their path
      * (`<path>.paints.<name>.stops.<key>.color`); without it they are reported under `paints`

@@ -44,8 +44,33 @@ The painting engine of `paintField` (G2.6; the field of G2.7 draws with it and G
 image (`RasterImage` of `@punyts/stateui-app/core`) into a canvas block by block. `sync.ts`: `createRasterSync(options)`
 keeps a `paintField`'s painting and its stored raster image in step.
 
+## connect/
+Connectors (`docs/design/stateui-2d-connectors.md`). `resolveConnectors(shapes, { onIssue? })` replaces each
+`connector` of a shape tree with a `drawGroup` at its path: the route as a `path` (`<connector>.line`), the line ends
+(`.start`, `.end`) and the label (`.label`), in the coordinates of the connector's group, with `follows` (the shapes
+it joins) and `ends` (its end points in drawing units). An end that names no shape is a `ShapeIssue` (`SUI-RUN-DRAW`)
+and the connector is left out. `resolveDiagram` arranges (`arrangeShapes`) and then resolves; both renderers run it on
+each update, frame and drag move. `endpoints.ts`: `findTree` (a shape by key path, `children.` optional),
+`anchorsOf` (a group's `anchors` carried through the transforms, with their directions; else the sides' midpoints),
+`obstaclesOf`. `ends.ts`: `LINE_ENDS` (19), `endShape`, `endPaint`. `routes/orthogonal.ts`:
+`createOrthogonalRouter` (a shortest path with a bend penalty over the orthogonal visibility graph of the obstacles),
+`elbow` and `nudge` (overlapping segments spread apart). Straight and curved routes are in `resolveConnectors.ts`;
+past `MAX_ROUTED_CONNECTORS` (500) orthogonal routes take elbows.
+
 ## diagram/
 `layoutTree.ts`: `layoutTree(nodes, options)`, the tidy tree layout of `treeDiagram` (positions and links, no DOM).
+`layered.ts`: `layered(nodes, edges, options)` (cycles broken, layers by longest path, crossings reduced by median
+sweeps, places by a least-squares fit; `direction` `down`, `right`, `up`, `left`), `grid` and `circle`.
+`arrange.ts`: `readArrangement` (a group's `arrange`), `arrangedPositions` (where a group's children go, which the
+drawing's `arrange` command writes) and `arrangeShapes` (a tree with each arranged group placed, inner groups first,
+its children no longer draggable, its connectors preferring the sides along the direction).
+
+## drawing/snap.ts
+`readSnap` (the drawing's `snap`, `{ grid, shapes }`), `snapMove` (a dragged shape's offset aligned with other
+shapes' edges and centres within `ALIGN_DISTANCE` (6 CSS pixels), else rounded to the grid in drawing units, with the guide lines),
+`nearestAnchor` (an anchor within `ANCHOR_DISTANCE`, 12 CSS pixels) and `guideShapes` (dashed accent paths under
+`#guide`). `drag.ts` uses them, and a press near an end of an interactive, `draggable: "both"` connector drags that end;
+the release calls the renderer option `onConnect(ConnectorDrop)` and raises `connect`.
 
 ## Tests
 `npm test` runs the Node tests (happy-dom); `npm run test:browser` runs `src/**/*.browser.test.ts` in Chromium.

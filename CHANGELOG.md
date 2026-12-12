@@ -1,6 +1,28 @@
 # Changelog
 
 ## Unreleased
+- **Connectors join shapes and follow them.** A `connector` shape names the shapes it joins by key path (or an
+  `[x, y]` point) and an anchor of each (`auto` picks the pair with the shortest route); `resolveConnectors`
+  (`src/connect/`) draws it as a group of its route, its line ends (19, in `ends.ts`) and its label, in the
+  coordinates of its group. Routes are `straight`, `orthogonal` (a visibility-graph router with a bend penalty that
+  goes round the other shapes, `routes/orthogonal.ts`, overlapping segments spread apart, an elbow past 500
+  connectors) or `curved`, through any `waypoints`. Anchors are a `drawGroup`'s `anchors`, carried through the
+  group transforms; a shape without them has the midpoints of its sides. An end that names no shape is reported as
+  `SUI-RUN-DRAW` and the connector left out. Tests: `src/connect/resolveConnectors.test.ts`,
+  `src/connect/routes/orthogonal.test.ts`.
+- **A group arranges its shapes from its connectors.** `arrange` on a `drawGroup` (`layered` with a direction,
+  `tree`, `grid`, `circle`; `gap`, `layerGap`, `columns`) places its children, inner groups first, and takes
+  `draggable` from them (`src/diagram/arrange.ts`, `layered.ts`); `arrangedPositions` gives the positions the
+  drawing's `arrange` command writes once. The renderers run `resolveDiagram` (arrange, then connectors) on every
+  update, frame and drag move, so connectors follow a dragged shape. Tests: `src/diagram/layered.test.ts`,
+  `src/diagram/arrange.test.ts`.
+- **Drags snap, and a connector's ends drag.** With the drawing's `snap` (`{ grid, shapes }`, `src/drawing/snap.ts`)
+  a dragged shape lines up with other shapes' edges and centres within 6 CSS pixels, drawing guides, or else lands on
+  the grid in drawing units, and an arrow key moves it to the next grid line. A press near an end of an interactive connector with
+  `draggable: "both"` drags that end; dropped near an anchor it snaps to it. The renderer calls the new `onConnect`
+  and raises `connect`. The renderers take `none` as no paint, and a path with fill `none` is hit on its stroke only, so
+  a connector's line does not catch presses inside its bend. Tests: `src/drawing/snap.test.ts`, `src/drawing/drag.test.ts`, stateui-components
+  `test/atoms/connector.browser.test.ts`.
 - **The 2D code of StateUI is its own library.** The drawing model with its SVG and canvas renderers, scheduler,
   transitions, animation, shape drag and images (`drawing/`), the chart builders and scales (`chart/`, all but
   `data.ts`), the painting engine (`paint/`), raster views (`raster/`) and `layoutTree` (`diagram/`) moved here from

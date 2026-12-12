@@ -292,6 +292,8 @@ export function createPaintResolver(options: PaintResolverOptions = {}): PaintRe
             return gradients;
         },
         resolve(value: JsonValue | undefined, path: string, property: string): Paint {
+            // `none` is a feeder's own value (a connector's line), not one a document may write
+            if (value === 'none') return NO_PAINT;
             const color = resolveColor(value, read);
             if (color.kind === 'color') return color;
             if (color.kind === 'paint') {

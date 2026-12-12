@@ -285,6 +285,9 @@ export function localBounds(shape: ShapeTree): Bounds | undefined {
             for (const copy of shape.children) box = unionBounds(box, shapeBounds(copy));
             return box;
         }
+        case 'connector':
+            // A connector has no geometry of its own until `resolveConnectors` turns it into a group
+            return undefined;
     }
 }
 
@@ -401,11 +404,13 @@ export function hitLocal(shape: ShapeTree, x: number, y: number): boolean {
             const flat = flatPathOf(shape);
             if (flat === undefined) return false;
             // Every subpath fills as if closed, as SVG fills an open one; only a closed one strokes its closing segment
-            if (winding(x, y, flat.map((sub) => sub.points)) !== 0) return true;
+            // A feeder's path with fill `none` (a connector's line) is hit on its stroke only
+            if (shape.properties.fill !== 'none' && winding(x, y, flat.map((sub) => sub.points)) !== 0) return true;
             return flat.some((sub) => nearOutline(x, y, sub.points, sub.closed, half));
         }
         case 'drawGroup':
         case 'drawRepeat':
+        case 'connector':
             return false;
     }
 }
