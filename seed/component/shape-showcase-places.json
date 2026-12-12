@@ -329,11 +329,7 @@
                   "width": 1440,
                   "height": 1000
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "1000px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.floorplan.wall",
@@ -927,11 +923,7 @@
                   "width": 1440,
                   "height": 600
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "600px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.seating.seat",
@@ -1372,11 +1364,7 @@
                   "width": 1440,
                   "height": 400
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "400px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.org.personCard",
@@ -1634,11 +1622,7 @@
                   "width": 1440,
                   "height": 1000
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "1000px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.genogram.male",
@@ -2191,11 +2175,7 @@
                   "width": 1440,
                   "height": 800
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "800px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.lean.process",
@@ -2668,11 +2648,7 @@
                   "width": 1440,
                   "height": 1000
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "1000px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.thinking.stickyNote",
@@ -3323,11 +3299,7 @@
                   "width": 1440,
                   "height": 600
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "600px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.safety.warning",

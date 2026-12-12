@@ -358,11 +358,7 @@
                       "width": 480,
                       "height": 360
                     },
-                    "theme": {
-                      "drawing": {
-                        "height": "360px"
-                      }
-                    },
+                    "fit": "width",
                     "children": {
                       "fromstraight": {
                         "component": "universal.flowchart.process",
@@ -508,11 +504,7 @@
                       "width": 800,
                       "height": 280
                     },
-                    "theme": {
-                      "drawing": {
-                        "height": "280px"
-                      }
-                    },
+                    "fit": "width",
                     "children": {
                       "eaa": {
                         "component": "connector",
@@ -973,11 +965,7 @@
                           "width": 380,
                           "height": 280
                         },
-                        "theme": {
-                          "drawing": {
-                            "height": "280px"
-                          }
-                        },
+                        "fit": "width",
                         "children": {
                           "flow": {
                             "component": "drawGroup",
@@ -1086,11 +1074,7 @@
                           "width": 380,
                           "height": 280
                         },
-                        "theme": {
-                          "drawing": {
-                            "height": "280px"
-                          }
-                        },
+                        "fit": "width",
                         "children": {
                           "flow": {
                             "component": "drawGroup",
@@ -1199,11 +1183,7 @@
                           "width": 380,
                           "height": 280
                         },
-                        "theme": {
-                          "drawing": {
-                            "height": "280px"
-                          }
-                        },
+                        "fit": "width",
                         "children": {
                           "flow": {
                             "component": "drawGroup",
@@ -1312,11 +1292,7 @@
                           "width": 380,
                           "height": 280
                         },
-                        "theme": {
-                          "drawing": {
-                            "height": "280px"
-                          }
-                        },
+                        "fit": "width",
                         "children": {
                           "flow": {
                             "component": "drawGroup",
@@ -1427,11 +1403,7 @@
                       "width": 720,
                       "height": 300
                     },
-                    "theme": {
-                      "drawing": {
-                        "height": "300px"
-                      }
-                    },
+                    "fit": "width",
                     "snap": {
                       "grid": 10,
                       "shapes": true
@@ -1653,11 +1625,7 @@
                   "width": 1440,
                   "height": 800
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "800px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.flowchart.process",
@@ -2072,11 +2040,7 @@
                   "width": 1440,
                   "height": 1400
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "1400px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.bpmn.startEvent",
@@ -2806,11 +2770,7 @@
                   "width": 1440,
                   "height": 800
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "800px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.uml.class",
@@ -3307,11 +3267,7 @@
                   "width": 1440,
                   "height": 400
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "400px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.c4.person",
@@ -3612,11 +3568,7 @@
                   "width": 1440,
                   "height": 600
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "600px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.er.entity",
@@ -3967,11 +3919,7 @@
                   "width": 1440,
                   "height": 200
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "200px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.dataflow.process",
@@ -4178,11 +4126,7 @@
                   "width": 1440,
                   "height": 400
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "400px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.statechart.state",

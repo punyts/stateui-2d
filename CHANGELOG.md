@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- **Fix: the showcase apps' drawings no longer letterbox.** The three `shape-showcase-*` apps are rebuilt with
+  `fit: "width"` on every drawing, so each takes its viewBox's aspect ratio at any width. Existing workspace copies keep
+  the old sizing. Test: stateui-mcp `test/shapes.test.ts` (the seed is the build of its sources).
 - **The shapes org's seed ships here, with three showcase apps.** `seed/` holds owner 6's 387 shapes, 18 bundles and
   the apps `shape-showcase-software` (its notations and a drawing-controls screen: the three routes, every line end,
   the four arrangements and snapping and connecting by drag), `shape-showcase-engineering` and

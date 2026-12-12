@@ -248,11 +248,7 @@
                   "width": 1440,
                   "height": 1200
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "1200px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.network.server",
@@ -863,11 +859,7 @@
                   "width": 1440,
                   "height": 1200
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "1200px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.electrical.resistor",
@@ -1485,11 +1477,7 @@
                   "width": 1440,
                   "height": 600
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "600px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.logic.and",
@@ -1787,11 +1775,7 @@
                   "width": 1440,
                   "height": 1200
                 },
-                "theme": {
-                  "drawing": {
-                    "height": "1200px"
-                  }
-                },
+                "fit": "width",
                 "children": {
                   "saa": {
                     "component": "universal.pid.pump",
