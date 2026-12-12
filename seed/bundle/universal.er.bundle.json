@@ -1,0 +1,36 @@
+{
+  "@part": {
+    "id": "6e483d92-ae69-5bf5-873c-fc6342f61872",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Entity relationship",
+  "summary": "Entity relationship shapes: draw an entity relationship diagram, model the tables and keys of a database",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.er.entity",
+      "universal.er.weakEntity",
+      "universal.er.associativeEntity",
+      "universal.er.attribute",
+      "universal.er.keyAttribute",
+      "universal.er.multivaluedAttribute",
+      "universal.er.derivedAttribute",
+      "universal.er.relationship",
+      "universal.er.identifyingRelationship",
+      "universal.er.table",
+      "universal.er.view",
+      "universal.er.primaryKey",
+      "universal.er.foreignKey",
+      "universal.er.cardinality",
+      "universal.er.subtype"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:4de59428452ad2ef8432ed13d05873f83ecbe02f7bf7ba8f190f3217519287cb"
+  }
+}

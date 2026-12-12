@@ -1,0 +1,55 @@
+{
+  "@part": {
+    "id": "3434b07a-b9bb-50a9-8eab-81db9e8fd9d5",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Process and instrumentation",
+  "summary": "Process and instrumentation shapes: draw a piping and instrumentation diagram, show the pumps, valves and tanks of a plant",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.pid.pump",
+      "universal.pid.positivePump",
+      "universal.pid.compressor",
+      "universal.pid.fan",
+      "universal.pid.gateValve",
+      "universal.pid.globeValve",
+      "universal.pid.ballValve",
+      "universal.pid.butterflyValve",
+      "universal.pid.checkValve",
+      "universal.pid.controlValve",
+      "universal.pid.reliefValve",
+      "universal.pid.threeWayValve",
+      "universal.pid.tank",
+      "universal.pid.closedTank",
+      "universal.pid.vessel",
+      "universal.pid.horizontalVessel",
+      "universal.pid.column",
+      "universal.pid.heatExchanger",
+      "universal.pid.plateExchanger",
+      "universal.pid.cooler",
+      "universal.pid.filter",
+      "universal.pid.mixer",
+      "universal.pid.furnace",
+      "universal.pid.reducer",
+      "universal.pid.flange",
+      "universal.pid.pipe",
+      "universal.pid.signalLine",
+      "universal.pid.fieldInstrument",
+      "universal.pid.panelInstrument",
+      "universal.pid.hiddenInstrument",
+      "universal.pid.sharedDisplay",
+      "universal.pid.flowArrow",
+      "universal.pid.offPage",
+      "universal.pid.steamTrap"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:378c76e28a1bf6bff141aeb5f9e5d4e5878da97ed85e36f9bf180ee96e625df6"
+  }
+}

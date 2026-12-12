@@ -1,0 +1,44 @@
+{
+  "@part": {
+    "id": "b5f96796-e07a-5c95-aeb1-8c0b467dcd35",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Lean and value stream",
+  "summary": "Lean and value stream shapes: draw a value stream map, find waste in a production or service flow",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.lean.process",
+      "universal.lean.dataBox",
+      "universal.lean.supplier",
+      "universal.lean.inventory",
+      "universal.lean.supermarket",
+      "universal.lean.fifo",
+      "universal.lean.pushArrow",
+      "universal.lean.pullArrow",
+      "universal.lean.shipment",
+      "universal.lean.truck",
+      "universal.lean.operator",
+      "universal.lean.kanbanPost",
+      "universal.lean.productionKanban",
+      "universal.lean.withdrawalKanban",
+      "universal.lean.signalKanban",
+      "universal.lean.kanbanBatch",
+      "universal.lean.loadLeveling",
+      "universal.lean.goSee",
+      "universal.lean.kaizenBurst",
+      "universal.lean.timeline",
+      "universal.lean.electronicInfo",
+      "universal.lean.manualInfo",
+      "universal.lean.buffer"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:59eb6fe0d1398858663b16fa3dc34272684a64b4a3e9bc606f4f8abc8eb18a24"
+  }
+}

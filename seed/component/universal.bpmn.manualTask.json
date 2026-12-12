@@ -1,0 +1,132 @@
+{
+  "@part": {
+    "id": "8291d3af-68f7-5ac2-8264-1113539cb423",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            60,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -60,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -60,
+            "y": -36,
+            "width": 120,
+            "height": 72,
+            "radius": 10,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "marker": {
+            "component": "drawGroup",
+            "x": -46,
+            "y": -22,
+            "children": {
+              "marker": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "hand": {
+                    "component": "path",
+                    "d": "M -7 6 L -7 -1 L -4 -4 L 7 -4 M -4 0 L 6 0 M -4 3 L 5 3 M -7 6 L 4 6",
+                    "fill": "transparent",
+                    "stroke": "{color.text.base}",
+                    "strokeWidth": 1.2,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Manual task",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 120 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "BPMN manual task: show work done by hand outside any system",
+  "category": "graphics",
+  "purposes": [
+    "Show work done by hand outside any system",
+    "model a business process in BPMN",
+    "document an approval or claims process"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:9f09fc094903b4576d38b378e0535007db30dac12a1d800df7893b67a28483b6"
+  }
+}

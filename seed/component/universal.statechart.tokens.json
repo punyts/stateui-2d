@@ -1,0 +1,119 @@
+{
+  "@part": {
+    "id": "8cce111c-c785-58ae-867c-9dbea3e8e435",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -22
+          ],
+          "e": [
+            22,
+            0
+          ],
+          "s": [
+            0,
+            22
+          ],
+          "w": [
+            -22,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 22,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "count": {
+            "component": "drawText",
+            "_text": "3",
+            "x": 0,
+            "y": 0,
+            "anchor": "middle",
+            "baseline": "middle",
+            "font": "{font.family.sans}",
+            "fontSize": 14,
+            "weight": 600,
+            "fill": "{color.text.base}"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 44 × 44; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Statechart tokens: show a count of tokens in a place",
+  "category": "graphics",
+  "purposes": [
+    "Show a count of tokens in a place",
+    "draw a state machine or statechart",
+    "model concurrent behaviour with a Petri net"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e1405d4084dd49ee67c1fda80a7402db876c5f45de4ab9186e23796cd8ae6de8"
+  }
+}

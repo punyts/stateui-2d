@@ -1,0 +1,131 @@
+{
+  "@part": {
+    "id": "52d704e1-b47b-5e26-9011-3189f66013a6",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -100
+          ],
+          "e": [
+            160,
+            0
+          ],
+          "s": [
+            0,
+            100
+          ],
+          "w": [
+            -160,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -160,
+            "y": -100,
+            "width": 320,
+            "height": 200,
+            "radius": 12,
+            "fill": "transparent",
+            "stroke": "{color.neutral.base}",
+            "strokeWidth": 1.5,
+            "dash": [
+              8,
+              5
+            ]
+          },
+          "band": {
+            "component": "line",
+            "points": [
+              [
+                -160,
+                -70
+              ],
+              [
+                160,
+                -70
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.neutral.base}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Team",
+        "x": 0,
+        "y": -84,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 320 × 200; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Organization team: show a team or department as a group",
+  "category": "graphics",
+  "purposes": [
+    "Show a team or department as a group",
+    "draw an organization chart",
+    "show who reports to whom in a team"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:7c84d76de15d4e00bf57d1c788f4ff884de4b7bfd185a7cd54e49aa098fdbe23"
+  }
+}

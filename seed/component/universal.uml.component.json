@@ -1,0 +1,147 @@
+{
+  "@part": {
+    "id": "f81372d1-7610-59f3-972e-d09e354b1b1f",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -35
+          ],
+          "e": [
+            70,
+            0
+          ],
+          "s": [
+            0,
+            35
+          ],
+          "w": [
+            -70,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -70,
+            "y": -35,
+            "width": 140,
+            "height": 70,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "icon": {
+            "component": "drawGroup",
+            "x": 52,
+            "y": -22,
+            "children": {
+              "body": {
+                "component": "rect",
+                "x": -7,
+                "y": -8,
+                "width": 14,
+                "height": 16,
+                "fill": "transparent",
+                "stroke": "{color.text.base}",
+                "strokeWidth": 1.2,
+                "cap": "round",
+                "join": "round"
+              },
+              "top": {
+                "component": "rect",
+                "x": -11,
+                "y": -5,
+                "width": 8,
+                "height": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.5
+              },
+              "bottom": {
+                "component": "rect",
+                "x": -11,
+                "y": 1,
+                "width": 8,
+                "height": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Component",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 140 × 70; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "UML component: show a replaceable part of a software system",
+  "category": "graphics",
+  "purposes": [
+    "Show a replaceable part of a software system",
+    "draw a UML diagram of a software design",
+    "model classes, states or use cases in UML"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:c45567cf95f19b5fb690fb0266f8f6d1bdfad6e25882bb96299da32548be5ef7"
+  }
+}

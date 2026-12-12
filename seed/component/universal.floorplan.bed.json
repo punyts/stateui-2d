@@ -1,0 +1,156 @@
+{
+  "@part": {
+    "id": "ebf7a04f-3f9b-578b-9a05-4603918eb664",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -100
+          ],
+          "e": [
+            80,
+            0
+          ],
+          "s": [
+            0,
+            100
+          ],
+          "w": [
+            -80,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -80,
+            "y": -100,
+            "width": 160,
+            "height": 200,
+            "radius": 4,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.2
+          },
+          "pillows": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -78,
+            "children": {
+              "left": {
+                "component": "rect",
+                "x": -70,
+                "y": -14,
+                "width": 64,
+                "height": 28,
+                "radius": 8,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              },
+              "right": {
+                "component": "rect",
+                "x": 6,
+                "y": -14,
+                "width": 64,
+                "height": 28,
+                "radius": 8,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "sheet": {
+            "component": "line",
+            "points": [
+              [
+                -80,
+                -50
+              ],
+              [
+                80,
+                -50
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 160 × 200; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Floor plan bed: show a double bed on a floor plan",
+  "category": "graphics",
+  "purposes": [
+    "Show a double bed on a floor plan",
+    "draw a floor plan of a home or office",
+    "plan furniture and rooms from above"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:53262a3837d1e4ff3fc6cd2be11a9177d670a4e3ae5f36a4bf38eddf20bbbf84"
+  }
+}

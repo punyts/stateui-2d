@@ -1,0 +1,105 @@
+{
+  "@part": {
+    "id": "71edec17-3a5e-5a59-acf8-fc2aeac0c280",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -55
+          ],
+          "s": [
+            0,
+            55
+          ],
+          "w": [
+            -30,
+            0
+          ],
+          "e": [
+            30,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -30 -35 A 30 20 0 0 1 30 -35 L 30 35 A 30 20 0 0 1 -30 35 Z",
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Vessel",
+        "x": 0,
+        "y": 67,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 110; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "P&ID vessel: show a pressure vessel or drum",
+  "category": "graphics",
+  "purposes": [
+    "Show a pressure vessel or drum",
+    "draw a piping and instrumentation diagram",
+    "show the pumps, valves and tanks of a plant"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d804ce4f4750339cf57e506da4a6c57927ee80ec7f8b34b2c6c466daedc618d7"
+  }
+}

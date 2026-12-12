@@ -1,0 +1,40 @@
+{
+  "@part": {
+    "id": "09403e10-101b-5048-af83-880d73139816",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Flowchart",
+  "summary": "Flowchart shapes: draw a flowchart of a process or procedure, map the steps and decisions of a workflow",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.flowchart.process",
+      "universal.flowchart.decision",
+      "universal.flowchart.terminator",
+      "universal.flowchart.data",
+      "universal.flowchart.document",
+      "universal.flowchart.multipleDocuments",
+      "universal.flowchart.predefinedProcess",
+      "universal.flowchart.manualInput",
+      "universal.flowchart.manualOperation",
+      "universal.flowchart.preparation",
+      "universal.flowchart.delay",
+      "universal.flowchart.display",
+      "universal.flowchart.storedData",
+      "universal.flowchart.database",
+      "universal.flowchart.merge",
+      "universal.flowchart.extract",
+      "universal.flowchart.connector",
+      "universal.flowchart.offPage",
+      "universal.flowchart.annotation"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:0c1ec77c5e25b735b21f2e0afc2830248dac68133a8421862ccdcf0ac4386a65"
+  }
+}

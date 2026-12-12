@@ -1,0 +1,114 @@
+{
+  "@part": {
+    "id": "fa20aace-0c0b-544f-911b-85b3851fea99",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -64
+          ],
+          "e": [
+            80,
+            20
+          ],
+          "s": [
+            0,
+            65
+          ],
+          "w": [
+            -80,
+            20
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -80 0 C -80 -20 -60 -25 -40 -25 L 40 -25 C 60 -25 80 -20 80 0 L 80 50 C 80 60 74 65 64 65 L -64 65 C -74 65 -80 60 -80 50 Z",
+            "fill": "{color.accent.soft}",
+            "stroke": "{color.accent.base}",
+            "strokeWidth": 1.5
+          },
+          "head": {
+            "component": "circle",
+            "cx": 0,
+            "cy": -38,
+            "r": 26,
+            "fill": "{color.accent.soft}",
+            "stroke": "{color.accent.base}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Person",
+        "x": 0,
+        "y": 20,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 160 × 130; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "C4 person: show a user of a software system",
+  "category": "graphics",
+  "purposes": [
+    "Show a user of a software system",
+    "draw a C4 software architecture diagram",
+    "show systems, containers and their users"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:97e2886f49c72e30c97d6431d049d5ed19e8ea1e52d6801a31f3b3b698204256"
+  }
+}

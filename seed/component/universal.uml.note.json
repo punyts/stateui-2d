@@ -1,0 +1,148 @@
+{
+  "@part": {
+    "id": "66182081-8431-5d14-bdf6-16b3162a0fbe",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            60,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -60,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -60,
+                -30
+              ],
+              [
+                48,
+                -30
+              ],
+              [
+                60,
+                -18
+              ],
+              [
+                60,
+                30
+              ],
+              [
+                -60,
+                30
+              ]
+            ],
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "fold": {
+            "component": "polyline",
+            "points": [
+              [
+                48,
+                -30
+              ],
+              [
+                48,
+                -18
+              ],
+              [
+                60,
+                -18
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.2,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Note",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 12,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 120 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "UML note: add a comment to a UML diagram",
+  "category": "graphics",
+  "purposes": [
+    "Add a comment to a UML diagram",
+    "draw a UML diagram of a software design",
+    "model classes, states or use cases in UML"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d49e1d21b916bcf4c5c948b2bdf2d80c64fbca1bec7dcb74447840e305e5319d"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "@part": {
+    "id": "582e598f-b73a-5ce6-988d-af53e9db958e",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Organization",
+  "summary": "Organization shapes: draw an organization chart, show who reports to whom in a team",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.org.personCard",
+      "universal.org.position",
+      "universal.org.vacancy",
+      "universal.org.executive",
+      "universal.org.assistant",
+      "universal.org.team",
+      "universal.org.externalPartner",
+      "universal.org.advisor",
+      "universal.org.headcount"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:0a902d60c112e28fbab80376f336a5cafa6dbdd28819ec9dc89c4050da1a7656"
+  }
+}

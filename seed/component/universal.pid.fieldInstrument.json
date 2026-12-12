@@ -1,0 +1,119 @@
+{
+  "@part": {
+    "id": "9db6701c-0bc9-5615-87a4-424c6132035c",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -18
+          ],
+          "e": [
+            18,
+            0
+          ],
+          "s": [
+            0,
+            18
+          ],
+          "w": [
+            -18,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 18,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "tag": {
+            "component": "drawText",
+            "_text": "PI",
+            "x": 0,
+            "y": 0,
+            "anchor": "middle",
+            "baseline": "middle",
+            "font": "{font.family.sans}",
+            "fontSize": 10,
+            "weight": 600,
+            "fill": "{color.text.base}"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 36 × 36; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "P&ID field instrument: show an instrument mounted in the field; its tag letters are the mark",
+  "category": "graphics",
+  "purposes": [
+    "Show an instrument mounted in the field",
+    "draw a piping and instrumentation diagram",
+    "show the pumps, valves and tanks of a plant"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:86768ac7a9985d7f58a9433ea38225c9d3d1d5f936d49fc304c046f08835e9a5"
+  }
+}

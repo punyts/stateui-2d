@@ -1,0 +1,118 @@
+{
+  "@part": {
+    "id": "57898e10-9b94-511f-948d-f957471363fb",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -22
+          ],
+          "e": [
+            12,
+            0
+          ],
+          "s": [
+            0,
+            22
+          ],
+          "w": [
+            -12,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 7,
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "figure": {
+            "component": "path",
+            "d": "M 0 -11 L 0 8 M -12 -4 L 12 -4 M 0 8 L -10 22 M 0 8 L 10 22",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Actor",
+        "x": 0,
+        "y": 34,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 24 × 44; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "UML actor: show a person or system that uses the system",
+  "category": "graphics",
+  "purposes": [
+    "Show a person or system that uses the system",
+    "draw a UML diagram of a software design",
+    "model classes, states or use cases in UML"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:1c020f007db735ffdb038554f63edbb73c3aa3fd68db1ac6b61d74e92118fa45"
+  }
+}

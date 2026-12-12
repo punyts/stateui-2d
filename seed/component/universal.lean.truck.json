@@ -1,0 +1,161 @@
+{
+  "@part": {
+    "id": "430243aa-f29d-5000-b8e4-cd424f9603d2",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -20
+          ],
+          "e": [
+            35,
+            0
+          ],
+          "s": [
+            0,
+            20
+          ],
+          "w": [
+            -35,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -33,
+            "y": -17,
+            "width": 44,
+            "height": 26,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "cab": {
+            "component": "polygon",
+            "points": [
+              [
+                11,
+                -9
+              ],
+              [
+                26,
+                -9
+              ],
+              [
+                35,
+                1
+              ],
+              [
+                35,
+                9
+              ],
+              [
+                11,
+                9
+              ]
+            ],
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "wheels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 13,
+            "children": {
+              "a": {
+                "component": "circle",
+                "cx": -22,
+                "cy": 0,
+                "r": 5,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.5
+              },
+              "b": {
+                "component": "circle",
+                "cx": 22,
+                "cy": 0,
+                "r": 5,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Truck",
+        "x": 0,
+        "y": 32,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 70 × 40; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Lean truck: show a truck shipment and how often it runs",
+  "category": "graphics",
+  "purposes": [
+    "Show a truck shipment and how often it runs",
+    "draw a value stream map",
+    "find waste in a production or service flow"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b0a1e15b3f20816f281263ab1492d16f7210c63c126d1c55df08bd104e0e37a2"
+  }
+}

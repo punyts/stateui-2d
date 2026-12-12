@@ -1,0 +1,108 @@
+{
+  "@part": {
+    "id": "8c3ee442-e1aa-57bc-8650-6b57696a7627",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -45
+          ],
+          "e": [
+            100,
+            0
+          ],
+          "s": [
+            0,
+            45
+          ],
+          "w": [
+            -100,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "ellipse",
+            "cx": 0,
+            "cy": 0,
+            "rx": 100,
+            "ry": 45,
+            "fill": "{color.accent.base}",
+            "stroke": "{color.accent.base}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Central topic",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.accent.on}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 200 × 90; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Planning central topic: the root of a mind map",
+  "category": "graphics",
+  "purposes": [
+    "Put the main idea at the centre of a mind map",
+    "run a brainstorm or workshop on a whiteboard",
+    "plan a strategy, journey or roadmap"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:4827ad7ba8d04b693d56b568904798726485eae460963bcd9865f0feed077fdc"
+  }
+}

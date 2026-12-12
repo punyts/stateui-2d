@@ -1,0 +1,2360 @@
+{
+  "@part": {
+    "id": "1f589bbf-7559-5d09-ba6f-f7d720acac7d",
+    "kind": "apps",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Engineering shapes",
+  "start": "home",
+  "app": {
+    "_title": "Engineering shapes",
+    "component": "app"
+  },
+  "screens": {
+    "home": {
+      "title": "Home",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Engineering shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Engineering shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "network": {
+                "component": "menuItem",
+                "_label": "IT and network",
+                "screen": "network"
+              },
+              "electrical": {
+                "component": "menuItem",
+                "_label": "Electrical schematic",
+                "screen": "electrical"
+              },
+              "logic": {
+                "component": "menuItem",
+                "_label": "Logic gates",
+                "screen": "logic"
+              },
+              "pid": {
+                "component": "menuItem",
+                "_label": "Process and instrumentation",
+                "screen": "pid"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "112 shapes in 4 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Notations",
+            "children": {
+              "intro": {
+                "component": "markdown",
+                "_text": "112 of the shapes org's 387 shapes, in 4 notations, drawn in a `drawing`. Pick a notation in the menu or below. The other notations are in *Software and process shapes* (`shape-showcase-software`) and *Places, people and planning shapes* (`shape-showcase-places`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
+              },
+              "notations": {
+                "component": "panel",
+                "padding": "none",
+                "layout": {
+                  "type": "grid",
+                  "cols": 3,
+                  "collapseBelow": "md"
+                },
+                "children": {
+                  "network": {
+                    "component": "card",
+                    "_title": "IT and network",
+                    "_subtitle": "draw a network or IT infrastructure diagram, map servers, cloud services and devices",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 32
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open IT and network",
+                        "screen": "network"
+                      }
+                    }
+                  },
+                  "electrical": {
+                    "component": "card",
+                    "_title": "Electrical schematic",
+                    "_subtitle": "draw an electrical circuit or wiring schematic, draw a single-line diagram of a power system",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 33
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Electrical schematic",
+                        "screen": "electrical"
+                      }
+                    }
+                  },
+                  "logic": {
+                    "component": "card",
+                    "_title": "Logic gates",
+                    "_subtitle": "draw a digital logic circuit, teach boolean logic with gates",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 13
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Logic gates",
+                        "screen": "logic"
+                      }
+                    }
+                  },
+                  "pid": {
+                    "component": "card",
+                    "_title": "Process and instrumentation",
+                    "_subtitle": "draw a piping and instrumentation diagram, show the pumps, valves and tanks of a plant",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 34
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Process and instrumentation",
+                        "screen": "pid"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "network": {
+      "title": "IT and network",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Engineering shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Engineering shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "network": {
+                "component": "menuItem",
+                "_label": "IT and network",
+                "screen": "network"
+              },
+              "electrical": {
+                "component": "menuItem",
+                "_label": "Electrical schematic",
+                "screen": "electrical"
+              },
+              "logic": {
+                "component": "menuItem",
+                "_label": "Logic gates",
+                "screen": "logic"
+              },
+              "pid": {
+                "component": "menuItem",
+                "_label": "Process and instrumentation",
+                "screen": "pid"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "112 shapes in 4 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "IT and network",
+            "_description": "32 shapes: draw a network or IT infrastructure diagram, map servers, cloud services and devices.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "IT and network shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 1200
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "1200px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.network.server",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "server",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.network.rack",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "rack",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.network.desktop",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "desktop",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.network.laptop",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "laptop",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.network.phone",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "phone",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.network.tablet",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "tablet",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.network.router",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "router",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.network.switch",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "switch",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.network.firewall",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "firewall",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.network.loadBalancer",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "load balancer",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.network.accessPoint",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "access point",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.network.printer",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "printer",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.network.storage",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "storage",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.network.database",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "database",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.network.cloud",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "cloud",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.network.container",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "container",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.network.virtualMachine",
+                    "x": 1080,
+                    "y": 486
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "virtual machine",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.network.function",
+                    "x": 1320,
+                    "y": 486
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "function",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sas": {
+                    "component": "universal.network.queue",
+                    "x": 120,
+                    "y": 686
+                  },
+                  "nas": {
+                    "component": "drawText",
+                    "_text": "queue",
+                    "x": 120,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sat": {
+                    "component": "universal.network.bucket",
+                    "x": 360,
+                    "y": 686
+                  },
+                  "nat": {
+                    "component": "drawText",
+                    "_text": "bucket",
+                    "x": 360,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sau": {
+                    "component": "universal.network.cache",
+                    "x": 600,
+                    "y": 686
+                  },
+                  "nau": {
+                    "component": "drawText",
+                    "_text": "cache",
+                    "x": 600,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sav": {
+                    "component": "universal.network.cdn",
+                    "x": 840,
+                    "y": 686
+                  },
+                  "nav": {
+                    "component": "drawText",
+                    "_text": "cdn",
+                    "x": 840,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saw": {
+                    "component": "universal.network.apiGateway",
+                    "x": 1080,
+                    "y": 686
+                  },
+                  "naw": {
+                    "component": "drawText",
+                    "_text": "api gateway",
+                    "x": 1080,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sax": {
+                    "component": "universal.network.user",
+                    "x": 1320,
+                    "y": 686
+                  },
+                  "nax": {
+                    "component": "drawText",
+                    "_text": "user",
+                    "x": 1320,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "say": {
+                    "component": "universal.network.users",
+                    "x": 120,
+                    "y": 886
+                  },
+                  "nay": {
+                    "component": "drawText",
+                    "_text": "users",
+                    "x": 120,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saz": {
+                    "component": "universal.network.iotDevice",
+                    "x": 360,
+                    "y": 886
+                  },
+                  "naz": {
+                    "component": "drawText",
+                    "_text": "iot device",
+                    "x": 360,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sba": {
+                    "component": "universal.network.key",
+                    "x": 600,
+                    "y": 886
+                  },
+                  "nba": {
+                    "component": "drawText",
+                    "_text": "key",
+                    "x": 600,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbb": {
+                    "component": "universal.network.lock",
+                    "x": 840,
+                    "y": 886
+                  },
+                  "nbb": {
+                    "component": "drawText",
+                    "_text": "lock",
+                    "x": 840,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbc": {
+                    "component": "universal.network.monitor",
+                    "x": 1080,
+                    "y": 886
+                  },
+                  "nbc": {
+                    "component": "drawText",
+                    "_text": "monitor",
+                    "x": 1080,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbd": {
+                    "component": "universal.network.mail",
+                    "x": 1320,
+                    "y": 886
+                  },
+                  "nbd": {
+                    "component": "drawText",
+                    "_text": "mail",
+                    "x": 1320,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbe": {
+                    "component": "universal.network.zone",
+                    "x": 120,
+                    "y": 1086,
+                    "children": {
+                      "body": {
+                        "scale": 0.65
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -56
+                      }
+                    }
+                  },
+                  "nbe": {
+                    "component": "drawText",
+                    "_text": "zone",
+                    "x": 120,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbf": {
+                    "component": "universal.network.link",
+                    "x": 360,
+                    "y": 1086
+                  },
+                  "nbf": {
+                    "component": "drawText",
+                    "_text": "link",
+                    "x": 360,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "electrical": {
+      "title": "Electrical schematic",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Engineering shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Engineering shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "network": {
+                "component": "menuItem",
+                "_label": "IT and network",
+                "screen": "network"
+              },
+              "electrical": {
+                "component": "menuItem",
+                "_label": "Electrical schematic",
+                "screen": "electrical"
+              },
+              "logic": {
+                "component": "menuItem",
+                "_label": "Logic gates",
+                "screen": "logic"
+              },
+              "pid": {
+                "component": "menuItem",
+                "_label": "Process and instrumentation",
+                "screen": "pid"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "112 shapes in 4 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Electrical schematic",
+            "_description": "33 shapes: draw an electrical circuit or wiring schematic, draw a single-line diagram of a power system.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Electrical schematic shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 1200
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "1200px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.electrical.resistor",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "resistor",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.electrical.variableResistor",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "variable resistor",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.electrical.capacitor",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "capacitor",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.electrical.polarCapacitor",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "polar capacitor",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.electrical.inductor",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "inductor",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.electrical.diode",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "diode",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.electrical.zener",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "zener",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.electrical.led",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "led",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.electrical.fuse",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "fuse",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.electrical.switch",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "switch",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.electrical.pushButton",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "push button",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.electrical.breaker",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "breaker",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.electrical.lamp",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "lamp",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.electrical.motor",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "motor",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.electrical.generator",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "generator",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.electrical.ammeter",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "ammeter",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.electrical.voltmeter",
+                    "x": 1080,
+                    "y": 486
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "voltmeter",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.electrical.dcSource",
+                    "x": 1320,
+                    "y": 486
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "dc source",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sas": {
+                    "component": "universal.electrical.acSource",
+                    "x": 120,
+                    "y": 686
+                  },
+                  "nas": {
+                    "component": "drawText",
+                    "_text": "ac source",
+                    "x": 120,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sat": {
+                    "component": "universal.electrical.battery",
+                    "x": 360,
+                    "y": 686
+                  },
+                  "nat": {
+                    "component": "drawText",
+                    "_text": "battery",
+                    "x": 360,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sau": {
+                    "component": "universal.electrical.ground",
+                    "x": 600,
+                    "y": 686
+                  },
+                  "nau": {
+                    "component": "drawText",
+                    "_text": "ground",
+                    "x": 600,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sav": {
+                    "component": "universal.electrical.chassis",
+                    "x": 840,
+                    "y": 686
+                  },
+                  "nav": {
+                    "component": "drawText",
+                    "_text": "chassis",
+                    "x": 840,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saw": {
+                    "component": "universal.electrical.junction",
+                    "x": 1080,
+                    "y": 686
+                  },
+                  "naw": {
+                    "component": "drawText",
+                    "_text": "junction",
+                    "x": 1080,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sax": {
+                    "component": "universal.electrical.terminal",
+                    "x": 1320,
+                    "y": 686
+                  },
+                  "nax": {
+                    "component": "drawText",
+                    "_text": "terminal",
+                    "x": 1320,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "say": {
+                    "component": "universal.electrical.npn",
+                    "x": 120,
+                    "y": 886
+                  },
+                  "nay": {
+                    "component": "drawText",
+                    "_text": "npn",
+                    "x": 120,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saz": {
+                    "component": "universal.electrical.pnp",
+                    "x": 360,
+                    "y": 886
+                  },
+                  "naz": {
+                    "component": "drawText",
+                    "_text": "pnp",
+                    "x": 360,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sba": {
+                    "component": "universal.electrical.transformer",
+                    "x": 600,
+                    "y": 886
+                  },
+                  "nba": {
+                    "component": "drawText",
+                    "_text": "transformer",
+                    "x": 600,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbb": {
+                    "component": "universal.electrical.relayCoil",
+                    "x": 840,
+                    "y": 886
+                  },
+                  "nbb": {
+                    "component": "drawText",
+                    "_text": "relay coil",
+                    "x": 840,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbc": {
+                    "component": "universal.electrical.busbar",
+                    "x": 1080,
+                    "y": 886
+                  },
+                  "nbc": {
+                    "component": "drawText",
+                    "_text": "busbar",
+                    "x": 1080,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbd": {
+                    "component": "universal.electrical.antenna",
+                    "x": 1320,
+                    "y": 886
+                  },
+                  "nbd": {
+                    "component": "drawText",
+                    "_text": "antenna",
+                    "x": 1320,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbe": {
+                    "component": "universal.electrical.speaker",
+                    "x": 120,
+                    "y": 1086
+                  },
+                  "nbe": {
+                    "component": "drawText",
+                    "_text": "speaker",
+                    "x": 120,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbf": {
+                    "component": "universal.electrical.wire",
+                    "x": 360,
+                    "y": 1086
+                  },
+                  "nbf": {
+                    "component": "drawText",
+                    "_text": "wire",
+                    "x": 360,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbg": {
+                    "component": "universal.electrical.crossing",
+                    "x": 600,
+                    "y": 1086
+                  },
+                  "nbg": {
+                    "component": "drawText",
+                    "_text": "crossing",
+                    "x": 600,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "logic": {
+      "title": "Logic gates",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Engineering shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Engineering shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "network": {
+                "component": "menuItem",
+                "_label": "IT and network",
+                "screen": "network"
+              },
+              "electrical": {
+                "component": "menuItem",
+                "_label": "Electrical schematic",
+                "screen": "electrical"
+              },
+              "logic": {
+                "component": "menuItem",
+                "_label": "Logic gates",
+                "screen": "logic"
+              },
+              "pid": {
+                "component": "menuItem",
+                "_label": "Process and instrumentation",
+                "screen": "pid"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "112 shapes in 4 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Logic gates",
+            "_description": "13 shapes: draw a digital logic circuit, teach boolean logic with gates.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Logic gates shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 600
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "600px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.logic.and",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "and",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.logic.or",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "or",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.logic.not",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "not",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.logic.nand",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "nand",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.logic.nor",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "nor",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.logic.xor",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "xor",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.logic.xnor",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "xnor",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.logic.buffer",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "buffer",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.logic.input",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "input",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.logic.output",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "output",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.logic.clock",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "clock",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.logic.flipFlop",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "flip flop",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.logic.wire",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "wire",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "pid": {
+      "title": "Process and instrumentation",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Engineering shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Engineering shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "network": {
+                "component": "menuItem",
+                "_label": "IT and network",
+                "screen": "network"
+              },
+              "electrical": {
+                "component": "menuItem",
+                "_label": "Electrical schematic",
+                "screen": "electrical"
+              },
+              "logic": {
+                "component": "menuItem",
+                "_label": "Logic gates",
+                "screen": "logic"
+              },
+              "pid": {
+                "component": "menuItem",
+                "_label": "Process and instrumentation",
+                "screen": "pid"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "112 shapes in 4 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Process and instrumentation",
+            "_description": "34 shapes: draw a piping and instrumentation diagram, show the pumps, valves and tanks of a plant.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Process and instrumentation shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 1200
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "1200px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.pid.pump",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "pump",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.pid.positivePump",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "positive pump",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.pid.compressor",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "compressor",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.pid.fan",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "fan",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.pid.gateValve",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "gate valve",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.pid.globeValve",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "globe valve",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.pid.ballValve",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "ball valve",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.pid.butterflyValve",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "butterfly valve",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.pid.checkValve",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "check valve",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.pid.controlValve",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "control valve",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.pid.reliefValve",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "relief valve",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.pid.threeWayValve",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "three way valve",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.pid.tank",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "tank",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.pid.closedTank",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "closed tank",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.pid.vessel",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "vessel",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.pid.horizontalVessel",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "horizontal vessel",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.pid.column",
+                    "x": 1080,
+                    "y": 486,
+                    "children": {
+                      "body": {
+                        "scale": 0.72
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": 73
+                      }
+                    }
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "column",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.pid.heatExchanger",
+                    "x": 1320,
+                    "y": 486
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "heat exchanger",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sas": {
+                    "component": "universal.pid.plateExchanger",
+                    "x": 120,
+                    "y": 686
+                  },
+                  "nas": {
+                    "component": "drawText",
+                    "_text": "plate exchanger",
+                    "x": 120,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sat": {
+                    "component": "universal.pid.cooler",
+                    "x": 360,
+                    "y": 686
+                  },
+                  "nat": {
+                    "component": "drawText",
+                    "_text": "cooler",
+                    "x": 360,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sau": {
+                    "component": "universal.pid.filter",
+                    "x": 600,
+                    "y": 686
+                  },
+                  "nau": {
+                    "component": "drawText",
+                    "_text": "filter",
+                    "x": 600,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sav": {
+                    "component": "universal.pid.mixer",
+                    "x": 840,
+                    "y": 686
+                  },
+                  "nav": {
+                    "component": "drawText",
+                    "_text": "mixer",
+                    "x": 840,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saw": {
+                    "component": "universal.pid.furnace",
+                    "x": 1080,
+                    "y": 686
+                  },
+                  "naw": {
+                    "component": "drawText",
+                    "_text": "furnace",
+                    "x": 1080,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sax": {
+                    "component": "universal.pid.reducer",
+                    "x": 1320,
+                    "y": 686
+                  },
+                  "nax": {
+                    "component": "drawText",
+                    "_text": "reducer",
+                    "x": 1320,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "say": {
+                    "component": "universal.pid.flange",
+                    "x": 120,
+                    "y": 886
+                  },
+                  "nay": {
+                    "component": "drawText",
+                    "_text": "flange",
+                    "x": 120,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saz": {
+                    "component": "universal.pid.pipe",
+                    "x": 360,
+                    "y": 886
+                  },
+                  "naz": {
+                    "component": "drawText",
+                    "_text": "pipe",
+                    "x": 360,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sba": {
+                    "component": "universal.pid.signalLine",
+                    "x": 600,
+                    "y": 886
+                  },
+                  "nba": {
+                    "component": "drawText",
+                    "_text": "signal line",
+                    "x": 600,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbb": {
+                    "component": "universal.pid.fieldInstrument",
+                    "x": 840,
+                    "y": 886
+                  },
+                  "nbb": {
+                    "component": "drawText",
+                    "_text": "field instrument",
+                    "x": 840,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbc": {
+                    "component": "universal.pid.panelInstrument",
+                    "x": 1080,
+                    "y": 886
+                  },
+                  "nbc": {
+                    "component": "drawText",
+                    "_text": "panel instrument",
+                    "x": 1080,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbd": {
+                    "component": "universal.pid.hiddenInstrument",
+                    "x": 1320,
+                    "y": 886
+                  },
+                  "nbd": {
+                    "component": "drawText",
+                    "_text": "hidden instrument",
+                    "x": 1320,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbe": {
+                    "component": "universal.pid.sharedDisplay",
+                    "x": 120,
+                    "y": 1086
+                  },
+                  "nbe": {
+                    "component": "drawText",
+                    "_text": "shared display",
+                    "x": 120,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbf": {
+                    "component": "universal.pid.flowArrow",
+                    "x": 360,
+                    "y": 1086
+                  },
+                  "nbf": {
+                    "component": "drawText",
+                    "_text": "flow arrow",
+                    "x": 360,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbg": {
+                    "component": "universal.pid.offPage",
+                    "x": 600,
+                    "y": 1086
+                  },
+                  "nbg": {
+                    "component": "drawText",
+                    "_text": "off page",
+                    "x": 600,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbh": {
+                    "component": "universal.pid.steamTrap",
+                    "x": 840,
+                    "y": 1086
+                  },
+                  "nbh": {
+                    "component": "drawText",
+                    "_text": "steam trap",
+                    "x": 840,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    }
+  }
+}

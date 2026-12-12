@@ -1,0 +1,141 @@
+{
+  "@part": {
+    "id": "5872093a-7d92-550a-a5c6-6bb4bac9efb4",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -22
+          ],
+          "e": [
+            22,
+            0
+          ],
+          "s": [
+            0,
+            22
+          ],
+          "w": [
+            -22,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -22,
+            "y": -22,
+            "width": 44,
+            "height": 44,
+            "radius": 6,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "bolt": {
+            "component": "polygon",
+            "points": [
+              [
+                3,
+                -15
+              ],
+              [
+                -9,
+                3
+              ],
+              [
+                -1,
+                3
+              ],
+              [
+                -4,
+                15
+              ],
+              [
+                9,
+                -3
+              ],
+              [
+                1,
+                -3
+              ]
+            ],
+            "fill": "{color.warning.base}",
+            "stroke": "{color.warning.base}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Cache",
+        "x": 0,
+        "y": 34,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 44 × 44; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Network cache: show a fast in-memory cache",
+  "category": "graphics",
+  "purposes": [
+    "Show a fast in-memory cache",
+    "draw a network or IT infrastructure diagram",
+    "map servers, cloud services and devices"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b39bda3ded492d47df4632cbbe5850cbb9c24bca444a2b3460a6eb6398573430"
+  }
+}

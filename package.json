@@ -17,10 +17,13 @@
         "./*.js": {
             "types": "./dist/*.d.ts",
             "default": "./dist/*.js"
-        }
+        },
+        "./package.json": "./package.json"
     },
     "files": [
-        "dist"
+        "dist",
+        "seed",
+        "seed.embeddings.json"
     ],
     "scripts": {
         "clean": "node -e \"const fs=require('fs');for(const f of ['dist','.build-stamp',...fs.readdirSync('.').filter((n)=>n.endsWith('.tsbuildinfo'))])fs.rmSync(f,{recursive:true,force:true})\"",

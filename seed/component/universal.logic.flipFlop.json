@@ -1,0 +1,123 @@
+{
+  "@part": {
+    "id": "ff64c26d-efa5-572c-be02-b76485fe087d",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "d": [
+            -45,
+            -25
+          ],
+          "clk": [
+            -45,
+            20
+          ],
+          "q": [
+            45,
+            -25
+          ],
+          "nq": [
+            45,
+            25
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -35 -45 L 35 -45 L 35 45 L -35 45 Z",
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "clock": {
+            "component": "path",
+            "d": "M -35 14 L -27 20 L -35 26",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.2,
+            "cap": "round",
+            "join": "round"
+          },
+          "pins": {
+            "component": "path",
+            "d": "M -45 -25 L -35 -25 M -45 20 L -35 20 M 35 -25 L 45 -25 M 35 25 L 45 25",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "D flip-flop",
+        "x": 0,
+        "y": -57,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 70 × 90; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Logic d flip-flop: show a D flip-flop that stores one bit",
+  "category": "graphics",
+  "purposes": [
+    "Show a D flip-flop that stores one bit",
+    "draw a digital logic circuit",
+    "teach boolean logic with gates"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d5fdb3cec8b2ebb5ef87fef6784f2f39fdfd062224dc9a80e6379d90a44adbfd"
+  }
+}

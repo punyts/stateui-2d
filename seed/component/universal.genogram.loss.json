@@ -1,0 +1,118 @@
+{
+  "@part": {
+    "id": "d2dd1aa5-5c8b-5819-afe1-d589b6e29d67",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -15
+          ],
+          "e": [
+            20,
+            0
+          ],
+          "s": [
+            0,
+            15
+          ],
+          "w": [
+            -20,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -15
+              ],
+              [
+                18,
+                15
+              ],
+              [
+                -18,
+                15
+              ]
+            ],
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 27,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 40 × 30; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Genogram pregnancy loss: show a miscarriage or pregnancy loss",
+  "category": "graphics",
+  "purposes": [
+    "Show a miscarriage or pregnancy loss",
+    "draw a family pedigree or genogram",
+    "record a family medical history"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:53b50f66ef35966b643fa016b5104f8f3d5698297a569fcdd09fbad429ff34a5"
+  }
+}

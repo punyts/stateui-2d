@@ -1,0 +1,131 @@
+{
+  "@part": {
+    "id": "04dac643-0d80-5c19-9508-1457285ff6f9",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -15
+          ],
+          "e": [
+            22,
+            0
+          ],
+          "s": [
+            0,
+            15
+          ],
+          "w": [
+            -22,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -22,
+            "y": -15,
+            "width": 44,
+            "height": 30,
+            "radius": 2,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "flap": {
+            "component": "polyline",
+            "points": [
+              [
+                -22,
+                -15
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                22,
+                -15
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Mail",
+        "x": 0,
+        "y": 27,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 44 × 30; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Network mail: show an email service or message",
+  "category": "graphics",
+  "purposes": [
+    "Show an email service or message",
+    "draw a network or IT infrastructure diagram",
+    "map servers, cloud services and devices"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a62155558b33c91c3ea4574f154cc8542b5b9cc71ada03f75e05a7f842a6a521"
+  }
+}

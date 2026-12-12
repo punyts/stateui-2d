@@ -1,0 +1,112 @@
+{
+  "@part": {
+    "id": "10cc900c-6798-54ec-989b-b86af499d951",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -50
+          ],
+          "e": [
+            80,
+            0
+          ],
+          "s": [
+            0,
+            50
+          ],
+          "w": [
+            -80,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -80 -38 A 80 12 0 0 1 80 -38 L 80 38 A 80 12 0 0 1 -80 38 Z",
+            "fill": "{color.info.soft}",
+            "stroke": "{color.info.base}",
+            "strokeWidth": 1.5
+          },
+          "rim": {
+            "component": "path",
+            "d": "M -80 -38 A 80 12 0 0 0 80 -38",
+            "fill": "transparent",
+            "stroke": "{color.info.base}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Database",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 160 × 100; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "C4 database: show a database container in a C4 diagram",
+  "category": "graphics",
+  "purposes": [
+    "Show a database container in a C4 diagram",
+    "draw a C4 software architecture diagram",
+    "show systems, containers and their users"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:fb99d4f9c75011eefa51aa160be433a22da32db88288279d085b90859213cd95"
+  }
+}

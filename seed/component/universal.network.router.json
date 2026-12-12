@@ -1,0 +1,117 @@
+{
+  "@part": {
+    "id": "9fe9a1f0-f577-5757-8f78-b3277582729b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -15
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            15
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "ellipse",
+            "cx": 0,
+            "cy": 0,
+            "rx": 24,
+            "ry": 15,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "arrows": {
+            "component": "path",
+            "d": "M -14 -4 L -4 -4 M -8 -8 L -4 -4 L -8 0 M 14 4 L 4 4 M 8 0 L 4 4 L 8 8",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Router",
+        "x": 0,
+        "y": 27,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 30; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Network router: show a router between networks",
+  "category": "graphics",
+  "purposes": [
+    "Show a router between networks",
+    "draw a network or IT infrastructure diagram",
+    "map servers, cloud services and devices"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:37d0b470f7178c224c93ca354acfa2d407d09b03843bc8ec8a0b60e30ad89cd5"
+  }
+}

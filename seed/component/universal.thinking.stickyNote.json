@@ -1,0 +1,146 @@
+{
+  "@part": {
+    "id": "c945fe8c-f75c-5525-8a17-664b8760345f",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -80
+          ],
+          "e": [
+            80,
+            0
+          ],
+          "s": [
+            0,
+            80
+          ],
+          "w": [
+            -80,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -80,
+                -80
+              ],
+              [
+                80,
+                -80
+              ],
+              [
+                80,
+                64
+              ],
+              [
+                64,
+                80
+              ],
+              [
+                -80,
+                80
+              ]
+            ],
+            "fill": "{color.warning.soft}",
+            "stroke": "{color.warning.base}",
+            "strokeWidth": 1
+          },
+          "fold": {
+            "component": "polygon",
+            "points": [
+              [
+                80,
+                64
+              ],
+              [
+                64,
+                64
+              ],
+              [
+                64,
+                80
+              ]
+            ],
+            "fill": "{color.warning.base}",
+            "stroke": "{color.warning.base}",
+            "strokeWidth": 1
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Idea",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 160 × 160; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Planning idea: put an idea on a sticky note",
+  "category": "graphics",
+  "purposes": [
+    "Put an idea on a sticky note",
+    "run a brainstorm or workshop on a whiteboard",
+    "plan a strategy, journey or roadmap"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:44759f82dae9b369851d1b8507f3c68d6f940131e4c211f6b158daf4ab934ea6"
+  }
+}

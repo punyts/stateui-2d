@@ -1,0 +1,118 @@
+{
+  "@part": {
+    "id": "a71f5262-9402-515d-b078-841c062fa7a8",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -24
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            24
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 22,
+            "fill": "{color.danger.base}",
+            "stroke": "{color.danger.base}",
+            "strokeWidth": 1
+          },
+          "bar": {
+            "component": "rect",
+            "x": -14,
+            "y": -3.5,
+            "width": 28,
+            "height": 7,
+            "radius": 1,
+            "fill": "{color.danger.on}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "No entry",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Safety no entry: mark an area people must not enter",
+  "category": "graphics",
+  "purposes": [
+    "Mark an area people must not enter",
+    "draw an evacuation or fire safety plan",
+    "mark hazards and safety equipment on a plan"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:c0a3c65dfe7326b3814128125f1232401321408727947062a29a7a86f1524fa2"
+  }
+}

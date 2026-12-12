@@ -1,0 +1,117 @@
+{
+  "@part": {
+    "id": "727d841b-44c7-51e7-8ba2-e385fe195b4a",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -120
+          ],
+          "e": [
+            120,
+            0
+          ],
+          "s": [
+            0,
+            120
+          ],
+          "w": [
+            -120,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -120,
+            "y": -120,
+            "width": 240,
+            "height": 240,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "tiles": {
+            "component": "path",
+            "d": "M -80 -120 L -80 120 M 0 -120 L 0 120 M 80 -120 L 80 120 M -120 -80 L 120 -80 M -120 0 L 120 0 M -120 80 L 120 80",
+            "fill": "transparent",
+            "stroke": "{color.border.base}",
+            "strokeWidth": 0.75,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Dance floor",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 240 × 240; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Seating dance floor: show a dance floor at an event",
+  "category": "graphics",
+  "purposes": [
+    "Show a dance floor at an event",
+    "draw a seating plan for an event or wedding",
+    "lay out a venue, hall or exhibition"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d0af140bb0ef4eb818a0c4d551c11808de4903179e0cd2d23123c2220df09078"
+  }
+}

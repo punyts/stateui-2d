@@ -1,0 +1,130 @@
+{
+  "@part": {
+    "id": "8784cd2a-93cb-520c-a6a5-17723b1936c5",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -25
+          ],
+          "e": [
+            90,
+            0
+          ],
+          "s": [
+            0,
+            25
+          ],
+          "w": [
+            -90,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -90,
+                -25
+              ],
+              [
+                75,
+                -25
+              ],
+              [
+                90,
+                0
+              ],
+              [
+                75,
+                25
+              ],
+              [
+                -90,
+                25
+              ],
+              [
+                -75,
+                0
+              ]
+            ],
+            "fill": "{color.accent.soft}",
+            "stroke": "{color.accent.base}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Stage",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 10,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 180 × 50; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Planning stage: show a stage of a customer journey",
+  "category": "graphics",
+  "purposes": [
+    "Show a stage of a customer journey",
+    "run a brainstorm or workshop on a whiteboard",
+    "plan a strategy, journey or roadmap"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:0a908d937e9110afc10c4f38e79ab393a525c0900c97df02f50e761f1ed2f9cf"
+  }
+}

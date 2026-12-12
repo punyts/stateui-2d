@@ -1,0 +1,39 @@
+{
+  "@part": {
+    "id": "ca4355da-1128-506f-ac48-6117776aa7b2",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Safety and wayfinding",
+  "summary": "Safety and wayfinding shapes: draw an evacuation or fire safety plan, mark hazards and safety equipment on a plan",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.safety.warning",
+      "universal.safety.electricalHazard",
+      "universal.safety.trippingHazard",
+      "universal.safety.prohibition",
+      "universal.safety.noEntry",
+      "universal.safety.noSmoking",
+      "universal.safety.mandatory",
+      "universal.safety.wearHelmet",
+      "universal.safety.safeCondition",
+      "universal.safety.firstAid",
+      "universal.safety.emergencyExit",
+      "universal.safety.exitArrow",
+      "universal.safety.assemblyPoint",
+      "universal.safety.extinguisher",
+      "universal.safety.fireAlarm",
+      "universal.safety.fireHose",
+      "universal.safety.youAreHere",
+      "universal.safety.escapeRoute"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:94c508e59ec0c423d62c844f6639f3b7d978237f6a54486aedd0bc49062d4986"
+  }
+}

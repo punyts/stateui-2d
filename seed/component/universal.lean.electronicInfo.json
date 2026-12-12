@@ -1,0 +1,144 @@
+{
+  "@part": {
+    "id": "1833ac66-d4f9-5d94-9c7b-c8ecc1dc6cce",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "w": [
+            -40,
+            0
+          ],
+          "e": [
+            40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polyline",
+            "points": [
+              [
+                -40,
+                0
+              ],
+              [
+                -10,
+                0
+              ],
+              [
+                0,
+                -10
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                20,
+                0
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "head": {
+            "component": "polygon",
+            "points": [
+              [
+                40,
+                0
+              ],
+              [
+                30,
+                -6
+              ],
+              [
+                30,
+                6
+              ]
+            ],
+            "fill": "{color.text.base}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 24; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Lean electronic info: show information sent electronically",
+  "category": "graphics",
+  "purposes": [
+    "Show information sent electronically",
+    "draw a value stream map",
+    "find waste in a production or service flow"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3b738f1d6841a1bfb3f17c8c58a1f1aa9ac5cae03aa0548577e351cc20b4f135"
+  }
+}

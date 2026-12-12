@@ -1,0 +1,156 @@
+{
+  "@part": {
+    "id": "dad6f4cc-cf85-54f3-b823-021f75f76df9",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            70,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -70,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -70,
+            "y": -30,
+            "width": 130,
+            "height": 70,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "top": {
+            "component": "polygon",
+            "points": [
+              [
+                -70,
+                -30
+              ],
+              [
+                -60,
+                -40
+              ],
+              [
+                70,
+                -40
+              ],
+              [
+                60,
+                -30
+              ]
+            ],
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "side": {
+            "component": "polygon",
+            "points": [
+              [
+                60,
+                -30
+              ],
+              [
+                70,
+                -40
+              ],
+              [
+                70,
+                30
+              ],
+              [
+                60,
+                40
+              ]
+            ],
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Node",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 140 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "UML node: show a device or runtime a system is deployed on",
+  "category": "graphics",
+  "purposes": [
+    "Show a device or runtime a system is deployed on",
+    "draw a UML diagram of a software design",
+    "model classes, states or use cases in UML"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b7156b2f73adfe92528fe371866b9be721ae421e8190d6021979e206e00cf96a"
+  }
+}

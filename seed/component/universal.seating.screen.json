@@ -1,0 +1,117 @@
+{
+  "@part": {
+    "id": "ae019b69-80d6-562b-b849-790cbda03390",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -8
+          ],
+          "e": [
+            100,
+            0
+          ],
+          "s": [
+            0,
+            8
+          ],
+          "w": [
+            -100,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -100,
+            "y": -4,
+            "width": 200,
+            "height": 8,
+            "fill": "{color.surface.sunken}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "legs": {
+            "component": "path",
+            "d": "M -90 4 L -90 8 M 90 4 L 90 8",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Screen",
+        "x": 0,
+        "y": -20,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 200 × 16; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Seating screen: show a projection screen at a venue",
+  "category": "graphics",
+  "purposes": [
+    "Show a projection screen at a venue",
+    "draw a seating plan for an event or wedding",
+    "lay out a venue, hall or exhibition"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3267595b117cfd4d6e579cec92e66934f3f33a236437433cb6ee77a68fc5c591"
+  }
+}

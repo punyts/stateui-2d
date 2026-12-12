@@ -1,0 +1,117 @@
+{
+  "@part": {
+    "id": "06f9079f-e387-5192-9d7d-94d5f1bdaca0",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -35
+          ],
+          "e": [
+            20,
+            0
+          ],
+          "s": [
+            0,
+            35
+          ],
+          "w": [
+            -20,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -20,
+            "y": -35,
+            "width": 40,
+            "height": 70,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "plates": {
+            "component": "path",
+            "d": "M -14 -35 L -14 35 M -5 -35 L -5 35 M 5 -35 L 5 35 M 14 -35 L 14 35",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Plate exchanger",
+        "x": 0,
+        "y": 47,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 40 × 70; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "P&ID plate exchanger: show a plate heat exchanger",
+  "category": "graphics",
+  "purposes": [
+    "Show a plate heat exchanger",
+    "draw a piping and instrumentation diagram",
+    "show the pumps, valves and tanks of a plant"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:433642b961b86ab77d697be9d2fd41e980cf611c9704025bb801d7d3d4ea02fc"
+  }
+}

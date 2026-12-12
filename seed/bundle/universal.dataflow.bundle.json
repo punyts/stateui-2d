@@ -1,0 +1,27 @@
+{
+  "@part": {
+    "id": "5acbae1b-6c01-54d3-9bee-cd932fdba61d",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Data flow diagram",
+  "summary": "Data flow diagram shapes: draw a data flow diagram of a system, show where data comes from and where it goes",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.dataflow.process",
+      "universal.dataflow.processCircle",
+      "universal.dataflow.externalEntity",
+      "universal.dataflow.externalEntityShadow",
+      "universal.dataflow.dataStore",
+      "universal.dataflow.dataStoreOpen"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:dd63ba7ff6f331371054a51626bff7d52a0b30dbcfa5f660ce284883aeb3d26b"
+  }
+}

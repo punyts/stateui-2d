@@ -1,0 +1,131 @@
+{
+  "@part": {
+    "id": "12798913-0daa-5794-94ee-d4103462425e",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -24
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            24
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -23
+              ],
+              [
+                26,
+                21
+              ],
+              [
+                -26,
+                21
+              ]
+            ],
+            "fill": "{color.warning.base}",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 2.5,
+            "join": "round"
+          },
+          "mark": {
+            "component": "drawText",
+            "_text": "!",
+            "x": 0,
+            "y": 6,
+            "anchor": "middle",
+            "baseline": "middle",
+            "font": "{font.family.sans}",
+            "fontSize": 20,
+            "weight": 700,
+            "fill": "{color.text.base}"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Warning",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Safety warning: mark a general hazard on a plan",
+  "category": "graphics",
+  "purposes": [
+    "Mark a general hazard on a plan",
+    "draw an evacuation or fire safety plan",
+    "mark hazards and safety equipment on a plan"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:7f26c063375c452b63cd903167bb07abe81910d812870f70da0004793d21d861"
+  }
+}

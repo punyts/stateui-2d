@@ -1,0 +1,32 @@
+{
+  "@part": {
+    "id": "9c968206-f50d-57f6-99b2-2d59903f5452",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Statechart and Petri net",
+  "summary": "Statechart and Petri net shapes: draw a state machine or statechart, model concurrent behaviour with a Petri net",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.statechart.state",
+      "universal.statechart.compositeState",
+      "universal.statechart.parallelRegion",
+      "universal.statechart.initial",
+      "universal.statechart.final",
+      "universal.statechart.history",
+      "universal.statechart.deepHistory",
+      "universal.statechart.place",
+      "universal.statechart.transition",
+      "universal.statechart.token",
+      "universal.statechart.tokens"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:409f875e7df5dd665f02459e765678e445a572a74fe54b07e210b38f68921647"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "@part": {
+    "id": "5bb7752e-3796-55b9-9266-a33bcc746370",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -45
+          ],
+          "e": [
+            45,
+            0
+          ],
+          "s": [
+            0,
+            45
+          ],
+          "w": [
+            -45,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -45,
+            "y": -45,
+            "width": 90,
+            "height": 90,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.2
+          },
+          "cross": {
+            "component": "path",
+            "d": "M -45 -45 L 45 45 M 45 -45 L -45 45",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          },
+          "drain": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 4,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.2
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 90 × 90; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Floor plan shower: show a shower tray on a floor plan",
+  "category": "graphics",
+  "purposes": [
+    "Show a shower tray on a floor plan",
+    "draw a floor plan of a home or office",
+    "plan furniture and rooms from above"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:5eaa8d13bb504ddd55863f6dcafef1583cfb29564154844742c10d9080993788"
+  }
+}

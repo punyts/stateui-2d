@@ -1,0 +1,142 @@
+{
+  "@part": {
+    "id": "7635fea8-afe2-58c1-94d2-bcb4db254741",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -22
+          ],
+          "e": [
+            22,
+            0
+          ],
+          "s": [
+            0,
+            22
+          ],
+          "w": [
+            -22,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                11,
+                -19.05
+              ],
+              [
+                22,
+                0
+              ],
+              [
+                11,
+                19.05
+              ],
+              [
+                -11,
+                19.05
+              ],
+              [
+                -22,
+                0
+              ],
+              [
+                -11,
+                -19.05
+              ]
+            ],
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "sign": {
+            "component": "drawText",
+            "_text": "ƒ",
+            "x": 0,
+            "y": 1,
+            "anchor": "middle",
+            "baseline": "middle",
+            "font": "{font.family.sans}",
+            "fontSize": 18,
+            "weight": 400,
+            "fill": "{color.text.base}"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Function",
+        "x": 0,
+        "y": 34,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 44 × 44; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Network function: show a serverless function",
+  "category": "graphics",
+  "purposes": [
+    "Show a serverless function",
+    "draw a network or IT infrastructure diagram",
+    "map servers, cloud services and devices"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a7d5480d244c6067c8be01e2961a33bd8e30949f8732fe1ec263d4ed7eab491b"
+  }
+}

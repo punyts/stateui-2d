@@ -1,0 +1,58 @@
+{
+  "@part": {
+    "id": "bea9ea34-3615-57cf-9d1a-964f0d7c5708",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "BPMN 2.0",
+  "summary": "BPMN 2.0 shapes: model a business process in BPMN, document an approval or claims process",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.bpmn.startEvent",
+      "universal.bpmn.startMessageEvent",
+      "universal.bpmn.startTimerEvent",
+      "universal.bpmn.startSignalEvent",
+      "universal.bpmn.intermediateEvent",
+      "universal.bpmn.intermediateMessageEvent",
+      "universal.bpmn.intermediateTimerEvent",
+      "universal.bpmn.intermediateSignalEvent",
+      "universal.bpmn.intermediateEscalationEvent",
+      "universal.bpmn.endEvent",
+      "universal.bpmn.endMessageEvent",
+      "universal.bpmn.endErrorEvent",
+      "universal.bpmn.endSignalEvent",
+      "universal.bpmn.endEscalationEvent",
+      "universal.bpmn.endTerminateEvent",
+      "universal.bpmn.task",
+      "universal.bpmn.userTask",
+      "universal.bpmn.serviceTask",
+      "universal.bpmn.scriptTask",
+      "universal.bpmn.manualTask",
+      "universal.bpmn.sendTask",
+      "universal.bpmn.receiveTask",
+      "universal.bpmn.businessRuleTask",
+      "universal.bpmn.subProcess",
+      "universal.bpmn.callActivity",
+      "universal.bpmn.exclusiveGateway",
+      "universal.bpmn.parallelGateway",
+      "universal.bpmn.inclusiveGateway",
+      "universal.bpmn.eventGateway",
+      "universal.bpmn.complexGateway",
+      "universal.bpmn.gateway",
+      "universal.bpmn.dataObject",
+      "universal.bpmn.dataStore",
+      "universal.bpmn.pool",
+      "universal.bpmn.lane",
+      "universal.bpmn.group",
+      "universal.bpmn.annotation"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:9231b0b58d7864f77fbc1b7a1dfc9727c40a15a68d11156b12184ff1e67ac144"
+  }
+}

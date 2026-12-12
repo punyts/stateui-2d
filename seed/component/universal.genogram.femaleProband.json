@@ -1,0 +1,152 @@
+{
+  "@part": {
+    "id": "b6dfe755-e31a-5d28-a140-3f97dc6bcd9f",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -20
+          ],
+          "e": [
+            20,
+            0
+          ],
+          "s": [
+            0,
+            20
+          ],
+          "w": [
+            -20,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 20,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5
+          },
+          "arrow": {
+            "component": "drawGroup",
+            "x": -30,
+            "y": 30,
+            "children": {
+              "shaft": {
+                "component": "line",
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    10,
+                    -10
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{color.text.base}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "head": {
+                "component": "polygon",
+                "points": [
+                  [
+                    13,
+                    -13
+                  ],
+                  [
+                    5,
+                    -11
+                  ],
+                  [
+                    11,
+                    -5
+                  ]
+                ],
+                "fill": "{color.text.base}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 32,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 40 × 40; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Genogram female, proband: a proband female",
+  "category": "graphics",
+  "purposes": [
+    "Show a proband female in a family tree",
+    "draw a family pedigree or genogram",
+    "record a family medical history"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:4ea0665ad5d0373832cf35a4a815c929358f03c591bb2084ebe15ee8063c3c5f"
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "@part": {
+    "id": "a5e8b2bb-3052-5ce3-bebb-c7a97b075114",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -82
+          ],
+          "e": [
+            82,
+            0
+          ],
+          "s": [
+            0,
+            82
+          ],
+          "w": [
+            -82,
+            0
+          ]
+        },
+        "children": {
+          "seata": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -74,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatb": {
+            "component": "drawGroup",
+            "x": 43.5,
+            "y": -59.87,
+            "rotate": 36,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatc": {
+            "component": "drawGroup",
+            "x": 70.38,
+            "y": -22.87,
+            "rotate": 72,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatd": {
+            "component": "drawGroup",
+            "x": 70.38,
+            "y": 22.87,
+            "rotate": 108,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seate": {
+            "component": "drawGroup",
+            "x": 43.5,
+            "y": 59.87,
+            "rotate": 144,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatf": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 74,
+            "rotate": 180,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatg": {
+            "component": "drawGroup",
+            "x": -43.5,
+            "y": 59.87,
+            "rotate": 216,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seath": {
+            "component": "drawGroup",
+            "x": -70.38,
+            "y": 22.87,
+            "rotate": 252,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seati": {
+            "component": "drawGroup",
+            "x": -70.38,
+            "y": -22.87,
+            "rotate": 288,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatj": {
+            "component": "drawGroup",
+            "x": -43.5,
+            "y": -59.87,
+            "rotate": 324,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 60,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "10",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 164 × 164; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Seating round table for 10: show a round table of ten guests",
+  "category": "graphics",
+  "purposes": [
+    "Show a round table of ten guests",
+    "draw a seating plan for an event or wedding",
+    "lay out a venue, hall or exhibition"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3e1211456ee05809d6599be3f3cdf000f4c650238942989da9d4eb84a872a934"
+  }
+}

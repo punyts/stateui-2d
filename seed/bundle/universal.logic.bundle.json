@@ -1,0 +1,34 @@
+{
+  "@part": {
+    "id": "6bb9c388-be9a-5206-b3be-b7eaa9850be1",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Logic gates",
+  "summary": "Logic gates shapes: draw a digital logic circuit, teach boolean logic with gates",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.logic.and",
+      "universal.logic.or",
+      "universal.logic.not",
+      "universal.logic.nand",
+      "universal.logic.nor",
+      "universal.logic.xor",
+      "universal.logic.xnor",
+      "universal.logic.buffer",
+      "universal.logic.input",
+      "universal.logic.output",
+      "universal.logic.clock",
+      "universal.logic.flipFlop",
+      "universal.logic.wire"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a6674222e5886d435a79367014a12615b60daa98df6514c0de25aeee08c54b58"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "@part": {
+    "id": "e544dd5f-a63d-58c7-b3e1-5e6dfcf2ccc1",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Floor plan",
+  "summary": "Floor plan shapes: draw a floor plan of a home or office, plan furniture and rooms from above",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.floorplan.wall",
+      "universal.floorplan.partition",
+      "universal.floorplan.door",
+      "universal.floorplan.doubleDoor",
+      "universal.floorplan.slidingDoor",
+      "universal.floorplan.window",
+      "universal.floorplan.opening",
+      "universal.floorplan.stairs",
+      "universal.floorplan.column",
+      "universal.floorplan.desk",
+      "universal.floorplan.chair",
+      "universal.floorplan.officeChair",
+      "universal.floorplan.table",
+      "universal.floorplan.roundTable",
+      "universal.floorplan.sofa",
+      "universal.floorplan.armchair",
+      "universal.floorplan.bed",
+      "universal.floorplan.singleBed",
+      "universal.floorplan.sink",
+      "universal.floorplan.toilet",
+      "universal.floorplan.bath",
+      "universal.floorplan.shower",
+      "universal.floorplan.counter",
+      "universal.floorplan.stove",
+      "universal.floorplan.fridge",
+      "universal.floorplan.plant",
+      "universal.floorplan.room",
+      "universal.floorplan.northArrow",
+      "universal.floorplan.scaleBar"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:4e2d479fb61c98ce3f67b4a1da5ca95115d729304490ffd477fbd497e752f3f8"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "@part": {
+    "id": "741c8ce7-b5a6-5748-9998-aedaae6467b2",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -100
+          ],
+          "e": [
+            130,
+            0
+          ],
+          "s": [
+            0,
+            100
+          ],
+          "w": [
+            -130,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -130,
+            "y": -100,
+            "width": 260,
+            "height": 200,
+            "radius": 6,
+            "fill": "{color.danger.soft}",
+            "stroke": "{color.danger.base}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Threats",
+        "x": 0,
+        "y": -82,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 260 × 200; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Planning threats: fill in threats in a SWOT analysis",
+  "category": "graphics",
+  "purposes": [
+    "Fill in threats in a SWOT analysis",
+    "run a brainstorm or workshop on a whiteboard",
+    "plan a strategy, journey or roadmap"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:37d6e9893dfeea7f0086fe2e78c490a32250f200f38341f3f3f622e30cc9f8f6"
+  }
+}

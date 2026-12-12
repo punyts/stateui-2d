@@ -1,0 +1,115 @@
+{
+  "@part": {
+    "id": "7dc8e7c6-442c-5cf1-a737-d831ff15b549",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -7
+          ],
+          "e": [
+            100,
+            0
+          ],
+          "s": [
+            0,
+            7
+          ],
+          "w": [
+            -100,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -100,
+            "y": -4,
+            "width": 200,
+            "height": 8,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.2
+          },
+          "fills": {
+            "component": "path",
+            "d": "M -100 -4 L -50 -4 L -50 4 L -100 4 Z M 0 -4 L 50 -4 L 50 4 L 0 4 Z",
+            "fill": "{color.text.base}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "0     1     2 m",
+        "x": 0,
+        "y": 19,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 200 × 14; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Floor plan scale: show the scale of a floor plan",
+  "category": "graphics",
+  "purposes": [
+    "Show the scale of a floor plan",
+    "draw a floor plan of a home or office",
+    "plan furniture and rooms from above"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e9fc5c0f643da3e697a206ba844f446221ee83a04c6d7e7aea51806d9ec1018b"
+  }
+}

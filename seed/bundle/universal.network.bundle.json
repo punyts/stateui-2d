@@ -1,0 +1,53 @@
+{
+  "@part": {
+    "id": "8f311b31-2a41-5f8d-848f-cc10db7aae72",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "IT and network",
+  "summary": "IT and network shapes: draw a network or IT infrastructure diagram, map servers, cloud services and devices",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.network.server",
+      "universal.network.rack",
+      "universal.network.desktop",
+      "universal.network.laptop",
+      "universal.network.phone",
+      "universal.network.tablet",
+      "universal.network.router",
+      "universal.network.switch",
+      "universal.network.firewall",
+      "universal.network.loadBalancer",
+      "universal.network.accessPoint",
+      "universal.network.printer",
+      "universal.network.storage",
+      "universal.network.database",
+      "universal.network.cloud",
+      "universal.network.container",
+      "universal.network.virtualMachine",
+      "universal.network.function",
+      "universal.network.queue",
+      "universal.network.bucket",
+      "universal.network.cache",
+      "universal.network.cdn",
+      "universal.network.apiGateway",
+      "universal.network.user",
+      "universal.network.users",
+      "universal.network.iotDevice",
+      "universal.network.key",
+      "universal.network.lock",
+      "universal.network.monitor",
+      "universal.network.mail",
+      "universal.network.zone",
+      "universal.network.link"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:88d20e97a57499dceb57f9e23dcbb451d4e9d4be39b5c3b03056d381cad0d72d"
+  }
+}

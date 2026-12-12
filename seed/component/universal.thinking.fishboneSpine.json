@@ -1,0 +1,128 @@
+{
+  "@part": {
+    "id": "c490556f-9e5c-58ab-953a-0e582f0de80c",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "e": [
+            300,
+            0
+          ],
+          "a": [
+            -200,
+            -120
+          ],
+          "b": [
+            -40,
+            -120
+          ],
+          "c": [
+            120,
+            -120
+          ],
+          "d": [
+            -200,
+            120
+          ],
+          "f": [
+            -40,
+            120
+          ],
+          "g": [
+            120,
+            120
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -300 0 L 300 0",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "bones": {
+            "component": "path",
+            "d": "M -200 -120 L -120 0 M -40 -120 L 40 0 M 120 -120 L 200 0 M -200 120 L -120 0 M -40 120 L 40 0 M 120 120 L 200 0",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 600 × 260; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Planning spine: draw the spine of a cause and effect diagram",
+  "category": "graphics",
+  "purposes": [
+    "Draw the spine of a cause and effect diagram",
+    "run a brainstorm or workshop on a whiteboard",
+    "plan a strategy, journey or roadmap"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:c563b33aaaf047733ada446e1df35c8b8cc74e283ed5d9d66f968c417a30bd48"
+  }
+}

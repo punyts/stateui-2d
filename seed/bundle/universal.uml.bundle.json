@@ -1,0 +1,44 @@
+{
+  "@part": {
+    "id": "af62f7c7-203f-53c4-bc34-97f3335e704a",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "UML",
+  "summary": "UML shapes: draw a UML diagram of a software design, model classes, states or use cases in UML",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.uml.class",
+      "universal.uml.interface",
+      "universal.uml.enumeration",
+      "universal.uml.abstractClass",
+      "universal.uml.actor",
+      "universal.uml.useCase",
+      "universal.uml.systemBoundary",
+      "universal.uml.package",
+      "universal.uml.component",
+      "universal.uml.node",
+      "universal.uml.artifact",
+      "universal.uml.note",
+      "universal.uml.state",
+      "universal.uml.initial",
+      "universal.uml.final",
+      "universal.uml.flowFinal",
+      "universal.uml.choice",
+      "universal.uml.forkJoin",
+      "universal.uml.activity",
+      "universal.uml.lifeline",
+      "universal.uml.activation",
+      "universal.uml.signalSend",
+      "universal.uml.signalReceive"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:83f7552952c94741207deddb43f578ad3ca164d3052506c7872f32f64d9da283"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "@part": {
+    "id": "40a067cc-891a-5cf5-9498-5978cfdf85a3",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -30
+              ],
+              [
+                8.34,
+                -18.55
+              ],
+              [
+                23.81,
+                -24.27
+              ],
+              [
+                21.84,
+                -11.46
+              ],
+              [
+                38.52,
+                -9.27
+              ],
+              [
+                27,
+                0
+              ],
+              [
+                38.52,
+                9.27
+              ],
+              [
+                21.84,
+                11.46
+              ],
+              [
+                23.81,
+                24.27
+              ],
+              [
+                8.34,
+                18.55
+              ],
+              [
+                0,
+                30
+              ],
+              [
+                -8.34,
+                18.55
+              ],
+              [
+                -23.81,
+                24.27
+              ],
+              [
+                -21.84,
+                11.46
+              ],
+              [
+                -38.52,
+                9.27
+              ],
+              [
+                -27,
+                0
+              ],
+              [
+                -38.52,
+                -9.27
+              ],
+              [
+                -21.84,
+                -11.46
+              ],
+              [
+                -23.81,
+                -24.27
+              ],
+              [
+                -8.34,
+                -18.55
+              ]
+            ],
+            "fill": "{color.warning.soft}",
+            "stroke": "{color.warning.base}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Kaizen",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 12,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Lean kaizen burst: mark an improvement idea on a value stream",
+  "category": "graphics",
+  "purposes": [
+    "Mark an improvement idea on a value stream",
+    "draw a value stream map",
+    "find waste in a production or service flow"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b7431da0cbacec002ccbb109940f39744ccefc56a67c02b039f9ba8ef3be6e1e"
+  }
+}

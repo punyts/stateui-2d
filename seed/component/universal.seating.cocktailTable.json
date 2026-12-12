@@ -1,0 +1,182 @@
+{
+  "@part": {
+    "id": "0b5b02f0-a1ef-59e5-8f3d-c0f94eaf9582",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -47
+          ],
+          "e": [
+            47,
+            0
+          ],
+          "s": [
+            0,
+            47
+          ],
+          "w": [
+            -47,
+            0
+          ]
+        },
+        "children": {
+          "seata": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -39,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatb": {
+            "component": "drawGroup",
+            "x": 39,
+            "y": 0,
+            "rotate": 90,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatc": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 39,
+            "rotate": 180,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatd": {
+            "component": "drawGroup",
+            "x": -39,
+            "y": 0,
+            "rotate": 270,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{color.surface.raised}",
+                "stroke": "{color.border.strong}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 25,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "4",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 94 × 94; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Seating cocktail table: show a small standing or cocktail table",
+  "category": "graphics",
+  "purposes": [
+    "Show a small standing or cocktail table",
+    "draw a seating plan for an event or wedding",
+    "lay out a venue, hall or exhibition"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:03314111a1a5e7a70ba0da8b23612f968dc8cddc5c085e14fcda6fb3308277cb"
+  }
+}

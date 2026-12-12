@@ -1,0 +1,135 @@
+{
+  "@part": {
+    "id": "50ac2db1-f3d7-5759-a7d6-2c7e60cbaeb8",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -24
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            24
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 22,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.danger.base}",
+            "strokeWidth": 5
+          },
+          "cigarette": {
+            "component": "rect",
+            "x": -13,
+            "y": -2.5,
+            "width": 22,
+            "height": 5,
+            "fill": "{color.text.base}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          },
+          "bar": {
+            "component": "line",
+            "points": [
+              [
+                -15,
+                -15
+              ],
+              [
+                15,
+                15
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.danger.base}",
+            "strokeWidth": 5,
+            "cap": "butt",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "No smoking",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Safety no smoking: mark an area where smoking is not allowed",
+  "category": "graphics",
+  "purposes": [
+    "Mark an area where smoking is not allowed",
+    "draw an evacuation or fire safety plan",
+    "mark hazards and safety equipment on a plan"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:11bd2e4b3f9b36cabd1022f8c971110c77661d5f2b6392e8ff31e46a7723ad2b"
+  }
+}

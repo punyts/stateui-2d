@@ -1,0 +1,49 @@
+{
+  "@part": {
+    "id": "27495b4b-a6ea-5e4b-98be-14f0173c953f",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Thinking and planning",
+  "summary": "Thinking and planning shapes: run a brainstorm or workshop on a whiteboard, plan a strategy, journey or roadmap",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.thinking.stickyNote",
+      "universal.thinking.stickyNoteBlue",
+      "universal.thinking.stickyNoteGreen",
+      "universal.thinking.stickyNotePink",
+      "universal.thinking.card",
+      "universal.thinking.centralTopic",
+      "universal.thinking.topic",
+      "universal.thinking.subtopic",
+      "universal.thinking.fishboneHead",
+      "universal.thinking.fishboneSpine",
+      "universal.thinking.causeCategory",
+      "universal.thinking.swotStrengths",
+      "universal.thinking.swotWeaknesses",
+      "universal.thinking.swotOpportunities",
+      "universal.thinking.swotThreats",
+      "universal.thinking.journeyStage",
+      "universal.thinking.emotionGood",
+      "universal.thinking.emotionNeutral",
+      "universal.thinking.emotionBad",
+      "universal.thinking.milestone",
+      "universal.thinking.timelineBar",
+      "universal.thinking.swimlane",
+      "universal.thinking.column",
+      "universal.thinking.callout",
+      "universal.thinking.quadrant",
+      "universal.thinking.vote",
+      "universal.thinking.star",
+      "universal.thinking.frame"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ba94c21a41f4bf121b4692e23fbd725fff716f7ee3b29c1180908ae124165de3"
+  }
+}

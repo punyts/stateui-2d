@@ -1,0 +1,150 @@
+{
+  "@part": {
+    "id": "2d28dcef-efa0-567d-b540-60441c32f9ec",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            60,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -60,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -60,
+            "y": -36,
+            "width": 120,
+            "height": 72,
+            "radius": 10,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5
+          },
+          "marker": {
+            "component": "drawGroup",
+            "x": -46,
+            "y": -22,
+            "children": {
+              "marker": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "page": {
+                    "component": "path",
+                    "d": "M -5 -7 L 6 -7 C 3 -4 3 4 6 7 L -5 7 C -2 4 -2 -4 -5 -7 Z",
+                    "fill": "transparent",
+                    "stroke": "{color.text.base}",
+                    "strokeWidth": 1.2,
+                    "cap": "round",
+                    "join": "round"
+                  },
+                  "text": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        -2,
+                        -3
+                      ],
+                      [
+                        3,
+                        -3
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{color.text.base}",
+                    "strokeWidth": 1,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Script task",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 120 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "BPMN script task: show a step a process engine runs as a script",
+  "category": "graphics",
+  "purposes": [
+    "Show a step a process engine runs as a script",
+    "model a business process in BPMN",
+    "document an approval or claims process"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d632df78b0077ddf8895ea07c87fd783043b1d1d7e802abfc2693881ff8fd283"
+  }
+}

@@ -72,6 +72,15 @@ shapes' edges and centres within `ALIGN_DISTANCE` (6 CSS pixels), else rounded t
 `#guide`). `drag.ts` uses them, and a press near an end of an interactive, `draggable: "both"` connector drags that end;
 the release calls the renderer option `onConnect(ConnectorDrop)` and raises `connect`.
 
+## seed/
+The shapes org's seed (owner 6, docs/design/library-seeds.md): 387 diagram shapes in 18 notations, each a composed
+component a `drawing` places by name (`universal.flowchart.process`), one free bundle per notation, and three showcase
+apps (`shape-showcase-software` with the drawing controls, `shape-showcase-engineering`, `shape-showcase-places`), a
+screen per notation in each. It ships in the package (`seed/` and `./package.json` are exported for finding it);
+`@punyts/statenet` installs it for owner 6 (`seedDirOf`). It is built, never edited: `npm run shapes:build -w
+@punyts/stateui-mcp` makes it through the tools from stateui-mcp's `scripts/shapes/`, and its test there fails when it
+is stale.
+
 ## Tests
 `npm test` runs the Node tests (happy-dom); `npm run test:browser` runs `src/**/*.browser.test.ts` in Chromium.
 `test/scheduler.fixture.test.ts` replays `test/fixtures/scheduler.fixture.json`, which stateui-3d's copy of the

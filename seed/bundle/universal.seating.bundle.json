@@ -1,0 +1,39 @@
+{
+  "@part": {
+    "id": "e4ff24a4-66c0-5f24-8994-b966a0feacbc",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Seating and events",
+  "summary": "Seating and events shapes: draw a seating plan for an event or wedding, lay out a venue, hall or exhibition",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.seating.seat",
+      "universal.seating.seatTaken",
+      "universal.seating.seatAccessible",
+      "universal.seating.row",
+      "universal.seating.roundTable8",
+      "universal.seating.roundTable10",
+      "universal.seating.cocktailTable",
+      "universal.seating.banquetTable",
+      "universal.seating.headTable",
+      "universal.seating.stage",
+      "universal.seating.podium",
+      "universal.seating.screen",
+      "universal.seating.booth",
+      "universal.seating.danceFloor",
+      "universal.seating.bar",
+      "universal.seating.entrance",
+      "universal.seating.exit",
+      "universal.seating.aisle"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b715ef1474294e4447b4dc3895d3a455a8f354a762d434da4769c72171a7c8ee"
+  }
+}

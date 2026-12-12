@@ -1,0 +1,54 @@
+{
+  "@part": {
+    "id": "af4eef1e-27c4-5f2a-ad3a-beecaac1a3bd",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Electrical schematic",
+  "summary": "Electrical schematic shapes: draw an electrical circuit or wiring schematic, draw a single-line diagram of a power system",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.electrical.resistor",
+      "universal.electrical.variableResistor",
+      "universal.electrical.capacitor",
+      "universal.electrical.polarCapacitor",
+      "universal.electrical.inductor",
+      "universal.electrical.diode",
+      "universal.electrical.zener",
+      "universal.electrical.led",
+      "universal.electrical.fuse",
+      "universal.electrical.switch",
+      "universal.electrical.pushButton",
+      "universal.electrical.breaker",
+      "universal.electrical.lamp",
+      "universal.electrical.motor",
+      "universal.electrical.generator",
+      "universal.electrical.ammeter",
+      "universal.electrical.voltmeter",
+      "universal.electrical.dcSource",
+      "universal.electrical.acSource",
+      "universal.electrical.battery",
+      "universal.electrical.ground",
+      "universal.electrical.chassis",
+      "universal.electrical.junction",
+      "universal.electrical.terminal",
+      "universal.electrical.npn",
+      "universal.electrical.pnp",
+      "universal.electrical.transformer",
+      "universal.electrical.relayCoil",
+      "universal.electrical.busbar",
+      "universal.electrical.antenna",
+      "universal.electrical.speaker",
+      "universal.electrical.wire",
+      "universal.electrical.crossing"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e4a8cf70cd8e3a9e0330e69690f8eb4c027ed430348b09c33b690b74b093e661"
+  }
+}

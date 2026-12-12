@@ -1,0 +1,112 @@
+{
+  "@part": {
+    "id": "3c08bde2-3d94-5105-bbfd-17487cf7fc54",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "w": [
+            -40,
+            0
+          ],
+          "e": [
+            40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "line",
+            "points": [
+              [
+                -40,
+                0
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round",
+            "dash": [
+              6,
+              4
+            ]
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 2; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "P&ID signal line: draw an instrument signal line",
+  "category": "graphics",
+  "purposes": [
+    "Draw an instrument signal line",
+    "draw a piping and instrumentation diagram",
+    "show the pumps, valves and tanks of a plant"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:be861b5120ce7b21d27f20c8da32dcfb3f157e78087bcf1d74bb0b594697c35b"
+  }
+}

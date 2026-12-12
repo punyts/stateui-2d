@@ -1,0 +1,32 @@
+{
+  "@part": {
+    "id": "04d76737-cbf8-5614-b105-a4d38eccf63d",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "C4 model",
+  "summary": "C4 model shapes: draw a C4 software architecture diagram, show systems, containers and their users",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.c4.person",
+      "universal.c4.externalPerson",
+      "universal.c4.softwareSystem",
+      "universal.c4.externalSystem",
+      "universal.c4.container",
+      "universal.c4.component",
+      "universal.c4.database",
+      "universal.c4.queue",
+      "universal.c4.webApp",
+      "universal.c4.mobileApp",
+      "universal.c4.boundary"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b6c086222a3acdad710b8612daba27230dbec8d3937e02cd69df171547d7fd00"
+  }
+}

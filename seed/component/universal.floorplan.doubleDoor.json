@@ -1,0 +1,112 @@
+{
+  "@part": {
+    "id": "f540f354-280f-5f89-976d-f152b5822ad9",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "w": [
+            -80,
+            40
+          ],
+          "e": [
+            80,
+            40
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -80 40 L -80 -40 A 80 80 0 0 1 0 40 M 80 40 L 80 -40 A 80 80 0 0 0 0 40",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round",
+            "dash": [
+              4,
+              3
+            ]
+          },
+          "leaves": {
+            "component": "path",
+            "d": "M -80 40 L -80 -40 M 80 40 L 80 -40",
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 160 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Floor plan double door: show a double door on a floor plan",
+  "category": "graphics",
+  "purposes": [
+    "Show a double door on a floor plan",
+    "draw a floor plan of a home or office",
+    "plan furniture and rooms from above"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:0ae7d8f9276e97ec8bc552e6a75a49837413bd12a62ab2366e2142e58e2f68a5"
+  }
+}

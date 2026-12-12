@@ -1,0 +1,185 @@
+{
+  "@part": {
+    "id": "eddd4db3-e507-5465-80af-c30f50a2f8d7",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -58
+          ],
+          "e": [
+            90,
+            0
+          ],
+          "s": [
+            0,
+            58
+          ],
+          "w": [
+            -90,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -90,
+            "y": -58,
+            "width": 180,
+            "height": 116,
+            "radius": 4,
+            "fill": "{color.surface.raised}",
+            "stroke": "{color.border.strong}",
+            "strokeWidth": 1.5,
+            "dash": [
+              6,
+              4
+            ]
+          },
+          "header": {
+            "component": "line",
+            "points": [
+              [
+                -90,
+                -30
+              ],
+              [
+                90,
+                -30
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.text.base}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "rowa": {
+            "component": "line",
+            "points": [
+              [
+                -90,
+                -8
+              ],
+              [
+                90,
+                -8
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.border.base}",
+            "strokeWidth": 0.75,
+            "cap": "round",
+            "join": "round"
+          },
+          "rowb": {
+            "component": "line",
+            "points": [
+              [
+                -90,
+                14
+              ],
+              [
+                90,
+                14
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.border.base}",
+            "strokeWidth": 0.75,
+            "cap": "round",
+            "join": "round"
+          },
+          "rowc": {
+            "component": "line",
+            "points": [
+              [
+                -90,
+                36
+              ],
+              [
+                90,
+                36
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{color.border.base}",
+            "strokeWidth": 0.75,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "View",
+        "x": 0,
+        "y": -44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 180 × 116; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "ER view: show a database view over other tables",
+  "category": "graphics",
+  "purposes": [
+    "Show a database view over other tables",
+    "draw an entity relationship diagram",
+    "model the tables and keys of a database"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:5a01185660dd8c336d3202cb09677f0f7b04d62ac4545f84be5316c7f7414492"
+  }
+}

@@ -1,6 +1,12 @@
 # Changelog
 
 ## Unreleased
+- **The shapes org's seed ships here, with three showcase apps.** `seed/` holds owner 6's 387 shapes, 18 bundles and
+  the apps `shape-showcase-software` (its notations and a drawing-controls screen: the three routes, every line end,
+  the four arrangements and snapping and connecting by drag), `shape-showcase-engineering` and
+  `shape-showcase-places`, a screen per notation drawing each of its shapes. Three apps, since every shape's tree
+  counts toward an app document's 2000 nodes and the shapes alone pass it. `seed`, `seed.embeddings.json` and
+  `./package.json` are in the package. Built by stateui-mcp's `shapes:build`; test: stateui-mcp's `test/shapes.test.ts`.
 - **Connectors join shapes and follow them.** A `connector` shape names the shapes it joins by key path (or an
   `[x, y]` point) and an anchor of each (`auto` picks the pair with the shortest route); `resolveConnectors`
   (`src/connect/`) draws it as a group of its route, its line ends (19, in `ends.ts`) and its label, in the

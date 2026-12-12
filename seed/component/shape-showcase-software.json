@@ -1,0 +1,4388 @@
+{
+  "@part": {
+    "id": "ce5aa8d9-3111-5db2-a51b-3890629e8113",
+    "kind": "apps",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Software and process shapes",
+  "start": "home",
+  "app": {
+    "_title": "Software and process shapes",
+    "component": "app"
+  },
+  "screens": {
+    "home": {
+      "title": "Home",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Software and process shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Software and process shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "controls": {
+                "component": "menuItem",
+                "icon": "squares",
+                "_label": "Drawing controls",
+                "screen": "controls"
+              },
+              "flowchart": {
+                "component": "menuItem",
+                "_label": "Flowchart",
+                "screen": "flowchart"
+              },
+              "bpmn": {
+                "component": "menuItem",
+                "_label": "BPMN 2.0",
+                "screen": "bpmn"
+              },
+              "uml": {
+                "component": "menuItem",
+                "_label": "UML",
+                "screen": "uml"
+              },
+              "c4": {
+                "component": "menuItem",
+                "_label": "C4 model",
+                "screen": "c4"
+              },
+              "er": {
+                "component": "menuItem",
+                "_label": "Entity relationship",
+                "screen": "er"
+              },
+              "dataflow": {
+                "component": "menuItem",
+                "_label": "Data flow diagram",
+                "screen": "dataflow"
+              },
+              "statechart": {
+                "component": "menuItem",
+                "_label": "Statechart and Petri net",
+                "screen": "statechart"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Notations",
+            "children": {
+              "intro": {
+                "component": "markdown",
+                "_text": "122 of the shapes org's 387 shapes, in 7 notations, drawn in a `drawing`, and the drawing's own controls. Pick a notation in the menu or below. The other notations are in *Engineering shapes* (`shape-showcase-engineering`) and *Places, people and planning shapes* (`shape-showcase-places`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
+              },
+              "notations": {
+                "component": "panel",
+                "padding": "none",
+                "layout": {
+                  "type": "grid",
+                  "cols": 3,
+                  "collapseBelow": "md"
+                },
+                "children": {
+                  "controls": {
+                    "component": "card",
+                    "_title": "Drawing controls",
+                    "_subtitle": "Connectors and their routes and line ends, arrangement, snapping and connecting by drag",
+                    "children": {
+                      "open": {
+                        "component": "link",
+                        "_text": "Open the drawing controls",
+                        "screen": "controls"
+                      }
+                    }
+                  },
+                  "flowchart": {
+                    "component": "card",
+                    "_title": "Flowchart",
+                    "_subtitle": "draw a flowchart of a process or procedure, map the steps and decisions of a workflow",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 19
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Flowchart",
+                        "screen": "flowchart"
+                      }
+                    }
+                  },
+                  "bpmn": {
+                    "component": "card",
+                    "_title": "BPMN 2.0",
+                    "_subtitle": "model a business process in BPMN, document an approval or claims process",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 37
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open BPMN 2.0",
+                        "screen": "bpmn"
+                      }
+                    }
+                  },
+                  "uml": {
+                    "component": "card",
+                    "_title": "UML",
+                    "_subtitle": "draw a UML diagram of a software design, model classes, states or use cases in UML",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 23
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open UML",
+                        "screen": "uml"
+                      }
+                    }
+                  },
+                  "c4": {
+                    "component": "card",
+                    "_title": "C4 model",
+                    "_subtitle": "draw a C4 software architecture diagram, show systems, containers and their users",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 11
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open C4 model",
+                        "screen": "c4"
+                      }
+                    }
+                  },
+                  "er": {
+                    "component": "card",
+                    "_title": "Entity relationship",
+                    "_subtitle": "draw an entity relationship diagram, model the tables and keys of a database",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 15
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Entity relationship",
+                        "screen": "er"
+                      }
+                    }
+                  },
+                  "dataflow": {
+                    "component": "card",
+                    "_title": "Data flow diagram",
+                    "_subtitle": "draw a data flow diagram of a system, show where data comes from and where it goes",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 6
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Data flow diagram",
+                        "screen": "dataflow"
+                      }
+                    }
+                  },
+                  "statechart": {
+                    "component": "card",
+                    "_title": "Statechart and Petri net",
+                    "_subtitle": "draw a state machine or statechart, model concurrent behaviour with a Petri net",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 11
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Statechart and Petri net",
+                        "screen": "statechart"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "controls": {
+      "title": "Drawing controls",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Software and process shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Software and process shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "controls": {
+                "component": "menuItem",
+                "icon": "squares",
+                "_label": "Drawing controls",
+                "screen": "controls"
+              },
+              "flowchart": {
+                "component": "menuItem",
+                "_label": "Flowchart",
+                "screen": "flowchart"
+              },
+              "bpmn": {
+                "component": "menuItem",
+                "_label": "BPMN 2.0",
+                "screen": "bpmn"
+              },
+              "uml": {
+                "component": "menuItem",
+                "_label": "UML",
+                "screen": "uml"
+              },
+              "c4": {
+                "component": "menuItem",
+                "_label": "C4 model",
+                "screen": "c4"
+              },
+              "er": {
+                "component": "menuItem",
+                "_label": "Entity relationship",
+                "screen": "er"
+              },
+              "dataflow": {
+                "component": "menuItem",
+                "_label": "Data flow diagram",
+                "screen": "dataflow"
+              },
+              "statechart": {
+                "component": "menuItem",
+                "_label": "Statechart and Petri net",
+                "screen": "statechart"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Drawing controls",
+            "_description": "What a drawing does with the shapes it holds: connectors that follow them, arrangement and snapping.",
+            "children": {
+              "routes": {
+                "component": "card",
+                "_title": "Routes",
+                "_subtitle": "A connector names the shapes it joins; its route is straight, orthogonal (round other shapes) or curved",
+                "children": {
+                  "drawing": {
+                    "component": "drawing",
+                    "_title": "Straight, orthogonal and curved routes",
+                    "viewBox": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 480,
+                      "height": 360
+                    },
+                    "theme": {
+                      "drawing": {
+                        "height": "360px"
+                      }
+                    },
+                    "children": {
+                      "fromstraight": {
+                        "component": "universal.flowchart.process",
+                        "x": 80,
+                        "y": 50,
+                        "children": {
+                          "body": {
+                            "scale": 0.6
+                          },
+                          "label": {
+                            "_text": "From"
+                          }
+                        }
+                      },
+                      "tostraight": {
+                        "component": "universal.flowchart.process",
+                        "x": 400,
+                        "y": 50,
+                        "children": {
+                          "body": {
+                            "scale": 0.6
+                          },
+                          "label": {
+                            "_text": "To"
+                          }
+                        }
+                      },
+                      "linkstraight": {
+                        "component": "connector",
+                        "from": "fromstraight",
+                        "to": "tostraight",
+                        "route": "straight",
+                        "fromAnchor": "e",
+                        "toAnchor": "w",
+                        "_label": "straight"
+                      },
+                      "fromorthogonal": {
+                        "component": "universal.flowchart.process",
+                        "x": 80,
+                        "y": 150,
+                        "children": {
+                          "body": {
+                            "scale": 0.6
+                          },
+                          "label": {
+                            "_text": "From"
+                          }
+                        }
+                      },
+                      "toorthogonal": {
+                        "component": "universal.flowchart.process",
+                        "x": 400,
+                        "y": 190,
+                        "children": {
+                          "body": {
+                            "scale": 0.6
+                          },
+                          "label": {
+                            "_text": "To"
+                          }
+                        }
+                      },
+                      "linkorthogonal": {
+                        "component": "connector",
+                        "from": "fromorthogonal",
+                        "to": "toorthogonal",
+                        "route": "orthogonal",
+                        "fromAnchor": "e",
+                        "toAnchor": "n",
+                        "_label": "orthogonal"
+                      },
+                      "fromcurved": {
+                        "component": "universal.flowchart.process",
+                        "x": 80,
+                        "y": 250,
+                        "children": {
+                          "body": {
+                            "scale": 0.6
+                          },
+                          "label": {
+                            "_text": "From"
+                          }
+                        }
+                      },
+                      "tocurved": {
+                        "component": "universal.flowchart.process",
+                        "x": 400,
+                        "y": 290,
+                        "children": {
+                          "body": {
+                            "scale": 0.6
+                          },
+                          "label": {
+                            "_text": "To"
+                          }
+                        }
+                      },
+                      "linkcurved": {
+                        "component": "connector",
+                        "from": "fromcurved",
+                        "to": "tocurved",
+                        "route": "curved",
+                        "fromAnchor": "e",
+                        "toAnchor": "w",
+                        "_label": "curved"
+                      },
+                      "block": {
+                        "component": "rect",
+                        "x": 210,
+                        "y": 140,
+                        "width": 60,
+                        "height": 60,
+                        "radius": 4,
+                        "fill": "{color.surface.sunken}",
+                        "stroke": "{color.border.base}"
+                      },
+                      "note": {
+                        "component": "drawText",
+                        "_text": "The orthogonal route goes round the grey block",
+                        "x": 240,
+                        "y": 340,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "middle",
+                        "baseline": "middle"
+                      }
+                    }
+                  }
+                }
+              },
+              "ends": {
+                "component": "card",
+                "_title": "Line ends",
+                "_subtitle": "18 marks for a connector's start and end",
+                "children": {
+                  "drawing": {
+                    "component": "drawing",
+                    "_title": "Line ends",
+                    "viewBox": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 800,
+                      "height": 280
+                    },
+                    "theme": {
+                      "drawing": {
+                        "height": "280px"
+                      }
+                    },
+                    "children": {
+                      "eaa": {
+                        "component": "connector",
+                        "from": [
+                          20,
+                          30
+                        ],
+                        "to": [
+                          90,
+                          30
+                        ],
+                        "start": "none",
+                        "end": "arrowOpen"
+                      },
+                      "taa": {
+                        "component": "drawText",
+                        "_text": "arrowOpen",
+                        "x": 100,
+                        "y": 30,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eab": {
+                        "component": "connector",
+                        "from": [
+                          220,
+                          30
+                        ],
+                        "to": [
+                          290,
+                          30
+                        ],
+                        "start": "none",
+                        "end": "arrowFilled"
+                      },
+                      "tab": {
+                        "component": "drawText",
+                        "_text": "arrowFilled",
+                        "x": 300,
+                        "y": 30,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eac": {
+                        "component": "connector",
+                        "from": [
+                          420,
+                          30
+                        ],
+                        "to": [
+                          490,
+                          30
+                        ],
+                        "start": "none",
+                        "end": "arrowHollow"
+                      },
+                      "tac": {
+                        "component": "drawText",
+                        "_text": "arrowHollow",
+                        "x": 500,
+                        "y": 30,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "ead": {
+                        "component": "connector",
+                        "from": [
+                          620,
+                          30
+                        ],
+                        "to": [
+                          690,
+                          30
+                        ],
+                        "start": "none",
+                        "end": "arrowStealth"
+                      },
+                      "tad": {
+                        "component": "drawText",
+                        "_text": "arrowStealth",
+                        "x": 700,
+                        "y": 30,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eae": {
+                        "component": "connector",
+                        "from": [
+                          20,
+                          80
+                        ],
+                        "to": [
+                          90,
+                          80
+                        ],
+                        "start": "none",
+                        "end": "diamondFilled"
+                      },
+                      "tae": {
+                        "component": "drawText",
+                        "_text": "diamondFilled",
+                        "x": 100,
+                        "y": 80,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eaf": {
+                        "component": "connector",
+                        "from": [
+                          220,
+                          80
+                        ],
+                        "to": [
+                          290,
+                          80
+                        ],
+                        "start": "none",
+                        "end": "diamondHollow"
+                      },
+                      "taf": {
+                        "component": "drawText",
+                        "_text": "diamondHollow",
+                        "x": 300,
+                        "y": 80,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eag": {
+                        "component": "connector",
+                        "from": [
+                          420,
+                          80
+                        ],
+                        "to": [
+                          490,
+                          80
+                        ],
+                        "start": "none",
+                        "end": "circle"
+                      },
+                      "tag": {
+                        "component": "drawText",
+                        "_text": "circle",
+                        "x": 500,
+                        "y": 80,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eah": {
+                        "component": "connector",
+                        "from": [
+                          620,
+                          80
+                        ],
+                        "to": [
+                          690,
+                          80
+                        ],
+                        "start": "none",
+                        "end": "dot"
+                      },
+                      "tah": {
+                        "component": "drawText",
+                        "_text": "dot",
+                        "x": 700,
+                        "y": 80,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eai": {
+                        "component": "connector",
+                        "from": [
+                          20,
+                          130
+                        ],
+                        "to": [
+                          90,
+                          130
+                        ],
+                        "start": "none",
+                        "end": "bar"
+                      },
+                      "tai": {
+                        "component": "drawText",
+                        "_text": "bar",
+                        "x": 100,
+                        "y": 130,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eaj": {
+                        "component": "connector",
+                        "from": [
+                          220,
+                          130
+                        ],
+                        "to": [
+                          290,
+                          130
+                        ],
+                        "start": "none",
+                        "end": "one"
+                      },
+                      "taj": {
+                        "component": "drawText",
+                        "_text": "one",
+                        "x": 300,
+                        "y": 130,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eak": {
+                        "component": "connector",
+                        "from": [
+                          420,
+                          130
+                        ],
+                        "to": [
+                          490,
+                          130
+                        ],
+                        "start": "none",
+                        "end": "many"
+                      },
+                      "tak": {
+                        "component": "drawText",
+                        "_text": "many",
+                        "x": 500,
+                        "y": 130,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eal": {
+                        "component": "connector",
+                        "from": [
+                          620,
+                          130
+                        ],
+                        "to": [
+                          690,
+                          130
+                        ],
+                        "start": "none",
+                        "end": "oneOrMany"
+                      },
+                      "tal": {
+                        "component": "drawText",
+                        "_text": "oneOrMany",
+                        "x": 700,
+                        "y": 130,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eam": {
+                        "component": "connector",
+                        "from": [
+                          20,
+                          180
+                        ],
+                        "to": [
+                          90,
+                          180
+                        ],
+                        "start": "none",
+                        "end": "zeroOrOne"
+                      },
+                      "tam": {
+                        "component": "drawText",
+                        "_text": "zeroOrOne",
+                        "x": 100,
+                        "y": 180,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "ean": {
+                        "component": "connector",
+                        "from": [
+                          220,
+                          180
+                        ],
+                        "to": [
+                          290,
+                          180
+                        ],
+                        "start": "none",
+                        "end": "zeroOrMany"
+                      },
+                      "tan": {
+                        "component": "drawText",
+                        "_text": "zeroOrMany",
+                        "x": 300,
+                        "y": 180,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eao": {
+                        "component": "connector",
+                        "from": [
+                          420,
+                          180
+                        ],
+                        "to": [
+                          490,
+                          180
+                        ],
+                        "start": "none",
+                        "end": "cross"
+                      },
+                      "tao": {
+                        "component": "drawText",
+                        "_text": "cross",
+                        "x": 500,
+                        "y": 180,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eap": {
+                        "component": "connector",
+                        "from": [
+                          620,
+                          180
+                        ],
+                        "to": [
+                          690,
+                          180
+                        ],
+                        "start": "none",
+                        "end": "halfArrow"
+                      },
+                      "tap": {
+                        "component": "drawText",
+                        "_text": "halfArrow",
+                        "x": 700,
+                        "y": 180,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "eaq": {
+                        "component": "connector",
+                        "from": [
+                          20,
+                          230
+                        ],
+                        "to": [
+                          90,
+                          230
+                        ],
+                        "start": "none",
+                        "end": "socket"
+                      },
+                      "taq": {
+                        "component": "drawText",
+                        "_text": "socket",
+                        "x": 100,
+                        "y": 230,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      },
+                      "ear": {
+                        "component": "connector",
+                        "from": [
+                          220,
+                          230
+                        ],
+                        "to": [
+                          290,
+                          230
+                        ],
+                        "start": "none",
+                        "end": "ball"
+                      },
+                      "tar": {
+                        "component": "drawText",
+                        "_text": "ball",
+                        "x": 300,
+                        "y": 230,
+                        "font": "{font.family.sans}",
+                        "fontSize": 12,
+                        "fill": "{color.text.muted}",
+                        "anchor": "start",
+                        "baseline": "middle"
+                      }
+                    }
+                  }
+                }
+              },
+              "arranged": {
+                "component": "panel",
+                "padding": "none",
+                "layout": {
+                  "type": "grid",
+                  "cols": 2,
+                  "collapseBelow": "md"
+                },
+                "children": {
+                  "layered": {
+                    "component": "card",
+                    "_title": "Arranged: layered",
+                    "_subtitle": "A group places its shapes from the connectors among them",
+                    "children": {
+                      "drawing": {
+                        "component": "drawing",
+                        "_title": "A flow arranged layered",
+                        "viewBox": {
+                          "x": -20,
+                          "y": -20,
+                          "width": 380,
+                          "height": 280
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "280px"
+                          }
+                        },
+                        "children": {
+                          "flow": {
+                            "component": "drawGroup",
+                            "arrange": {
+                              "kind": "layered",
+                              "gap": 30,
+                              "layerGap": 50
+                            },
+                            "children": {
+                              "start": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Start"
+                                  }
+                                }
+                              },
+                              "check": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Check"
+                                  }
+                                }
+                              },
+                              "fix": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Fix"
+                                  }
+                                }
+                              },
+                              "ship": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Ship"
+                                  }
+                                }
+                              },
+                              "log": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Log"
+                                  }
+                                }
+                              },
+                              "a": {
+                                "component": "connector",
+                                "from": "flow.start",
+                                "to": "flow.check",
+                                "route": "orthogonal"
+                              },
+                              "b": {
+                                "component": "connector",
+                                "from": "flow.start",
+                                "to": "flow.fix",
+                                "route": "orthogonal"
+                              },
+                              "c": {
+                                "component": "connector",
+                                "from": "flow.check",
+                                "to": "flow.ship",
+                                "route": "orthogonal"
+                              },
+                              "d": {
+                                "component": "connector",
+                                "from": "flow.fix",
+                                "to": "flow.log",
+                                "route": "orthogonal"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "tree": {
+                    "component": "card",
+                    "_title": "Arranged: tree",
+                    "_subtitle": "A group places its shapes from the connectors among them",
+                    "children": {
+                      "drawing": {
+                        "component": "drawing",
+                        "_title": "A flow arranged tree",
+                        "viewBox": {
+                          "x": -20,
+                          "y": -20,
+                          "width": 380,
+                          "height": 280
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "280px"
+                          }
+                        },
+                        "children": {
+                          "flow": {
+                            "component": "drawGroup",
+                            "arrange": {
+                              "kind": "tree",
+                              "gap": 30,
+                              "layerGap": 50
+                            },
+                            "children": {
+                              "start": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Start"
+                                  }
+                                }
+                              },
+                              "check": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Check"
+                                  }
+                                }
+                              },
+                              "fix": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Fix"
+                                  }
+                                }
+                              },
+                              "ship": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Ship"
+                                  }
+                                }
+                              },
+                              "log": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Log"
+                                  }
+                                }
+                              },
+                              "a": {
+                                "component": "connector",
+                                "from": "flow.start",
+                                "to": "flow.check",
+                                "route": "orthogonal"
+                              },
+                              "b": {
+                                "component": "connector",
+                                "from": "flow.start",
+                                "to": "flow.fix",
+                                "route": "orthogonal"
+                              },
+                              "c": {
+                                "component": "connector",
+                                "from": "flow.check",
+                                "to": "flow.ship",
+                                "route": "orthogonal"
+                              },
+                              "d": {
+                                "component": "connector",
+                                "from": "flow.fix",
+                                "to": "flow.log",
+                                "route": "orthogonal"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "grid": {
+                    "component": "card",
+                    "_title": "Arranged: grid",
+                    "_subtitle": "A group places its shapes from the connectors among them",
+                    "children": {
+                      "drawing": {
+                        "component": "drawing",
+                        "_title": "A flow arranged grid",
+                        "viewBox": {
+                          "x": -20,
+                          "y": -20,
+                          "width": 380,
+                          "height": 280
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "280px"
+                          }
+                        },
+                        "children": {
+                          "flow": {
+                            "component": "drawGroup",
+                            "arrange": {
+                              "kind": "grid",
+                              "columns": 3,
+                              "gap": 30
+                            },
+                            "children": {
+                              "start": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Start"
+                                  }
+                                }
+                              },
+                              "check": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Check"
+                                  }
+                                }
+                              },
+                              "fix": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Fix"
+                                  }
+                                }
+                              },
+                              "ship": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Ship"
+                                  }
+                                }
+                              },
+                              "log": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Log"
+                                  }
+                                }
+                              },
+                              "a": {
+                                "component": "connector",
+                                "from": "flow.start",
+                                "to": "flow.check",
+                                "route": "orthogonal"
+                              },
+                              "b": {
+                                "component": "connector",
+                                "from": "flow.start",
+                                "to": "flow.fix",
+                                "route": "orthogonal"
+                              },
+                              "c": {
+                                "component": "connector",
+                                "from": "flow.check",
+                                "to": "flow.ship",
+                                "route": "orthogonal"
+                              },
+                              "d": {
+                                "component": "connector",
+                                "from": "flow.fix",
+                                "to": "flow.log",
+                                "route": "orthogonal"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "circle": {
+                    "component": "card",
+                    "_title": "Arranged: circle",
+                    "_subtitle": "A group places its shapes from the connectors among them",
+                    "children": {
+                      "drawing": {
+                        "component": "drawing",
+                        "_title": "A flow arranged circle",
+                        "viewBox": {
+                          "x": -20,
+                          "y": -20,
+                          "width": 380,
+                          "height": 280
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "280px"
+                          }
+                        },
+                        "children": {
+                          "flow": {
+                            "component": "drawGroup",
+                            "arrange": {
+                              "kind": "circle",
+                              "gap": 30,
+                              "layerGap": 50
+                            },
+                            "children": {
+                              "start": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Start"
+                                  }
+                                }
+                              },
+                              "check": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Check"
+                                  }
+                                }
+                              },
+                              "fix": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Fix"
+                                  }
+                                }
+                              },
+                              "ship": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Ship"
+                                  }
+                                }
+                              },
+                              "log": {
+                                "component": "universal.flowchart.process",
+                                "children": {
+                                  "body": {
+                                    "scale": 0.6
+                                  },
+                                  "label": {
+                                    "_text": "Log"
+                                  }
+                                }
+                              },
+                              "a": {
+                                "component": "connector",
+                                "from": "flow.start",
+                                "to": "flow.check",
+                                "route": "orthogonal"
+                              },
+                              "b": {
+                                "component": "connector",
+                                "from": "flow.start",
+                                "to": "flow.fix",
+                                "route": "orthogonal"
+                              },
+                              "c": {
+                                "component": "connector",
+                                "from": "flow.check",
+                                "to": "flow.ship",
+                                "route": "orthogonal"
+                              },
+                              "d": {
+                                "component": "connector",
+                                "from": "flow.fix",
+                                "to": "flow.log",
+                                "route": "orthogonal"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "snapping": {
+                "component": "card",
+                "_title": "Snapping and connecting",
+                "_subtitle": "Drag a box: it lands on a 10-unit grid or lines up with another box. Drag an end of a connector onto another box to connect it.",
+                "children": {
+                  "drawing": {
+                    "component": "drawing",
+                    "_title": "Snapping and connecting",
+                    "viewBox": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 720,
+                      "height": 300
+                    },
+                    "theme": {
+                      "drawing": {
+                        "height": "300px"
+                      }
+                    },
+                    "snap": {
+                      "grid": 10,
+                      "shapes": true
+                    },
+                    "children": {
+                      "a": {
+                        "component": "drawGroup",
+                        "x": 40,
+                        "y": 40,
+                        "interactive": true,
+                        "draggable": "both",
+                        "_label": "Box A",
+                        "children": {
+                          "back": {
+                            "component": "rect",
+                            "width": 100,
+                            "height": 50,
+                            "radius": 6,
+                            "fill": "{color.surface.raised}",
+                            "stroke": "{color.border.strong}"
+                          },
+                          "text": {
+                            "component": "drawText",
+                            "_text": "Box A",
+                            "x": 50,
+                            "y": 25,
+                            "font": "{font.family.sans}",
+                            "fontSize": 12,
+                            "fill": "{color.text.base}",
+                            "anchor": "middle",
+                            "baseline": "middle"
+                          }
+                        }
+                      },
+                      "b": {
+                        "component": "drawGroup",
+                        "x": 320,
+                        "y": 120,
+                        "interactive": true,
+                        "draggable": "both",
+                        "_label": "Box B",
+                        "children": {
+                          "back": {
+                            "component": "rect",
+                            "width": 100,
+                            "height": 50,
+                            "radius": 6,
+                            "fill": "{color.surface.raised}",
+                            "stroke": "{color.border.strong}"
+                          },
+                          "text": {
+                            "component": "drawText",
+                            "_text": "Box B",
+                            "x": 50,
+                            "y": 25,
+                            "font": "{font.family.sans}",
+                            "fontSize": 12,
+                            "fill": "{color.text.base}",
+                            "anchor": "middle",
+                            "baseline": "middle"
+                          }
+                        }
+                      },
+                      "c": {
+                        "component": "drawGroup",
+                        "x": 560,
+                        "y": 220,
+                        "interactive": true,
+                        "draggable": "both",
+                        "_label": "Box C",
+                        "children": {
+                          "back": {
+                            "component": "rect",
+                            "width": 100,
+                            "height": 50,
+                            "radius": 6,
+                            "fill": "{color.surface.raised}",
+                            "stroke": "{color.border.strong}"
+                          },
+                          "text": {
+                            "component": "drawText",
+                            "_text": "Box C",
+                            "x": 50,
+                            "y": 25,
+                            "font": "{font.family.sans}",
+                            "fontSize": 12,
+                            "fill": "{color.text.base}",
+                            "anchor": "middle",
+                            "baseline": "middle"
+                          }
+                        }
+                      },
+                      "ab": {
+                        "component": "connector",
+                        "from": "a",
+                        "to": "b",
+                        "route": "orthogonal",
+                        "interactive": true,
+                        "draggable": "both",
+                        "_label": "A to B"
+                      },
+                      "bc": {
+                        "component": "connector",
+                        "from": "b",
+                        "to": "c",
+                        "route": "curved",
+                        "interactive": true,
+                        "draggable": "both",
+                        "_label": "B to C"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "flowchart": {
+      "title": "Flowchart",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Software and process shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Software and process shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "controls": {
+                "component": "menuItem",
+                "icon": "squares",
+                "_label": "Drawing controls",
+                "screen": "controls"
+              },
+              "flowchart": {
+                "component": "menuItem",
+                "_label": "Flowchart",
+                "screen": "flowchart"
+              },
+              "bpmn": {
+                "component": "menuItem",
+                "_label": "BPMN 2.0",
+                "screen": "bpmn"
+              },
+              "uml": {
+                "component": "menuItem",
+                "_label": "UML",
+                "screen": "uml"
+              },
+              "c4": {
+                "component": "menuItem",
+                "_label": "C4 model",
+                "screen": "c4"
+              },
+              "er": {
+                "component": "menuItem",
+                "_label": "Entity relationship",
+                "screen": "er"
+              },
+              "dataflow": {
+                "component": "menuItem",
+                "_label": "Data flow diagram",
+                "screen": "dataflow"
+              },
+              "statechart": {
+                "component": "menuItem",
+                "_label": "Statechart and Petri net",
+                "screen": "statechart"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Flowchart",
+            "_description": "19 shapes: draw a flowchart of a process or procedure, map the steps and decisions of a workflow.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Flowchart shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 800
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "800px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.flowchart.process",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "process",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.flowchart.decision",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "decision",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.flowchart.terminator",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "terminator",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.flowchart.data",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "data",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.flowchart.document",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "document",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.flowchart.multipleDocuments",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "multiple documents",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.flowchart.predefinedProcess",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "predefined process",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.flowchart.manualInput",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "manual input",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.flowchart.manualOperation",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "manual operation",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.flowchart.preparation",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "preparation",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.flowchart.delay",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "delay",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.flowchart.display",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "display",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.flowchart.storedData",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "stored data",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.flowchart.database",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "database",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.flowchart.merge",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "merge",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.flowchart.extract",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "extract",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.flowchart.connector",
+                    "x": 1080,
+                    "y": 486
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "connector",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.flowchart.offPage",
+                    "x": 1320,
+                    "y": 486
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "off page",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sas": {
+                    "component": "universal.flowchart.annotation",
+                    "x": 120,
+                    "y": 686
+                  },
+                  "nas": {
+                    "component": "drawText",
+                    "_text": "annotation",
+                    "x": 120,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "bpmn": {
+      "title": "BPMN 2.0",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Software and process shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Software and process shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "controls": {
+                "component": "menuItem",
+                "icon": "squares",
+                "_label": "Drawing controls",
+                "screen": "controls"
+              },
+              "flowchart": {
+                "component": "menuItem",
+                "_label": "Flowchart",
+                "screen": "flowchart"
+              },
+              "bpmn": {
+                "component": "menuItem",
+                "_label": "BPMN 2.0",
+                "screen": "bpmn"
+              },
+              "uml": {
+                "component": "menuItem",
+                "_label": "UML",
+                "screen": "uml"
+              },
+              "c4": {
+                "component": "menuItem",
+                "_label": "C4 model",
+                "screen": "c4"
+              },
+              "er": {
+                "component": "menuItem",
+                "_label": "Entity relationship",
+                "screen": "er"
+              },
+              "dataflow": {
+                "component": "menuItem",
+                "_label": "Data flow diagram",
+                "screen": "dataflow"
+              },
+              "statechart": {
+                "component": "menuItem",
+                "_label": "Statechart and Petri net",
+                "screen": "statechart"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "BPMN 2.0",
+            "_description": "37 shapes: model a business process in BPMN, document an approval or claims process.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "BPMN 2.0 shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 1400
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "1400px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.bpmn.startEvent",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "start event",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.bpmn.startMessageEvent",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "start message event",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.bpmn.startTimerEvent",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "start timer event",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.bpmn.startSignalEvent",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "start signal event",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.bpmn.intermediateEvent",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "intermediate event",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.bpmn.intermediateMessageEvent",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "intermediate message event",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.bpmn.intermediateTimerEvent",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "intermediate timer event",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.bpmn.intermediateSignalEvent",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "intermediate signal event",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.bpmn.intermediateEscalationEvent",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "intermediate escalation event",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.bpmn.endEvent",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "end event",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.bpmn.endMessageEvent",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "end message event",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.bpmn.endErrorEvent",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "end error event",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.bpmn.endSignalEvent",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "end signal event",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.bpmn.endEscalationEvent",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "end escalation event",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.bpmn.endTerminateEvent",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "end terminate event",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.bpmn.task",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "task",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.bpmn.userTask",
+                    "x": 1080,
+                    "y": 486
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "user task",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.bpmn.serviceTask",
+                    "x": 1320,
+                    "y": 486
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "service task",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sas": {
+                    "component": "universal.bpmn.scriptTask",
+                    "x": 120,
+                    "y": 686
+                  },
+                  "nas": {
+                    "component": "drawText",
+                    "_text": "script task",
+                    "x": 120,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sat": {
+                    "component": "universal.bpmn.manualTask",
+                    "x": 360,
+                    "y": 686
+                  },
+                  "nat": {
+                    "component": "drawText",
+                    "_text": "manual task",
+                    "x": 360,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sau": {
+                    "component": "universal.bpmn.sendTask",
+                    "x": 600,
+                    "y": 686
+                  },
+                  "nau": {
+                    "component": "drawText",
+                    "_text": "send task",
+                    "x": 600,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sav": {
+                    "component": "universal.bpmn.receiveTask",
+                    "x": 840,
+                    "y": 686
+                  },
+                  "nav": {
+                    "component": "drawText",
+                    "_text": "receive task",
+                    "x": 840,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saw": {
+                    "component": "universal.bpmn.businessRuleTask",
+                    "x": 1080,
+                    "y": 686
+                  },
+                  "naw": {
+                    "component": "drawText",
+                    "_text": "business rule task",
+                    "x": 1080,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sax": {
+                    "component": "universal.bpmn.subProcess",
+                    "x": 1320,
+                    "y": 686
+                  },
+                  "nax": {
+                    "component": "drawText",
+                    "_text": "sub process",
+                    "x": 1320,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "say": {
+                    "component": "universal.bpmn.callActivity",
+                    "x": 120,
+                    "y": 886
+                  },
+                  "nay": {
+                    "component": "drawText",
+                    "_text": "call activity",
+                    "x": 120,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saz": {
+                    "component": "universal.bpmn.exclusiveGateway",
+                    "x": 360,
+                    "y": 886
+                  },
+                  "naz": {
+                    "component": "drawText",
+                    "_text": "exclusive gateway",
+                    "x": 360,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sba": {
+                    "component": "universal.bpmn.parallelGateway",
+                    "x": 600,
+                    "y": 886
+                  },
+                  "nba": {
+                    "component": "drawText",
+                    "_text": "parallel gateway",
+                    "x": 600,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbb": {
+                    "component": "universal.bpmn.inclusiveGateway",
+                    "x": 840,
+                    "y": 886
+                  },
+                  "nbb": {
+                    "component": "drawText",
+                    "_text": "inclusive gateway",
+                    "x": 840,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbc": {
+                    "component": "universal.bpmn.eventGateway",
+                    "x": 1080,
+                    "y": 886
+                  },
+                  "nbc": {
+                    "component": "drawText",
+                    "_text": "event gateway",
+                    "x": 1080,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbd": {
+                    "component": "universal.bpmn.complexGateway",
+                    "x": 1320,
+                    "y": 886
+                  },
+                  "nbd": {
+                    "component": "drawText",
+                    "_text": "complex gateway",
+                    "x": 1320,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbe": {
+                    "component": "universal.bpmn.gateway",
+                    "x": 120,
+                    "y": 1086
+                  },
+                  "nbe": {
+                    "component": "drawText",
+                    "_text": "gateway",
+                    "x": 120,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbf": {
+                    "component": "universal.bpmn.dataObject",
+                    "x": 360,
+                    "y": 1086
+                  },
+                  "nbf": {
+                    "component": "drawText",
+                    "_text": "data object",
+                    "x": 360,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbg": {
+                    "component": "universal.bpmn.dataStore",
+                    "x": 600,
+                    "y": 1086
+                  },
+                  "nbg": {
+                    "component": "drawText",
+                    "_text": "data store",
+                    "x": 600,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbh": {
+                    "component": "universal.bpmn.pool",
+                    "x": 840,
+                    "y": 1086,
+                    "children": {
+                      "body": {
+                        "scale": 0.33
+                      },
+                      "label": {
+                        "x": -94,
+                        "y": 0
+                      }
+                    }
+                  },
+                  "nbh": {
+                    "component": "drawText",
+                    "_text": "pool",
+                    "x": 840,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbi": {
+                    "component": "universal.bpmn.lane",
+                    "x": 1080,
+                    "y": 1086,
+                    "children": {
+                      "body": {
+                        "scale": 0.35
+                      },
+                      "label": {
+                        "x": -94,
+                        "y": 0
+                      }
+                    }
+                  },
+                  "nbi": {
+                    "component": "drawText",
+                    "_text": "lane",
+                    "x": 1080,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbj": {
+                    "component": "universal.bpmn.group",
+                    "x": 1320,
+                    "y": 1086,
+                    "children": {
+                      "body": {
+                        "scale": 0.83
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -48
+                      }
+                    }
+                  },
+                  "nbj": {
+                    "component": "drawText",
+                    "_text": "group",
+                    "x": 1320,
+                    "y": 1182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbk": {
+                    "component": "universal.bpmn.annotation",
+                    "x": 120,
+                    "y": 1286
+                  },
+                  "nbk": {
+                    "component": "drawText",
+                    "_text": "annotation",
+                    "x": 120,
+                    "y": 1382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "uml": {
+      "title": "UML",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Software and process shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Software and process shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "controls": {
+                "component": "menuItem",
+                "icon": "squares",
+                "_label": "Drawing controls",
+                "screen": "controls"
+              },
+              "flowchart": {
+                "component": "menuItem",
+                "_label": "Flowchart",
+                "screen": "flowchart"
+              },
+              "bpmn": {
+                "component": "menuItem",
+                "_label": "BPMN 2.0",
+                "screen": "bpmn"
+              },
+              "uml": {
+                "component": "menuItem",
+                "_label": "UML",
+                "screen": "uml"
+              },
+              "c4": {
+                "component": "menuItem",
+                "_label": "C4 model",
+                "screen": "c4"
+              },
+              "er": {
+                "component": "menuItem",
+                "_label": "Entity relationship",
+                "screen": "er"
+              },
+              "dataflow": {
+                "component": "menuItem",
+                "_label": "Data flow diagram",
+                "screen": "dataflow"
+              },
+              "statechart": {
+                "component": "menuItem",
+                "_label": "Statechart and Petri net",
+                "screen": "statechart"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "UML",
+            "_description": "23 shapes: draw a UML diagram of a software design, model classes, states or use cases in UML.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "UML shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 800
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "800px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.uml.class",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "class",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.uml.interface",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "interface",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.uml.enumeration",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "enumeration",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.uml.abstractClass",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "abstract class",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.uml.actor",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "actor",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.uml.useCase",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "use case",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.uml.systemBoundary",
+                    "x": 120,
+                    "y": 286,
+                    "children": {
+                      "body": {
+                        "scale": 0.59
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -58
+                      }
+                    }
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "system boundary",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.uml.package",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "package",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.uml.component",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "component",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.uml.node",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "node",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.uml.artifact",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "artifact",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.uml.note",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "note",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.uml.state",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "state",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.uml.initial",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "initial",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.uml.final",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "final",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.uml.flowFinal",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "flow final",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.uml.choice",
+                    "x": 1080,
+                    "y": 486
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "choice",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.uml.forkJoin",
+                    "x": 1320,
+                    "y": 486
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "fork join",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sas": {
+                    "component": "universal.uml.activity",
+                    "x": 120,
+                    "y": 686
+                  },
+                  "nas": {
+                    "component": "drawText",
+                    "_text": "activity",
+                    "x": 120,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sat": {
+                    "component": "universal.uml.lifeline",
+                    "x": 360,
+                    "y": 686,
+                    "children": {
+                      "body": {
+                        "scale": 0.43
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -56
+                      }
+                    }
+                  },
+                  "nat": {
+                    "component": "drawText",
+                    "_text": "lifeline",
+                    "x": 360,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sau": {
+                    "component": "universal.uml.activation",
+                    "x": 600,
+                    "y": 686
+                  },
+                  "nau": {
+                    "component": "drawText",
+                    "_text": "activation",
+                    "x": 600,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sav": {
+                    "component": "universal.uml.signalSend",
+                    "x": 840,
+                    "y": 686
+                  },
+                  "nav": {
+                    "component": "drawText",
+                    "_text": "signal send",
+                    "x": 840,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saw": {
+                    "component": "universal.uml.signalReceive",
+                    "x": 1080,
+                    "y": 686
+                  },
+                  "naw": {
+                    "component": "drawText",
+                    "_text": "signal receive",
+                    "x": 1080,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "c4": {
+      "title": "C4 model",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Software and process shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Software and process shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "controls": {
+                "component": "menuItem",
+                "icon": "squares",
+                "_label": "Drawing controls",
+                "screen": "controls"
+              },
+              "flowchart": {
+                "component": "menuItem",
+                "_label": "Flowchart",
+                "screen": "flowchart"
+              },
+              "bpmn": {
+                "component": "menuItem",
+                "_label": "BPMN 2.0",
+                "screen": "bpmn"
+              },
+              "uml": {
+                "component": "menuItem",
+                "_label": "UML",
+                "screen": "uml"
+              },
+              "c4": {
+                "component": "menuItem",
+                "_label": "C4 model",
+                "screen": "c4"
+              },
+              "er": {
+                "component": "menuItem",
+                "_label": "Entity relationship",
+                "screen": "er"
+              },
+              "dataflow": {
+                "component": "menuItem",
+                "_label": "Data flow diagram",
+                "screen": "dataflow"
+              },
+              "statechart": {
+                "component": "menuItem",
+                "_label": "Statechart and Petri net",
+                "screen": "statechart"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "C4 model",
+            "_description": "11 shapes: draw a C4 software architecture diagram, show systems, containers and their users.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "C4 model shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 400
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "400px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.c4.person",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "person",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.c4.externalPerson",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "external person",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.c4.softwareSystem",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "software system",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.c4.externalSystem",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "external system",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.c4.container",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "container",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.c4.component",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "component",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.c4.database",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "database",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.c4.queue",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "queue",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.c4.webApp",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "web app",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.c4.mobileApp",
+                    "x": 840,
+                    "y": 286,
+                    "children": {
+                      "body": {
+                        "scale": 0.93
+                      }
+                    }
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "mobile app",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.c4.boundary",
+                    "x": 1080,
+                    "y": 286,
+                    "children": {
+                      "body": {
+                        "scale": 0.5
+                      },
+                      "label": {
+                        "x": -75,
+                        "y": 58
+                      }
+                    }
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "boundary",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "er": {
+      "title": "Entity relationship",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Software and process shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Software and process shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "controls": {
+                "component": "menuItem",
+                "icon": "squares",
+                "_label": "Drawing controls",
+                "screen": "controls"
+              },
+              "flowchart": {
+                "component": "menuItem",
+                "_label": "Flowchart",
+                "screen": "flowchart"
+              },
+              "bpmn": {
+                "component": "menuItem",
+                "_label": "BPMN 2.0",
+                "screen": "bpmn"
+              },
+              "uml": {
+                "component": "menuItem",
+                "_label": "UML",
+                "screen": "uml"
+              },
+              "c4": {
+                "component": "menuItem",
+                "_label": "C4 model",
+                "screen": "c4"
+              },
+              "er": {
+                "component": "menuItem",
+                "_label": "Entity relationship",
+                "screen": "er"
+              },
+              "dataflow": {
+                "component": "menuItem",
+                "_label": "Data flow diagram",
+                "screen": "dataflow"
+              },
+              "statechart": {
+                "component": "menuItem",
+                "_label": "Statechart and Petri net",
+                "screen": "statechart"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Entity relationship",
+            "_description": "15 shapes: draw an entity relationship diagram, model the tables and keys of a database.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Entity relationship shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 600
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "600px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.er.entity",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "entity",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.er.weakEntity",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "weak entity",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.er.associativeEntity",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "associative entity",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.er.attribute",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "attribute",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.er.keyAttribute",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "key attribute",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.er.multivaluedAttribute",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "multivalued attribute",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.er.derivedAttribute",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "derived attribute",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.er.relationship",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "relationship",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.er.identifyingRelationship",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "identifying relationship",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.er.table",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "table",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.er.view",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "view",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.er.primaryKey",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "primary key",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.er.foreignKey",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "foreign key",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.er.cardinality",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "cardinality",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.er.subtype",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "subtype",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "dataflow": {
+      "title": "Data flow diagram",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Software and process shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Software and process shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "controls": {
+                "component": "menuItem",
+                "icon": "squares",
+                "_label": "Drawing controls",
+                "screen": "controls"
+              },
+              "flowchart": {
+                "component": "menuItem",
+                "_label": "Flowchart",
+                "screen": "flowchart"
+              },
+              "bpmn": {
+                "component": "menuItem",
+                "_label": "BPMN 2.0",
+                "screen": "bpmn"
+              },
+              "uml": {
+                "component": "menuItem",
+                "_label": "UML",
+                "screen": "uml"
+              },
+              "c4": {
+                "component": "menuItem",
+                "_label": "C4 model",
+                "screen": "c4"
+              },
+              "er": {
+                "component": "menuItem",
+                "_label": "Entity relationship",
+                "screen": "er"
+              },
+              "dataflow": {
+                "component": "menuItem",
+                "_label": "Data flow diagram",
+                "screen": "dataflow"
+              },
+              "statechart": {
+                "component": "menuItem",
+                "_label": "Statechart and Petri net",
+                "screen": "statechart"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Data flow diagram",
+            "_description": "6 shapes: draw a data flow diagram of a system, show where data comes from and where it goes.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Data flow diagram shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 200
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "200px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.dataflow.process",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "process",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.dataflow.processCircle",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "process circle",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.dataflow.externalEntity",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "external entity",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.dataflow.externalEntityShadow",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "external entity shadow",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.dataflow.dataStore",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "data store",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.dataflow.dataStoreOpen",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "data store open",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "statechart": {
+      "title": "Statechart and Petri net",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Software and process shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Software and process shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "controls": {
+                "component": "menuItem",
+                "icon": "squares",
+                "_label": "Drawing controls",
+                "screen": "controls"
+              },
+              "flowchart": {
+                "component": "menuItem",
+                "_label": "Flowchart",
+                "screen": "flowchart"
+              },
+              "bpmn": {
+                "component": "menuItem",
+                "_label": "BPMN 2.0",
+                "screen": "bpmn"
+              },
+              "uml": {
+                "component": "menuItem",
+                "_label": "UML",
+                "screen": "uml"
+              },
+              "c4": {
+                "component": "menuItem",
+                "_label": "C4 model",
+                "screen": "c4"
+              },
+              "er": {
+                "component": "menuItem",
+                "_label": "Entity relationship",
+                "screen": "er"
+              },
+              "dataflow": {
+                "component": "menuItem",
+                "_label": "Data flow diagram",
+                "screen": "dataflow"
+              },
+              "statechart": {
+                "component": "menuItem",
+                "_label": "Statechart and Petri net",
+                "screen": "statechart"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Statechart and Petri net",
+            "_description": "11 shapes: draw a state machine or statechart, model concurrent behaviour with a Petri net.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Statechart and Petri net shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 400
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "400px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.statechart.state",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "state",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.statechart.compositeState",
+                    "x": 360,
+                    "y": 86,
+                    "children": {
+                      "body": {
+                        "scale": 0.72
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -55
+                      }
+                    }
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "composite state",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.statechart.parallelRegion",
+                    "x": 600,
+                    "y": 86,
+                    "children": {
+                      "body": {
+                        "scale": 0.77
+                      }
+                    }
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "parallel region",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.statechart.initial",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "initial",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.statechart.final",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "final",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.statechart.history",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "history",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.statechart.deepHistory",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "deep history",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.statechart.place",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "place",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.statechart.transition",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "transition",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.statechart.token",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "token",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.statechart.tokens",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "tokens",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    }
+  }
+}

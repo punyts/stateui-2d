@@ -1,0 +1,49 @@
+{
+  "@part": {
+    "id": "61c9c1de-9e34-5a0d-816c-154f9cf7d509",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Genogram and pedigree",
+  "summary": "Genogram and pedigree shapes: draw a family pedigree or genogram, record a family medical history",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.genogram.male",
+      "universal.genogram.maleAffected",
+      "universal.genogram.maleCarrier",
+      "universal.genogram.maleDeceased",
+      "universal.genogram.maleProband",
+      "universal.genogram.female",
+      "universal.genogram.femaleAffected",
+      "universal.genogram.femaleCarrier",
+      "universal.genogram.femaleDeceased",
+      "universal.genogram.femaleProband",
+      "universal.genogram.unknown",
+      "universal.genogram.unknownAffected",
+      "universal.genogram.unknownCarrier",
+      "universal.genogram.unknownDeceased",
+      "universal.genogram.unknownProband",
+      "universal.genogram.pregnancy",
+      "universal.genogram.loss",
+      "universal.genogram.union",
+      "universal.genogram.separation",
+      "universal.genogram.divorce",
+      "universal.genogram.consanguinity",
+      "universal.genogram.sibship",
+      "universal.genogram.twins",
+      "universal.genogram.identicalTwins",
+      "universal.genogram.adopted",
+      "universal.genogram.noChildren",
+      "universal.genogram.closeRelation",
+      "universal.genogram.conflict"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:30ca1b57943c5c1488d33018d257befeac87735ad14c1e92b4cd7c87cff89a6e"
+  }
+}

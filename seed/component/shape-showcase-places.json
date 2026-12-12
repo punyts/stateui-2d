@@ -1,0 +1,3631 @@
+{
+  "@part": {
+    "id": "11690876-d3d2-54f8-8a01-2fd4eb1d693d",
+    "kind": "apps",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Places, people and planning shapes",
+  "start": "home",
+  "app": {
+    "_title": "Places, people and planning shapes",
+    "component": "app"
+  },
+  "screens": {
+    "home": {
+      "title": "Home",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Places, people and planning shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Places, people and planning shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "floorplan": {
+                "component": "menuItem",
+                "_label": "Floor plan",
+                "screen": "floorplan"
+              },
+              "seating": {
+                "component": "menuItem",
+                "_label": "Seating and events",
+                "screen": "seating"
+              },
+              "org": {
+                "component": "menuItem",
+                "_label": "Organization",
+                "screen": "org"
+              },
+              "genogram": {
+                "component": "menuItem",
+                "_label": "Genogram and pedigree",
+                "screen": "genogram"
+              },
+              "lean": {
+                "component": "menuItem",
+                "_label": "Lean and value stream",
+                "screen": "lean"
+              },
+              "thinking": {
+                "component": "menuItem",
+                "_label": "Thinking and planning",
+                "screen": "thinking"
+              },
+              "safety": {
+                "component": "menuItem",
+                "_label": "Safety and wayfinding",
+                "screen": "safety"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Notations",
+            "children": {
+              "intro": {
+                "component": "markdown",
+                "_text": "153 of the shapes org's 387 shapes, in 7 notations, drawn in a `drawing`. Pick a notation in the menu or below. The other notations are in *Software and process shapes* (`shape-showcase-software`) and *Engineering shapes* (`shape-showcase-engineering`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
+              },
+              "notations": {
+                "component": "panel",
+                "padding": "none",
+                "layout": {
+                  "type": "grid",
+                  "cols": 3,
+                  "collapseBelow": "md"
+                },
+                "children": {
+                  "floorplan": {
+                    "component": "card",
+                    "_title": "Floor plan",
+                    "_subtitle": "draw a floor plan of a home or office, plan furniture and rooms from above",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 29
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Floor plan",
+                        "screen": "floorplan"
+                      }
+                    }
+                  },
+                  "seating": {
+                    "component": "card",
+                    "_title": "Seating and events",
+                    "_subtitle": "draw a seating plan for an event or wedding, lay out a venue, hall or exhibition",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 18
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Seating and events",
+                        "screen": "seating"
+                      }
+                    }
+                  },
+                  "org": {
+                    "component": "card",
+                    "_title": "Organization",
+                    "_subtitle": "draw an organization chart, show who reports to whom in a team",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 9
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Organization",
+                        "screen": "org"
+                      }
+                    }
+                  },
+                  "genogram": {
+                    "component": "card",
+                    "_title": "Genogram and pedigree",
+                    "_subtitle": "draw a family pedigree or genogram, record a family medical history",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 28
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Genogram and pedigree",
+                        "screen": "genogram"
+                      }
+                    }
+                  },
+                  "lean": {
+                    "component": "card",
+                    "_title": "Lean and value stream",
+                    "_subtitle": "draw a value stream map, find waste in a production or service flow",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 23
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Lean and value stream",
+                        "screen": "lean"
+                      }
+                    }
+                  },
+                  "thinking": {
+                    "component": "card",
+                    "_title": "Thinking and planning",
+                    "_subtitle": "run a brainstorm or workshop on a whiteboard, plan a strategy, journey or roadmap",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 28
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Thinking and planning",
+                        "screen": "thinking"
+                      }
+                    }
+                  },
+                  "safety": {
+                    "component": "card",
+                    "_title": "Safety and wayfinding",
+                    "_subtitle": "draw an evacuation or fire safety plan, mark hazards and safety equipment on a plan",
+                    "children": {
+                      "count": {
+                        "component": "stat",
+                        "_label": "Shapes",
+                        "value": 18
+                      },
+                      "open": {
+                        "component": "link",
+                        "_text": "Open Safety and wayfinding",
+                        "screen": "safety"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "floorplan": {
+      "title": "Floor plan",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Places, people and planning shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Places, people and planning shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "floorplan": {
+                "component": "menuItem",
+                "_label": "Floor plan",
+                "screen": "floorplan"
+              },
+              "seating": {
+                "component": "menuItem",
+                "_label": "Seating and events",
+                "screen": "seating"
+              },
+              "org": {
+                "component": "menuItem",
+                "_label": "Organization",
+                "screen": "org"
+              },
+              "genogram": {
+                "component": "menuItem",
+                "_label": "Genogram and pedigree",
+                "screen": "genogram"
+              },
+              "lean": {
+                "component": "menuItem",
+                "_label": "Lean and value stream",
+                "screen": "lean"
+              },
+              "thinking": {
+                "component": "menuItem",
+                "_label": "Thinking and planning",
+                "screen": "thinking"
+              },
+              "safety": {
+                "component": "menuItem",
+                "_label": "Safety and wayfinding",
+                "screen": "safety"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Floor plan",
+            "_description": "29 shapes: draw a floor plan of a home or office, plan furniture and rooms from above.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Floor plan shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 1000
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "1000px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.floorplan.wall",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "wall",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.floorplan.partition",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "partition",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.floorplan.door",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "door",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.floorplan.doubleDoor",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "double door",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.floorplan.slidingDoor",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "sliding door",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.floorplan.window",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "window",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.floorplan.opening",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "opening",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.floorplan.stairs",
+                    "x": 360,
+                    "y": 286,
+                    "children": {
+                      "body": {
+                        "scale": 0.54
+                      }
+                    }
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "stairs",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.floorplan.column",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "column",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.floorplan.desk",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "desk",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.floorplan.chair",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "chair",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.floorplan.officeChair",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "office chair",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.floorplan.table",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "table",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.floorplan.roundTable",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "round table",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.floorplan.sofa",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "sofa",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.floorplan.armchair",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "armchair",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.floorplan.bed",
+                    "x": 1080,
+                    "y": 486,
+                    "children": {
+                      "body": {
+                        "scale": 0.65
+                      }
+                    }
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "bed",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.floorplan.singleBed",
+                    "x": 1320,
+                    "y": 486,
+                    "children": {
+                      "body": {
+                        "scale": 0.65
+                      }
+                    }
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "single bed",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sas": {
+                    "component": "universal.floorplan.sink",
+                    "x": 120,
+                    "y": 686
+                  },
+                  "nas": {
+                    "component": "drawText",
+                    "_text": "sink",
+                    "x": 120,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sat": {
+                    "component": "universal.floorplan.toilet",
+                    "x": 360,
+                    "y": 686
+                  },
+                  "nat": {
+                    "component": "drawText",
+                    "_text": "toilet",
+                    "x": 360,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sau": {
+                    "component": "universal.floorplan.bath",
+                    "x": 600,
+                    "y": 686
+                  },
+                  "nau": {
+                    "component": "drawText",
+                    "_text": "bath",
+                    "x": 600,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sav": {
+                    "component": "universal.floorplan.shower",
+                    "x": 840,
+                    "y": 686
+                  },
+                  "nav": {
+                    "component": "drawText",
+                    "_text": "shower",
+                    "x": 840,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saw": {
+                    "component": "universal.floorplan.counter",
+                    "x": 1080,
+                    "y": 686,
+                    "children": {
+                      "body": {
+                        "scale": 0.83
+                      }
+                    }
+                  },
+                  "naw": {
+                    "component": "drawText",
+                    "_text": "counter",
+                    "x": 1080,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sax": {
+                    "component": "universal.floorplan.stove",
+                    "x": 1320,
+                    "y": 686
+                  },
+                  "nax": {
+                    "component": "drawText",
+                    "_text": "stove",
+                    "x": 1320,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "say": {
+                    "component": "universal.floorplan.fridge",
+                    "x": 120,
+                    "y": 886
+                  },
+                  "nay": {
+                    "component": "drawText",
+                    "_text": "fridge",
+                    "x": 120,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saz": {
+                    "component": "universal.floorplan.plant",
+                    "x": 360,
+                    "y": 886
+                  },
+                  "naz": {
+                    "component": "drawText",
+                    "_text": "plant",
+                    "x": 360,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sba": {
+                    "component": "universal.floorplan.room",
+                    "x": 600,
+                    "y": 886,
+                    "children": {
+                      "body": {
+                        "scale": 0.59
+                      }
+                    }
+                  },
+                  "nba": {
+                    "component": "drawText",
+                    "_text": "room",
+                    "x": 600,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbb": {
+                    "component": "universal.floorplan.northArrow",
+                    "x": 840,
+                    "y": 886
+                  },
+                  "nbb": {
+                    "component": "drawText",
+                    "_text": "north arrow",
+                    "x": 840,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbc": {
+                    "component": "universal.floorplan.scaleBar",
+                    "x": 1080,
+                    "y": 886
+                  },
+                  "nbc": {
+                    "component": "drawText",
+                    "_text": "scale bar",
+                    "x": 1080,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "seating": {
+      "title": "Seating and events",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Places, people and planning shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Places, people and planning shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "floorplan": {
+                "component": "menuItem",
+                "_label": "Floor plan",
+                "screen": "floorplan"
+              },
+              "seating": {
+                "component": "menuItem",
+                "_label": "Seating and events",
+                "screen": "seating"
+              },
+              "org": {
+                "component": "menuItem",
+                "_label": "Organization",
+                "screen": "org"
+              },
+              "genogram": {
+                "component": "menuItem",
+                "_label": "Genogram and pedigree",
+                "screen": "genogram"
+              },
+              "lean": {
+                "component": "menuItem",
+                "_label": "Lean and value stream",
+                "screen": "lean"
+              },
+              "thinking": {
+                "component": "menuItem",
+                "_label": "Thinking and planning",
+                "screen": "thinking"
+              },
+              "safety": {
+                "component": "menuItem",
+                "_label": "Safety and wayfinding",
+                "screen": "safety"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Seating and events",
+            "_description": "18 shapes: draw a seating plan for an event or wedding, lay out a venue, hall or exhibition.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Seating and events shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 600
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "600px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.seating.seat",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "seat",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.seating.seatTaken",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "seat taken",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.seating.seatAccessible",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "seat accessible",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.seating.row",
+                    "x": 840,
+                    "y": 86,
+                    "children": {
+                      "body": {
+                        "scale": 0.77
+                      },
+                      "label": {
+                        "x": -112,
+                        "y": 0
+                      }
+                    }
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "row",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.seating.roundTable8",
+                    "x": 1080,
+                    "y": 86,
+                    "children": {
+                      "body": {
+                        "scale": 0.9
+                      }
+                    }
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "round table 8",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.seating.roundTable10",
+                    "x": 1320,
+                    "y": 86,
+                    "children": {
+                      "body": {
+                        "scale": 0.79
+                      }
+                    }
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "round table 10",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.seating.cocktailTable",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "cocktail table",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.seating.banquetTable",
+                    "x": 360,
+                    "y": 286,
+                    "children": {
+                      "body": {
+                        "scale": 0.83
+                      }
+                    }
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "banquet table",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.seating.headTable",
+                    "x": 600,
+                    "y": 286,
+                    "children": {
+                      "body": {
+                        "scale": 0.67
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": 5
+                      }
+                    }
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "head table",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.seating.stage",
+                    "x": 840,
+                    "y": 286,
+                    "children": {
+                      "body": {
+                        "scale": 0.5
+                      }
+                    }
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "stage",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.seating.podium",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "podium",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.seating.screen",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "screen",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.seating.booth",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "booth",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.seating.danceFloor",
+                    "x": 360,
+                    "y": 486,
+                    "children": {
+                      "body": {
+                        "scale": 0.54
+                      }
+                    }
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "dance floor",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.seating.bar",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "bar",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.seating.entrance",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "entrance",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.seating.exit",
+                    "x": 1080,
+                    "y": 486
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "exit",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.seating.aisle",
+                    "x": 1320,
+                    "y": 486,
+                    "children": {
+                      "body": {
+                        "scale": 0.43
+                      }
+                    }
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "aisle",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "org": {
+      "title": "Organization",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Places, people and planning shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Places, people and planning shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "floorplan": {
+                "component": "menuItem",
+                "_label": "Floor plan",
+                "screen": "floorplan"
+              },
+              "seating": {
+                "component": "menuItem",
+                "_label": "Seating and events",
+                "screen": "seating"
+              },
+              "org": {
+                "component": "menuItem",
+                "_label": "Organization",
+                "screen": "org"
+              },
+              "genogram": {
+                "component": "menuItem",
+                "_label": "Genogram and pedigree",
+                "screen": "genogram"
+              },
+              "lean": {
+                "component": "menuItem",
+                "_label": "Lean and value stream",
+                "screen": "lean"
+              },
+              "thinking": {
+                "component": "menuItem",
+                "_label": "Thinking and planning",
+                "screen": "thinking"
+              },
+              "safety": {
+                "component": "menuItem",
+                "_label": "Safety and wayfinding",
+                "screen": "safety"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Organization",
+            "_description": "9 shapes: draw an organization chart, show who reports to whom in a team.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Organization shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 400
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "400px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.org.personCard",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "person card",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.org.position",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "position",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.org.vacancy",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "vacancy",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.org.executive",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "executive",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.org.assistant",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "assistant",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.org.team",
+                    "x": 1320,
+                    "y": 86,
+                    "children": {
+                      "body": {
+                        "scale": 0.63
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -53
+                      }
+                    }
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "team",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.org.externalPartner",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "external partner",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.org.advisor",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "advisor",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.org.headcount",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "headcount",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "genogram": {
+      "title": "Genogram and pedigree",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Places, people and planning shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Places, people and planning shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "floorplan": {
+                "component": "menuItem",
+                "_label": "Floor plan",
+                "screen": "floorplan"
+              },
+              "seating": {
+                "component": "menuItem",
+                "_label": "Seating and events",
+                "screen": "seating"
+              },
+              "org": {
+                "component": "menuItem",
+                "_label": "Organization",
+                "screen": "org"
+              },
+              "genogram": {
+                "component": "menuItem",
+                "_label": "Genogram and pedigree",
+                "screen": "genogram"
+              },
+              "lean": {
+                "component": "menuItem",
+                "_label": "Lean and value stream",
+                "screen": "lean"
+              },
+              "thinking": {
+                "component": "menuItem",
+                "_label": "Thinking and planning",
+                "screen": "thinking"
+              },
+              "safety": {
+                "component": "menuItem",
+                "_label": "Safety and wayfinding",
+                "screen": "safety"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Genogram and pedigree",
+            "_description": "28 shapes: draw a family pedigree or genogram, record a family medical history.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Genogram and pedigree shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 1000
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "1000px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.genogram.male",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "male",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.genogram.maleAffected",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "male affected",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.genogram.maleCarrier",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "male carrier",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.genogram.maleDeceased",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "male deceased",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.genogram.maleProband",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "male proband",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.genogram.female",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "female",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.genogram.femaleAffected",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "female affected",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.genogram.femaleCarrier",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "female carrier",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.genogram.femaleDeceased",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "female deceased",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.genogram.femaleProband",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "female proband",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.genogram.unknown",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "unknown",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.genogram.unknownAffected",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "unknown affected",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.genogram.unknownCarrier",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "unknown carrier",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.genogram.unknownDeceased",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "unknown deceased",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.genogram.unknownProband",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "unknown proband",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.genogram.pregnancy",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "pregnancy",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.genogram.loss",
+                    "x": 1080,
+                    "y": 486
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "loss",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.genogram.union",
+                    "x": 1320,
+                    "y": 486
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "union",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sas": {
+                    "component": "universal.genogram.separation",
+                    "x": 120,
+                    "y": 686
+                  },
+                  "nas": {
+                    "component": "drawText",
+                    "_text": "separation",
+                    "x": 120,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sat": {
+                    "component": "universal.genogram.divorce",
+                    "x": 360,
+                    "y": 686
+                  },
+                  "nat": {
+                    "component": "drawText",
+                    "_text": "divorce",
+                    "x": 360,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sau": {
+                    "component": "universal.genogram.consanguinity",
+                    "x": 600,
+                    "y": 686
+                  },
+                  "nau": {
+                    "component": "drawText",
+                    "_text": "consanguinity",
+                    "x": 600,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sav": {
+                    "component": "universal.genogram.sibship",
+                    "x": 840,
+                    "y": 686
+                  },
+                  "nav": {
+                    "component": "drawText",
+                    "_text": "sibship",
+                    "x": 840,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saw": {
+                    "component": "universal.genogram.twins",
+                    "x": 1080,
+                    "y": 686
+                  },
+                  "naw": {
+                    "component": "drawText",
+                    "_text": "twins",
+                    "x": 1080,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sax": {
+                    "component": "universal.genogram.identicalTwins",
+                    "x": 1320,
+                    "y": 686
+                  },
+                  "nax": {
+                    "component": "drawText",
+                    "_text": "identical twins",
+                    "x": 1320,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "say": {
+                    "component": "universal.genogram.adopted",
+                    "x": 120,
+                    "y": 886
+                  },
+                  "nay": {
+                    "component": "drawText",
+                    "_text": "adopted",
+                    "x": 120,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saz": {
+                    "component": "universal.genogram.noChildren",
+                    "x": 360,
+                    "y": 886
+                  },
+                  "naz": {
+                    "component": "drawText",
+                    "_text": "no children",
+                    "x": 360,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sba": {
+                    "component": "universal.genogram.closeRelation",
+                    "x": 600,
+                    "y": 886
+                  },
+                  "nba": {
+                    "component": "drawText",
+                    "_text": "close relation",
+                    "x": 600,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbb": {
+                    "component": "universal.genogram.conflict",
+                    "x": 840,
+                    "y": 886
+                  },
+                  "nbb": {
+                    "component": "drawText",
+                    "_text": "conflict",
+                    "x": 840,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "lean": {
+      "title": "Lean and value stream",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Places, people and planning shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Places, people and planning shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "floorplan": {
+                "component": "menuItem",
+                "_label": "Floor plan",
+                "screen": "floorplan"
+              },
+              "seating": {
+                "component": "menuItem",
+                "_label": "Seating and events",
+                "screen": "seating"
+              },
+              "org": {
+                "component": "menuItem",
+                "_label": "Organization",
+                "screen": "org"
+              },
+              "genogram": {
+                "component": "menuItem",
+                "_label": "Genogram and pedigree",
+                "screen": "genogram"
+              },
+              "lean": {
+                "component": "menuItem",
+                "_label": "Lean and value stream",
+                "screen": "lean"
+              },
+              "thinking": {
+                "component": "menuItem",
+                "_label": "Thinking and planning",
+                "screen": "thinking"
+              },
+              "safety": {
+                "component": "menuItem",
+                "_label": "Safety and wayfinding",
+                "screen": "safety"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Lean and value stream",
+            "_description": "23 shapes: draw a value stream map, find waste in a production or service flow.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Lean and value stream shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 800
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "800px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.lean.process",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "process",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.lean.dataBox",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "data box",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.lean.supplier",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "supplier",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.lean.inventory",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "inventory",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.lean.supermarket",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "supermarket",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.lean.fifo",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "fifo",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.lean.pushArrow",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "push arrow",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.lean.pullArrow",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "pull arrow",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.lean.shipment",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "shipment",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.lean.truck",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "truck",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.lean.operator",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "operator",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.lean.kanbanPost",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "kanban post",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.lean.productionKanban",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "production kanban",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.lean.withdrawalKanban",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "withdrawal kanban",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.lean.signalKanban",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "signal kanban",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.lean.kanbanBatch",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "kanban batch",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.lean.loadLeveling",
+                    "x": 1080,
+                    "y": 486
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "load leveling",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.lean.goSee",
+                    "x": 1320,
+                    "y": 486
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "go see",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sas": {
+                    "component": "universal.lean.kaizenBurst",
+                    "x": 120,
+                    "y": 686
+                  },
+                  "nas": {
+                    "component": "drawText",
+                    "_text": "kaizen burst",
+                    "x": 120,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sat": {
+                    "component": "universal.lean.timeline",
+                    "x": 360,
+                    "y": 686
+                  },
+                  "nat": {
+                    "component": "drawText",
+                    "_text": "timeline",
+                    "x": 360,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sau": {
+                    "component": "universal.lean.electronicInfo",
+                    "x": 600,
+                    "y": 686
+                  },
+                  "nau": {
+                    "component": "drawText",
+                    "_text": "electronic info",
+                    "x": 600,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sav": {
+                    "component": "universal.lean.manualInfo",
+                    "x": 840,
+                    "y": 686
+                  },
+                  "nav": {
+                    "component": "drawText",
+                    "_text": "manual info",
+                    "x": 840,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saw": {
+                    "component": "universal.lean.buffer",
+                    "x": 1080,
+                    "y": 686
+                  },
+                  "naw": {
+                    "component": "drawText",
+                    "_text": "buffer",
+                    "x": 1080,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "thinking": {
+      "title": "Thinking and planning",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Places, people and planning shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Places, people and planning shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "floorplan": {
+                "component": "menuItem",
+                "_label": "Floor plan",
+                "screen": "floorplan"
+              },
+              "seating": {
+                "component": "menuItem",
+                "_label": "Seating and events",
+                "screen": "seating"
+              },
+              "org": {
+                "component": "menuItem",
+                "_label": "Organization",
+                "screen": "org"
+              },
+              "genogram": {
+                "component": "menuItem",
+                "_label": "Genogram and pedigree",
+                "screen": "genogram"
+              },
+              "lean": {
+                "component": "menuItem",
+                "_label": "Lean and value stream",
+                "screen": "lean"
+              },
+              "thinking": {
+                "component": "menuItem",
+                "_label": "Thinking and planning",
+                "screen": "thinking"
+              },
+              "safety": {
+                "component": "menuItem",
+                "_label": "Safety and wayfinding",
+                "screen": "safety"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Thinking and planning",
+            "_description": "28 shapes: run a brainstorm or workshop on a whiteboard, plan a strategy, journey or roadmap.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Thinking and planning shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 1000
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "1000px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.thinking.stickyNote",
+                    "x": 120,
+                    "y": 86,
+                    "children": {
+                      "body": {
+                        "scale": 0.81
+                      }
+                    }
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "sticky note",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.thinking.stickyNoteBlue",
+                    "x": 360,
+                    "y": 86,
+                    "children": {
+                      "body": {
+                        "scale": 0.81
+                      }
+                    }
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "sticky note blue",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.thinking.stickyNoteGreen",
+                    "x": 600,
+                    "y": 86,
+                    "children": {
+                      "body": {
+                        "scale": 0.81
+                      }
+                    }
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "sticky note green",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.thinking.stickyNotePink",
+                    "x": 840,
+                    "y": 86,
+                    "children": {
+                      "body": {
+                        "scale": 0.81
+                      }
+                    }
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "sticky note pink",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.thinking.card",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "card",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.thinking.centralTopic",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "central topic",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.thinking.topic",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "topic",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.thinking.subtopic",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "subtopic",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.thinking.fishboneHead",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "fishbone head",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.thinking.fishboneSpine",
+                    "x": 840,
+                    "y": 286,
+                    "children": {
+                      "body": {
+                        "scale": 0.33
+                      }
+                    }
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "fishbone spine",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.thinking.causeCategory",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "cause category",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.thinking.swotStrengths",
+                    "x": 1320,
+                    "y": 286,
+                    "children": {
+                      "body": {
+                        "scale": 0.65
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -53
+                      }
+                    }
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "swot strengths",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.thinking.swotWeaknesses",
+                    "x": 120,
+                    "y": 486,
+                    "children": {
+                      "body": {
+                        "scale": 0.65
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -53
+                      }
+                    }
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "swot weaknesses",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.thinking.swotOpportunities",
+                    "x": 360,
+                    "y": 486,
+                    "children": {
+                      "body": {
+                        "scale": 0.65
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -53
+                      }
+                    }
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "swot opportunities",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.thinking.swotThreats",
+                    "x": 600,
+                    "y": 486,
+                    "children": {
+                      "body": {
+                        "scale": 0.65
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -53
+                      }
+                    }
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "swot threats",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.thinking.journeyStage",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "journey stage",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.thinking.emotionGood",
+                    "x": 1080,
+                    "y": 486
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "emotion good",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.thinking.emotionNeutral",
+                    "x": 1320,
+                    "y": 486
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "emotion neutral",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sas": {
+                    "component": "universal.thinking.emotionBad",
+                    "x": 120,
+                    "y": 686
+                  },
+                  "nas": {
+                    "component": "drawText",
+                    "_text": "emotion bad",
+                    "x": 120,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sat": {
+                    "component": "universal.thinking.milestone",
+                    "x": 360,
+                    "y": 686
+                  },
+                  "nat": {
+                    "component": "drawText",
+                    "_text": "milestone",
+                    "x": 360,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sau": {
+                    "component": "universal.thinking.timelineBar",
+                    "x": 600,
+                    "y": 686,
+                    "children": {
+                      "body": {
+                        "scale": 0.83
+                      }
+                    }
+                  },
+                  "nau": {
+                    "component": "drawText",
+                    "_text": "timeline bar",
+                    "x": 600,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sav": {
+                    "component": "universal.thinking.swimlane",
+                    "x": 840,
+                    "y": 686,
+                    "children": {
+                      "body": {
+                        "scale": 0.25
+                      },
+                      "label": {
+                        "x": -85,
+                        "y": 0
+                      }
+                    }
+                  },
+                  "nav": {
+                    "component": "drawText",
+                    "_text": "swimlane",
+                    "x": 840,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saw": {
+                    "component": "universal.thinking.column",
+                    "x": 1080,
+                    "y": 686,
+                    "children": {
+                      "body": {
+                        "scale": 0.26
+                      },
+                      "label": {
+                        "x": 0,
+                        "y": -60
+                      }
+                    }
+                  },
+                  "naw": {
+                    "component": "drawText",
+                    "_text": "column",
+                    "x": 1080,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sax": {
+                    "component": "universal.thinking.callout",
+                    "x": 1320,
+                    "y": 686
+                  },
+                  "nax": {
+                    "component": "drawText",
+                    "_text": "callout",
+                    "x": 1320,
+                    "y": 782,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "say": {
+                    "component": "universal.thinking.quadrant",
+                    "x": 120,
+                    "y": 886,
+                    "children": {
+                      "body": {
+                        "scale": 0.33
+                      }
+                    }
+                  },
+                  "nay": {
+                    "component": "drawText",
+                    "_text": "quadrant",
+                    "x": 120,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saz": {
+                    "component": "universal.thinking.vote",
+                    "x": 360,
+                    "y": 886
+                  },
+                  "naz": {
+                    "component": "drawText",
+                    "_text": "vote",
+                    "x": 360,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sba": {
+                    "component": "universal.thinking.star",
+                    "x": 600,
+                    "y": 886
+                  },
+                  "nba": {
+                    "component": "drawText",
+                    "_text": "star",
+                    "x": 600,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sbb": {
+                    "component": "universal.thinking.frame",
+                    "x": 840,
+                    "y": 886,
+                    "children": {
+                      "body": {
+                        "scale": 0.38
+                      },
+                      "label": {
+                        "x": -76,
+                        "y": -70
+                      }
+                    }
+                  },
+                  "nbb": {
+                    "component": "drawText",
+                    "_text": "frame",
+                    "x": 840,
+                    "y": 982,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    },
+    "safety": {
+      "title": "Safety and wayfinding",
+      "root": {
+        "component": "panel",
+        "padding": "none",
+        "layout": {
+          "type": "region",
+          "collapseBelow": "md"
+        },
+        "children": {
+          "header": {
+            "component": "toolbar",
+            "placement": {
+              "region": "n"
+            },
+            "children": {
+              "title": {
+                "component": "text",
+                "textRole": "title",
+                "_text": "Places, people and planning shapes"
+              }
+            }
+          },
+          "menu": {
+            "component": "nav",
+            "collapseBelow": "md",
+            "_label": "Places, people and planning shapes sections",
+            "children": {
+              "home": {
+                "component": "menuItem",
+                "icon": "home",
+                "_label": "Home",
+                "screen": "home"
+              },
+              "floorplan": {
+                "component": "menuItem",
+                "_label": "Floor plan",
+                "screen": "floorplan"
+              },
+              "seating": {
+                "component": "menuItem",
+                "_label": "Seating and events",
+                "screen": "seating"
+              },
+              "org": {
+                "component": "menuItem",
+                "_label": "Organization",
+                "screen": "org"
+              },
+              "genogram": {
+                "component": "menuItem",
+                "_label": "Genogram and pedigree",
+                "screen": "genogram"
+              },
+              "lean": {
+                "component": "menuItem",
+                "_label": "Lean and value stream",
+                "screen": "lean"
+              },
+              "thinking": {
+                "component": "menuItem",
+                "_label": "Thinking and planning",
+                "screen": "thinking"
+              },
+              "safety": {
+                "component": "menuItem",
+                "_label": "Safety and wayfinding",
+                "screen": "safety"
+              }
+            },
+            "footer": {
+              "component": "text",
+              "textRole": "caption",
+              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+            },
+            "placement": {
+              "region": "w"
+            }
+          },
+          "content": {
+            "component": "panel",
+            "_title": "Safety and wayfinding",
+            "_description": "18 shapes: draw an evacuation or fire safety plan, mark hazards and safety equipment on a plan.",
+            "children": {
+              "sheet": {
+                "component": "drawing",
+                "_title": "Safety and wayfinding shapes",
+                "viewBox": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1440,
+                  "height": 600
+                },
+                "theme": {
+                  "drawing": {
+                    "height": "600px"
+                  }
+                },
+                "children": {
+                  "saa": {
+                    "component": "universal.safety.warning",
+                    "x": 120,
+                    "y": 86
+                  },
+                  "naa": {
+                    "component": "drawText",
+                    "_text": "warning",
+                    "x": 120,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sab": {
+                    "component": "universal.safety.electricalHazard",
+                    "x": 360,
+                    "y": 86
+                  },
+                  "nab": {
+                    "component": "drawText",
+                    "_text": "electrical hazard",
+                    "x": 360,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sac": {
+                    "component": "universal.safety.trippingHazard",
+                    "x": 600,
+                    "y": 86
+                  },
+                  "nac": {
+                    "component": "drawText",
+                    "_text": "tripping hazard",
+                    "x": 600,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sad": {
+                    "component": "universal.safety.prohibition",
+                    "x": 840,
+                    "y": 86
+                  },
+                  "nad": {
+                    "component": "drawText",
+                    "_text": "prohibition",
+                    "x": 840,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sae": {
+                    "component": "universal.safety.noEntry",
+                    "x": 1080,
+                    "y": 86
+                  },
+                  "nae": {
+                    "component": "drawText",
+                    "_text": "no entry",
+                    "x": 1080,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saf": {
+                    "component": "universal.safety.noSmoking",
+                    "x": 1320,
+                    "y": 86
+                  },
+                  "naf": {
+                    "component": "drawText",
+                    "_text": "no smoking",
+                    "x": 1320,
+                    "y": 182,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sag": {
+                    "component": "universal.safety.mandatory",
+                    "x": 120,
+                    "y": 286
+                  },
+                  "nag": {
+                    "component": "drawText",
+                    "_text": "mandatory",
+                    "x": 120,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sah": {
+                    "component": "universal.safety.wearHelmet",
+                    "x": 360,
+                    "y": 286
+                  },
+                  "nah": {
+                    "component": "drawText",
+                    "_text": "wear helmet",
+                    "x": 360,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sai": {
+                    "component": "universal.safety.safeCondition",
+                    "x": 600,
+                    "y": 286
+                  },
+                  "nai": {
+                    "component": "drawText",
+                    "_text": "safe condition",
+                    "x": 600,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saj": {
+                    "component": "universal.safety.firstAid",
+                    "x": 840,
+                    "y": 286
+                  },
+                  "naj": {
+                    "component": "drawText",
+                    "_text": "first aid",
+                    "x": 840,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sak": {
+                    "component": "universal.safety.emergencyExit",
+                    "x": 1080,
+                    "y": 286
+                  },
+                  "nak": {
+                    "component": "drawText",
+                    "_text": "emergency exit",
+                    "x": 1080,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sal": {
+                    "component": "universal.safety.exitArrow",
+                    "x": 1320,
+                    "y": 286
+                  },
+                  "nal": {
+                    "component": "drawText",
+                    "_text": "exit arrow",
+                    "x": 1320,
+                    "y": 382,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sam": {
+                    "component": "universal.safety.assemblyPoint",
+                    "x": 120,
+                    "y": 486
+                  },
+                  "nam": {
+                    "component": "drawText",
+                    "_text": "assembly point",
+                    "x": 120,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "san": {
+                    "component": "universal.safety.extinguisher",
+                    "x": 360,
+                    "y": 486
+                  },
+                  "nan": {
+                    "component": "drawText",
+                    "_text": "extinguisher",
+                    "x": 360,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sao": {
+                    "component": "universal.safety.fireAlarm",
+                    "x": 600,
+                    "y": 486
+                  },
+                  "nao": {
+                    "component": "drawText",
+                    "_text": "fire alarm",
+                    "x": 600,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sap": {
+                    "component": "universal.safety.fireHose",
+                    "x": 840,
+                    "y": 486
+                  },
+                  "nap": {
+                    "component": "drawText",
+                    "_text": "fire hose",
+                    "x": 840,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "saq": {
+                    "component": "universal.safety.youAreHere",
+                    "x": 1080,
+                    "y": 486
+                  },
+                  "naq": {
+                    "component": "drawText",
+                    "_text": "you are here",
+                    "x": 1080,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  },
+                  "sar": {
+                    "component": "universal.safety.escapeRoute",
+                    "x": 1320,
+                    "y": 486
+                  },
+                  "nar": {
+                    "component": "drawText",
+                    "_text": "escape route",
+                    "x": 1320,
+                    "y": 582,
+                    "font": "{font.family.sans}",
+                    "fontSize": 12,
+                    "fill": "{color.text.muted}",
+                    "anchor": "middle",
+                    "baseline": "middle"
+                  }
+                }
+              }
+            },
+            "placement": {
+              "region": "center"
+            }
+          }
+        }
+      }
+    }
+  }
+}

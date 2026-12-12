@@ -1,0 +1,143 @@
+{
+  "@part": {
+    "id": "79a27357-dbc9-54d6-b1f1-e39f7a8ed158",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -35
+          ],
+          "e": [
+            90,
+            0
+          ],
+          "s": [
+            0,
+            35
+          ],
+          "w": [
+            -90,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -90,
+            "y": -35,
+            "width": 180,
+            "height": 70,
+            "radius": 8,
+            "fill": "{color.accent.soft}",
+            "stroke": "{color.accent.base}",
+            "strokeWidth": 1.5
+          },
+          "avatar": {
+            "component": "drawGroup",
+            "x": -58,
+            "y": 0,
+            "children": {
+              "face": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 20,
+                "fill": "{color.accent.soft}",
+                "stroke": "{color.accent.base}",
+                "strokeWidth": 1.5
+              },
+              "head": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -4,
+                "r": 7,
+                "fill": "{color.accent.base}",
+                "stroke": "{color.accent.base}",
+                "strokeWidth": 1.5
+              },
+              "shoulders": {
+                "component": "path",
+                "d": "M -12 14 C -12 4 12 4 12 14",
+                "fill": "transparent",
+                "stroke": "{color.accent.base}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Executive",
+        "x": 20,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{color.text.base}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 180 × 70; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Organization executive: show a head of an organization",
+  "category": "graphics",
+  "purposes": [
+    "Show a head of an organization",
+    "draw an organization chart",
+    "show who reports to whom in a team"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:dfb39a6ea3f33dea6a8e8d6897630bbaeb7a1d64269b312ba940680db84193ea"
+  }
+}
