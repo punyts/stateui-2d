@@ -45,7 +45,7 @@
             "cx": 0,
             "cy": 0,
             "r": 8,
-            "fill": "{diagram.event.stroke}",
+            "fill": "{diagram.event.stroke2}",
             "stroke": "transparent",
             "strokeWidth": 0
           }
@@ -110,7 +110,7 @@
     "model classes, states or use cases in UML"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:1665708ba9d104ec603b901915b5636090306f194bf3c9483a894b976c45fd95"
+    "version": "1.2.0",
+    "hash": "sha256:c36f35211d827d6ba885c6873f12916aaaae0ad05c28ba28954692cbde64397a"
   }
 }

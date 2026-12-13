@@ -48,8 +48,8 @@
             "cy": 10,
             "rx": 19,
             "ry": 25,
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.2
           }
         }
@@ -113,7 +113,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:fb5913c3bf4c5ebfc083714383d5a23b6e0837bea09aa81daa6b16ccaebdf783"
+    "version": "1.2.0",
+    "hash": "sha256:536e3a3aa7cec9f7eea3bb41fab115254d8b8f09629d299cb6936b2a1897527e"
   }
 }

@@ -49,7 +49,7 @@
             "component": "path",
             "d": "M -8 8 L 0 -8 M 0 8 L 8 -8",
             "fill": "transparent",
-            "stroke": "{diagram.line.stroke}",
+            "stroke": "{diagram.line.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -115,7 +115,7 @@
     "record a family medical history"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:15bc59146a85d2a338456a65462375c2f78a3902ceaa7fe911e65d71ce443418"
+    "version": "1.2.0",
+    "hash": "sha256:bb2216d6063ae1ae920082539afcc2c675b5c2633e08314dca3435d8ae049864"
   }
 }

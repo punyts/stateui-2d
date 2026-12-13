@@ -43,8 +43,8 @@
             "cx": 0,
             "cy": -9,
             "r": 9,
-            "fill": "{diagram.actor.fill}",
-            "stroke": "{diagram.actor.stroke}",
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -108,7 +108,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:3d1fba3741dc36625e2d5a0884d66df413cb8ed59b4d6cc1ab76a133c377d7e6"
+    "version": "1.2.0",
+    "hash": "sha256:73a0dcd4f1945709f78c2b53f57b06524a9eaefe9587d904ca320997026f78d2"
   }
 }

@@ -43,8 +43,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.2
               }
             }
@@ -62,8 +62,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.2
               }
             }
@@ -81,8 +81,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.2
               }
             }
@@ -100,8 +100,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.2
               }
             }
@@ -119,8 +119,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.2
               }
             }
@@ -138,8 +138,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.2
               }
             }
@@ -157,8 +157,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.2
               }
             }
@@ -176,8 +176,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.2
               }
             }
@@ -195,8 +195,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.2
               }
             }
@@ -214,8 +214,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.2
               }
             }
@@ -290,7 +290,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:655af0284b92e13081a176a1a381debf03f27798c059822fe2033b549b29e05e"
+    "version": "1.2.0",
+    "hash": "sha256:57136bc48b7ae96fc4285daeaa2748d58fd6e7f64295d40f06786b5981ccfa1f"
   }
 }

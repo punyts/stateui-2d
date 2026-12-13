@@ -44,8 +44,8 @@
           "balls": {
             "component": "path",
             "d": "M -8 0 m -3 0 a 3 3 0 1 0 6 0 a 3 3 0 1 0 -6 0 M 8 0 m -3 0 a 3 3 0 1 0 6 0 a 3 3 0 1 0 -6 0",
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -109,7 +109,7 @@
     "show the pumps, cylinders and valves of a machine"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:7219724a8ce9f26bbf01c4f6d47e52da9d1ec44dd0c8f94d2ab9e1adf60376a3"
+    "version": "1.1.0",
+    "hash": "sha256:1fb6d0c3d666dd51808952a541572b171736e26bebcd1b0d87255014dd25c77c"
   }
 }

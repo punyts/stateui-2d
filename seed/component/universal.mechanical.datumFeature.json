@@ -63,7 +63,7 @@
                 14
               ]
             ],
-            "fill": "{diagram.note.stroke}",
+            "fill": "{diagram.note.stroke2}",
             "stroke": "transparent",
             "strokeWidth": 0
           },
@@ -140,7 +140,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:06fb2302b000fd857d8ccba2ee7cc9b4f471ef3d8cdec57cc3ca2c34f32d23df"
+    "version": "1.1.0",
+    "hash": "sha256:1bbb4da65a092c926d9801102cbac79545ca37f8e39b4c1063503b1e39fa6db9"
   }
 }

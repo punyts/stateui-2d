@@ -58,7 +58,7 @@
             "component": "path",
             "d": "M -10 -5 L -7 5 M -6 -5 L -3 5 M -2 -5 L 1 5 M 2 -5 L 5 5 M 6 -5 L 9 5 M 10 -5 L 13 5 M 14 -5 L 17 5 M 18 -5 L 21 5 M 22 -5 L 25 5 M 26 -5 L 29 5 M 30 -5 L 33 5",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -76,7 +76,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 2,
             "cap": "round",
             "join": "round"
@@ -142,7 +142,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:83e3738d80dca033b98238eb565128a99b6a3f0e9c50b989f94c2225341dc88f"
+    "version": "1.1.0",
+    "hash": "sha256:70aee746633a7ea0a43ac7f63672cdad91a8884bc4cf955f2d3854cc59458c4b"
   }
 }

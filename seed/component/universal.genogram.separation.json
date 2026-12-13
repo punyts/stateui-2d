@@ -58,7 +58,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.line.stroke}",
+            "stroke": "{diagram.line.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -124,7 +124,7 @@
     "record a family medical history"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:16ee1bc1ba9bae24e045a5728aa602bfec142ae908dbcc8dfd01fd0b9f367c8c"
+    "version": "1.2.0",
+    "hash": "sha256:f0a370f94f2e0de99dee9b0b436f2fb26d37db2c1de5566e8d8cc1f99cb84955"
   }
 }

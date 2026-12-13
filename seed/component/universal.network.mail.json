@@ -59,7 +59,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.data.stroke}",
+            "stroke": "{diagram.data.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -125,7 +125,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:eb9d7267d46d2287233b83d321edbc3fefbdf88ba1612ba55cd0dbb0604fb26f"
+    "version": "1.2.0",
+    "hash": "sha256:56993d2fee3b9a9a2c9583cea98b36b845a79bee243c77c9da4bcf5dfcca5d8a"
   }
 }

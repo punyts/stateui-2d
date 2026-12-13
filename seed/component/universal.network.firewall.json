@@ -46,7 +46,7 @@
             "component": "path",
             "d": "M -24 -7 L 24 -7 M -24 6 L 24 6 M -8 -20 L -8 -7 M 10 -7 L 10 6 M -8 6 L -8 20",
             "fill": "transparent",
-            "stroke": "{diagram.system.stroke}",
+            "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.2,
             "cap": "round",
             "join": "round"
@@ -112,7 +112,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:7b59ea10bc66a6993f385c58024d924c2a68b0796ca91ef7ac498ffce413fd8e"
+    "version": "1.2.0",
+    "hash": "sha256:2a6d405a57efd3cc3261923ca2138bc35ffb3331f8c58fac5728000c2756c94c"
   }
 }

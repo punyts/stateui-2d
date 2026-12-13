@@ -44,8 +44,8 @@
             "y": -45,
             "width": 50,
             "height": 13,
-            "fill": "{diagram.group.fill}",
-            "stroke": "{diagram.group.stroke}",
+            "fill": "{diagram.group.fill2}",
+            "stroke": "{diagram.group.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -109,7 +109,7 @@
     "model classes, states or use cases in UML"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:be882999fd1bc7ab8425c36482f29f0b6778f0f1003804291f0cdf545f116407"
+    "version": "1.2.0",
+    "hash": "sha256:77e2d6d9cfcd5cdc83af18cf5c58fc3068d0fb7d0d9881e9a2a453d1a9df6f55"
   }
 }

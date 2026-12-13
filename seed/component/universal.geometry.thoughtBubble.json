@@ -33,9 +33,16 @@
         "children": {
           "outline": {
             "component": "path",
-            "d": "M -34 10 C -54 10 -54 -16 -36 -18 C -36 -38 -8 -42 2 -28 C 14 -42 42 -36 40 -18 C 56 -14 52 12 34 12 C 28 24 -2 26 -10 14 C -18 22 -34 20 -34 10 Z M -36 26 A 5 5 0 1 0 -26 26 A 5 5 0 1 0 -36 26 Z M -46 38 A 3 3 0 1 0 -40 38 A 3 3 0 1 0 -46 38 Z",
+            "d": "M -34 10 C -54 10 -54 -16 -36 -18 C -36 -38 -8 -42 2 -28 C 14 -42 42 -36 40 -18 C 56 -14 52 12 34 12 C 28 24 -2 26 -10 14 C -18 22 -34 20 -34 10 Z",
             "fill": "{diagram.note.fill}",
             "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5
+          },
+          "dots": {
+            "component": "path",
+            "d": "M -36 26 A 5 5 0 1 0 -26 26 A 5 5 0 1 0 -36 26 Z M -46 38 A 3 3 0 1 0 -40 38 A 3 3 0 1 0 -46 38 Z",
+            "fill": "{diagram.note.fill2}",
+            "stroke": "{diagram.note.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -99,7 +106,7 @@
     "add stars, arrows, callouts and banners to a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:19e56e15730c1b7a5ab17932d2170b145cfd084eac55809420421d6440574c7f"
+    "version": "1.1.0",
+    "hash": "sha256:6d3e93561ed6d26944ffea3027945c0fa4a17015145c57db106098f31be421c2"
   }
 }

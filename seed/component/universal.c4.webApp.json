@@ -46,7 +46,7 @@
             "component": "path",
             "d": "M -80 -30 L 80 -30",
             "fill": "transparent",
-            "stroke": "{diagram.system.stroke}",
+            "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5
           },
           "dots": {
@@ -59,8 +59,8 @@
                 "cx": 0,
                 "cy": 0,
                 "r": 2.5,
-                "fill": "{diagram.system.stroke}",
-                "stroke": "{diagram.system.stroke}",
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5
               },
               "b": {
@@ -68,8 +68,8 @@
                 "cx": 8,
                 "cy": 0,
                 "r": 2.5,
-                "fill": "{diagram.system.stroke}",
-                "stroke": "{diagram.system.stroke}",
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5
               },
               "c": {
@@ -77,8 +77,8 @@
                 "cx": 16,
                 "cy": 0,
                 "r": 2.5,
-                "fill": "{diagram.system.stroke}",
-                "stroke": "{diagram.system.stroke}",
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5
               }
             }
@@ -144,7 +144,7 @@
     "show systems, containers and their users"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:bed26df9da4a42ae4f1a34e2329ab87009f36c44eb369ba48d1a9100d5dbd5ed"
+    "version": "1.2.0",
+    "hash": "sha256:47769f7591b9e05544a92b417c558530e80e5e73fcca81c305db202cf44bff8f"
   }
 }

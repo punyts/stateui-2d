@@ -71,7 +71,7 @@
                   ]
                 ],
                 "fill": "transparent",
-                "stroke": "{diagram.system.stroke}",
+                "stroke": "{diagram.system.stroke2}",
                 "strokeWidth": 1.2,
                 "cap": "round",
                 "join": "round"
@@ -139,7 +139,7 @@
     "model classes, states or use cases in UML"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:071fad995a65fede599df6a43b8f3163e45a2d0d42ba0987ff1bc9d0af6ddb86"
+    "version": "1.2.0",
+    "hash": "sha256:99cd60331d4ee20c86d5fca8b74d5d4b6a3398881cdf158cf3fed497b72c9d63"
   }
 }

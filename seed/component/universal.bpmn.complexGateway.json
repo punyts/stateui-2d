@@ -59,7 +59,7 @@
             "component": "path",
             "d": "M 0 -11 L 0 11 M -11 0 L 11 0 M -8 -8 L 8 8 M 8 -8 L -8 8",
             "fill": "transparent",
-            "stroke": "{diagram.decision.stroke}",
+            "stroke": "{diagram.decision.stroke2}",
             "strokeWidth": 3,
             "cap": "round",
             "join": "round"
@@ -125,7 +125,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:fc59aa6118d6e551042f48d6cf2393e9aa4d1663c67ed541f2ddafbf08dff5dc"
+    "version": "1.2.0",
+    "hash": "sha256:6ff989f9fd7d6dd13b7e4ffda16622dc1520b3ecf6ce55be20e0a27428793926"
   }
 }

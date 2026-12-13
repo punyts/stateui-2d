@@ -45,8 +45,8 @@
           "speaker": {
             "component": "path",
             "d": "M -10 -60 L 10 -60",
-            "fill": "{diagram.system.fill}",
-            "stroke": "{diagram.system.stroke}",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 3,
             "cap": "round"
           }
@@ -111,7 +111,7 @@
     "show systems, containers and their users"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:4f2281428de403f89aaf8b2a032aad51daa84a9635bd5bc804b6240bc41eea34"
+    "version": "1.2.0",
+    "hash": "sha256:0369fcb19663a171edfd8e22d6afd3a65b774fe29e87275b37d09a99f0aff233"
   }
 }

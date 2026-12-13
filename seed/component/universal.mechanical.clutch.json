@@ -27,7 +27,7 @@
             "component": "path",
             "d": "M -40 0 L -10 0 M 10 0 L 40 0",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 3,
             "cap": "round",
             "join": "round"
@@ -45,7 +45,7 @@
             "component": "path",
             "d": "M 10 -20 L 10 20",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 3,
             "cap": "round",
             "join": "round"
@@ -54,7 +54,7 @@
             "component": "path",
             "d": "M -4 -6 L 4 0 L -4 6",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -120,7 +120,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:2f56c14d04d9e7fe9a80bc9ac9fc7f100729b6cf9a35d7aeb1b36e3e784756e9"
+    "version": "1.1.0",
+    "hash": "sha256:44281bd9c755215353fab14ed7da64444ac11d7c0d1ce85bb2c8abcbd3eac5ce"
   }
 }

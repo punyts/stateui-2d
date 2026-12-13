@@ -48,8 +48,8 @@
             "y": -55,
             "width": 200,
             "height": 6,
-            "fill": "{diagram.note.stroke}",
-            "stroke": "{diagram.note.stroke}",
+            "fill": "{diagram.note.stroke2}",
+            "stroke": "{diagram.note.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -113,7 +113,7 @@
     "plan a strategy, journey or roadmap"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:2381b4b3a53fe544bed168050e6c480e8ad061e3a75d3cc82ebf2348c34b1ff7"
+    "version": "1.2.0",
+    "hash": "sha256:40cb854349c1aec53666df81353a2e9443cb90e5d34fc7ddd6542c995d0b8b93"
   }
 }

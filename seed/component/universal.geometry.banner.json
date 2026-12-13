@@ -31,9 +31,16 @@
           ]
         },
         "children": {
+          "ends": {
+            "component": "path",
+            "d": "M -44 -6 L -64 -6 L -54 8 L -64 22 L -36 22 L -36 16 L -44 16 Z M 44 -6 L 64 -6 L 54 8 L 64 22 L 36 22 L 36 16 L 44 16 Z",
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5
+          },
           "outline": {
             "component": "path",
-            "d": "M -44 -16 L 44 -16 L 44 16 L -44 16 Z M -44 -6 L -64 -6 L -54 8 L -64 22 L -36 22 L -36 16 M 44 -6 L 64 -6 L 54 8 L 64 22 L 36 22 L 36 16",
+            "d": "M -44 -16 L 44 -16 L 44 16 L -44 16 Z",
             "fill": "{diagram.actor.fill}",
             "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5
@@ -99,7 +106,7 @@
     "add stars, arrows, callouts and banners to a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:9750337630f62c0f1970afe9ca4775bc224028eb7fd6ed5ff97bff7ff0bad585"
+    "version": "1.1.0",
+    "hash": "sha256:2353547b611378b85aac901edebe87c2faf5e1c026c1a0486e3d1d8283ee4675"
   }
 }

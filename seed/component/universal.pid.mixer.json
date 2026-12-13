@@ -42,7 +42,7 @@
             "component": "path",
             "d": "M 0 -50 L 0 30 M -16 30 L 16 30",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -53,8 +53,8 @@
             "y": -50,
             "width": 18,
             "height": 12,
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5
           }
         }
@@ -118,7 +118,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:a8ffea0faea999c0d4a976ad630ffc40e9a2a01a77a838537d6c53813f0b567d"
+    "version": "1.2.0",
+    "hash": "sha256:d065f8157d0a5a9f89c60bf793b2d77b6ae684a24ba5bedc5ff23438f0ddbc26"
   }
 }

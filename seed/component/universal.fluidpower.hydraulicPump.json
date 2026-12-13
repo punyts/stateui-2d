@@ -61,7 +61,7 @@
                 -8
               ]
             ],
-            "fill": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.stroke2}",
             "stroke": "transparent",
             "strokeWidth": 0
           },
@@ -69,7 +69,7 @@
             "component": "path",
             "d": "M 18 0 L 30 0 M 26 -3 L 26 3",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -135,7 +135,7 @@
     "show the pumps, cylinders and valves of a machine"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:433b58ce2832f243b767989be2e06955c668ab7cd5c7b24ce962c5e0d9b3badc"
+    "version": "1.1.0",
+    "hash": "sha256:a902755bd7126ece754240a41d2ec5bbcfb33bd3a46ffa53f45befdf482fadc6"
   }
 }

@@ -55,7 +55,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.group.stroke}",
+            "stroke": "{diagram.group.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -121,7 +121,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:ceb53cd03cff9910ce1327bbb6c2b3eed73d6048b9d8a3e803c7987dee677449"
+    "version": "1.2.0",
+    "hash": "sha256:e9a2282d7256c8db42d664a853a64962b1634a250f6395c0ebd9b659da54cb53"
   }
 }

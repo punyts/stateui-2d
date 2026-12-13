@@ -42,7 +42,7 @@
             "component": "path",
             "d": "M -35 14 L -27 20 L -35 26",
             "fill": "transparent",
-            "stroke": "{diagram.system.stroke}",
+            "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.2,
             "cap": "round",
             "join": "round"
@@ -117,7 +117,7 @@
     "teach boolean logic with gates"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:d3443b31b788f1d1652c82f40cb56ec05852b3c82d892f7bc2a317de2d7bc08e"
+    "version": "1.2.0",
+    "hash": "sha256:ebcc7c77c254b00a5cf6523c2e4b20ddf779e880d4581161ca9a4062dd89b84a"
   }
 }

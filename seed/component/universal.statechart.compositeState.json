@@ -55,7 +55,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.group.stroke}",
+            "stroke": "{diagram.group.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -121,7 +121,7 @@
     "model concurrent behaviour with a Petri net"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:3003725f8468eb158cbcf0b967fea5bd8cfde3e888cbf471ddc78776f8277b27"
+    "version": "1.2.0",
+    "hash": "sha256:ad5cd8f63cffc5c15bd26ed1fa3f8895f748bcce3716f4335fdca51f8a0387ba"
   }
 }

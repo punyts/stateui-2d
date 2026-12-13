@@ -45,8 +45,8 @@
             "cx": 0,
             "cy": 0,
             "r": 8,
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -110,7 +110,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:59e4c63e83891420c9458a47e146a2639b420ce6218c3cb5ae9eb699327f5607"
+    "version": "1.1.0",
+    "hash": "sha256:48258c324cb5807e0c50695a682acfbe0568bcbf2331340829cb686ff6a929ff"
   }
 }

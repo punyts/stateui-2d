@@ -55,7 +55,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.step.stroke}",
+            "stroke": "{diagram.step.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -121,7 +121,7 @@
     "show where data comes from and where it goes"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:27487c9ee493cf6f126281d9ee102741f7b51e03a9660cf4375904a56e200762"
+    "version": "1.2.0",
+    "hash": "sha256:35f6ee8df8968736efdb8223f5dbdbe6783c8eae7cb1f9fe4436ce07d3b1ab62"
   }
 }

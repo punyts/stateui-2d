@@ -48,15 +48,15 @@
             "cx": 25,
             "cy": 0,
             "r": 3,
-            "fill": "{diagram.decision.fill}",
-            "stroke": "{diagram.decision.stroke}",
+            "fill": "{diagram.decision.fill2}",
+            "stroke": "{diagram.decision.stroke2}",
             "strokeWidth": 1.5
           },
           "arc": {
             "component": "path",
             "d": "M -28 -20 C -20 -8 -20 8 -28 20",
             "fill": "transparent",
-            "stroke": "{diagram.decision.stroke}",
+            "stroke": "{diagram.decision.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -122,7 +122,7 @@
     "teach boolean logic with gates"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:0fd3474e2d712b5200ec984d970c5188b5048867a1a906a6065946d60bd8a58b"
+    "version": "1.2.0",
+    "hash": "sha256:76fa13dd6a015ac12850905639e8144fa518e72b28c752e3dd629c3e651237db"
   }
 }

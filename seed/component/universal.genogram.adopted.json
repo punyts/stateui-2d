@@ -45,7 +45,7 @@
             "component": "path",
             "d": "M -22 -24 L -28 -24 L -28 24 L -22 24 M 22 -24 L 28 -24 L 28 24 L 22 24",
             "fill": "transparent",
-            "stroke": "{diagram.line.stroke}",
+            "stroke": "{diagram.line.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -111,7 +111,7 @@
     "record a family medical history"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:f3520d451b4eec84a7236bed7e8dc916ab97d373b20e54dc9000150d9afa8a85"
+    "version": "1.2.0",
+    "hash": "sha256:27217359904b8541fe460f48bf7023f13da385c229f99a9be33518f0439ace51"
   }
 }

@@ -46,15 +46,15 @@
           "rollers": {
             "component": "path",
             "d": "M -24 -16 L -12 -16 L -12 -4 L -24 -4 Z M 12 -16 L 24 -16 L 24 -4 L 12 -4 Z M -24 4 L -12 4 L -12 16 L -24 16 Z M 12 4 L 24 4 L 24 16 L 12 16 Z",
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.5
           },
           "shaft": {
             "component": "path",
             "d": "M -32 0 L 32 0",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round",
@@ -126,7 +126,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:42ce0147656dec21df84aa1b3b07aed6534fde65df32ec6f5ff5a594e6c79ae9"
+    "version": "1.1.0",
+    "hash": "sha256:b963416c3dae080a926f784003e5b3e4a97801aaaef59d2df59aab455fe24aaf"
   }
 }

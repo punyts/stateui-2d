@@ -56,7 +56,7 @@
                 -2
               ]
             ],
-            "fill": "{diagram.line.stroke}",
+            "fill": "{diagram.line.stroke2}",
             "stroke": "transparent",
             "strokeWidth": 0
           }
@@ -121,7 +121,7 @@
     "find waste in a production or service flow"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:38c4aec80d501c9783233d30e5b7617b094c1049d4a9211045836d3110008099"
+    "version": "1.2.0",
+    "hash": "sha256:bad18d66559ad6726ba9a73da80fb3fbf58540874bafce54b05941462c7c3851"
   }
 }

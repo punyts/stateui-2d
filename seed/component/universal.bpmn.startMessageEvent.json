@@ -51,8 +51,8 @@
                 "y": -5.5,
                 "width": 16,
                 "height": 11,
-                "fill": "{diagram.event.fill}",
-                "stroke": "{diagram.event.stroke}",
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
                 "strokeWidth": 1.2,
                 "cap": "round",
                 "join": "round"
@@ -74,7 +74,7 @@
                   ]
                 ],
                 "fill": "transparent",
-                "stroke": "{diagram.event.stroke}",
+                "stroke": "{diagram.event.stroke2}",
                 "strokeWidth": 1.2,
                 "cap": "round",
                 "join": "round"
@@ -142,7 +142,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:8aa71122153b80309a946ef934b9ba3298d3155e1abfc829c54fe847e0793338"
+    "version": "1.2.0",
+    "hash": "sha256:903b7302bf547440a1cd3efc4b48857a3d00ba03f325c4f69affc32f9da85f68"
   }
 }

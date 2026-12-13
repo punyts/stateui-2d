@@ -62,8 +62,8 @@
                 17
               ]
             ],
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -127,7 +127,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:9c920328f2534955c8d9d751060e5432ee711ef7b3ad45b4fbf5be31581a3262"
+    "version": "1.2.0",
+    "hash": "sha256:faa4ef7419913699530f740d87223559681364992691e45a1f6e491e91bbc1ce"
   }
 }

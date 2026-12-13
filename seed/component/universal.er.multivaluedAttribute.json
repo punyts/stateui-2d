@@ -48,7 +48,7 @@
             "rx": 50,
             "ry": 18,
             "fill": "transparent",
-            "stroke": "{diagram.data.stroke}",
+            "stroke": "{diagram.data.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -112,7 +112,7 @@
     "model the tables and keys of a database"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:7fde4b09ae250dffe47b50c624db4a86c6b7e8e1ac952921bc020d51f2ec6672"
+    "version": "1.2.0",
+    "hash": "sha256:63eb94c0208e9c16be1438f0147d1102a60390f3bc75c77597e9a688c0fbf729"
   }
 }

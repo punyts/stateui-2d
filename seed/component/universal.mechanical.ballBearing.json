@@ -59,8 +59,8 @@
                 "cx": 0,
                 "cy": -22,
                 "r": 5,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.5
               },
               "bb": {
@@ -68,8 +68,8 @@
                 "cx": 15.56,
                 "cy": -15.56,
                 "r": 5,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.5
               },
               "bc": {
@@ -77,8 +77,8 @@
                 "cx": 22,
                 "cy": 0,
                 "r": 5,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.5
               },
               "bd": {
@@ -86,8 +86,8 @@
                 "cx": 15.56,
                 "cy": 15.56,
                 "r": 5,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.5
               },
               "be": {
@@ -95,8 +95,8 @@
                 "cx": 0,
                 "cy": 22,
                 "r": 5,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.5
               },
               "bf": {
@@ -104,8 +104,8 @@
                 "cx": -15.56,
                 "cy": 15.56,
                 "r": 5,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.5
               },
               "bg": {
@@ -113,8 +113,8 @@
                 "cx": -22,
                 "cy": 0,
                 "r": 5,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.5
               },
               "bh": {
@@ -122,8 +122,8 @@
                 "cx": -15.56,
                 "cy": -15.56,
                 "r": 5,
-                "fill": "{diagram.fixture.fill}",
-                "stroke": "{diagram.fixture.stroke}",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.5
               }
             }
@@ -132,7 +132,7 @@
             "component": "path",
             "d": "M -8 0 L 8 0 M 0 -8 L 0 8",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round",
@@ -204,7 +204,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:67afb440b4b2c343d0725ef9d43293a619e2ce40838cd3f6e490c38eb69313f2"
+    "version": "1.1.0",
+    "hash": "sha256:221ec1d49d5a34613efb3ba98323dc880a0b5b0183de223d8f03718e9223b4d7"
   }
 }

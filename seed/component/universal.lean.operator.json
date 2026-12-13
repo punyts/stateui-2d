@@ -43,8 +43,8 @@
             "cx": 0,
             "cy": -4,
             "r": 7,
-            "fill": "{diagram.actor.fill}",
-            "stroke": "{diagram.actor.stroke}",
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -108,7 +108,7 @@
     "find waste in a production or service flow"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:edb36a8447a4f3cb68f795fa3414d50b9cd265ced1d7a1da9fddeffbd621348f"
+    "version": "1.2.0",
+    "hash": "sha256:53d626011178b808912f04a4f78ef34544ae9d9bbbc50213a71e578b52377a69"
   }
 }

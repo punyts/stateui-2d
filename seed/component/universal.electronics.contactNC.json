@@ -54,7 +54,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -120,7 +120,7 @@
     "show transistors, amplifiers and chips in a circuit"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:259da98e76511c07d0ee12de1d18c5a75bd318a2bcb1be57901320aa545f4d76"
+    "version": "1.1.0",
+    "hash": "sha256:7992267a7c6c346e5eedde1278cb3b3d6734b514e384392c5164ef47b519b619"
   }
 }

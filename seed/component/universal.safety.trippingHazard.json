@@ -56,7 +56,7 @@
             "component": "path",
             "d": "M -12 14 L -2 14 L -2 6 L 12 6",
             "fill": "transparent",
-            "stroke": "{diagram.note.stroke}",
+            "stroke": "{diagram.note.stroke2}",
             "strokeWidth": 2.5,
             "cap": "round",
             "join": "round"
@@ -122,7 +122,7 @@
     "mark hazards and safety equipment on a plan"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:883263d85a56f4431b0bedbce90c87319e29838a3e9b8e90668f69058f2c2d34"
+    "version": "1.2.0",
+    "hash": "sha256:cace977d0d207ec4f49febc3ee7a65277e2ee112fee9deabbc24d426ea740038"
   }
 }

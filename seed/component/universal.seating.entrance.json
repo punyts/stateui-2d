@@ -42,7 +42,7 @@
             "component": "path",
             "d": "M 0 16 L 0 -8 M -7 -1 L 0 -8 L 7 -1",
             "fill": "transparent",
-            "stroke": "{diagram.event.stroke}",
+            "stroke": "{diagram.event.stroke2}",
             "strokeWidth": 2,
             "cap": "round",
             "join": "round"
@@ -108,7 +108,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:c412072f1e31e2d86a22ee9cef0da05e0b9e0235790f4fe6e1cd9c3011dc28dc"
+    "version": "1.2.0",
+    "hash": "sha256:478eaa225786c2f2e17b8231946a6bff97ab0ec7a4d04a905627a5b5160d965d"
   }
 }

@@ -45,7 +45,7 @@
             "component": "path",
             "d": "M -50 -100 L 50 -100 M -50 -80 L 50 -80 M -50 -60 L 50 -60 M -50 -40 L 50 -40 M -50 -20 L 50 -20 M -50 0 L 50 0 M -50 20 L 50 20 M -50 40 L 50 40 M -50 60 L 50 60 M -50 80 L 50 80 M -50 100 L 50 100",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -54,7 +54,7 @@
             "component": "path",
             "d": "M 0 100 L 0 -100 M -8 -88 L 0 -100 L 8 -88",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -120,7 +120,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:6aec4db934fef5168f80badc2b55ebe175d06e956714e38063918961feba6d0e"
+    "version": "1.2.0",
+    "hash": "sha256:06bd23cfcd80b588c9ef545d7521dcca47df334e5f38d1035a0a9c72a09e241d"
   }
 }

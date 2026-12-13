@@ -44,7 +44,7 @@
             "component": "path",
             "d": "M -9 -9 L 9 9 M 9 -9 L -9 9",
             "fill": "transparent",
-            "stroke": "{diagram.event.stroke}",
+            "stroke": "{diagram.event.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -110,7 +110,7 @@
     "model classes, states or use cases in UML"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:1ca3a346ec9ac7948e8277c4f7f4c1fb95c0dc99e8554dc860e65f79773e8589"
+    "version": "1.2.0",
+    "hash": "sha256:adbcb3c5ffbf2a5268511e815df8bc25df2117576780a6fdd0ad5eae52311bf8"
   }
 }

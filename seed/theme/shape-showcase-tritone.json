@@ -9,52 +9,92 @@
       "step": {
         "fill": "{color.accent.soft}",
         "stroke": "{color.accent.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.soft}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.soft}",
+        "stroke3": "{color.tertiary.base}"
       },
       "decision": {
-        "fill": "{color.secondary.soft}",
-        "stroke": "{color.secondary.base}",
-        "text": "{color.text.base}"
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.soft}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.soft}",
+        "stroke3": "{color.tertiary.base}"
       },
       "event": {
-        "fill": "{color.secondary.soft}",
-        "stroke": "{color.secondary.base}",
-        "text": "{color.text.base}"
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.soft}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.soft}",
+        "stroke3": "{color.tertiary.base}"
       },
       "data": {
-        "fill": "{color.tertiary.soft}",
-        "stroke": "{color.tertiary.base}",
-        "text": "{color.text.base}"
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.soft}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.soft}",
+        "stroke3": "{color.tertiary.base}"
       },
       "actor": {
-        "fill": "{color.tertiary.soft}",
-        "stroke": "{color.tertiary.base}",
-        "text": "{color.text.base}"
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.soft}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.soft}",
+        "stroke3": "{color.tertiary.base}"
       },
       "system": {
         "fill": "{color.accent.soft}",
         "stroke": "{color.accent.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.soft}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.soft}",
+        "stroke3": "{color.tertiary.base}"
       },
       "group": {
         "fill": "{color.surface.sunken}",
         "stroke": "{color.border.strong}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.accent.soft}",
+        "stroke2": "{color.accent.base}",
+        "fill3": "{color.secondary.soft}",
+        "stroke3": "{color.secondary.base}"
       },
       "note": {
-        "fill": "{color.surface.raised}",
-        "stroke": "{color.border.strong}",
-        "text": "{color.text.base}"
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.soft}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.soft}",
+        "stroke3": "{color.tertiary.base}"
       },
       "fixture": {
-        "fill": "{color.surface.raised}",
-        "stroke": "{color.border.strong}",
-        "text": "{color.text.base}"
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.soft}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.soft}",
+        "stroke3": "{color.tertiary.base}"
       },
       "line": {
-        "fill": "{color.surface.raised}",
-        "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.soft}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.soft}",
+        "stroke3": "{color.tertiary.base}"
       }
     }
   }

@@ -66,7 +66,7 @@
                 "cy": 0,
                 "r": 12,
                 "fill": "transparent",
-                "stroke": "{diagram.decision.stroke}",
+                "stroke": "{diagram.decision.stroke2}",
                 "strokeWidth": 1.2,
                 "cap": "round",
                 "join": "round"
@@ -77,7 +77,7 @@
                 "cy": 0,
                 "r": 9.5,
                 "fill": "transparent",
-                "stroke": "{diagram.decision.stroke}",
+                "stroke": "{diagram.decision.stroke2}",
                 "strokeWidth": 1.2,
                 "cap": "round",
                 "join": "round"
@@ -107,7 +107,7 @@
                   ]
                 ],
                 "fill": "transparent",
-                "stroke": "{diagram.decision.stroke}",
+                "stroke": "{diagram.decision.stroke2}",
                 "strokeWidth": 1.2,
                 "cap": "round",
                 "join": "round"
@@ -175,7 +175,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:74068f872b15b16783ca700c739345c899fd943d721673a6086cf0450843d07f"
+    "version": "1.2.0",
+    "hash": "sha256:edae65860f8575da51559f25c800746558510cf0c89a8f777b26c95f5935e471"
   }
 }

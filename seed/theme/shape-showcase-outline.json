@@ -9,52 +9,92 @@
       "step": {
         "fill": "{color.surface.base}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.base}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.base}",
+        "stroke3": "{color.text.base}"
       },
       "decision": {
         "fill": "{color.surface.base}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.base}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.base}",
+        "stroke3": "{color.text.base}"
       },
       "event": {
         "fill": "{color.surface.base}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.base}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.base}",
+        "stroke3": "{color.text.base}"
       },
       "data": {
         "fill": "{color.surface.base}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.base}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.base}",
+        "stroke3": "{color.text.base}"
       },
       "actor": {
         "fill": "{color.surface.base}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.base}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.base}",
+        "stroke3": "{color.text.base}"
       },
       "system": {
         "fill": "{color.surface.base}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.base}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.base}",
+        "stroke3": "{color.text.base}"
       },
       "group": {
         "fill": "{color.surface.base}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.base}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.base}",
+        "stroke3": "{color.text.base}"
       },
       "note": {
         "fill": "{color.surface.base}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.base}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.base}",
+        "stroke3": "{color.text.base}"
       },
       "fixture": {
         "fill": "{color.surface.base}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.base}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.base}",
+        "stroke3": "{color.text.base}"
       },
       "line": {
         "fill": "{color.surface.base}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.base}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.base}",
+        "stroke3": "{color.text.base}"
       }
     }
   }

@@ -49,15 +49,15 @@
             "width": 184,
             "height": 18,
             "radius": 6,
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.2
           },
           "seats": {
             "component": "path",
             "d": "M -30 -19 L -30 37 M 30 -19 L 30 37",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -123,7 +123,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:e46f32bc31dae5314bffc82e5af23c349a5fc1d45e8f15c861fd7698aea4addb"
+    "version": "1.2.0",
+    "hash": "sha256:98f71e0394d9a520d64e3dbe8d1e5fda72ef43464c4e502d9d70906940fa126a"
   }
 }

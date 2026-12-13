@@ -54,7 +54,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -120,7 +120,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:3b3830fcf1ccfc5afe41ee0eb7a32d13b5f7fddc484cda515fb53e6f5bbc4712"
+    "version": "1.2.0",
+    "hash": "sha256:a454e8369707bc1716f2d358aa2213b3f894cda14f19fba3df35dff7fff0afb1"
   }
 }

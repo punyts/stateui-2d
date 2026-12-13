@@ -56,15 +56,15 @@
             "cx": 0,
             "cy": 0,
             "r": 6,
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.5
           },
           "axis": {
             "component": "path",
             "d": "M -10 0 L 10 0 M 0 -10 L 0 10",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round",
@@ -136,7 +136,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:8987236bd7cb34a020509cf3485d78c7de9d815deb17f58db75e78975f96bfcc"
+    "version": "1.1.0",
+    "hash": "sha256:ec86bc9ba2406764e70d353771e9742ccc77da039226341b3d706a50d5b9af2a"
   }
 }

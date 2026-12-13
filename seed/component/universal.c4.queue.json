@@ -42,7 +42,7 @@
             "component": "path",
             "d": "M 68 -35 A 12 35 0 0 0 68 35",
             "fill": "transparent",
-            "stroke": "{diagram.data.stroke}",
+            "stroke": "{diagram.data.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -106,7 +106,7 @@
     "show systems, containers and their users"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b315f5f4d382f3c0a87218da8dfaf99842262aaeeb8bfd90efac93854bbf9cf9"
+    "version": "1.2.0",
+    "hash": "sha256:24c69e23323df5be4ba158f81c64540f97ee2d647fe9ba13ebab8f4a3baa36cf"
   }
 }

@@ -42,7 +42,7 @@
             "component": "path",
             "d": "M -16 9 L -8 -9 L 0 9 L 8 -9 L 16 9",
             "fill": "transparent",
-            "stroke": "{diagram.note.stroke}",
+            "stroke": "{diagram.note.stroke2}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -108,7 +108,7 @@
     "find waste in a production or service flow"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:4bfd60934155e0b23f24d68f2522645a8f1099245a208ac2d73694b5cf3bbe4c"
+    "version": "1.2.0",
+    "hash": "sha256:9734cf0baf97f237a3d215d31b6c4fed445f3637b0d4c563b1723446a8ce3563"
   }
 }

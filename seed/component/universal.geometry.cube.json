@@ -33,9 +33,23 @@
         "children": {
           "outline": {
             "component": "path",
-            "d": "M -30 -26 L 6 -26 L 34 -42 L -2 -42 Z M -30 -26 L 6 -26 L 6 34 L -30 34 Z M 6 -26 L 34 -42 L 34 18 L 6 34 Z",
+            "d": "M -30 -26 L 6 -26 L 6 34 L -30 34 Z",
             "fill": "{diagram.step.fill}",
             "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "top": {
+            "component": "path",
+            "d": "M -30 -26 L 6 -26 L 34 -42 L -2 -42 Z",
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "side": {
+            "component": "path",
+            "d": "M 6 -26 L 34 -42 L 34 18 L 6 34 Z",
+            "fill": "{diagram.step.fill3}",
+            "stroke": "{diagram.step.stroke3}",
             "strokeWidth": 1.5
           }
         }
@@ -99,7 +113,7 @@
     "add stars, arrows, callouts and banners to a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:c6b71279ef12ea0fd3966f966916dc2936df379e8f582c012b9708dff14e6a8a"
+    "version": "1.1.0",
+    "hash": "sha256:e83f7bf8e948a264fa9c316113443d388108ca0356e7e0f0d81e5724b40eb98e"
   }
 }

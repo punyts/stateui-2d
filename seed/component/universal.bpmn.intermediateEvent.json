@@ -46,7 +46,7 @@
             "cy": 0,
             "r": 14.5,
             "fill": "transparent",
-            "stroke": "{diagram.event.stroke}",
+            "stroke": "{diagram.event.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -110,7 +110,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:5e0d1ffe08d5fbacaae4e2756aff363ad449746d4740fb280dc50f55566f0e05"
+    "version": "1.2.0",
+    "hash": "sha256:13c345f1fdd726c69c400587ce869a3666870f62885f7cd7a7f0317a9e14af02"
   }
 }

@@ -37,7 +37,7 @@
             "component": "path",
             "d": "M -4 10 L -4 -10 M -7 -5 L -4 -10 L -1 -5",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -46,7 +46,7 @@
             "component": "path",
             "d": "M 14 0 L 18 -6 L 22 6 L 26 -6 L 30 0",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -64,7 +64,7 @@
             "component": "path",
             "d": "M -14 8 L -24 8 L -24 -8 L -14 -8",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round",
@@ -134,7 +134,7 @@
     "show the pumps, cylinders and valves of a machine"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:5a638cda46b34472f2694070fe86ea84452223474c2ef181978c518266aba5e7"
+    "version": "1.1.0",
+    "hash": "sha256:873f4f1bf81c7494d35b9411e3517def7fbf8992250d0de2b1b1025a93bbbfec"
   }
 }

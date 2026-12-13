@@ -61,7 +61,7 @@
             "cx": 0,
             "cy": 0,
             "r": 4,
-            "fill": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.stroke2}",
             "stroke": "transparent",
             "strokeWidth": 0
           }
@@ -126,7 +126,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:c8e930c094ea721bbcf8cbcbe25ca56a10572fa6d4e4d6d47b4291575912a415"
+    "version": "1.2.0",
+    "hash": "sha256:d7845b843b3fbcc8284e8790181c7cfb7931144fc94b989a5bfe7c4f78bd8e27"
   }
 }

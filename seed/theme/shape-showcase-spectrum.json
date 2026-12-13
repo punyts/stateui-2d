@@ -9,52 +9,92 @@
       "step": {
         "fill": "{color.data.categorical.1.soft}",
         "stroke": "{color.data.categorical.1.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.data.categorical.1.soft}",
+        "stroke2": "{color.data.categorical.1.base}",
+        "fill3": "{color.data.categorical.1.soft}",
+        "stroke3": "{color.data.categorical.1.base}"
       },
       "decision": {
         "fill": "{color.data.categorical.2.soft}",
         "stroke": "{color.data.categorical.2.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.data.categorical.2.soft}",
+        "stroke2": "{color.data.categorical.2.base}",
+        "fill3": "{color.data.categorical.2.soft}",
+        "stroke3": "{color.data.categorical.2.base}"
       },
       "event": {
         "fill": "{color.data.categorical.3.soft}",
         "stroke": "{color.data.categorical.3.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.data.categorical.3.soft}",
+        "stroke2": "{color.data.categorical.3.base}",
+        "fill3": "{color.data.categorical.3.soft}",
+        "stroke3": "{color.data.categorical.3.base}"
       },
       "data": {
         "fill": "{color.data.categorical.4.soft}",
         "stroke": "{color.data.categorical.4.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.data.categorical.4.soft}",
+        "stroke2": "{color.data.categorical.4.base}",
+        "fill3": "{color.data.categorical.4.soft}",
+        "stroke3": "{color.data.categorical.4.base}"
       },
       "actor": {
         "fill": "{color.data.categorical.5.soft}",
         "stroke": "{color.data.categorical.5.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.data.categorical.5.soft}",
+        "stroke2": "{color.data.categorical.5.base}",
+        "fill3": "{color.data.categorical.5.soft}",
+        "stroke3": "{color.data.categorical.5.base}"
       },
       "system": {
         "fill": "{color.data.categorical.6.soft}",
         "stroke": "{color.data.categorical.6.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.data.categorical.6.soft}",
+        "stroke2": "{color.data.categorical.6.base}",
+        "fill3": "{color.data.categorical.6.soft}",
+        "stroke3": "{color.data.categorical.6.base}"
       },
       "group": {
         "fill": "{color.surface.sunken}",
         "stroke": "{color.border.strong}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.sunken}",
+        "stroke2": "{color.border.strong}",
+        "fill3": "{color.surface.sunken}",
+        "stroke3": "{color.border.strong}"
       },
       "note": {
         "fill": "{color.data.categorical.7.soft}",
         "stroke": "{color.data.categorical.7.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.data.categorical.7.soft}",
+        "stroke2": "{color.data.categorical.7.base}",
+        "fill3": "{color.data.categorical.7.soft}",
+        "stroke3": "{color.data.categorical.7.base}"
       },
       "fixture": {
         "fill": "{color.data.categorical.8.soft}",
         "stroke": "{color.data.categorical.8.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.data.categorical.8.soft}",
+        "stroke2": "{color.data.categorical.8.base}",
+        "fill3": "{color.data.categorical.8.soft}",
+        "stroke3": "{color.data.categorical.8.base}"
       },
       "line": {
         "fill": "{color.surface.raised}",
         "stroke": "{color.text.base}",
-        "text": "{color.text.base}"
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.raised}",
+        "stroke2": "{color.text.base}",
+        "fill3": "{color.surface.raised}",
+        "stroke3": "{color.text.base}"
       }
     }
   }

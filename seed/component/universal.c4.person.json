@@ -43,8 +43,8 @@
             "cx": 0,
             "cy": -38,
             "r": 26,
-            "fill": "{diagram.actor.fill}",
-            "stroke": "{diagram.actor.stroke}",
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -108,7 +108,7 @@
     "show systems, containers and their users"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:df1323f48376ea6e57be1896b47206f10b8fe5acd7d8f3fe964f19b126ca156e"
+    "version": "1.2.0",
+    "hash": "sha256:5f80ec8d386fb842735422d5a980dec8ac6a16bf5991953f21883c700aa33d6c"
   }
 }

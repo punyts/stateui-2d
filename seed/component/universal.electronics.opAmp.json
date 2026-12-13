@@ -60,7 +60,7 @@
             "component": "path",
             "d": "M -20 -12 L -14 -12",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -69,7 +69,7 @@
             "component": "path",
             "d": "M -20 12 L -14 12 M -17 9 L -17 15",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -135,7 +135,7 @@
     "show transistors, amplifiers and chips in a circuit"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:38830a74d0cf436eb31e8342cf58f9438a882092af05ddf8b9cb07179c37f223"
+    "version": "1.1.0",
+    "hash": "sha256:c4c44caa3a1fb23d2b1e8539b921300e928df40096deedd2d5595ea8e9226064"
   }
 }

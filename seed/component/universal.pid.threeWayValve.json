@@ -76,8 +76,8 @@
                 14
               ]
             ],
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.5
           },
           "lead": {
@@ -159,7 +159,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:ec6fde05b7e1fb8a363b42b1a0e05295aaedeab7ef46557b4d3cb043b914080f"
+    "version": "1.2.0",
+    "hash": "sha256:ad7dad97a4b9fc8a955391462dc648f129ae5a93742cf83fd96b5c935b0bb0bb"
   }
 }

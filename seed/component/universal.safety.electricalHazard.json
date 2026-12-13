@@ -80,7 +80,7 @@
                 1
               ]
             ],
-            "fill": "{diagram.note.stroke}",
+            "fill": "{diagram.note.stroke2}",
             "stroke": "transparent",
             "strokeWidth": 0
           }
@@ -145,7 +145,7 @@
     "mark hazards and safety equipment on a plan"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:d0f99489f2e21cec807bdc905e73f9e2e9f734eda0fa1a2d44b8949620601f53"
+    "version": "1.2.0",
+    "hash": "sha256:303519eb4a8fe516616c9e3c1362e7d25480ddf7217521a820963a9f79bc18eb"
   }
 }

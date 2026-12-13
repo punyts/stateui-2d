@@ -55,7 +55,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.data.stroke}",
+            "stroke": "{diagram.data.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -175,7 +175,7 @@
     "model the tables and keys of a database"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:73cb3e7c236cc875b4e9130143846d83297edda378c113c4999ad5cee94b60c5"
+    "version": "1.2.0",
+    "hash": "sha256:e434f93ffa87ee443f77d80874f62208598e83985f1e8a20fd8075d461c89371"
   }
 }

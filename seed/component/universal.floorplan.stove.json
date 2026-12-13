@@ -52,7 +52,7 @@
                 "cy": -14,
                 "r": 9,
                 "fill": "transparent",
-                "stroke": "{diagram.fixture.stroke}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1,
                 "cap": "round",
                 "join": "round"
@@ -63,7 +63,7 @@
                 "cy": -14,
                 "r": 9,
                 "fill": "transparent",
-                "stroke": "{diagram.fixture.stroke}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1,
                 "cap": "round",
                 "join": "round"
@@ -74,7 +74,7 @@
                 "cy": 14,
                 "r": 9,
                 "fill": "transparent",
-                "stroke": "{diagram.fixture.stroke}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1,
                 "cap": "round",
                 "join": "round"
@@ -85,7 +85,7 @@
                 "cy": 14,
                 "r": 9,
                 "fill": "transparent",
-                "stroke": "{diagram.fixture.stroke}",
+                "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1,
                 "cap": "round",
                 "join": "round"
@@ -153,7 +153,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:6b5282ea3cc19fa37db5264810deca0e75e181b6950205a973b5d80d21fd1c1e"
+    "version": "1.2.0",
+    "hash": "sha256:ec68f81cb46ee597899c5f64801389492bc9da222039d5a31545ba2054cadda9"
   }
 }

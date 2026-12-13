@@ -52,8 +52,8 @@
                 "cx": 0,
                 "cy": 0,
                 "r": 20,
-                "fill": "{diagram.actor.fill}",
-                "stroke": "{diagram.actor.stroke}",
+                "fill": "{diagram.actor.fill2}",
+                "stroke": "{diagram.actor.stroke2}",
                 "strokeWidth": 1.5
               },
               "head": {
@@ -61,15 +61,15 @@
                 "cx": 0,
                 "cy": -4,
                 "r": 7,
-                "fill": "{diagram.actor.stroke}",
-                "stroke": "{diagram.actor.stroke}",
+                "fill": "{diagram.actor.stroke2}",
+                "stroke": "{diagram.actor.stroke2}",
                 "strokeWidth": 1.5
               },
               "shoulders": {
                 "component": "path",
                 "d": "M -12 14 C -12 4 12 4 12 14",
                 "fill": "transparent",
-                "stroke": "{diagram.actor.stroke}",
+                "stroke": "{diagram.actor.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
                 "join": "round"
@@ -137,7 +137,7 @@
     "show who reports to whom in a team"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:0e957ab066043dc99175483dc82facb3fef4fb43ee06385f311904a6e59268d2"
+    "version": "1.2.0",
+    "hash": "sha256:0836be38b4c6bf3a2e25b0bf135ef7e10d08a356615b342741149bfc6bff9f73"
   }
 }

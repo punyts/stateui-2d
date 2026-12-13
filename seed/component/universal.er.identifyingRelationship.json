@@ -76,7 +76,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.decision.stroke}",
+            "stroke": "{diagram.decision.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -140,7 +140,7 @@
     "model the tables and keys of a database"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:ae0fed16c209c7958c7d3a3990b1879956d2559fa4dd0e1aef0af54c9d02bae2"
+    "version": "1.2.0",
+    "hash": "sha256:84a38e5d5980d0533d8e2f7943bbcb564da4e46836c0620ce8c811fb8bde1e01"
   }
 }

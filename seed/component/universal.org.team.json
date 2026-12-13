@@ -59,7 +59,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.group.stroke}",
+            "stroke": "{diagram.group.stroke2}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -125,7 +125,7 @@
     "show who reports to whom in a team"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:1fa1440afe9ad3f0ad68ed4118504d032b16028a907141f0424e6319466046e6"
+    "version": "1.2.0",
+    "hash": "sha256:42a9a48ebd93193c7a76fbf8c14936121966f3dff0cb64d1a5cc171f5693b8e0"
   }
 }

@@ -32,7 +32,7 @@
             "component": "path",
             "d": "M -8 2 L 8 -14 M 2 -14 L 8 -14 L 8 -8",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -107,7 +107,7 @@
     "show the pumps, cylinders and valves of a machine"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:7c5ae6154f066dd939496c776d08650de49964dce1567d4c08720c971674bea1"
+    "version": "1.1.0",
+    "hash": "sha256:3a6dba5089ee829fe97b9f05f04f7d68040552c6aa311ec3829e9f95b0f473e9"
   }
 }

@@ -48,8 +48,8 @@
             "y": -19,
             "width": 28,
             "height": 10,
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.5
           },
           "tray": {
@@ -58,8 +58,8 @@
             "y": 11.5,
             "width": 28,
             "height": 9,
-            "fill": "{diagram.fixture.fill}",
-            "stroke": "{diagram.fixture.stroke}",
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5
           }
         }
@@ -123,7 +123,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:82b88472b2e3c63eeb2b9ea548a27f16f126ab0d448fb2cd494cae1a95a5055c"
+    "version": "1.2.0",
+    "hash": "sha256:d03a1cf60ef4626eaca2a6d7a705cdafc29dfcad220240eba7e0173e23d6d95a"
   }
 }

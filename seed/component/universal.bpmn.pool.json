@@ -54,7 +54,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.group.stroke}",
+            "stroke": "{diagram.group.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -121,7 +121,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:6007d6629123f08235aae6044bdba5e50c414d5e502a882b4df3ce7584c3b68d"
+    "version": "1.2.0",
+    "hash": "sha256:03e8f43fb38d53c2ac0ca9bd8559beb9fe51c6fd915fb2272148ee39c5b1ea59"
   }
 }

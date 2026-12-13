@@ -44,8 +44,8 @@
             "cx": 21,
             "cy": 0,
             "r": 3,
-            "fill": "{diagram.decision.fill}",
-            "stroke": "{diagram.decision.stroke}",
+            "fill": "{diagram.decision.fill2}",
+            "stroke": "{diagram.decision.stroke2}",
             "strokeWidth": 1.5
           }
         }
@@ -109,7 +109,7 @@
     "teach boolean logic with gates"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:fb7dc13a891ef5fcc0d72a9772f89bfff3c9214bb9da37ec06fbf1e35376e2b7"
+    "version": "1.2.0",
+    "hash": "sha256:e7a9bbb722c4d65de7f960fedb3be46d058758c43eaac49226983592af67ed83"
   }
 }

@@ -41,15 +41,15 @@
                 "cx": 0,
                 "cy": -9,
                 "r": 8,
-                "fill": "{diagram.actor.fill}",
-                "stroke": "{diagram.actor.stroke}",
+                "fill": "{diagram.actor.fill2}",
+                "stroke": "{diagram.actor.stroke2}",
                 "strokeWidth": 1.5
               },
               "body": {
                 "component": "path",
                 "d": "M -16 18 C -16 4 16 4 16 18 Z",
-                "fill": "{diagram.actor.fill}",
-                "stroke": "{diagram.actor.stroke}",
+                "fill": "{diagram.actor.fill2}",
+                "stroke": "{diagram.actor.stroke2}",
                 "strokeWidth": 1.5
               }
             }
@@ -131,7 +131,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b9d2c70adfa757912a760c4d95a74e1b793492dc2e5171a1e768c20b9a06970b"
+    "version": "1.2.0",
+    "hash": "sha256:e16600d1123f28f3264a91bc0a082cb3510dec43892698c23a70b42d02a78607"
   }
 }

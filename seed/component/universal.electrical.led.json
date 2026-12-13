@@ -67,7 +67,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 2,
             "cap": "round",
             "join": "round"
@@ -76,7 +76,7 @@
             "component": "path",
             "d": "M 0 -11 L 6 -17 M 3 -17 L 6 -17 L 6 -14 M 5 -8 L 11 -14 M 8 -14 L 11 -14 L 11 -11",
             "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke}",
+            "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -142,7 +142,7 @@
     "draw a single-line diagram of a power system"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:8ec6d1edffca62bd63ef38510184a096f21eda6155bf1c4601987dfe1b848bf4"
+    "version": "1.2.0",
+    "hash": "sha256:e7828a9cdadc69e8554e603a3805abd10f31998fca1394588dcb8b56415826ef"
   }
 }
