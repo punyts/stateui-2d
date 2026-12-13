@@ -1,0 +1,119 @@
+{
+  "@part": {
+    "id": "4d654f9d-62c8-52b3-96c0-669e6e830ec0",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -25
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            25
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -32 15 C -32 -13 -16 -23 0 -23 C 16 -23 32 -13 32 15 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "ridge": {
+            "component": "path",
+            "d": "M -6 -22 C -8 -13 -8 3 -7 15 L 7 15 C 8 3 8 -13 6 -22 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "brim": {
+            "component": "path",
+            "d": "M -40 15 L 40 15 C 45 15 45 23 40 23 L -40 23 C -45 23 -45 15 -40 15 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Hard hat",
+        "x": 0,
+        "y": 37,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 50; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Construction hard hat: show a hard hat for site safety or a builder",
+  "category": "graphics",
+  "purposes": [
+    "Show a hard hat for site safety or a builder",
+    "illustrate building work, a site or a repair",
+    "draw hand tools, power tools and site equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:c04ccebf5d0e647b69e3f3f0c113ba67775ed22e1f8efb5d35d520e63e1fe847"
+  }
+}

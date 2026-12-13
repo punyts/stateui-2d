@@ -1,0 +1,240 @@
+{
+  "@part": {
+    "id": "989ccdfd-e3ab-5352-9ec9-65e391e7b8f4",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -44
+          ],
+          "e": [
+            48,
+            0
+          ],
+          "s": [
+            0,
+            44
+          ],
+          "w": [
+            -48,
+            0
+          ]
+        },
+        "children": {
+          "tail": {
+            "component": "drawGroup",
+            "x": -2,
+            "y": 4,
+            "children": {
+              "tail": {
+                "component": "path",
+                "d": "M -32 -8 C -42 -6 -46 10 -42 24 C -38 16 -36 6 -30 0 Z",
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": -2,
+            "y": 4,
+            "children": {
+              "lega": {
+                "component": "rect",
+                "x": -29,
+                "y": 6,
+                "width": 6,
+                "height": 32,
+                "radius": 2.5,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "legb": {
+                "component": "rect",
+                "x": -20,
+                "y": 6,
+                "width": 6,
+                "height": 32,
+                "radius": 2.5,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "legc": {
+                "component": "rect",
+                "x": 3,
+                "y": 6,
+                "width": 6,
+                "height": 32,
+                "radius": 2.5,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "legd": {
+                "component": "rect",
+                "x": 12,
+                "y": 6,
+                "width": 6,
+                "height": 32,
+                "radius": 2.5,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "body": {
+                "component": "rect",
+                "x": -32,
+                "y": -12,
+                "width": 52,
+                "height": 24,
+                "radius": 12,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "ear": {
+                "component": "polygon",
+                "points": [
+                  [
+                    27,
+                    -38
+                  ],
+                  [
+                    29,
+                    -48
+                  ],
+                  [
+                    33,
+                    -39
+                  ]
+                ],
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "head": {
+                "component": "path",
+                "d": "M 8 -10 L 21 -34 C 24 -41 32 -43 37 -38 L 49 -22 C 52 -17 47 -12 42 -14 L 32 -21 L 22 -2 Z",
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "mane": {
+            "component": "drawGroup",
+            "x": -2,
+            "y": 4,
+            "children": {
+              "mane": {
+                "component": "path",
+                "d": "M 22 -38 C 14 -30 10 -20 6 -8 L 12 -8 C 15 -18 19 -27 25 -34 Z",
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "details": {
+            "component": "drawGroup",
+            "x": -2,
+            "y": 4,
+            "children": {
+              "eye": {
+                "component": "circle",
+                "cx": 33,
+                "cy": -32,
+                "r": 2,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "hooves": {
+                "component": "path",
+                "d": "M -29 38 L -23 38 M -20 38 L -14 38 M 3 38 L 9 38 M 12 38 L 18 38",
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Horse",
+        "x": 0,
+        "y": 56,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Animals horse: show a horse for riding, a farm or strength",
+  "category": "graphics",
+  "purposes": [
+    "Show a horse for riding, a farm or strength",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:c369977e1ce195ab2c86057e9b813295a8b37e66ca5b73c05af642941f9f23af"
+  }
+}

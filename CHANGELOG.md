@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- **183 more shapes and two showcase apps.** Ten notations (infographic layouts, people, business, office, education, maps, animals, construction, sports, music), more shapes in ten others and text slots on 76 shapes; the apps `shape-showcase-work` and `shape-showcase-world`. Test: stateui-mcp `test/shapes.test.ts`.
 - **Fix: the clip art's turned parts line up.** Rebuilt from the kit, the shapes' rotated groups turn about their own point (the thermometer, capsule, pencil, telescope, card fan, gauge, alarm clock, carrot, wind turbine). Test: stateui-mcp `test/shapes.test.ts`.
 - **Placed text.** The SVG and canvas renderers and the bounds draw a `drawText` with a `box` and a `place` (`placeOnBox`, `PLACES` in `geometry.ts`) centred on the box or just outside one edge, kept off it by 0.4 of the font size. The shapes org gives eleven shapes named text slots (pyramid levels, funnel stages, bullseye rings, layer stack, onion, staircase, bar chart, puzzle pieces, podium). Test: `src/drawing/geometry.test.ts`.
 - **169 more shapes and two showcase apps.** The shapes org adds clip art (objects, weather and nature, transport, buildings, food, games), infographic figures, pictograms, decorative shapes and science, medical, device and energy pictures, each notation with its bundle, and the apps `shape-showcase-clipart` and `shape-showcase-infographics`. Test: stateui-mcp `test/shapes.test.ts`.

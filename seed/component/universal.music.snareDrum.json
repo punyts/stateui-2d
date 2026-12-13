@@ -1,0 +1,206 @@
+{
+  "@part": {
+    "id": "8c019239-c0ce-5497-9b0a-b45cc4dbaf92",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            38,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -38,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 10,
+            "children": {
+              "shell": {
+                "component": "path",
+                "d": "M -34 -13 A 34 7 0 0 1 34 -13 L 34 13 A 34 7 0 0 1 -34 13 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "rim": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 10,
+            "children": {
+              "top": {
+                "component": "path",
+                "d": "M -34 -13 A 34 7 0 0 0 34 -13",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "lacing": {
+            "component": "path",
+            "d": "M -34 6 L -24 25 L -12 4 L 0 28 L 12 4 L 24 25 L 34 6",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          },
+          "sticks": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -20,
+            "children": {
+              "left": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "rotate": 58,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "stick": {
+                    "component": "rect",
+                    "x": -2,
+                    "y": -23,
+                    "width": 4,
+                    "height": 46,
+                    "radius": 2,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  },
+                  "tip": {
+                    "component": "circle",
+                    "cx": 0,
+                    "cy": -23,
+                    "r": 3,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "right": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "rotate": -58,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "stick": {
+                    "component": "rect",
+                    "x": -2,
+                    "y": -23,
+                    "width": 4,
+                    "height": 46,
+                    "radius": 2,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  },
+                  "tip": {
+                    "component": "circle",
+                    "cx": 0,
+                    "cy": -23,
+                    "r": 3,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Drum",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 76 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Music drum: draw a drum and sticks for rhythm or a beat",
+  "category": "graphics",
+  "purposes": [
+    "Draw a drum and sticks for rhythm or a beat",
+    "add clip art of music, film or a show to a slide",
+    "illustrate a concert, a playlist or a film night"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:8a0c26682ec2ef5c8ea39a14a577acefc5be6c7cf73a1e4839a090f53edbe365"
+  }
+}

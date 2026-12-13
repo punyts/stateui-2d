@@ -1,0 +1,191 @@
+{
+  "@part": {
+    "id": "85351916-74d5-5c78-925b-38316fd8e8a8",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "frame": {
+            "component": "path",
+            "d": "M 20 -14 L 34 16 M -4 6 L -32 16 M 20 -14 L 16 -28 M 10 -29 L 23 -27",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -46 -10 L -40 -14 L -8 -14 L -4 -22 L 14 -22 Q 21 -22 22 -14 L 19 -6 L -40 -6 Q -46 -6 -46 -10 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "seat": {
+            "component": "path",
+            "d": "M -40 -14 L -8 -14 L -10 -19 L -36 -19 Q -40 -19 -40 -14 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "engine": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "block": {
+                "component": "rect",
+                "x": -9,
+                "y": -4.5,
+                "width": 22,
+                "height": 15,
+                "radius": 3,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "lamp": {
+                "component": "circle",
+                "cx": 24,
+                "cy": -18,
+                "r": 4,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "wheels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "tyreA": {
+                "component": "circle",
+                "cx": -32,
+                "cy": 16,
+                "r": 13,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hubA": {
+                "component": "circle",
+                "cx": -32,
+                "cy": 16,
+                "r": 5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "tyreB": {
+                "component": "circle",
+                "cx": 34,
+                "cy": 16,
+                "r": 13,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hubB": {
+                "component": "circle",
+                "cx": 34,
+                "cy": 16,
+                "r": 5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Motorbike",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Transport motorbike: draw a motorbike for riding or a road trip",
+  "category": "graphics",
+  "purposes": [
+    "Draw a motorbike for riding or a road trip",
+    "illustrate travel, delivery or a commute",
+    "draw cars, trucks, trains, planes and boats"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:84019aa3fcff33b403a3b6688991537e2e220d6174dcfb8d4b3fbeb9217176df"
+  }
+}

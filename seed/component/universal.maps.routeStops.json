@@ -1,0 +1,262 @@
+{
+  "@part": {
+    "id": "0f91b735-62ec-5064-b7dc-1c408b971036",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -20
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            20
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "route": {
+            "component": "path",
+            "d": "M -36 12 C -24 12 -14 -6 0 -6 C 14 -6 24 12 36 12",
+            "fill": "transparent",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round",
+            "dash": [
+              4,
+              3
+            ]
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "a": {
+                "component": "circle",
+                "cx": -36,
+                "cy": 12,
+                "r": 6,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "b": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -6,
+                "r": 6,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "c": {
+                "component": "circle",
+                "cx": 36,
+                "cy": 12,
+                "r": 6,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "centres": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "a": {
+                "component": "circle",
+                "cx": -36,
+                "cy": 12,
+                "r": 2.5,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "b": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -6,
+                "r": 2.5,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "c": {
+                "component": "circle",
+                "cx": 36,
+                "cy": 12,
+                "r": 2.5,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "stopA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -50,
+                    6
+                  ],
+                  [
+                    -22,
+                    18
+                  ]
+                ],
+                "place": "bottom",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.event.text}"
+              },
+              "stopB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -14,
+                    -12
+                  ],
+                  [
+                    14,
+                    0
+                  ]
+                ],
+                "place": "top",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.event.text}"
+              },
+              "stopC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    22,
+                    6
+                  ],
+                  [
+                    50,
+                    18
+                  ]
+                ],
+                "place": "bottom",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.event.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Route with stops",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 40; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.stopA._text",
+      "description": "The text on the first stop; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stopA.place",
+      "description": "Where the text on the first stop sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stopB._text",
+      "description": "The text on the second stop; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stopB.place",
+      "description": "Where the text on the second stop sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stopC._text",
+      "description": "The text on the last stop; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stopC.place",
+      "description": "Where the text on the last stop sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Maps route with stops: show a journey with three stops along a route",
+  "category": "graphics",
+  "purposes": [
+    "Show a journey with three stops along a route",
+    "illustrate a place, a route or a journey",
+    "draw maps, globes and location markers"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:dab80128dca7765c68a310003a0fd30ffbda6d3a51a1bc5e6614bf897bd74ae8"
+  }
+}

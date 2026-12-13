@@ -1,0 +1,219 @@
+{
+  "@part": {
+    "id": "fb88e175-a61d-5edd-98d3-cc3001301491",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -50 18 L -50 -22 Q -50 -26 -46 -26 L 28 -26 Q 34 -26 34 -20 L 34 -6 L 46 -3 Q 52 -1.5 52 4 L 52 18 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "windows": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "wa": {
+                "component": "rect",
+                "x": -44,
+                "y": -20,
+                "width": 11,
+                "height": 12,
+                "radius": 1.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "wb": {
+                "component": "rect",
+                "x": -30,
+                "y": -20,
+                "width": 11,
+                "height": 12,
+                "radius": 1.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "wc": {
+                "component": "rect",
+                "x": -16,
+                "y": -20,
+                "width": 11,
+                "height": 12,
+                "radius": 1.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "wd": {
+                "component": "rect",
+                "x": -2,
+                "y": -20,
+                "width": 11,
+                "height": 12,
+                "radius": 1.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "door": {
+                "component": "rect",
+                "x": 16,
+                "y": -13,
+                "width": 10,
+                "height": 30,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "stripes": {
+            "component": "path",
+            "d": "M -50 2 L 15 2 M -50 7 L 15 7 M 27 2 L 52 2",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "wheels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "rear": {
+                "component": "circle",
+                "cx": -30,
+                "cy": 20,
+                "r": 9,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "front": {
+                "component": "circle",
+                "cx": 38,
+                "cy": 20,
+                "r": 9,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "rearHub": {
+                "component": "circle",
+                "cx": -30,
+                "cy": 20,
+                "r": 3,
+                "fill": "{diagram.system.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "frontHub": {
+                "component": "circle",
+                "cx": 38,
+                "cy": 20,
+                "r": 3,
+                "fill": "{diagram.system.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "School bus",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Education school bus: show a school bus, a school trip or transport",
+  "category": "graphics",
+  "purposes": [
+    "Show a school bus, a school trip or transport",
+    "illustrate school, study or learning",
+    "draw classroom clip art for a lesson or course"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:7434872a71e21032b43da08244cfdf7f226e77e86991a2d5b90407d269cb52d7"
+  }
+}

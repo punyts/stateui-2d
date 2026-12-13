@@ -18,14 +18,18 @@
       "universal.pictogram.stepMarker",
       "universal.pictogram.milestoneFlag",
       "universal.pictogram.cardFan",
-      "universal.pictogram.puzzlePieces"
+      "universal.pictogram.puzzlePieces",
+      "universal.pictogram.pieSlices",
+      "universal.pictogram.lineChartBadge",
+      "universal.pictogram.personRow",
+      "universal.pictogram.percentageRing"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:f466aa6b7c846fb054064fcc26a86614ef7413c8029506d13c4d4475c58880bc"
+    "version": "1.1.0",
+    "hash": "sha256:4f76d1528f1b41c41969be4b852ace8b4218e7d7e6339af6947039bd9206002c"
   }
 }

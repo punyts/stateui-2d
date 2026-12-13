@@ -1,0 +1,203 @@
+{
+  "@part": {
+    "id": "0eaf1598-bfea-57f3-bdc7-6ce9947eeb22",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -39.84 -23 A 46 46 0 0 1 37.68 -26.38 L 34.1 -7.87 L 19.66 -13.77 A 24 24 0 0 0 -20.78 -12 L -21.55 -27.58 Z",
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "stepB": {
+            "component": "path",
+            "d": "M 39.84 -23 A 46 46 0 0 1 4.01 45.82 L -10.23 33.47 L 2.09 23.91 A 24 24 0 0 0 20.78 -12 L 34.66 -4.87 Z",
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "stepC": {
+            "component": "path",
+            "d": "M 0 46 A 46 46 0 0 1 -41.69 -19.44 L -23.87 -25.6 L -21.75 -10.14 A 24 24 0 0 0 0 24 L -13.11 32.45 Z",
+            "fill": "{diagram.step.fill3}",
+            "stroke": "{diagram.step.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "stepA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -10.83,
+                    -43.62
+                  ],
+                  [
+                    21.17,
+                    -25.62
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "stepB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    11.39,
+                    12.79
+                  ],
+                  [
+                    43.39,
+                    30.79
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "stepC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -48.56,
+                    3.83
+                  ],
+                  [
+                    -16.56,
+                    21.83
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Cycle of three",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.stepA._text",
+      "description": "The text on the first step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepA.place",
+      "description": "Where the text on the first step sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stepB._text",
+      "description": "The text on the second step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepB.place",
+      "description": "Where the text on the second step sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stepC._text",
+      "description": "The text on the third step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepC.place",
+      "description": "Where the text on the third step sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Layouts cycle of three: show a repeating process of three steps round a ring",
+  "category": "graphics",
+  "purposes": [
+    "Show a repeating process of three steps round a ring",
+    "draw a cycle diagram of arrows round a circle",
+    "lay out a slide as an infographic with words on it",
+    "show sets, cycles, steps or a plan as a slide figure"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:afb014cbdc60c6741cb9afe4ab994611b05f15beeddcb6f0a5f317136685ad4a"
+  }
+}

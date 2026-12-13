@@ -18,14 +18,21 @@
       "universal.devices.desktopPrinter",
       "universal.devices.speaker",
       "universal.devices.wifiRouter",
-      "universal.devices.drone"
+      "universal.devices.drone",
+      "universal.devices.desktopTower",
+      "universal.devices.keyboard",
+      "universal.devices.computerMouse",
+      "universal.devices.rackServer",
+      "universal.devices.vrHeadset",
+      "universal.devices.smartSpeaker",
+      "universal.devices.television"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:3bf3337a9fac2427361be1ac1bcedca192c3514e20a0d98e95bee5a49a39f65c"
+    "version": "1.1.0",
+    "hash": "sha256:3e0be10277f34e54f1a4b1fe6a8d8d3e7f08df67c87f8c8be9a4aba9096ec7d4"
   }
 }

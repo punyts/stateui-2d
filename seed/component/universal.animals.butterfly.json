@@ -1,0 +1,212 @@
+{
+  "@part": {
+    "id": "165755db-480e-5762-93de-bd25a7c22ea3",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 2,
+            "children": {
+              "upperRight": {
+                "component": "path",
+                "d": "M 2 -4 C 10 -30 40 -36 38 -14 C 36 -2 18 2 2 0 Z",
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "upperLeft": {
+                "component": "path",
+                "d": "M -2 -4 C -10 -30 -40 -36 -38 -14 C -36 -2 -18 2 -2 0 Z",
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "lowerRight": {
+                "component": "path",
+                "d": "M 2 2 C 18 4 32 12 26 24 C 20 32 6 26 2 6 Z",
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "lowerLeft": {
+                "component": "path",
+                "d": "M -2 2 C -18 4 -32 12 -26 24 C -20 32 -6 26 -2 6 Z",
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "body": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 2,
+            "children": {
+              "body": {
+                "component": "rect",
+                "x": -3,
+                "y": -16,
+                "width": 6,
+                "height": 36,
+                "radius": 3,
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "head": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -19,
+                "r": 4,
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "antennae": {
+                "component": "path",
+                "d": "M -1 -22 C -4 -28 -8 -31 -12 -31 M 1 -22 C 4 -28 8 -31 12 -31",
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "spots": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 2,
+            "children": {
+              "a": {
+                "component": "circle",
+                "cx": 24,
+                "cy": -16,
+                "r": 4,
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "b": {
+                "component": "circle",
+                "cx": -24,
+                "cy": -16,
+                "r": 4,
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "c": {
+                "component": "circle",
+                "cx": 18,
+                "cy": 16,
+                "r": 2.5,
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "d": {
+                "component": "circle",
+                "cx": -18,
+                "cy": 16,
+                "r": 2.5,
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Butterfly",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Animals butterfly: show a butterfly for change, spring or growth",
+  "category": "graphics",
+  "purposes": [
+    "Show a butterfly for change, spring or growth",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d64fb874b8de6c5a7148a5e29745a18dac02863eedaae77545636382403e0c99"
+  }
+}

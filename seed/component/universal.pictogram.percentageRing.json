@@ -1,0 +1,143 @@
+{
+  "@part": {
+    "id": "2721f0cc-d018-59be-b429-f4d0f216eed9",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 0 -38 A 38 38 0 0 1 0 38 L 0 29 A 29 29 0 0 0 0 -29 Z M 0 38 A 38 38 0 0 1 0 -38 L 0 -29 A 29 29 0 0 0 0 29 Z",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5
+          },
+          "progress": {
+            "component": "path",
+            "d": "M 0 -41 A 41 41 0 1 1 -33.17 24.1 L -21.03 15.28 A 26 26 0 1 0 0 -26 Z",
+            "fill": "{diagram.data.fill2}",
+            "stroke": "{diagram.data.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "percent": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -20,
+                    -9
+                  ],
+                  [
+                    20,
+                    9
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.data.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Percentage ring",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.percent._text",
+      "description": "The text on the percentage; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.percent.place",
+      "description": "Where the text on the percentage sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Pictogram percentage ring: show a percentage as a ring filled part way",
+  "category": "graphics",
+  "purposes": [
+    "Show a percentage as a ring filled part way",
+    "add a pictogram beside a figure or a heading",
+    "illustrate data, money, places or steps"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:fb47f1ccdc4a442ae3437df42f965e6c0ae3a07b65ee21fbbfb43ce162478749"
+  }
+}

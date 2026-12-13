@@ -1,0 +1,153 @@
+{
+  "@part": {
+    "id": "b14cdfad-a97e-5d64-80de-68b140bac945",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -28
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            28
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "back": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "path",
+                "d": "M -37.3 19.6 L -37.3 9.4 Q -37.3 0.9000000000000004 -28.8 0.9000000000000004 L -15.2 0.9000000000000004 Q -6.699999999999999 0.9000000000000004 -6.699999999999999 9.4 L -6.699999999999999 19.6 Z",
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "right": {
+                "component": "path",
+                "d": "M 6.699999999999999 19.6 L 6.699999999999999 9.4 Q 6.699999999999999 0.9000000000000004 15.2 0.9000000000000004 L 28.8 0.9000000000000004 Q 37.3 0.9000000000000004 37.3 9.4 L 37.3 19.6 Z",
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "headL": {
+                "component": "circle",
+                "cx": -22,
+                "cy": -10.2,
+                "r": 8.5,
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "headR": {
+                "component": "circle",
+                "cx": 22,
+                "cy": -10.2,
+                "r": 8.5,
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -18 28 L -18 16 Q -18 6 -8 6 L 8 6 Q 18 6 18 16 L 18 28 Z",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5
+          },
+          "head": {
+            "component": "circle",
+            "cx": 0,
+            "cy": -7,
+            "r": 10,
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Team of three",
+        "x": 0,
+        "y": 40,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 56; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "People team of three: draw a small team of three people",
+  "category": "graphics",
+  "purposes": [
+    "Draw a small team of three people",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:0a544ec5a80c197bf8de34ab008d137bf87bfc8cd917363762534a5524b0c945"
+  }
+}

@@ -111,7 +111,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "117 shapes in 4 notations of @punyts/stateui-2d"
+              "_text": "128 shapes in 4 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -123,7 +123,7 @@
             "children": {
               "intro": {
                 "component": "markdown",
-                "_text": "117 of the shapes org's 658 shapes, in 4 notations, drawn in a `drawing`. Pick a notation in the menu or below. The other notations are in *Software and process shapes* (`shape-showcase-software`) and *Electrical and electronic shapes* (`shape-showcase-engineering`) and *Places, people and planning shapes* (`shape-showcase-places`) and *Clip art* (`shape-showcase-clipart`) and *Infographics and subjects* (`shape-showcase-infographics`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
+                "_text": "128 of the shapes org's 841 shapes, in 4 notations, drawn in a `drawing`. Pick a notation in the menu or below. The other notations are in *Software and process shapes* (`shape-showcase-software`) and *Electrical and electronic shapes* (`shape-showcase-engineering`) and *Places, people and planning shapes* (`shape-showcase-places`) and *Clip art* (`shape-showcase-clipart`) and *Infographics and subjects* (`shape-showcase-infographics`) and *Layouts, people and work* (`shape-showcase-work`) and *Maps, animals, tools and pastimes* (`shape-showcase-world`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
               },
               "notations": {
                 "component": "panel",
@@ -193,7 +193,7 @@
                       "count": {
                         "component": "stat",
                         "_label": "Shapes",
-                        "value": 26
+                        "value": 37
                       },
                       "open": {
                         "component": "link",
@@ -303,7 +303,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "117 shapes in 4 notations of @punyts/stateui-2d"
+              "_text": "128 shapes in 4 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -2329,7 +2329,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "117 shapes in 4 notations of @punyts/stateui-2d"
+              "_text": "128 shapes in 4 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -4050,7 +4050,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "117 shapes in 4 notations of @punyts/stateui-2d"
+              "_text": "128 shapes in 4 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -6259,7 +6259,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "117 shapes in 4 notations of @punyts/stateui-2d"
+              "_text": "128 shapes in 4 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -6268,7 +6268,7 @@
           "content": {
             "component": "panel",
             "_title": "Complex shapes",
-            "_description": "26 shapes: draw an infographic or illustration, add stars, arrows, callouts and banners to a picture. Press a shape to see what it is.",
+            "_description": "37 shapes: draw an infographic or illustration, add stars, arrows, callouts and banners to a picture. Press a shape to see what it is.",
             "layout": {
               "type": "column",
               "gap": "md"
@@ -7051,7 +7051,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.geometry.children.content.children.details.children.about._text",
-                          "value": "Draw a speech callout pointing at something.\n\nColour slot **note**, drawn 104 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Draw a speech callout pointing at something.\n\nColour slot **note**, drawn 104 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `subtitle` on the subtitle. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -7079,6 +7079,17 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "subtitle": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -7112,7 +7123,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.geometry.children.content.children.details.children.about._text",
-                          "value": "Draw a rounded speech bubble.\n\nColour slot **note**, drawn 104 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Draw a rounded speech bubble.\n\nColour slot **note**, drawn 104 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `subtitle` on the subtitle. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -7140,6 +7151,17 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "subtitle": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -7173,7 +7195,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.geometry.children.content.children.details.children.about._text",
-                          "value": "Draw a thought bubble.\n\nColour slot **note**, drawn 104 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Draw a thought bubble.\n\nColour slot **note**, drawn 104 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `subtitle` on the subtitle. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -7201,6 +7223,17 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "subtitle": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -7234,7 +7267,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.geometry.children.content.children.details.children.about._text",
-                          "value": "Draw a ribbon banner for a title.\n\nColour slot **actor**, drawn 128 × 52 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Draw a ribbon banner for a title.\n\nColour slot **actor**, drawn 128 × 52 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `subtitle` on the subtitle. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -7262,6 +7295,17 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "subtitle": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -7722,7 +7766,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.geometry.children.content.children.details.children.about._text",
-                          "value": "Draw a plaque with cut corners for a title.\n\nColour slot **actor**, drawn 112 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Draw a plaque with cut corners for a title.\n\nColour slot **actor**, drawn 112 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `subtitle` on the subtitle. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -7750,6 +7794,17 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "subtitle": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -7872,6 +7927,743 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "arrowCurved": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Curved arrow",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "Curved arrow"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.arrowCurved"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw a block arrow that curves to its target.\n\nColour slot **decision**, drawn 104 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Curved arrow",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.arrowCurved",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "arrowUturn": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "U-turn arrow",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "U-turn arrow"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.arrowUturn"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw a block arrow that turns back on itself.\n\nColour slot **decision**, drawn 92 × 92 units, anchors `n`, `s`, `w`, `e`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "U-turn arrow",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -54,
+                          "width": 120,
+                          "height": 108
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.arrowUturn",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "arrowCircular": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Circular arrow",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "Circular arrow"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.arrowCircular"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw a circular arrow for a cycle or a refresh.\n\nColour slot **decision**, drawn 88 × 88 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Circular arrow",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -52,
+                          "width": 120,
+                          "height": 104
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.arrowCircular",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "arrowSplit": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Split arrow",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "Split arrow"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.arrowSplit"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw a block arrow that splits into two ways.\n\nColour slot **decision**, drawn 104 × 76 units, anchors `n`, `s`, `w`, `e`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Split arrow",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -46,
+                          "width": 120,
+                          "height": 92
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.arrowSplit",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "bracketPair": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Brackets",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "Brackets"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.bracketPair"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw square brackets around a word or a note.\n\nColour slot **step**, drawn 96 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Brackets",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -44,
+                          "width": 120,
+                          "height": 88
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.bracketPair",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "braceLeft": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Brace",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "Brace"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.braceLeft"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw a curly brace that groups items under one note.\n\nColour slot **step**, drawn 44 × 96 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `note` on the note the brace gives. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Brace",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -66,
+                          "width": 120,
+                          "height": 132
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.braceLeft",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "note": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "calloutRounded": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Rounded callout",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "Rounded callout"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.calloutRounded"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw a rounded box callout with a tail.\n\nColour slot **note**, drawn 104 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `subtitle` on the subtitle. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Rounded callout",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -44,
+                          "width": 120,
+                          "height": 88
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.calloutRounded",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "subtitle": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "calloutShout": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Shout callout",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "Shout callout"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.calloutShout"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw a jagged callout for a shout or alarm.\n\nColour slot **note**, drawn 112 × 88 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `subtitle` on the subtitle. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Shout callout",
+                        "viewBox": {
+                          "x": -64,
+                          "y": -52,
+                          "width": 128,
+                          "height": 104
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.calloutShout",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "subtitle": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "calloutLine": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Line callout",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "Line callout"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.calloutLine"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw a box callout with a leader line to a point.\n\nColour slot **note**, drawn 112 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `subtitle` on the subtitle. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Line callout",
+                        "viewBox": {
+                          "x": -64,
+                          "y": -44,
+                          "width": 128,
+                          "height": 88
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.calloutLine",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "subtitle": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "calloutCloud": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Cloud callout",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "Cloud callout"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.calloutCloud"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw a cloud-edged callout with a tail.\n\nColour slot **note**, drawn 112 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `subtitle` on the subtitle. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Cloud callout",
+                        "viewBox": {
+                          "x": -64,
+                          "y": -48,
+                          "width": 128,
+                          "height": 96
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.calloutCloud",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "subtitle": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "cornerFrame": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Corner frame",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._title",
+                          "value": "Corner frame"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details._subtitle",
+                          "value": "universal.geometry.cornerFrame"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.geometry.children.content.children.details.children.about._text",
+                          "value": "Draw corner marks that frame a title or a picture.\n\nColour slot **step**, drawn 104 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `title` on the framed title. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Corner frame",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -44,
+                          "width": 120,
+                          "height": 88
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.geometry.cornerFrame",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "title": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -8506,6 +9298,61 @@
             "command": "set",
             "target": "$.screens.geometry.children.content.children.tiles.children.teardrop.selected",
             "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.teardrop' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.arrowCurved.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.arrowCurved' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.arrowUturn.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.arrowUturn' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.arrowCircular.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.arrowCircular' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.arrowSplit.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.arrowSplit' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.bracketPair.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.bracketPair' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.braceLeft.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.braceLeft' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.calloutRounded.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.calloutRounded' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.calloutShout.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.calloutShout' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.calloutLine.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.calloutLine' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.calloutCloud.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.calloutCloud' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.geometry.children.content.children.tiles.children.cornerFrame.selected",
+            "value": "{{ $.screens.geometry.children.content.children.details._subtitle == 'universal.geometry.cornerFrame' }}"
           }
         ]
       }

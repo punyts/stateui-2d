@@ -85,6 +85,65 @@
                 "strokeWidth": 1.5
               }
             }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "min": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -48,
+                    25
+                  ],
+                  [
+                    -22,
+                    35
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "value": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -16,
+                    28
+                  ],
+                  [
+                    16,
+                    40
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "max": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    22,
+                    25
+                  ],
+                  [
+                    48,
+                    35
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              }
+            }
           }
         }
       },
@@ -92,7 +151,7 @@
         "component": "drawText",
         "_text": "Gauge",
         "x": 0,
-        "y": 40,
+        "y": 48,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -137,6 +196,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.min._text",
+      "description": "The text on the lowest value; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.min.place",
+      "description": "Where the text on the lowest value sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.value._text",
+      "description": "The text on the value; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.value.place",
+      "description": "Where the text on the value sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.max._text",
+      "description": "The text on the highest value; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.max.place",
+      "description": "Where the text on the highest value sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Infographic gauge: show a score or level on a dial",
@@ -147,7 +230,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:44ef3b39c596358ed2c9c065cae26b734af2cb6cf012b8b5061819de3245d9fe"
+    "version": "1.2.0",
+    "hash": "sha256:7efadb0ddd71c5553b3a25663c914c6366acba78cea49dd8520d16158bac7432"
   }
 }

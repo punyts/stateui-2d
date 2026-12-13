@@ -1,0 +1,229 @@
+{
+  "@part": {
+    "id": "15e147fe-65b0-536a-9dde-9c86bbae6731",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 22,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "spikes": {
+            "component": "path",
+            "d": "M 20.33 8.42 L 28.64 11.86 M 8.42 20.33 L 11.86 28.64 M -8.42 20.33 L -11.86 28.64 M -20.33 8.42 L -28.64 11.86 M -20.33 -8.42 L -28.64 -11.86 M -8.42 -20.33 L -11.86 -28.64 M 8.42 -20.33 L 11.86 -28.64 M 20.33 -8.42 L 28.64 -11.86",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "knobs": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "ka": {
+                "component": "circle",
+                "cx": 31.41,
+                "cy": 13.01,
+                "r": 4.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "kb": {
+                "component": "circle",
+                "cx": 13.01,
+                "cy": 31.41,
+                "r": 4.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "kc": {
+                "component": "circle",
+                "cx": -13.01,
+                "cy": 31.41,
+                "r": 4.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "kd": {
+                "component": "circle",
+                "cx": -31.41,
+                "cy": 13.01,
+                "r": 4.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "ke": {
+                "component": "circle",
+                "cx": -31.41,
+                "cy": -13.01,
+                "r": 4.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "kf": {
+                "component": "circle",
+                "cx": -13.01,
+                "cy": -31.41,
+                "r": 4.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "kg": {
+                "component": "circle",
+                "cx": 13.01,
+                "cy": -31.41,
+                "r": 4.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "kh": {
+                "component": "circle",
+                "cx": 31.41,
+                "cy": -13.01,
+                "r": 4.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "spots": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "a": {
+                "component": "circle",
+                "cx": -7,
+                "cy": -6,
+                "r": 5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "b": {
+                "component": "circle",
+                "cx": 9,
+                "cy": -2,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "c": {
+                "component": "circle",
+                "cx": -1,
+                "cy": 10,
+                "r": 4,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Virus",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Medical virus: show a virus or an infection spreading",
+  "category": "graphics",
+  "purposes": [
+    "Show a virus or an infection spreading",
+    "illustrate health care, medicine or a clinic",
+    "draw medicines, instruments and care equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d890c1c85a524b0df2f0b86e24ab000369389aafd1bf4d0f6762ee810f9443bf"
+  }
+}

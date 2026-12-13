@@ -1,0 +1,248 @@
+{
+  "@part": {
+    "id": "a709b028-e718-5c91-81e3-3d4a4d26d09b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "papers": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "upper": {
+                "component": "rect",
+                "x": -30,
+                "y": -32,
+                "width": 56,
+                "height": 14,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "lower": {
+                "component": "rect",
+                "x": -24,
+                "y": -1,
+                "width": 56,
+                "height": 12,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "posts": {
+            "component": "path",
+            "d": "M -36 -14 L -36 18 M 36 -14 L 36 18",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "upper": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -42,
+                    -20
+                  ],
+                  [
+                    42,
+                    -20
+                  ],
+                  [
+                    38,
+                    -8
+                  ],
+                  [
+                    -38,
+                    -8
+                  ]
+                ],
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "lower": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -42,
+                    10
+                  ],
+                  [
+                    42,
+                    10
+                  ],
+                  [
+                    38,
+                    22
+                  ],
+                  [
+                    -38,
+                    22
+                  ]
+                ],
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "upperLabel": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -22,
+                    -19
+                  ],
+                  [
+                    22,
+                    -9
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              },
+              "lowerLabel": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -22,
+                    11
+                  ],
+                  [
+                    22,
+                    21
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Inbox tray",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.upperLabel._text",
+      "description": "The text on the upper tray label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.upperLabel.place",
+      "description": "Where the text on the upper tray label sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.lowerLabel._text",
+      "description": "The text on the lower tray label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.lowerLabel.place",
+      "description": "Where the text on the lower tray label sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Office inbox tray: show incoming and outgoing mail or tasks",
+  "category": "graphics",
+  "purposes": [
+    "Show incoming and outgoing mail or tasks",
+    "illustrate office work, paperwork or a workplace",
+    "draw office clip art for a guide or slide"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:c2aa0e1dfceb72379ada0a153a3b92cb08591cf30c747f63941724d42ec63c9a"
+  }
+}

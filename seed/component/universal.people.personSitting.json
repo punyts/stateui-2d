@@ -1,0 +1,266 @@
+{
+  "@part": {
+    "id": "d76f8d66-a02c-5cad-8c44-439bc10f148c",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            28,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -28,
+            0
+          ]
+        },
+        "children": {
+          "chair": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "back": {
+                "component": "rect",
+                "x": -23.5,
+                "y": -27,
+                "width": 5,
+                "height": 38,
+                "radius": 2,
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "legs": {
+                "component": "path",
+                "d": "M -18 14 L -18 40 M 8 14 L 8 40",
+                "fill": "transparent",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "shin": {
+                "component": "drawGroup",
+                "x": 20,
+                "y": 4,
+                "children": {
+                  "limb": {
+                    "component": "rect",
+                    "x": -4.25,
+                    "y": -2.12,
+                    "width": 8.5,
+                    "height": 34,
+                    "radius": 4.25,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "foot": {
+                "component": "rect",
+                "x": 18,
+                "y": 34,
+                "width": 12,
+                "height": 6,
+                "radius": 3,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              },
+              "thigh": {
+                "component": "drawGroup",
+                "x": -8,
+                "y": 4,
+                "rotate": -90,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "limb": {
+                    "component": "rect",
+                    "x": -4.75,
+                    "y": -2.37,
+                    "width": 9.5,
+                    "height": 30,
+                    "radius": 4.75,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "torso": {
+                "component": "rect",
+                "x": -17,
+                "y": -25,
+                "width": 16,
+                "height": 30,
+                "radius": 7,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              },
+              "arm": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "edge": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        -8,
+                        -17
+                      ],
+                      [
+                        -6,
+                        -3
+                      ],
+                      [
+                        8,
+                        -1
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 7.5,
+                    "cap": "round",
+                    "join": "round"
+                  },
+                  "core": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        -8,
+                        -17
+                      ],
+                      [
+                        -6,
+                        -3
+                      ],
+                      [
+                        8,
+                        -1
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.actor.fill}",
+                    "strokeWidth": 4.5,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              }
+            }
+          },
+          "seat": {
+            "component": "rect",
+            "x": -22,
+            "y": 9,
+            "width": 34,
+            "height": 6,
+            "radius": 2,
+            "fill": "{diagram.actor.fill3}",
+            "stroke": "{diagram.actor.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "head": {
+            "component": "circle",
+            "cx": -7,
+            "cy": -33,
+            "r": 9,
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Person sitting",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 56 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "People person sitting: draw a person sitting on a chair",
+  "category": "graphics",
+  "purposes": [
+    "Draw a person sitting on a chair",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b59f9017655edde868b00344366c2d812c182456e0e83d226c391961c41292ab"
+  }
+}

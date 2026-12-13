@@ -1,0 +1,306 @@
+{
+  "@part": {
+    "id": "35b4c8bd-5bf2-5c42-9c21-6553cbc389f2",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            30,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -30,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -28,
+            "y": -44,
+            "width": 56,
+            "height": 88,
+            "radius": 3,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "drawers": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "da": {
+                "component": "rect",
+                "x": -24,
+                "y": -40,
+                "width": 48,
+                "height": 24,
+                "radius": 2,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "db": {
+                "component": "rect",
+                "x": -24,
+                "y": -12,
+                "width": 48,
+                "height": 24,
+                "radius": 2,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "dc": {
+                "component": "rect",
+                "x": -24,
+                "y": 16,
+                "width": 48,
+                "height": 24,
+                "radius": 2,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "holders": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "ha": {
+                "component": "rect",
+                "x": -16,
+                "y": -38,
+                "width": 32,
+                "height": 9,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hb": {
+                "component": "rect",
+                "x": -16,
+                "y": -10,
+                "width": 32,
+                "height": 9,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hc": {
+                "component": "rect",
+                "x": -16,
+                "y": 18,
+                "width": 32,
+                "height": 9,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "handles": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "pa": {
+                "component": "path",
+                "d": "M -8 -23 L 8 -23",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              },
+              "pb": {
+                "component": "path",
+                "d": "M -8 5 L 8 5",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              },
+              "pc": {
+                "component": "path",
+                "d": "M -8 33 L 8 33",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "topDrawer": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -15,
+                    -38
+                  ],
+                  [
+                    15,
+                    -29
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              },
+              "middleDrawer": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -15,
+                    -10
+                  ],
+                  [
+                    15,
+                    -1
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              },
+              "bottomDrawer": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -15,
+                    18
+                  ],
+                  [
+                    15,
+                    27
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Filing cabinet",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.topDrawer._text",
+      "description": "The text on the top drawer label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.topDrawer.place",
+      "description": "Where the text on the top drawer label sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.middleDrawer._text",
+      "description": "The text on the middle drawer label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.middleDrawer.place",
+      "description": "Where the text on the middle drawer label sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.bottomDrawer._text",
+      "description": "The text on the bottom drawer label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.bottomDrawer.place",
+      "description": "Where the text on the bottom drawer label sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Office filing cabinet: show stored records or an archive of files",
+  "category": "graphics",
+  "purposes": [
+    "Show stored records or an archive of files",
+    "illustrate office work, paperwork or a workplace",
+    "draw office clip art for a guide or slide"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:77711937eadbae9fe1331a733d884272ea63e71587570cd47ebdbb424200919e"
+  }
+}

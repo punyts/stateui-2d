@@ -1,0 +1,152 @@
+{
+  "@part": {
+    "id": "a750ffb3-e2aa-5d40-8060-2823c78c2c57",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -50
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            50
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                6,
+                -46
+              ],
+              [
+                -14,
+                -6
+              ],
+              [
+                -2,
+                -6
+              ],
+              [
+                -12,
+                34
+              ],
+              [
+                16,
+                -14
+              ],
+              [
+                3,
+                -14
+              ],
+              [
+                16,
+                -46
+              ]
+            ],
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "flash": {
+            "component": "path",
+            "d": "M -24 30 L -18 34 M -22 42 L -16 40 M -2 30 L -6 34 M 0 42 L -6 40",
+            "fill": "transparent",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round"
+          },
+          "ground": {
+            "component": "path",
+            "d": "M -34 46 L 26 46",
+            "fill": "transparent",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Lightning",
+        "x": 0,
+        "y": 62,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 100; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Nature lightning: draw lightning striking the ground",
+  "category": "graphics",
+  "purposes": [
+    "Draw lightning striking the ground",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:235c84b4f107f3645779d1b374fa3dae133c5ac890dcfecc663262133bac1298"
+  }
+}

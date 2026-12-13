@@ -1,0 +1,138 @@
+{
+  "@part": {
+    "id": "13328d2e-dc90-59d3-b4ca-a43f188e27e6",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            22,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -22,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 14 -46 C 0 -46 -2 -40 -2 -30 L -2 -12 C -2 -4 -6 0 -14 0 C -6 0 -2 4 -2 12 L -2 30 C -2 40 0 46 14 46",
+            "fill": "transparent",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 4,
+            "cap": "round",
+            "join": "round"
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "note": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -20,
+                    -10
+                  ],
+                  [
+                    -16,
+                    10
+                  ]
+                ],
+                "place": "left",
+                "font": "{font.family.sans}",
+                "fontSize": 9,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Brace",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 44 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.note._text",
+      "description": "The text on the note the brace gives; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.note.place",
+      "description": "Where the text on the note the brace gives sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Complex shape brace: draw a curly brace that groups items under one note",
+  "category": "graphics",
+  "purposes": [
+    "Draw a curly brace that groups items under one note",
+    "draw an infographic or illustration",
+    "add stars, arrows, callouts and banners to a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:2f31758862500803f8de647ba115b0ab07df2e30fe65168aa93cae4dd5530de1"
+  }
+}

@@ -22,14 +22,21 @@
       "universal.transport.hotAirBalloon",
       "universal.transport.spaceRocket",
       "universal.transport.deliveryVan",
-      "universal.transport.tractor"
+      "universal.transport.tractor",
+      "universal.transport.motorbike",
+      "universal.transport.taxi",
+      "universal.transport.fireEngine",
+      "universal.transport.patrolCar",
+      "universal.transport.forklift",
+      "universal.transport.cargoContainer",
+      "universal.transport.subwayCar"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:8ddc206efc2f2b065617e474ddae8ce6626f44f6c04f955a00edcf04f255eda9"
+    "version": "1.1.0",
+    "hash": "sha256:5a36c47cb515438c1c5484d3728560af81e21b948e370f932b3879542727ba97"
   }
 }

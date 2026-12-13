@@ -1,0 +1,147 @@
+{
+  "@part": {
+    "id": "6338ab89-23db-5633-bed1-5e6c8ceb124a",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -24
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            24
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "base": {
+            "component": "path",
+            "d": "M -44 14 L 40 14 Q 46 14 46 19 Q 46 24 40 24 L -40 24 Q -44 24 -44 20 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "path",
+            "d": "M 44 8 L 44 -8 Q 44 -16 36 -16 L -34 -14 Q -44 -13.5 -44 -6 L -44 2 Q -44 6 -40 6 L 34 8 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "hinge": {
+            "component": "circle",
+            "cx": 36,
+            "cy": 10,
+            "r": 4.5,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "details": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "anvil": {
+                "component": "rect",
+                "x": -41,
+                "y": 11,
+                "width": 10,
+                "height": 3,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "grip": {
+                "component": "path",
+                "d": "M -24 -10 L 22 -12",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 2,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Stapler",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Office stapler: show stapling, binding or office supplies",
+  "category": "graphics",
+  "purposes": [
+    "Show stapling, binding or office supplies",
+    "illustrate office work, paperwork or a workplace",
+    "draw office clip art for a guide or slide"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:0cf4e0a16ad4b696f0851807aab5b02065e35ccd66d798bb88efcbf811c51df8"
+  }
+}

@@ -24,14 +24,22 @@
       "universal.nature.mountains",
       "universal.nature.waves",
       "universal.nature.island",
-      "universal.nature.moonStars"
+      "universal.nature.moonStars",
+      "universal.nature.cactus",
+      "universal.nature.mushroom",
+      "universal.nature.sunflower",
+      "universal.nature.volcano",
+      "universal.nature.desertDunes",
+      "universal.nature.campfire",
+      "universal.nature.lightningBolt",
+      "universal.nature.fogBank"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:335419420b0d12c5e0b79af602c78323e08fd081ebe6bf50c80e6704481c1c3b"
+    "version": "1.1.0",
+    "hash": "sha256:385442df9f54fd5989587d69f252a73cb9a8eb58a66378cf6026b34c205e3634"
   }
 }

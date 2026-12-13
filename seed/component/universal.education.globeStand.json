@@ -1,0 +1,182 @@
+{
+  "@part": {
+    "id": "858aff9f-a9b0-5bad-b50f-d04761999bc0",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -44
+          ],
+          "e": [
+            34,
+            0
+          ],
+          "s": [
+            0,
+            44
+          ],
+          "w": [
+            -34,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": -10,
+            "r": 25,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "grid": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -10,
+            "rotate": 23,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "meridian": {
+                "component": "ellipse",
+                "cx": 0,
+                "cy": 0,
+                "rx": 10,
+                "ry": 25,
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "axis": {
+                "component": "path",
+                "d": "M 0 -25 L 0 25",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "parallels": {
+                "component": "path",
+                "d": "M -21.5 -12.5 L 21.5 -12.5 M -25 0 L 25 0 M -21.5 12.5 L 21.5 12.5",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "mount": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "arc": {
+                "component": "path",
+                "d": "M 0 -41 A 31 31 0 0 0 0 21",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              },
+              "stem": {
+                "component": "rect",
+                "x": -2.5,
+                "y": 20,
+                "width": 5,
+                "height": 16,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "base": {
+                "component": "path",
+                "d": "M -20 42 L -14 34 L 14 34 L 20 42 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Globe",
+        "x": 0,
+        "y": 56,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 68 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Education globe: show geography, the world or world studies",
+  "category": "graphics",
+  "purposes": [
+    "Show geography, the world or world studies",
+    "illustrate school, study or learning",
+    "draw classroom clip art for a lesson or course"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:0751efd464b3c322d1a148eebbc0cc8f51f8d10dee56a215af9644de12832629"
+  }
+}

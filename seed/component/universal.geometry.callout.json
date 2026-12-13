@@ -37,6 +37,29 @@
             "fill": "{diagram.note.fill}",
             "stroke": "{diagram.note.stroke}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "subtitle": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -46,
+                    -6
+                  ],
+                  [
+                    46,
+                    10
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.note.text}"
+              }
+            }
           }
         }
       },
@@ -44,7 +67,7 @@
         "component": "drawText",
         "_text": "Callout",
         "x": 0,
-        "y": -10,
+        "y": -16,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -89,6 +112,14 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.subtitle._text",
+      "description": "The text on the subtitle; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.subtitle.place",
+      "description": "Where the text on the subtitle sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Complex shape callout: draw a speech callout pointing at something",
@@ -99,7 +130,7 @@
     "add stars, arrows, callouts and banners to a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:6581a41182eade87ed45160493527c9a0d2fe8d926ae049b1771bce964663d7d"
+    "version": "1.1.0",
+    "hash": "sha256:7131432c5809cf94360e3c71c61845bf7d4d8376750d0e61da94313c4224645e"
   }
 }

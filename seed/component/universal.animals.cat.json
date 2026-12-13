@@ -1,0 +1,260 @@
+{
+  "@part": {
+    "id": "250978c7-a5a4-59b0-a7fa-a1420c968905",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -35
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            35
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": -2,
+            "y": 4,
+            "children": {
+              "tail": {
+                "component": "path",
+                "d": "M -28 -2 C -42 -6 -44 -26 -34 -32",
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 4,
+                "cap": "round",
+                "join": "round"
+              },
+              "lega": {
+                "component": "rect",
+                "x": -25,
+                "y": 6,
+                "width": 6,
+                "height": 20,
+                "radius": 2.5,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "legb": {
+                "component": "rect",
+                "x": -16,
+                "y": 6,
+                "width": 6,
+                "height": 20,
+                "radius": 2.5,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "legc": {
+                "component": "rect",
+                "x": 3,
+                "y": 6,
+                "width": 6,
+                "height": 20,
+                "radius": 2.5,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "legd": {
+                "component": "rect",
+                "x": 12,
+                "y": 6,
+                "width": 6,
+                "height": 20,
+                "radius": 2.5,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "body": {
+                "component": "rect",
+                "x": -29,
+                "y": -11,
+                "width": 50,
+                "height": 22,
+                "radius": 11,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "head": {
+                "component": "circle",
+                "cx": 26,
+                "cy": -14,
+                "r": 12,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "ears": {
+            "component": "drawGroup",
+            "x": -2,
+            "y": 4,
+            "children": {
+              "back": {
+                "component": "polygon",
+                "points": [
+                  [
+                    16,
+                    -21
+                  ],
+                  [
+                    17,
+                    -35
+                  ],
+                  [
+                    26,
+                    -25
+                  ]
+                ],
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "front": {
+                "component": "polygon",
+                "points": [
+                  [
+                    27,
+                    -26
+                  ],
+                  [
+                    35,
+                    -34
+                  ],
+                  [
+                    37,
+                    -19
+                  ]
+                ],
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "face": {
+            "component": "drawGroup",
+            "x": -2,
+            "y": 4,
+            "children": {
+              "eye": {
+                "component": "ellipse",
+                "cx": 30,
+                "cy": -16,
+                "rx": 1.5,
+                "ry": 2.5,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "nose": {
+                "component": "circle",
+                "cx": 37.5,
+                "cy": -11,
+                "r": 1.8,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "whiskers": {
+                "component": "path",
+                "d": "M 34 -9 L 44 -11 M 34 -7 L 44 -5",
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Cat",
+        "x": 0,
+        "y": 47,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 70; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Animals cat: show a cat for pets or a home",
+  "category": "graphics",
+  "purposes": [
+    "Show a cat for pets or a home",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a1826d23cb279073283c4d84dd50077d8cba302e34c3bb11e93733dded34838c"
+  }
+}

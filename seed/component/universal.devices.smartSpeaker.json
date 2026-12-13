@@ -1,0 +1,458 @@
+{
+  "@part": {
+    "id": "15cadc46-4c7d-5a2c-bdd6-565083c68a2f",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            26,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -26,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -24 -32 A 24 7 0 0 1 24 -32 L 24 34 A 24 7 0 0 1 -24 34 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "top": {
+            "component": "ellipse",
+            "cx": 0,
+            "cy": -32,
+            "rx": 24,
+            "ry": 7,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "ring": {
+            "component": "ellipse",
+            "cx": 0,
+            "cy": -32,
+            "rx": 17,
+            "ry": 4,
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "fabric": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "daa": {
+                "component": "circle",
+                "cx": -16.5,
+                "cy": -16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dab": {
+                "component": "circle",
+                "cx": -10.5,
+                "cy": -16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dac": {
+                "component": "circle",
+                "cx": -4.5,
+                "cy": -16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dad": {
+                "component": "circle",
+                "cx": 1.5,
+                "cy": -16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dae": {
+                "component": "circle",
+                "cx": 7.5,
+                "cy": -16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "daf": {
+                "component": "circle",
+                "cx": 13.5,
+                "cy": -16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dba": {
+                "component": "circle",
+                "cx": -13.5,
+                "cy": -8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dbb": {
+                "component": "circle",
+                "cx": -7.5,
+                "cy": -8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dbc": {
+                "component": "circle",
+                "cx": -1.5,
+                "cy": -8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dbd": {
+                "component": "circle",
+                "cx": 4.5,
+                "cy": -8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dbe": {
+                "component": "circle",
+                "cx": 10.5,
+                "cy": -8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dbf": {
+                "component": "circle",
+                "cx": 16.5,
+                "cy": -8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dca": {
+                "component": "circle",
+                "cx": -16.5,
+                "cy": 0,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dcb": {
+                "component": "circle",
+                "cx": -10.5,
+                "cy": 0,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dcc": {
+                "component": "circle",
+                "cx": -4.5,
+                "cy": 0,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dcd": {
+                "component": "circle",
+                "cx": 1.5,
+                "cy": 0,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dce": {
+                "component": "circle",
+                "cx": 7.5,
+                "cy": 0,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dcf": {
+                "component": "circle",
+                "cx": 13.5,
+                "cy": 0,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dda": {
+                "component": "circle",
+                "cx": -13.5,
+                "cy": 8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "ddb": {
+                "component": "circle",
+                "cx": -7.5,
+                "cy": 8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "ddc": {
+                "component": "circle",
+                "cx": -1.5,
+                "cy": 8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "ddd": {
+                "component": "circle",
+                "cx": 4.5,
+                "cy": 8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dde": {
+                "component": "circle",
+                "cx": 10.5,
+                "cy": 8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "ddf": {
+                "component": "circle",
+                "cx": 16.5,
+                "cy": 8,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dea": {
+                "component": "circle",
+                "cx": -16.5,
+                "cy": 16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "deb": {
+                "component": "circle",
+                "cx": -10.5,
+                "cy": 16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dec": {
+                "component": "circle",
+                "cx": -4.5,
+                "cy": 16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "ded": {
+                "component": "circle",
+                "cx": 1.5,
+                "cy": 16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dee": {
+                "component": "circle",
+                "cx": 7.5,
+                "cy": 16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "def": {
+                "component": "circle",
+                "cx": 13.5,
+                "cy": 16,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dfa": {
+                "component": "circle",
+                "cx": -13.5,
+                "cy": 24,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dfb": {
+                "component": "circle",
+                "cx": -7.5,
+                "cy": 24,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dfc": {
+                "component": "circle",
+                "cx": -1.5,
+                "cy": 24,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dfd": {
+                "component": "circle",
+                "cx": 4.5,
+                "cy": 24,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dfe": {
+                "component": "circle",
+                "cx": 10.5,
+                "cy": 24,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dff": {
+                "component": "circle",
+                "cx": 16.5,
+                "cy": 24,
+                "r": 1.4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Smart speaker",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 52 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Device smart speaker: show a voice-controlled smart speaker",
+  "category": "graphics",
+  "purposes": [
+    "Show a voice-controlled smart speaker",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:0064943ab59169cb12e1b17b216aa52aeeb07eaaaa7104a167232d579d1b6cd1"
+  }
+}

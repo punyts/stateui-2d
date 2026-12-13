@@ -1,0 +1,31 @@
+{
+  "@part": {
+    "id": "814ad8a7-feaa-5d38-a858-8585e1366945",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Maps and geography",
+  "summary": "Maps and geography shapes: illustrate a place, a route or a journey, draw maps, globes and location markers",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.maps.globe",
+      "universal.maps.foldedMap",
+      "universal.maps.compassRose",
+      "universal.maps.routeStops",
+      "universal.maps.flagPole",
+      "universal.maps.signpost",
+      "universal.maps.regionBlob",
+      "universal.maps.locationCluster",
+      "universal.maps.contourMap",
+      "universal.maps.mapLegend"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:28f86ceee4bd4dd894c10822c5f9db9f5398574245f5d875607d330ed60f17fd"
+  }
+}

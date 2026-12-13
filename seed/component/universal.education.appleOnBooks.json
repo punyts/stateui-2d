@@ -1,0 +1,177 @@
+{
+  "@part": {
+    "id": "78d76110-f213-51c7-9044-10ab9e07814b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "bottom": {
+                "component": "rect",
+                "x": -32,
+                "y": 27.5,
+                "width": 64,
+                "height": 13,
+                "radius": 2,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "middle": {
+                "component": "rect",
+                "x": -25,
+                "y": 16.5,
+                "width": 56,
+                "height": 11,
+                "radius": 2,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "top": {
+                "component": "rect",
+                "x": -32,
+                "y": 5.5,
+                "width": 60,
+                "height": 11,
+                "radius": 2,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "pages": {
+            "component": "path",
+            "d": "M 26 30 L 30 30 M 26 34 L 30 34 M 26 38 L 30 38 M -22 19 L -24 19 M -22 22 L -24 22 M -22 25 L -24 25 M 22 8 L 26 8 M 22 11 L 26 11 M 22 14 L 26 14",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "apple": {
+            "component": "path",
+            "d": "M 0 -26 C -8 -32 -22 -28 -20 -14 C -18 -4 -8 4 0 1 C 8 4 18 -4 20 -14 C 22 -28 8 -32 0 -26 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "leaf": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stem": {
+                "component": "path",
+                "d": "M 0 -26 Q 0 -34 4 -38",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 2,
+                "cap": "round",
+                "join": "round"
+              },
+              "blade": {
+                "component": "path",
+                "d": "M 3 -32 C 6 -42 16 -42 18 -38 C 14 -32 8 -30 3 -32 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Apple on books",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Education apple on books: show a teacher, a class or a school day",
+  "category": "graphics",
+  "purposes": [
+    "Show a teacher, a class or a school day",
+    "illustrate school, study or learning",
+    "draw classroom clip art for a lesson or course"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3d10adf8ff8c3a91b76ec0bfb46ae0a262266b50c7e0a12bb78a4eae4a07a26c"
+  }
+}

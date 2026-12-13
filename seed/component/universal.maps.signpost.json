@@ -1,0 +1,235 @@
+{
+  "@part": {
+    "id": "58abefdd-626f-5cf0-9ee8-3e6b938b69d8",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -3,
+            "y": -42,
+            "width": 6,
+            "height": 88,
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "boards": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "right": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -30,
+                    -38
+                  ],
+                  [
+                    30,
+                    -38
+                  ],
+                  [
+                    40,
+                    -28
+                  ],
+                  [
+                    30,
+                    -18
+                  ],
+                  [
+                    -30,
+                    -18
+                  ]
+                ],
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "left": {
+                "component": "polygon",
+                "points": [
+                  [
+                    30,
+                    -10
+                  ],
+                  [
+                    -30,
+                    -10
+                  ],
+                  [
+                    -40,
+                    0
+                  ],
+                  [
+                    -30,
+                    10
+                  ],
+                  [
+                    30,
+                    10
+                  ]
+                ],
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "ground": {
+            "component": "path",
+            "d": "M -20 46 C -10 40 10 40 20 46 Z",
+            "fill": "{diagram.event.fill3}",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "upper": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -28,
+                    -36
+                  ],
+                  [
+                    32,
+                    -20
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.event.text}"
+              },
+              "lower": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -32,
+                    -8
+                  ],
+                  [
+                    28,
+                    8
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.event.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Signpost",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.upper._text",
+      "description": "The text on the upper board; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.upper.place",
+      "description": "Where the text on the upper board sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.lower._text",
+      "description": "The text on the lower board; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.lower.place",
+      "description": "Where the text on the lower board sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Maps signpost: point the way to two places",
+  "category": "graphics",
+  "purposes": [
+    "Point the way to two places",
+    "illustrate a place, a route or a journey",
+    "draw maps, globes and location markers"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3a0261ab17f04a2a1eda228ff5cdf2479b21dde6431fd2caeae5069314b9245e"
+  }
+}

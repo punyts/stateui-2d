@@ -1,0 +1,203 @@
+{
+  "@part": {
+    "id": "d405f126-5ec9-5bca-bc47-bbde88dc7e2e",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "thumb": {
+                "component": "drawGroup",
+                "x": -13,
+                "y": 14,
+                "rotate": -45,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "finger": {
+                    "component": "rect",
+                    "x": -4.5,
+                    "y": -24,
+                    "width": 9,
+                    "height": 26,
+                    "radius": 4.5,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "index": {
+                "component": "rect",
+                "x": -14,
+                "y": -33,
+                "width": 8,
+                "height": 30,
+                "radius": 4,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              },
+              "middle": {
+                "component": "rect",
+                "x": -5,
+                "y": -38,
+                "width": 8,
+                "height": 34,
+                "radius": 4,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              },
+              "ring": {
+                "component": "rect",
+                "x": 4,
+                "y": -33.5,
+                "width": 8,
+                "height": 31,
+                "radius": 4,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              },
+              "little": {
+                "component": "rect",
+                "x": 12.5,
+                "y": -24.5,
+                "width": 7,
+                "height": 25,
+                "radius": 3.5,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              },
+              "palm": {
+                "component": "rect",
+                "x": -14,
+                "y": -1,
+                "width": 34,
+                "height": 30,
+                "radius": 10,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "cuff": {
+            "component": "rect",
+            "x": -8,
+            "y": 29,
+            "width": 22,
+            "height": 8,
+            "radius": 2,
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "motion": {
+            "component": "path",
+            "d": "M -30 -26 Q -36 -18 -30 -10 M 30 -30 Q 36 -22 30 -14",
+            "fill": "transparent",
+            "stroke": "{diagram.actor.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Waving hand",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "People waving hand: draw an open waving hand for a greeting",
+  "category": "graphics",
+  "purposes": [
+    "Draw an open waving hand for a greeting",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f1053ac1abfb17b2cdba2d6291c01989734e3cbf6a4a30e44cf977a4490a56cc"
+  }
+}

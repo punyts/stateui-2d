@@ -1,0 +1,169 @@
+{
+  "@part": {
+    "id": "13204d3a-6e1f-596e-b0fb-d639fde388c5",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "stand": {
+            "component": "path",
+            "d": "M -30 22 L -38 38 M 30 22 L 38 38",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "rect",
+            "x": -51,
+            "y": -39,
+            "width": 102,
+            "height": 66,
+            "radius": 3,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "screen": {
+            "component": "rect",
+            "x": -46,
+            "y": -35,
+            "width": 92,
+            "height": 54,
+            "radius": 1,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "light": {
+            "component": "circle",
+            "cx": 44,
+            "cy": 23,
+            "r": 1.6,
+            "fill": "{diagram.system.stroke3}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "screen": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -40,
+                    -30
+                  ],
+                  [
+                    40,
+                    14
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Television",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.screen._text",
+      "description": "The text on the screen; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.screen.place",
+      "description": "Where the text on the screen sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Device television: show a television set or a screen",
+  "category": "graphics",
+  "purposes": [
+    "Show a television set or a screen",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f7a4b3e6cd9b78c2f57401a6a21538938692ec5b6e788c9d75484520f20ca74f"
+  }
+}

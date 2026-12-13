@@ -22,14 +22,21 @@
       "universal.buildings.castle",
       "universal.buildings.lighthouse",
       "universal.buildings.bridge",
-      "universal.buildings.tent"
+      "universal.buildings.tent",
+      "universal.buildings.barn",
+      "universal.buildings.skylineRow",
+      "universal.buildings.stadium",
+      "universal.buildings.museum",
+      "universal.buildings.hotel",
+      "universal.buildings.fuelStation",
+      "universal.buildings.windmill"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:9c66d26faac356e1453b1b9bd1ed14a50c137805e7215c2d00c4e4ef8756dd7e"
+    "version": "1.1.0",
+    "hash": "sha256:d90d75c6ddf2943151f667804e5a573d064c201940e15f190aa60fc8a289bed8"
   }
 }

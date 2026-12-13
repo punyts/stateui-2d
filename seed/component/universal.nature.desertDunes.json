@@ -1,0 +1,130 @@
+{
+  "@part": {
+    "id": "949f1f6c-3f4b-5380-9303-5b860647819f",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "sun": {
+            "component": "circle",
+            "cx": 26,
+            "cy": -20,
+            "r": 9,
+            "fill": "{diagram.event.fill3}",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -50 30 C -34 -10 -12 -14 8 2 C 22 -8 38 -6 50 4 L 50 30 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "front": {
+            "component": "path",
+            "d": "M -50 30 C -40 10 -20 6 0 18 C 18 8 36 12 50 22 L 50 30 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "ripples": {
+            "component": "path",
+            "d": "M -34 2 C -28 -4 -20 -6 -14 -4 M 22 4 C 28 0 34 0 40 4",
+            "fill": "transparent",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Desert dunes",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Nature desert dunes: draw sand dunes for a desert or heat",
+  "category": "graphics",
+  "purposes": [
+    "Draw sand dunes for a desert or heat",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3666a4e471423024b1feb960311eb37c1e2acb8ee89e9b2ab14b908c8f31664a"
+  }
+}

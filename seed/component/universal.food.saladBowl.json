@@ -1,0 +1,157 @@
+{
+  "@part": {
+    "id": "0797ac9e-3bae-5d9c-96ff-618827090a50",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -33
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            33
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "greens": {
+            "component": "path",
+            "d": "M -36 0 C -42 -12 -32 -20 -24 -14 C -24 -28 -8 -30 -4 -20 C 0 -32 20 -30 18 -16 C 28 -22 40 -14 36 0 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "tomatoes": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "circle",
+                "cx": -14,
+                "cy": -10,
+                "r": 5.5,
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "right": {
+                "component": "circle",
+                "cx": 11,
+                "cy": -12,
+                "r": 5,
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "leaf": {
+                "component": "path",
+                "d": "M -2 -4 C 2 -14 10 -18 18 -18",
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 2,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -42 -3 L 42 -3 C 42 17 24 27 0 27 C -24 27 -42 17 -42 -3 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "base": {
+            "component": "rect",
+            "x": -14,
+            "y": 27,
+            "width": 28,
+            "height": 6,
+            "radius": 1.5,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Salad bowl",
+        "x": 0,
+        "y": 45,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 66; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Food salad bowl: draw a bowl of salad for a healthy meal",
+  "category": "graphics",
+  "purposes": [
+    "Draw a bowl of salad for a healthy meal",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:5f81056ad0c01f19af273ce6861f8e7d4b41e8b4402b481d09d8df3779833a79"
+  }
+}

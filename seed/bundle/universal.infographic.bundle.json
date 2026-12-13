@@ -21,6 +21,10 @@
       "universal.infographic.batteryLevel",
       "universal.infographic.thermometer",
       "universal.infographic.progressRing",
+      "universal.infographic.donutSegments",
+      "universal.infographic.radialBars",
+      "universal.infographic.stepProgress",
+      "universal.infographic.numberedPin",
       "universal.infographic.medal",
       "universal.infographic.rosette",
       "universal.infographic.seal",
@@ -31,7 +35,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:cfd9e5fd74f204c19de59ef268891f2ec93e62260ad88bb0f1ccb40db1500c9e"
+    "version": "1.1.0",
+    "hash": "sha256:72823036d52fea572f5b19cea6a448b90dd20a34d4a3303725d299c52f17475b"
   }
 }

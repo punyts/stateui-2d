@@ -118,6 +118,65 @@
                 "strokeWidth": 0
               }
             }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "cardC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -32,
+                    -6
+                  ],
+                  [
+                    -22,
+                    4
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.data.text}"
+              },
+              "cardB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -16,
+                    -26
+                  ],
+                  [
+                    -2,
+                    -18
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.data.text}"
+              },
+              "cardA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    9,
+                    -22
+                  ],
+                  [
+                    27,
+                    -12
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.data.text}"
+              }
+            }
           }
         }
       },
@@ -170,6 +229,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.cardC._text",
+      "description": "The text on the back card; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.cardC.place",
+      "description": "Where the text on the back card sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.cardB._text",
+      "description": "The text on the middle card; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.cardB.place",
+      "description": "Where the text on the middle card sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.cardA._text",
+      "description": "The text on the front card; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.cardA.place",
+      "description": "Where the text on the front card sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Pictogram card fan: show choices, options or a hand of cards",
@@ -180,7 +263,7 @@
     "illustrate data, money, places or steps"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:21eb4a68b6b05c8c9aa762e3e3625e47116388032df72eed570be4ca05d1ba16"
+    "version": "1.2.0",
+    "hash": "sha256:682edb8a3403ba36ae7079c0c33d70aa06c506f40580020925dbd7c103cea2d3"
   }
 }

@@ -1,0 +1,245 @@
+{
+  "@part": {
+    "id": "90adfd96-ed1c-51e1-aedd-46e9d39eea2c",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "mat": {
+            "component": "rect",
+            "x": -40,
+            "y": 32,
+            "width": 80,
+            "height": 6,
+            "radius": 3,
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "legs": {
+            "component": "path",
+            "d": "M -30 32 Q -30 20 -16 18 L 16 18 Q 30 20 30 32 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "rect",
+            "x": -11,
+            "y": -11,
+            "width": 22,
+            "height": 30,
+            "radius": 8,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "arms": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "edge": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        -9,
+                        -7
+                      ],
+                      [
+                        -20,
+                        6
+                      ],
+                      [
+                        -24,
+                        17
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.stroke}",
+                    "strokeWidth": 7.5,
+                    "cap": "round",
+                    "join": "round"
+                  },
+                  "core": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        -9,
+                        -7
+                      ],
+                      [
+                        -20,
+                        6
+                      ],
+                      [
+                        -24,
+                        17
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.fill}",
+                    "strokeWidth": 4.5,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              },
+              "right": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "edge": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        9,
+                        -7
+                      ],
+                      [
+                        20,
+                        6
+                      ],
+                      [
+                        24,
+                        17
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.stroke}",
+                    "strokeWidth": 7.5,
+                    "cap": "round",
+                    "join": "round"
+                  },
+                  "core": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        9,
+                        -7
+                      ],
+                      [
+                        20,
+                        6
+                      ],
+                      [
+                        24,
+                        17
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.fill}",
+                    "strokeWidth": 4.5,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              }
+            }
+          },
+          "head": {
+            "component": "circle",
+            "cx": 0,
+            "cy": -21,
+            "r": 9,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Yoga pose",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Sports yoga pose: draw a person in a yoga pose on a mat",
+  "category": "graphics",
+  "purposes": [
+    "Draw a person in a yoga pose on a mat",
+    "add clip art of a sport or workout to a slide",
+    "illustrate fitness, training or a game"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:eace4940bfef031a5b8b470d74f6cc77f4a30fdcfa9eeeb78ef6cc548c7c2ad2"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "@part": {
+    "id": "42782312-a753-5044-9dcd-31725c2c243b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "rect",
+                "x": -18.5,
+                "y": -46,
+                "width": 5,
+                "height": 92,
+                "radius": 2,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "right": {
+                "component": "rect",
+                "x": 13.5,
+                "y": -46,
+                "width": 5,
+                "height": 92,
+                "radius": 2,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "rungs": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "ra": {
+                "component": "rect",
+                "x": -13.5,
+                "y": -35.5,
+                "width": 27,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rb": {
+                "component": "rect",
+                "x": -13.5,
+                "y": -17.5,
+                "width": 27,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rc": {
+                "component": "rect",
+                "x": -13.5,
+                "y": 0.5,
+                "width": 27,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rd": {
+                "component": "rect",
+                "x": -13.5,
+                "y": 18.5,
+                "width": 27,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "feet": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "rect",
+                "x": -20.5,
+                "y": 44,
+                "width": 9,
+                "height": 4,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "right": {
+                "component": "rect",
+                "x": 11.5,
+                "y": 44,
+                "width": 9,
+                "height": 4,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Ladder",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Construction ladder: show a ladder for reaching up or climbing",
+  "category": "graphics",
+  "purposes": [
+    "Show a ladder for reaching up or climbing",
+    "illustrate building work, a site or a repair",
+    "draw hand tools, power tools and site equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a5c6556b23a58d1e1377b822e383c12385a2c866071afccbaa2ee0ce41e5604a"
+  }
+}

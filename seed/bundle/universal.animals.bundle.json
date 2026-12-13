@@ -1,0 +1,31 @@
+{
+  "@part": {
+    "id": "1a4dd0ca-c6e4-5ed4-bbb3-a5df9ceccb64",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Animals",
+  "summary": "Animals shapes: illustrate a pet, a farm animal or wildlife, add a friendly animal picture to a page",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.animals.dog",
+      "universal.animals.cat",
+      "universal.animals.bird",
+      "universal.animals.fish",
+      "universal.animals.horse",
+      "universal.animals.cow",
+      "universal.animals.bee",
+      "universal.animals.butterfly",
+      "universal.animals.pawPrint",
+      "universal.animals.turtle"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:8c86f44e220a54d04a2e2617a8986714cce091cc4a1798cda0d08b2b63679e8b"
+  }
+}

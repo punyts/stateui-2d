@@ -44,6 +44,29 @@
             "fill": "{diagram.actor.fill}",
             "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "subtitle": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -40,
+                    2
+                  ],
+                  [
+                    40,
+                    14
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.actor.text}"
+              }
+            }
           }
         }
       },
@@ -51,7 +74,7 @@
         "component": "drawText",
         "_text": "Banner",
         "x": 0,
-        "y": 0,
+        "y": -6,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -96,6 +119,14 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.subtitle._text",
+      "description": "The text on the subtitle; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.subtitle.place",
+      "description": "Where the text on the subtitle sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Complex shape banner: draw a ribbon banner for a title",
@@ -106,7 +137,7 @@
     "add stars, arrows, callouts and banners to a picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:2353547b611378b85aac901edebe87c2faf5e1c026c1a0486e3d1d8283ee4675"
+    "version": "1.2.0",
+    "hash": "sha256:b4033825c35c4ae93c30763d40b56d05f580c4a7b293fb9e0176d5b6f34d3693"
   }
 }

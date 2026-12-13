@@ -1,0 +1,208 @@
+{
+  "@part": {
+    "id": "45cf8e09-ff7d-523b-a4f8-f0ac5fb1d30c",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": -8,
+            "y": -4,
+            "children": {
+              "handle": {
+                "component": "path",
+                "d": "M -18 -4 L -4 -4 L 0 24 L -16 24 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "body": {
+                "component": "rect",
+                "x": -31,
+                "y": -25,
+                "width": 54,
+                "height": 22,
+                "radius": 8,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "chuck": {
+            "component": "drawGroup",
+            "x": -8,
+            "y": -4,
+            "children": {
+              "chuck": {
+                "component": "polygon",
+                "points": [
+                  [
+                    23,
+                    -21
+                  ],
+                  [
+                    34,
+                    -18
+                  ],
+                  [
+                    34,
+                    -10
+                  ],
+                  [
+                    23,
+                    -7
+                  ]
+                ],
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "bit": {
+                "component": "path",
+                "d": "M 34 -14 L 48 -14",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "battery": {
+            "component": "drawGroup",
+            "x": -8,
+            "y": -4,
+            "children": {
+              "pack": {
+                "component": "rect",
+                "x": -23,
+                "y": 24,
+                "width": 30,
+                "height": 10,
+                "radius": 2,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "details": {
+            "component": "drawGroup",
+            "x": -8,
+            "y": -4,
+            "children": {
+              "trigger": {
+                "component": "rect",
+                "x": 0,
+                "y": -2,
+                "width": 4,
+                "height": 8,
+                "radius": 1.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "vents": {
+                "component": "path",
+                "d": "M -24 -19 L -24 -9 M -19 -19 L -19 -9",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Power drill",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Construction power drill: show a power drill for building or fitting",
+  "category": "graphics",
+  "purposes": [
+    "Show a power drill for building or fitting",
+    "illustrate building work, a site or a repair",
+    "draw hand tools, power tools and site equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d661c68bf8d71868a54fdbc25cdb3dd9fc910a4df07dc7d80981b5ab3210b9d8"
+  }
+}

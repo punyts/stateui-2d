@@ -1,0 +1,31 @@
+{
+  "@part": {
+    "id": "46d30e95-4094-5451-83e6-3550af3fae0d",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Office and communication",
+  "summary": "Office and communication shapes: illustrate office work, paperwork or a workplace, draw office clip art for a guide or slide",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.office.clipboard",
+      "universal.office.folder",
+      "universal.office.filingCabinet",
+      "universal.office.paperStack",
+      "universal.office.stapler",
+      "universal.office.officeDesk",
+      "universal.office.deskChair",
+      "universal.office.inboxTray",
+      "universal.office.deskBell",
+      "universal.office.wallClock"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:388fc7737bc7b9cf290026385901a9236bedbf8c3bb0030be45f45a9b2c9a14e"
+  }
+}

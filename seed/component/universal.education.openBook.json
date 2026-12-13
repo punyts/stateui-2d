@@ -1,0 +1,185 @@
+{
+  "@part": {
+    "id": "22263ed0-e69e-5ab1-95e7-b923e710422b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -48 -18 L -48 26 C -32 21 -14 21 0 29 C 14 21 32 21 48 26 L 48 -18 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "leftPage": {
+            "component": "path",
+            "d": "M 0 -18 C -14 -27 -30 -27 -44 -22 L -44 21 C -30 16 -14 16 0 24 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "rightPage": {
+            "component": "path",
+            "d": "M 0 -18 C 14 -27 30 -27 44 -22 L 44 21 C 30 16 14 16 0 24 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "spine": {
+            "component": "path",
+            "d": "M 0 -18 L 0 24",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "leftPage": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -38,
+                    -16
+                  ],
+                  [
+                    -6,
+                    12
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.system.text}"
+              },
+              "rightPage": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    6,
+                    -16
+                  ],
+                  [
+                    38,
+                    12
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Open book",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.leftPage._text",
+      "description": "The text on the left page; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.leftPage.place",
+      "description": "Where the text on the left page sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.rightPage._text",
+      "description": "The text on the right page; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.rightPage.place",
+      "description": "Where the text on the right page sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Education open book: show reading, a textbook or a story",
+  "category": "graphics",
+  "purposes": [
+    "Show reading, a textbook or a story",
+    "illustrate school, study or learning",
+    "draw classroom clip art for a lesson or course"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ccb4da87c167a604c2deaf79e355305c8fb10a4d006162d634993e0aad953402"
+  }
+}

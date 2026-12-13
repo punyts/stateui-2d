@@ -1,0 +1,742 @@
+{
+  "@part": {
+    "id": "07f492c2-01e2-52b7-892b-e8e3287946d2",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -44,
+            "y": -34,
+            "width": 88,
+            "height": 68,
+            "radius": 4,
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "contours": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "outer": {
+                "component": "polygon",
+                "points": [
+                  [
+                    34.9,
+                    2
+                  ],
+                  [
+                    35.6,
+                    5.4
+                  ],
+                  [
+                    35.1,
+                    8.8
+                  ],
+                  [
+                    33.4,
+                    12
+                  ],
+                  [
+                    30.5,
+                    14.7
+                  ],
+                  [
+                    26.8,
+                    16.7
+                  ],
+                  [
+                    22.7,
+                    18
+                  ],
+                  [
+                    18.6,
+                    18.6
+                  ],
+                  [
+                    14.7,
+                    18.9
+                  ],
+                  [
+                    11.1,
+                    18.9
+                  ],
+                  [
+                    7.9,
+                    19
+                  ],
+                  [
+                    5,
+                    19.3
+                  ],
+                  [
+                    2,
+                    19.9
+                  ],
+                  [
+                    -1.2,
+                    20.7
+                  ],
+                  [
+                    -4.8,
+                    21.4
+                  ],
+                  [
+                    -8.7,
+                    21.9
+                  ],
+                  [
+                    -12.9,
+                    21.9
+                  ],
+                  [
+                    -17.1,
+                    21.2
+                  ],
+                  [
+                    -21,
+                    19.7
+                  ],
+                  [
+                    -24.2,
+                    17.5
+                  ],
+                  [
+                    -26.5,
+                    14.7
+                  ],
+                  [
+                    -27.8,
+                    11.5
+                  ],
+                  [
+                    -28,
+                    8.2
+                  ],
+                  [
+                    -27.5,
+                    5
+                  ],
+                  [
+                    -26.3,
+                    2
+                  ],
+                  [
+                    -24.9,
+                    -0.7
+                  ],
+                  [
+                    -23.5,
+                    -3.3
+                  ],
+                  [
+                    -22.1,
+                    -5.7
+                  ],
+                  [
+                    -20.8,
+                    -8.1
+                  ],
+                  [
+                    -19.4,
+                    -10.6
+                  ],
+                  [
+                    -17.7,
+                    -13.2
+                  ],
+                  [
+                    -15.6,
+                    -15.6
+                  ],
+                  [
+                    -12.9,
+                    -17.9
+                  ],
+                  [
+                    -9.7,
+                    -19.7
+                  ],
+                  [
+                    -6,
+                    -20.9
+                  ],
+                  [
+                    -2,
+                    -21.3
+                  ],
+                  [
+                    2,
+                    -21
+                  ],
+                  [
+                    5.8,
+                    -20
+                  ],
+                  [
+                    9.1,
+                    -18.5
+                  ],
+                  [
+                    12.1,
+                    -16.7
+                  ],
+                  [
+                    14.7,
+                    -14.9
+                  ],
+                  [
+                    17.1,
+                    -13.1
+                  ],
+                  [
+                    19.4,
+                    -11.4
+                  ],
+                  [
+                    22,
+                    -9.8
+                  ],
+                  [
+                    24.8,
+                    -8.1
+                  ],
+                  [
+                    27.7,
+                    -6.2
+                  ],
+                  [
+                    30.6,
+                    -3.9
+                  ],
+                  [
+                    33.1,
+                    -1.1
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "middle": {
+                "component": "polygon",
+                "points": [
+                  [
+                    24.9,
+                    1
+                  ],
+                  [
+                    25.4,
+                    3.2
+                  ],
+                  [
+                    25.1,
+                    5.3
+                  ],
+                  [
+                    24,
+                    7.4
+                  ],
+                  [
+                    22.1,
+                    9.1
+                  ],
+                  [
+                    19.8,
+                    10.3
+                  ],
+                  [
+                    17.2,
+                    11.2
+                  ],
+                  [
+                    14.6,
+                    11.6
+                  ],
+                  [
+                    12.1,
+                    11.7
+                  ],
+                  [
+                    9.8,
+                    11.8
+                  ],
+                  [
+                    7.8,
+                    11.8
+                  ],
+                  [
+                    5.9,
+                    12
+                  ],
+                  [
+                    4,
+                    12.4
+                  ],
+                  [
+                    2,
+                    12.9
+                  ],
+                  [
+                    -0.3,
+                    13.4
+                  ],
+                  [
+                    -2.8,
+                    13.7
+                  ],
+                  [
+                    -5.5,
+                    13.7
+                  ],
+                  [
+                    -8.2,
+                    13.2
+                  ],
+                  [
+                    -10.6,
+                    12.3
+                  ],
+                  [
+                    -12.7,
+                    10.8
+                  ],
+                  [
+                    -14.1,
+                    9.1
+                  ],
+                  [
+                    -14.9,
+                    7
+                  ],
+                  [
+                    -15.1,
+                    4.9
+                  ],
+                  [
+                    -14.7,
+                    2.9
+                  ],
+                  [
+                    -14,
+                    1
+                  ],
+                  [
+                    -13.1,
+                    -0.7
+                  ],
+                  [
+                    -12.2,
+                    -2.3
+                  ],
+                  [
+                    -11.3,
+                    -3.9
+                  ],
+                  [
+                    -10.5,
+                    -5.4
+                  ],
+                  [
+                    -9.6,
+                    -7
+                  ],
+                  [
+                    -8.5,
+                    -8.6
+                  ],
+                  [
+                    -7.2,
+                    -10.2
+                  ],
+                  [
+                    -5.5,
+                    -11.7
+                  ],
+                  [
+                    -3.4,
+                    -12.8
+                  ],
+                  [
+                    -1.1,
+                    -13.6
+                  ],
+                  [
+                    1.5,
+                    -13.8
+                  ],
+                  [
+                    4,
+                    -13.6
+                  ],
+                  [
+                    6.4,
+                    -13
+                  ],
+                  [
+                    8.5,
+                    -12.1
+                  ],
+                  [
+                    10.4,
+                    -10.9
+                  ],
+                  [
+                    12.1,
+                    -9.7
+                  ],
+                  [
+                    13.6,
+                    -8.6
+                  ],
+                  [
+                    15.1,
+                    -7.5
+                  ],
+                  [
+                    16.7,
+                    -6.5
+                  ],
+                  [
+                    18.5,
+                    -5.4
+                  ],
+                  [
+                    20.4,
+                    -4.2
+                  ],
+                  [
+                    22.2,
+                    -2.7
+                  ],
+                  [
+                    23.8,
+                    -1
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "inner": {
+                "component": "polygon",
+                "points": [
+                  [
+                    14.7,
+                    0
+                  ],
+                  [
+                    14.9,
+                    1
+                  ],
+                  [
+                    14.8,
+                    2
+                  ],
+                  [
+                    14.3,
+                    3
+                  ],
+                  [
+                    13.4,
+                    3.7
+                  ],
+                  [
+                    12.3,
+                    4.3
+                  ],
+                  [
+                    11.1,
+                    4.7
+                  ],
+                  [
+                    9.9,
+                    4.9
+                  ],
+                  [
+                    8.7,
+                    5
+                  ],
+                  [
+                    7.7,
+                    5
+                  ],
+                  [
+                    6.8,
+                    5
+                  ],
+                  [
+                    5.9,
+                    5.1
+                  ],
+                  [
+                    5,
+                    5.3
+                  ],
+                  [
+                    4.1,
+                    5.5
+                  ],
+                  [
+                    3,
+                    5.7
+                  ],
+                  [
+                    1.8,
+                    5.9
+                  ],
+                  [
+                    0.6,
+                    5.9
+                  ],
+                  [
+                    -0.7,
+                    5.7
+                  ],
+                  [
+                    -1.8,
+                    5.2
+                  ],
+                  [
+                    -2.7,
+                    4.6
+                  ],
+                  [
+                    -3.4,
+                    3.7
+                  ],
+                  [
+                    -3.8,
+                    2.8
+                  ],
+                  [
+                    -3.9,
+                    1.8
+                  ],
+                  [
+                    -3.7,
+                    0.9
+                  ],
+                  [
+                    -3.4,
+                    0
+                  ],
+                  [
+                    -3,
+                    -0.8
+                  ],
+                  [
+                    -2.5,
+                    -1.6
+                  ],
+                  [
+                    -2.1,
+                    -2.3
+                  ],
+                  [
+                    -1.7,
+                    -3
+                  ],
+                  [
+                    -1.3,
+                    -3.7
+                  ],
+                  [
+                    -0.8,
+                    -4.5
+                  ],
+                  [
+                    -0.2,
+                    -5.2
+                  ],
+                  [
+                    0.6,
+                    -5.9
+                  ],
+                  [
+                    1.5,
+                    -6.4
+                  ],
+                  [
+                    2.6,
+                    -6.8
+                  ],
+                  [
+                    3.8,
+                    -6.9
+                  ],
+                  [
+                    5,
+                    -6.8
+                  ],
+                  [
+                    6.1,
+                    -6.5
+                  ],
+                  [
+                    7.1,
+                    -6.1
+                  ],
+                  [
+                    8,
+                    -5.5
+                  ],
+                  [
+                    8.7,
+                    -5
+                  ],
+                  [
+                    9.4,
+                    -4.5
+                  ],
+                  [
+                    10.2,
+                    -4
+                  ],
+                  [
+                    10.9,
+                    -3.5
+                  ],
+                  [
+                    11.7,
+                    -3
+                  ],
+                  [
+                    12.6,
+                    -2.4
+                  ],
+                  [
+                    13.4,
+                    -1.7
+                  ],
+                  [
+                    14.2,
+                    -0.9
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "peak": {
+            "component": "polygon",
+            "points": [
+              [
+                5,
+                -4
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "fill": "{diagram.event.stroke3}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Contour map",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Maps contour map: show the lie of the land with contour lines",
+  "category": "graphics",
+  "purposes": [
+    "Show the lie of the land with contour lines",
+    "illustrate a place, a route or a journey",
+    "draw maps, globes and location markers"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:5e7b709974ea881048bfb8349ad7802fe37c20c34261d39b21dfd11b143413e3"
+  }
+}

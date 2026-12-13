@@ -1,0 +1,105 @@
+{
+  "@part": {
+    "id": "e0ac066d-abad-5981-8b7d-9509659a06c4",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -44
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            44
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 25.71 -30.64 A 40 40 0 1 1 -37.59 -13.68 L -47.45 -17.27 L -23.83 -31.02 L -14.57 -5.3 L -24.43 -8.89 A 26 26 0 1 0 16.71 -19.92 Z",
+            "fill": "{diagram.decision.fill}",
+            "stroke": "{diagram.decision.stroke}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Circular arrow",
+        "x": 0,
+        "y": 56,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.decision.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Complex shape circular arrow: draw a circular arrow for a cycle or a refresh",
+  "category": "graphics",
+  "purposes": [
+    "Draw a circular arrow for a cycle or a refresh",
+    "draw an infographic or illustration",
+    "add stars, arrows, callouts and banners to a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:978f778df89a820abbf9e255d68ed090669d392a9325baa03aed80cde420b039"
+  }
+}

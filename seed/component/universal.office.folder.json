@@ -1,0 +1,180 @@
+{
+  "@part": {
+    "id": "1b79b3b1-93eb-5b85-be36-3e2dbcadf96c",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -42 30 L -42 -32 Q -42 -36 -38 -36 L -12 -36 Q -9 -36 -7 -33 L -3 -26 L 38 -26 Q 42 -26 42 -22 L 42 30 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "sheet": {
+            "component": "rect",
+            "x": -20,
+            "y": -24,
+            "width": 56,
+            "height": 14,
+            "radius": 1,
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "front": {
+            "component": "path",
+            "d": "M -42 30 L -38 -10 Q -37.5 -14 -34 -14 L 42 -14 Q 46 -14 45.5 -10 L 42 30 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "tab": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -40,
+                    -36
+                  ],
+                  [
+                    -8,
+                    -26
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              },
+              "label": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -22,
+                    0
+                  ],
+                  [
+                    26,
+                    18
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Folder",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.tab._text",
+      "description": "The text on the tab label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.tab.place",
+      "description": "Where the text on the tab label sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.label._text",
+      "description": "The text on the folder label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.label.place",
+      "description": "Where the text on the folder label sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Office folder: show a folder of files or a project",
+  "category": "graphics",
+  "purposes": [
+    "Show a folder of files or a project",
+    "illustrate office work, paperwork or a workplace",
+    "draw office clip art for a guide or slide"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:1582143e9806ce663c9f456ed1863c0cecd779bd8133f9204c1d9a3d04994cd6"
+  }
+}

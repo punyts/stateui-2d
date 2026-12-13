@@ -1,0 +1,146 @@
+{
+  "@part": {
+    "id": "efbabb06-9176-5564-94aa-405d852c256b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -26
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            26
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "strap": {
+            "component": "path",
+            "d": "M -40 -2 L -48 -2 L -48 6 L -40 6 M 40 -2 L 48 -2 L 48 6 L 40 6 M -22 -16 Q 0 -30 22 -16",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -36 -16 Q -40 -16 -40 -12 L -40 16 Q -40 22 -34 22 L -13 22 Q -9 22 -7 17 Q 0 8 7 17 Q 9 22 13 22 L 34 22 Q 40 22 40 16 L 40 -12 Q 40 -16 36 -16 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "visor": {
+            "component": "path",
+            "d": "M -32 -10 L 32 -10 Q 34 -10 34 -8 L 34 10 Q 34 12 32 12 L 12 12 Q 7 4 0 4 Q -7 4 -12 12 L -32 12 Q -34 12 -34 10 L -34 -8 Q -34 -10 -32 -10 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "sensors": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "circle",
+                "cx": -24,
+                "cy": -2,
+                "r": 2.2,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "right": {
+                "component": "circle",
+                "cx": 24,
+                "cy": -2,
+                "r": 2.2,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "VR headset",
+        "x": 0,
+        "y": 38,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 52; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Device vr headset: show a virtual reality headset",
+  "category": "graphics",
+  "purposes": [
+    "Show a virtual reality headset",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:bb0ca77ab974b0c319230a72be265f308418d29ba7f25945e59aeb4c641e6e3f"
+  }
+}

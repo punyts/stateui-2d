@@ -1,0 +1,165 @@
+{
+  "@part": {
+    "id": "a5dbb9a0-5500-536d-ba44-564b5db25ce5",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 0 -40 C 8 -28 24 -20 22 -2 C 22 12 12 20 0 20 C -12 20 -22 12 -22 -2 C -22 -12 -14 -18 -10 -26 C -8 -18 -4 -14 0 -12 C 2 -22 -2 -32 0 -40 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "core": {
+            "component": "path",
+            "d": "M 0 -8 C 6 -2 12 2 10 10 C 9 16 4 20 0 20 C -4 20 -9 16 -10 10 C -10 4 -6 2 -4 -4 C -2 0 0 0 0 -8 Z",
+            "fill": "{diagram.event.fill3}",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "logs": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 28,
+            "children": {
+              "a": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "rotate": 14,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "log": {
+                    "component": "rect",
+                    "x": -34,
+                    "y": -5,
+                    "width": 68,
+                    "height": 10,
+                    "radius": 5,
+                    "fill": "{diagram.event.fill2}",
+                    "stroke": "{diagram.event.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "b": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "rotate": -14,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "log": {
+                    "component": "rect",
+                    "x": -34,
+                    "y": -5,
+                    "width": 68,
+                    "height": 10,
+                    "radius": 5,
+                    "fill": "{diagram.event.fill2}",
+                    "stroke": "{diagram.event.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Campfire",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Nature campfire: draw a campfire for camping or warmth",
+  "category": "graphics",
+  "purposes": [
+    "Draw a campfire for camping or warmth",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:97a0eff9ec22dc2826d061f4c7059f46a546ca3cf3711879b6658ffd1d689436"
+  }
+}

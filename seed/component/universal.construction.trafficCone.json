@@ -1,0 +1,171 @@
+{
+  "@part": {
+    "id": "ba946666-d83c-520c-b84c-78947664a8db",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -6 -36 Q 0 -40 6 -36 L 22 30 L -22 30 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "stripes": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "upper": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -10.4,
+                    -18
+                  ],
+                  [
+                    10.4,
+                    -18
+                  ],
+                  [
+                    12.8,
+                    -8
+                  ],
+                  [
+                    -12.8,
+                    -8
+                  ]
+                ],
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "lower": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -16.2,
+                    6
+                  ],
+                  [
+                    16.2,
+                    6
+                  ],
+                  [
+                    18.6,
+                    16
+                  ],
+                  [
+                    -18.6,
+                    16
+                  ]
+                ],
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "base": {
+            "component": "rect",
+            "x": -30,
+            "y": 30,
+            "width": 60,
+            "height": 8,
+            "radius": 2,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Traffic cone",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Construction traffic cone: show a traffic cone for roadworks or caution",
+  "category": "graphics",
+  "purposes": [
+    "Show a traffic cone for roadworks or caution",
+    "illustrate building work, a site or a repair",
+    "draw hand tools, power tools and site equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b7a592026e9b59da21df9e5e883ae82b76308d0fce539b560c524f5c01e78003"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "@part": {
+    "id": "48ce9ccb-b823-5837-9993-c7d0290bb6e2",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            38,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -38,
+            0
+          ]
+        },
+        "children": {
+          "handle": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "rotate": 30,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "throat": {
+                "component": "path",
+                "d": "M -6 4 L 0 16 L 6 4",
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              },
+              "grip": {
+                "component": "rect",
+                "x": -4.5,
+                "y": 15,
+                "width": 9,
+                "height": 26,
+                "radius": 3,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "rotate": 30,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "head": {
+                "component": "ellipse",
+                "cx": 0,
+                "cy": -18,
+                "rx": 17,
+                "ry": 22,
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "strings": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "rotate": 30,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "across": {
+                "component": "path",
+                "d": "M -14 -30 L 14 -30 M -16.5 -22 L 16.5 -22 M -16.5 -14 L 16.5 -14 M -15 -6 L 15 -6",
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 0.75,
+                "cap": "round",
+                "join": "round"
+              },
+              "down": {
+                "component": "path",
+                "d": "M -8 -38 L -8 1 M 0 -40 L 0 4 M 8 -38 L 8 1",
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 0.75,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "ball": {
+            "component": "drawGroup",
+            "x": 24,
+            "y": 24,
+            "children": {
+              "body": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 8,
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "seam": {
+                "component": "path",
+                "d": "M -6 -5 Q 0 0 -6 5 M 6 -5 Q 0 0 6 5",
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Racket and ball",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 76 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Sports racket and ball: draw a racket and ball for tennis or a match",
+  "category": "graphics",
+  "purposes": [
+    "Draw a racket and ball for tennis or a match",
+    "add clip art of a sport or workout to a slide",
+    "illustrate fitness, training or a game"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ecd0fec96146e5a684880a1ddc373945733d4d3be2c8a654744752ca7e841559"
+  }
+}

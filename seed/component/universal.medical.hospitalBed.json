@@ -1,0 +1,152 @@
+{
+  "@part": {
+    "id": "33f6f35c-a651-596b-86a9-976c76fe8baf",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -50 22 L -50 -26 Q -50 -29 -47 -29 L -43 -29 Q -40 -29 -40 -26 L -40 6 L 40 6 L 40 -10 Q 40 -13 43 -13 L 47 -13 Q 50 -13 50 -10 L 50 22 L 46 22 L 46 14 L -46 14 L -46 22 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "mattress": {
+            "component": "rect",
+            "x": -40,
+            "y": -4,
+            "width": 80,
+            "height": 10,
+            "radius": 2,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "pillow": {
+            "component": "rect",
+            "x": -38,
+            "y": -13,
+            "width": 22,
+            "height": 9,
+            "radius": 4.5,
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "wheels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "head": {
+                "component": "circle",
+                "cx": -48,
+                "cy": 25,
+                "r": 4,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "foot": {
+                "component": "circle",
+                "cx": 48,
+                "cy": 25,
+                "r": 4,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Hospital bed",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Medical hospital bed: show a hospital bed for a ward or a stay",
+  "category": "graphics",
+  "purposes": [
+    "Show a hospital bed for a ward or a stay",
+    "illustrate health care, medicine or a clinic",
+    "draw medicines, instruments and care equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:8fbd3166b0fd626241a83f8fd7a6166907e6d43844050df60cc70591a0d7f80e"
+  }
+}

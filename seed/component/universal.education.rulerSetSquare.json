@@ -1,0 +1,139 @@
+{
+  "@part": {
+    "id": "3da47158-0679-52c4-a9d7-40ed8d145441",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "outer": {
+                "component": "path",
+                "d": "M -36 20 L -36 -34 L 18 20 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "inner": {
+                "component": "path",
+                "d": "M -28 12 L -28 -14 L -2 12 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "ruler": {
+            "component": "rect",
+            "x": -42,
+            "y": 20,
+            "width": 84,
+            "height": 14,
+            "radius": 1.5,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "ticks": {
+            "component": "path",
+            "d": "M -36 20 L -36 27 M -30 20 L -30 24 M -24 20 L -24 27 M -18 20 L -18 24 M -12 20 L -12 27 M -6 20 L -6 24 M 0 20 L 0 27 M 6 20 L 6 24 M 12 20 L 12 27 M 18 20 L 18 24 M 24 20 L 24 27 M 30 20 L 30 24 M 36 20 L 36 27",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.2,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Ruler and set square",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Education ruler and set square: show geometry, measuring or technical drawing",
+  "category": "graphics",
+  "purposes": [
+    "Show geometry, measuring or technical drawing",
+    "illustrate school, study or learning",
+    "draw classroom clip art for a lesson or course"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:48ec87c3700bf18db599d029f932f3b77caa0f0e14f94c19852af7b5b0fe605e"
+  }
+}

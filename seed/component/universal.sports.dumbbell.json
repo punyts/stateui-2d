@@ -1,0 +1,169 @@
+{
+  "@part": {
+    "id": "7e76eb85-2e05-5f8e-b76e-b1ccc96b032c",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -20
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            20
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "bar": {
+            "component": "rect",
+            "x": -38,
+            "y": -3,
+            "width": 76,
+            "height": 6,
+            "radius": 3,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "innerL": {
+                "component": "rect",
+                "x": -27,
+                "y": -20,
+                "width": 10,
+                "height": 40,
+                "radius": 3,
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              },
+              "outerL": {
+                "component": "rect",
+                "x": -35,
+                "y": -14,
+                "width": 8,
+                "height": 28,
+                "radius": 3,
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              },
+              "innerR": {
+                "component": "rect",
+                "x": 17,
+                "y": -20,
+                "width": 10,
+                "height": 40,
+                "radius": 3,
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              },
+              "outerR": {
+                "component": "rect",
+                "x": 27,
+                "y": -14,
+                "width": 8,
+                "height": 28,
+                "radius": 3,
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "grip": {
+            "component": "path",
+            "d": "M -10 -3 L -10 3 M -5 -3 L -5 3 M 0 -3 L 0 3 M 5 -3 L 5 3 M 10 -3 L 10 3",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Dumbbell",
+        "x": 0,
+        "y": 32,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 40; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Sports dumbbell: draw a dumbbell for strength training",
+  "category": "graphics",
+  "purposes": [
+    "Draw a dumbbell for strength training",
+    "add clip art of a sport or workout to a slide",
+    "illustrate fitness, training or a game"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:47d1bb6dbd8ba09d01da61818eb9ae3982e0f564d80375ec382880dd740e0584"
+  }
+}

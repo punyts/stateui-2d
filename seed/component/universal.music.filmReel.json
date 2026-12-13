@@ -1,0 +1,182 @@
+{
+  "@part": {
+    "id": "70af4dd0-5296-52eb-b5bc-7f3f971163f0",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "strip": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "film": {
+                "component": "path",
+                "d": "M 8 26 Q 24 36 42 30 L 44 36 Q 22 44 4 32 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "circle",
+            "cx": -8,
+            "cy": -2,
+            "r": 32,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "holes": {
+            "component": "drawGroup",
+            "x": -8,
+            "y": -2,
+            "children": {
+              "a": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -17,
+                "r": 7,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "b": {
+                "component": "circle",
+                "cx": 16.2,
+                "cy": -5.3,
+                "r": 7,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "c": {
+                "component": "circle",
+                "cx": 10,
+                "cy": 13.8,
+                "r": 7,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "d": {
+                "component": "circle",
+                "cx": -10,
+                "cy": 13.8,
+                "r": 7,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "e": {
+                "component": "circle",
+                "cx": -16.2,
+                "cy": -5.3,
+                "r": 7,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "hub": {
+            "component": "circle",
+            "cx": -8,
+            "cy": -2,
+            "r": 3.5,
+            "fill": "{diagram.system.stroke3}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Film reel",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Music film reel: draw a film reel for a movie or video",
+  "category": "graphics",
+  "purposes": [
+    "Draw a film reel for a movie or video",
+    "add clip art of music, film or a show to a slide",
+    "illustrate a concert, a playlist or a film night"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:6c2622819b092620a9b240048e0112a43319273b60547c4e1c3c3ffe5b2a5c9e"
+  }
+}

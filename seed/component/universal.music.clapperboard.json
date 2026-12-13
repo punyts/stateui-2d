@@ -1,0 +1,202 @@
+{
+  "@part": {
+    "id": "dd2d9721-2c7d-5ef0-b001-02c924ffcc3b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -34,
+            "y": -10,
+            "width": 68,
+            "height": 44,
+            "radius": 2,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "bar": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "strip": {
+                "component": "rect",
+                "x": -34,
+                "y": -20,
+                "width": 68,
+                "height": 10,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "stripes": {
+                "component": "path",
+                "d": "M -26 -20 L -20 -10 L -12 -10 L -18 -20 Z M -6 -20 L 0 -10 L 8 -10 L 2 -20 Z M 14 -20 L 20 -10 L 28 -10 L 22 -20 Z",
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          },
+          "clapper": {
+            "component": "drawGroup",
+            "x": -34,
+            "y": -20,
+            "rotate": -14,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "arm": {
+                "component": "rect",
+                "x": 0,
+                "y": -10,
+                "width": 68,
+                "height": 10,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "stripes": {
+                "component": "path",
+                "d": "M 8 -10 L 14 0 L 22 0 L 16 -10 Z M 28 -10 L 34 0 L 42 0 L 36 -10 Z M 48 -10 L 54 0 L 62 0 L 56 -10 Z",
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          },
+          "hinge": {
+            "component": "circle",
+            "cx": -31,
+            "cy": -20,
+            "r": 2.5,
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "scene": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -30,
+                    -6
+                  ],
+                  [
+                    30,
+                    30
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Clapperboard",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.scene._text",
+      "description": "The text on the board; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.scene.place",
+      "description": "Where the text on the board sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Music clapperboard: draw a clapperboard for filming or a take",
+  "category": "graphics",
+  "purposes": [
+    "Draw a clapperboard for filming or a take",
+    "add clip art of music, film or a show to a slide",
+    "illustrate a concert, a playlist or a film night"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f8aab0bfa93a02bce384e288cf9f4ed88385b7bd6c87034f959c56cb696bd97d"
+  }
+}

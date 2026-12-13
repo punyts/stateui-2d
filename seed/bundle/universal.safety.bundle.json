@@ -26,14 +26,24 @@
       "universal.safety.fireAlarm",
       "universal.safety.fireHose",
       "universal.safety.youAreHere",
-      "universal.safety.escapeRoute"
+      "universal.safety.escapeRoute",
+      "universal.safety.wetFloor",
+      "universal.safety.hotSurface",
+      "universal.safety.magneticField",
+      "universal.safety.wearGloves",
+      "universal.safety.wearEyeProtection",
+      "universal.safety.wearHearingProtection",
+      "universal.safety.noOpenFlame",
+      "universal.safety.noMobilePhones",
+      "universal.safety.eyeWashStation",
+      "universal.safety.emergencyPhone"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:94c508e59ec0c423d62c844f6639f3b7d978237f6a54486aedd0bc49062d4986"
+    "version": "1.1.0",
+    "hash": "sha256:25be3855bfd1b4f69deaa57a4007be054dbe4a17b8ef44c0b3083607984454c5"
   }
 }

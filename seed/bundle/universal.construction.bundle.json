@@ -1,0 +1,31 @@
+{
+  "@part": {
+    "id": "be37f927-e22b-5753-9c7a-bd7a894cde23",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Construction and tools",
+  "summary": "Construction and tools shapes: illustrate building work, a site or a repair, draw hand tools, power tools and site equipment",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.construction.hammer",
+      "universal.construction.wrench",
+      "universal.construction.handSaw",
+      "universal.construction.powerDrill",
+      "universal.construction.hardHat",
+      "universal.construction.trafficCone",
+      "universal.construction.ladder",
+      "universal.construction.towerCrane",
+      "universal.construction.brickWall",
+      "universal.construction.toolbox"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:848899fdf4e4711ae086014bc79bee6c34bc54a6516e3d9b0e595eebe5545d56"
+  }
+}

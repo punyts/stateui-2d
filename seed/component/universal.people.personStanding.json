@@ -1,0 +1,217 @@
+{
+  "@part": {
+    "id": "a24a05e8-c96b-5671-a7ce-85c668cd9055",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            18,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -18,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -12,
+            "y": -21,
+            "width": 24,
+            "height": 30,
+            "radius": 8,
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5
+          },
+          "limbs": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "legL": {
+                "component": "drawGroup",
+                "x": -5.5,
+                "y": 4,
+                "rotate": 3,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "limb": {
+                    "component": "rect",
+                    "x": -4.25,
+                    "y": -2.12,
+                    "width": 8.5,
+                    "height": 36,
+                    "radius": 4.25,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "legR": {
+                "component": "drawGroup",
+                "x": 5.5,
+                "y": 4,
+                "rotate": -3,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "limb": {
+                    "component": "rect",
+                    "x": -4.25,
+                    "y": -2.12,
+                    "width": 8.5,
+                    "height": 36,
+                    "radius": 4.25,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "armL": {
+                "component": "drawGroup",
+                "x": -12,
+                "y": -16,
+                "rotate": 10,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "limb": {
+                    "component": "rect",
+                    "x": -3.25,
+                    "y": -1.62,
+                    "width": 6.5,
+                    "height": 25,
+                    "radius": 3.25,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "armR": {
+                "component": "drawGroup",
+                "x": 12,
+                "y": -16,
+                "rotate": -10,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "limb": {
+                    "component": "rect",
+                    "x": -3.25,
+                    "y": -1.62,
+                    "width": 6.5,
+                    "height": 25,
+                    "radius": 3.25,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          },
+          "head": {
+            "component": "circle",
+            "cx": 0,
+            "cy": -31,
+            "r": 9,
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Person standing",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 36 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "People person standing: draw a standing person for a role or a user",
+  "category": "graphics",
+  "purposes": [
+    "Draw a standing person for a role or a user",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b9ed58299bcd9220413a6f3abb7396579513292c0b5fbfe254b9321b22ce0305"
+  }
+}

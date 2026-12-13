@@ -1,0 +1,204 @@
+{
+  "@part": {
+    "id": "07045aa7-f108-5d1e-81f9-12969deeb4e3",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "neck": {
+            "component": "drawGroup",
+            "x": -6,
+            "y": 9,
+            "rotate": 30,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "neck": {
+                "component": "rect",
+                "x": -3.5,
+                "y": -50,
+                "width": 7,
+                "height": 40,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "head": {
+                "component": "rect",
+                "x": -6,
+                "y": -62,
+                "width": 12,
+                "height": 14,
+                "radius": 3,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": -6,
+            "y": 9,
+            "rotate": 30,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "body": {
+                "component": "path",
+                "d": "M 0 -16 C 11 -16 15 -9 13 -1 C 12 4 19 6 19 18 C 19 29 10 36 0 36 C -10 36 -19 29 -19 18 C -19 6 -12 4 -13 -1 C -15 -9 -11 -16 0 -16 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "details": {
+            "component": "drawGroup",
+            "x": -6,
+            "y": 9,
+            "rotate": 30,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "hole": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 6,
+                "r": 5.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "bridge": {
+                "component": "rect",
+                "x": -7,
+                "y": 22.25,
+                "width": 14,
+                "height": 3.5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "strings": {
+            "component": "drawGroup",
+            "x": -6,
+            "y": 9,
+            "rotate": 30,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "strings": {
+                "component": "path",
+                "d": "M -1.5 -50 L -1.5 24 M 1.5 -50 L 1.5 24",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 0.6,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Guitar",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Music guitar: draw an acoustic guitar for music or a band",
+  "category": "graphics",
+  "purposes": [
+    "Draw an acoustic guitar for music or a band",
+    "add clip art of music, film or a show to a slide",
+    "illustrate a concert, a playlist or a film night"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:038083b0f60678846f5578e99250d8f4988c2a12b96d7c50bc1f17aad46dfd98"
+  }
+}

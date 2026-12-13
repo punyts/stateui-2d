@@ -1,0 +1,140 @@
+{
+  "@part": {
+    "id": "5ec7c70e-28c8-5dcc-bd03-048abac597b3",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "ellipse",
+            "cx": 0,
+            "cy": 0,
+            "rx": 50,
+            "ry": 30,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "tiers": {
+            "component": "ellipse",
+            "cx": 0,
+            "cy": 0,
+            "rx": 41,
+            "ry": 23,
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          },
+          "field": {
+            "component": "rect",
+            "x": -29,
+            "y": -14,
+            "width": 58,
+            "height": 28,
+            "radius": 12,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "markings": {
+            "component": "path",
+            "d": "M 0 -14 L 0 14 M 6 0 A 6 6 0 1 0 -6 0 A 6 6 0 1 0 6 0",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.2,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Stadium",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Building stadium: draw a stadium for sport or a big event",
+  "category": "graphics",
+  "purposes": [
+    "Draw a stadium for sport or a big event",
+    "mark a place, venue or site on a map or plan",
+    "draw houses, offices, shops, schools and landmarks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e00df0883e72752fed326a082b7e7535f9d226d791e7d4bb36b506ad4083f5e6"
+  }
+}

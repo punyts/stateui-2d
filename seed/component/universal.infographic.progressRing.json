@@ -53,6 +53,29 @@
             "fill": "{diagram.step.fill3}",
             "stroke": "{diagram.step.stroke3}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "value": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -20,
+                    -11
+                  ],
+                  [
+                    20,
+                    11
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 10,
+                "fill": "{diagram.step.text}"
+              }
+            }
           }
         }
       },
@@ -105,6 +128,14 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.value._text",
+      "description": "The text on the value; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.value.place",
+      "description": "Where the text on the value sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Infographic progress ring: show how far along a task is as a ring",
@@ -115,7 +146,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:68d835802ed38359967e6c9d91aed00cb84a63d508b9eb91cb21b98ee0ad3c3d"
+    "version": "1.1.0",
+    "hash": "sha256:1ac5377fb4a1e86ea9802418d91e7e9114f09baebf9fe438e2888a49b328bcf6"
   }
 }

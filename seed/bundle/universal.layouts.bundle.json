@@ -1,0 +1,35 @@
+{
+  "@part": {
+    "id": "123f6b94-63fa-54e7-97ee-45a7cc5c3ae0",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Infographic layouts",
+  "summary": "Infographic layouts shapes: lay out a slide as an infographic with words on it, show sets, cycles, steps or a plan as a slide figure",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.layouts.venn2",
+      "universal.layouts.venn3",
+      "universal.layouts.cycle3",
+      "universal.layouts.cycle4",
+      "universal.layouts.cycle5",
+      "universal.layouts.cycle6",
+      "universal.layouts.hubSpokes",
+      "universal.layouts.timelineRibbon",
+      "universal.layouts.stepArrows",
+      "universal.layouts.matrix2x2",
+      "universal.layouts.swotGrid",
+      "universal.layouts.comparisonScale",
+      "universal.layouts.roadmapRoad",
+      "universal.layouts.mindMapNode"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d0998700bfce213c59cfb931338225df1c89d5eec41f170543883eaace549674"
+  }
+}

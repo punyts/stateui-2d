@@ -1,0 +1,132 @@
+{
+  "@part": {
+    "id": "13696a5e-d327-5399-934c-737b9f9db923",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -28
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            28
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "loops": {
+            "component": "path",
+            "d": "M -32 -14 C -52 -16 -52 12 -32 10 M 32 -14 C 52 -16 52 12 32 10",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -32 -16 Q 0 -26 32 -16 L 33 12 Q 0 28 -33 12 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "pleats": {
+            "component": "path",
+            "d": "M -30 -6 Q 0 -14 30 -6 M -31 3 Q 0 -4 31 3 M -31 11 Q 0 6 31 11",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "wire": {
+            "component": "path",
+            "d": "M -10 -19 Q 0 -21.5 10 -19",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Face mask",
+        "x": 0,
+        "y": 40,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 56; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Medical face mask: show a face mask that guards against germs",
+  "category": "graphics",
+  "purposes": [
+    "Show a face mask that guards against germs",
+    "illustrate health care, medicine or a clinic",
+    "draw medicines, instruments and care equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:28d6a66865cfadce377e0c86aeeafd1e1ef019fd382fcf8b5405d8ba52911e87"
+  }
+}

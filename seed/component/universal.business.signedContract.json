@@ -1,0 +1,285 @@
+{
+  "@part": {
+    "id": "d517a60c-0d46-5821-af50-48b94b4dc054",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -44
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            44
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -30,
+            "y": -42,
+            "width": 60,
+            "height": 84,
+            "radius": 2,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "clauses": {
+            "component": "path",
+            "d": "M -22 -24 L 22 -24 M -22 -16 L 22 -16 M -22 -8 L 22 -8 M -22 0 L 10 0",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "signature": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "line": {
+                "component": "path",
+                "d": "M -24 26 L 4 26",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "scrawl": {
+                "component": "path",
+                "d": "M -22 22 C -18 10 -14 26 -10 16 C -8 10 -6 24 -2 18 C 0 15 2 20 4 18",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "seal": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "ribbons": {
+                "component": "path",
+                "d": "M 14 24 L 10 38 L 16 34 L 19 40 L 20 25 Z M 24 25 L 25 40 L 28 34 L 34 38 L 30 24 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "rosette": {
+                "component": "polygon",
+                "points": [
+                  [
+                    22,
+                    7
+                  ],
+                  [
+                    24.72,
+                    9.63
+                  ],
+                  [
+                    28.47,
+                    9.1
+                  ],
+                  [
+                    29.12,
+                    12.83
+                  ],
+                  [
+                    32.46,
+                    14.6
+                  ],
+                  [
+                    30.8,
+                    18
+                  ],
+                  [
+                    32.46,
+                    21.4
+                  ],
+                  [
+                    29.12,
+                    23.17
+                  ],
+                  [
+                    28.47,
+                    26.9
+                  ],
+                  [
+                    24.72,
+                    26.37
+                  ],
+                  [
+                    22,
+                    29
+                  ],
+                  [
+                    19.28,
+                    26.37
+                  ],
+                  [
+                    15.53,
+                    26.9
+                  ],
+                  [
+                    14.88,
+                    23.17
+                  ],
+                  [
+                    11.54,
+                    21.4
+                  ],
+                  [
+                    13.2,
+                    18
+                  ],
+                  [
+                    11.54,
+                    14.6
+                  ],
+                  [
+                    14.88,
+                    12.83
+                  ],
+                  [
+                    15.53,
+                    9.1
+                  ],
+                  [
+                    19.28,
+                    9.63
+                  ]
+                ],
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "core": {
+                "component": "circle",
+                "cx": 22,
+                "cy": 18,
+                "r": 5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "title": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -22,
+                    -38
+                  ],
+                  [
+                    22,
+                    -29
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Signed contract",
+        "x": 0,
+        "y": 56,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.title._text",
+      "description": "The text on the contract title; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.title.place",
+      "description": "Where the text on the contract title sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Business signed contract: show a signed contract or agreement",
+  "category": "graphics",
+  "purposes": [
+    "Show a signed contract or agreement",
+    "illustrate money, payments or a business deal",
+    "draw finance clip art for a slide or report"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:95bdec01008a1a0d7b44780840fa59210d5dc73b87ce9e5135f8596d2a2a74be"
+  }
+}

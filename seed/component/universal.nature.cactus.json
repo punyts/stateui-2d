@@ -1,0 +1,163 @@
+{
+  "@part": {
+    "id": "f26e52e7-80b6-5547-8a4c-486c85876a56",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -44
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            44
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "arms": {
+            "component": "path",
+            "d": "M -8 6 L -18 6 A 6 6 0 0 1 -24 0 L -24 -16 A 5 5 0 0 1 -14 -16 L -14 -4 L -8 -4 Z M 8 -2 L 18 -2 A 6 6 0 0 0 24 -8 L 24 -22 A 5 5 0 0 0 14 -22 L 14 -12 L 8 -12 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -9 26 L -9 -32 A 9 9 0 0 1 9 -32 L 9 26 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "spines": {
+            "component": "path",
+            "d": "M -3 -30 L -3 -26 M 3 -20 L 3 -16 M -3 -8 L -3 -4 M 3 4 L 3 8 M -3 14 L -3 18 M -19 -12 L -19 -8 M 19 -18 L 19 -14",
+            "fill": "transparent",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "pot": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "rim": {
+                "component": "rect",
+                "x": -18,
+                "y": 24,
+                "width": 36,
+                "height": 6,
+                "radius": 1,
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "base": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -15,
+                    30
+                  ],
+                  [
+                    15,
+                    30
+                  ],
+                  [
+                    11,
+                    44
+                  ],
+                  [
+                    -11,
+                    44
+                  ]
+                ],
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Cactus",
+        "x": 0,
+        "y": 56,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Nature cactus: draw a cactus for a desert or dry land",
+  "category": "graphics",
+  "purposes": [
+    "Draw a cactus for a desert or dry land",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:cd2d198e9002b71bae8758301a455e90906e2aeac5670aa61cfaa5440f20703e"
+  }
+}

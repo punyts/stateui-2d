@@ -1,0 +1,424 @@
+{
+  "@part": {
+    "id": "bb801825-0336-5c38-8f65-130002e3cc97",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -22
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            22
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -51,
+            "y": -21,
+            "width": 102,
+            "height": 42,
+            "radius": 4,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "keys": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "r0ka": {
+                "component": "rect",
+                "x": -44,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r0kb": {
+                "component": "rect",
+                "x": -35,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r0kc": {
+                "component": "rect",
+                "x": -26,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r0kd": {
+                "component": "rect",
+                "x": -17,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r0ke": {
+                "component": "rect",
+                "x": -8,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r0kf": {
+                "component": "rect",
+                "x": 1,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r0kg": {
+                "component": "rect",
+                "x": 10,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r0kh": {
+                "component": "rect",
+                "x": 19,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r0ki": {
+                "component": "rect",
+                "x": 28,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r0kj": {
+                "component": "rect",
+                "x": 37,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r1ka": {
+                "component": "rect",
+                "x": -39.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r1kb": {
+                "component": "rect",
+                "x": -30.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r1kc": {
+                "component": "rect",
+                "x": -21.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r1kd": {
+                "component": "rect",
+                "x": -12.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r1ke": {
+                "component": "rect",
+                "x": -3.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r1kf": {
+                "component": "rect",
+                "x": 5.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r1kg": {
+                "component": "rect",
+                "x": 14.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r1kh": {
+                "component": "rect",
+                "x": 23.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r1ki": {
+                "component": "rect",
+                "x": 32.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r2ka": {
+                "component": "rect",
+                "x": -35,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r2kb": {
+                "component": "rect",
+                "x": -26,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r2kc": {
+                "component": "rect",
+                "x": -17,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r2kd": {
+                "component": "rect",
+                "x": -8,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r2ke": {
+                "component": "rect",
+                "x": 1,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r2kf": {
+                "component": "rect",
+                "x": 10,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r2kg": {
+                "component": "rect",
+                "x": 19,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "r2kh": {
+                "component": "rect",
+                "x": 28,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "spacebar": {
+            "component": "rect",
+            "x": -23,
+            "y": 11.5,
+            "width": 46,
+            "height": 5,
+            "radius": 1,
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Keyboard",
+        "x": 0,
+        "y": 34,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 44; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Device keyboard: show a computer keyboard for typing",
+  "category": "graphics",
+  "purposes": [
+    "Show a computer keyboard for typing",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:960ec8f76f52dc3031454ea472c3bfb5178d5f4c6c53b14f585f08a9a6bf7507"
+  }
+}

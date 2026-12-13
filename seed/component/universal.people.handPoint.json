@@ -1,0 +1,158 @@
+{
+  "@part": {
+    "id": "7917beb8-85c5-5d41-81eb-12e65b6fd922",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -22
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            22
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "cuff": {
+            "component": "rect",
+            "x": -40,
+            "y": -11,
+            "width": 12,
+            "height": 30,
+            "radius": 2,
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "index": {
+                "component": "rect",
+                "x": -3,
+                "y": -11.5,
+                "width": 42,
+                "height": 9,
+                "radius": 4.5,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              },
+              "fist": {
+                "component": "rect",
+                "x": -29,
+                "y": -10,
+                "width": 30,
+                "height": 28,
+                "radius": 9,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              },
+              "thumb": {
+                "component": "rect",
+                "x": -19,
+                "y": -16,
+                "width": 18,
+                "height": 8,
+                "radius": 4,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "folds": {
+            "component": "path",
+            "d": "M -6 2 L 4 2 M -6 9 L 3 9 M -6 16 L 1 16",
+            "fill": "transparent",
+            "stroke": "{diagram.actor.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Pointing hand",
+        "x": 0,
+        "y": 34,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 44; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "People pointing hand: draw a hand pointing the way or at a detail",
+  "category": "graphics",
+  "purposes": [
+    "Draw a hand pointing the way or at a detail",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ef6e646615b8eca3e3aedf6690675d6572602fbbd11614da9d972c32a4caf1b5"
+  }
+}

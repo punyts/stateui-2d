@@ -1,0 +1,206 @@
+{
+  "@part": {
+    "id": "27b3bacf-432b-5c6f-9f52-a4a84fa90cd6",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -34,
+            "y": -34,
+            "width": 68,
+            "height": 62,
+            "radius": 4,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "door": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "panel": {
+                "component": "rect",
+                "x": -27,
+                "y": -27,
+                "width": 54,
+                "height": 48,
+                "radius": 2,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "hinges": {
+                "component": "path",
+                "d": "M -27 -18 L -31 -18 M -27 12 L -31 12",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              },
+              "handle": {
+                "component": "path",
+                "d": "M 16 -11 L 16 5",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "dial": {
+            "component": "drawGroup",
+            "x": -4,
+            "y": -3,
+            "children": {
+              "wheel": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 11,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hub": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 3,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "ticks": {
+                "component": "path",
+                "d": "M 0.00 -7.70 L 0.00 -11.00 M 5.44 -5.44 L 7.78 -7.78 M 7.70 0.00 L 11.00 0.00 M 5.44 5.44 L 7.78 7.78 M 0.00 7.70 L 0.00 11.00 M -5.44 5.44 L -7.78 7.78 M -7.70 0.00 L -11.00 0.00 M -5.44 -5.44 L -7.78 -7.78",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "feet": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "rect",
+                "x": -29,
+                "y": 28,
+                "width": 10,
+                "height": 6,
+                "fill": "{diagram.system.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "right": {
+                "component": "rect",
+                "x": 19,
+                "y": 28,
+                "width": 10,
+                "height": 6,
+                "fill": "{diagram.system.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Safe",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Business safe: show a safe for secure savings or assets",
+  "category": "graphics",
+  "purposes": [
+    "Show a safe for secure savings or assets",
+    "illustrate money, payments or a business deal",
+    "draw finance clip art for a slide or report"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:53ad2572e0e0532f8338d9e91124752266c887b3c5c9603f76bf7b2cb37c3d5a"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "@part": {
+    "id": "1bcdb7e6-c876-5f0d-9032-143e79d25518",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Education and school",
+  "summary": "Education and school shapes: illustrate school, study or learning, draw classroom clip art for a lesson or course",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.education.graduationCap",
+      "universal.education.diploma",
+      "universal.education.chalkboard",
+      "universal.education.openBook",
+      "universal.education.backpack",
+      "universal.education.rulerSetSquare",
+      "universal.education.globeStand",
+      "universal.education.schoolBus",
+      "universal.education.appleOnBooks",
+      "universal.education.pencilCup"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e08d04758676c1c7d62f7f4a8d3e7daba32dec966ff0f108a315a43d57667434"
+  }
+}

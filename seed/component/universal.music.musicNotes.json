@@ -1,0 +1,182 @@
+{
+  "@part": {
+    "id": "ace25244-d7db-53db-a080-d6b4ad68d5f1",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "drawGroup",
+                "x": -17,
+                "y": 22,
+                "rotate": -20,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "head": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7.5,
+                    "ry": 5.5,
+                    "fill": "{diagram.system.fill}",
+                    "stroke": "{diagram.system.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "right": {
+                "component": "drawGroup",
+                "x": 19,
+                "y": 16,
+                "rotate": -20,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "head": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7.5,
+                    "ry": 5.5,
+                    "fill": "{diagram.system.fill}",
+                    "stroke": "{diagram.system.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          },
+          "stems": {
+            "component": "path",
+            "d": "M -10.5 20 L -10.5 -22 M 25.5 14 L 25.5 -28",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "beam": {
+            "component": "polygon",
+            "points": [
+              [
+                -11.75,
+                -22
+              ],
+              [
+                26.75,
+                -28
+              ],
+              [
+                26.75,
+                -20
+              ],
+              [
+                -11.75,
+                -14
+              ]
+            ],
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Music notes",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Music music notes: draw music notes for a song or sound",
+  "category": "graphics",
+  "purposes": [
+    "Draw music notes for a song or sound",
+    "add clip art of music, film or a show to a slide",
+    "illustrate a concert, a playlist or a film night"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f2b3000efaf86b5b1e7ce0342a761753e7ddd73a0bc7c612f78c94d13139c1d2"
+  }
+}

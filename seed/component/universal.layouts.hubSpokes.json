@@ -1,0 +1,417 @@
+{
+  "@part": {
+    "id": "c25fe947-9946-55d9-a895-792fa3a5e366",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "spokes": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "spokeA": {
+                "component": "polyline",
+                "points": [
+                  [
+                    0,
+                    3.5
+                  ],
+                  [
+                    0,
+                    -34.5
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "spokeB": {
+                "component": "polyline",
+                "points": [
+                  [
+                    0,
+                    3.5
+                  ],
+                  [
+                    36.14,
+                    -8.24
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "spokeC": {
+                "component": "polyline",
+                "points": [
+                  [
+                    0,
+                    3.5
+                  ],
+                  [
+                    22.34,
+                    34.24
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "spokeD": {
+                "component": "polyline",
+                "points": [
+                  [
+                    0,
+                    3.5
+                  ],
+                  [
+                    -22.34,
+                    34.24
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "spokeE": {
+                "component": "polyline",
+                "points": [
+                  [
+                    0,
+                    3.5
+                  ],
+                  [
+                    -36.14,
+                    -8.24
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 3.5,
+            "r": 17,
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "ends": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "endA": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -34.5,
+                "r": 13,
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "endB": {
+                "component": "circle",
+                "cx": 36.14,
+                "cy": -8.24,
+                "r": 13,
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "endC": {
+                "component": "circle",
+                "cx": 22.34,
+                "cy": 34.24,
+                "r": 13,
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "endD": {
+                "component": "circle",
+                "cx": -22.34,
+                "cy": 34.24,
+                "r": 13,
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "endE": {
+                "component": "circle",
+                "cx": -36.14,
+                "cy": -8.24,
+                "r": 13,
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "hub": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -13,
+                    -4.5
+                  ],
+                  [
+                    13,
+                    11.5
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "endA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -10,
+                    -41.5
+                  ],
+                  [
+                    10,
+                    -27.5
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "endB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    26.14,
+                    -15.24
+                  ],
+                  [
+                    46.14,
+                    -1.24
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "endC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    12.34,
+                    27.24
+                  ],
+                  [
+                    32.34,
+                    41.24
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "endD": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -32.34,
+                    27.24
+                  ],
+                  [
+                    -12.34,
+                    41.24
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "endE": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -46.14,
+                    -15.24
+                  ],
+                  [
+                    -26.14,
+                    -1.24
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Hub and spokes",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.hub._text",
+      "description": "The text on the hub; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.hub.place",
+      "description": "Where the text on the hub sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.endA._text",
+      "description": "The text on the first spoke; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.endA.place",
+      "description": "Where the text on the first spoke sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.endB._text",
+      "description": "The text on the second spoke; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.endB.place",
+      "description": "Where the text on the second spoke sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.endC._text",
+      "description": "The text on the third spoke; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.endC.place",
+      "description": "Where the text on the third spoke sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.endD._text",
+      "description": "The text on the fourth spoke; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.endD.place",
+      "description": "Where the text on the fourth spoke sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.endE._text",
+      "description": "The text on the fifth spoke; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.endE.place",
+      "description": "Where the text on the fifth spoke sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Layouts hub and spokes: show a central idea linked to five around it",
+  "category": "graphics",
+  "purposes": [
+    "Show a central idea linked to five around it",
+    "lay out a slide as an infographic with words on it",
+    "show sets, cycles, steps or a plan as a slide figure"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:886718a0129ccb7d7e5254ba512025e0390327ecb231bfbdccac71db194e449f"
+  }
+}

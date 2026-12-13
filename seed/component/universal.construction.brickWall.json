@@ -1,0 +1,164 @@
+{
+  "@part": {
+    "id": "462d9e15-e815-507f-a6e7-efe056a0dba2",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -46,
+            "y": -30,
+            "width": 92,
+            "height": 60,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "accents": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "a": {
+                "component": "rect",
+                "x": -46,
+                "y": -30,
+                "width": 23,
+                "height": 12,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "b": {
+                "component": "rect",
+                "x": 11.5,
+                "y": -18,
+                "width": 23,
+                "height": 12,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "c": {
+                "component": "rect",
+                "x": -34.5,
+                "y": 6,
+                "width": 23,
+                "height": 12,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "d": {
+                "component": "rect",
+                "x": 23,
+                "y": 18,
+                "width": 23,
+                "height": 12,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "mortar": {
+            "component": "path",
+            "d": "M -46 -18 L 46 -18 M -46 -6 L 46 -6 M -46 6 L 46 6 M -46 18 L 46 18 M -23 -30 L -23 -18 M 0 -30 L 0 -18 M 23 -30 L 23 -18 M -34.5 -18 L -34.5 -6 M -11.5 -18 L -11.5 -6 M 11.5 -18 L 11.5 -6 M 34.5 -18 L 34.5 -6 M -23 -6 L -23 6 M 0 -6 L 0 6 M 23 -6 L 23 6 M -34.5 6 L -34.5 18 M -11.5 6 L -11.5 18 M 11.5 6 L 11.5 18 M 34.5 6 L 34.5 18 M -23 18 L -23 30 M 0 18 L 0 30 M 23 18 L 23 30",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Brick wall",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Construction brick wall: show a brick wall for building or a barrier",
+  "category": "graphics",
+  "purposes": [
+    "Show a brick wall for building or a barrier",
+    "illustrate building work, a site or a repair",
+    "draw hand tools, power tools and site equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:fad55ce88010adf043145fc42442114823e4ee599e070e7e1639520cc9b114e4"
+  }
+}

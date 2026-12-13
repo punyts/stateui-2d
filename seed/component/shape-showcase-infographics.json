@@ -126,7 +126,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "82 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -138,7 +138,7 @@
             "children": {
               "intro": {
                 "component": "markdown",
-                "_text": "82 of the shapes org's 658 shapes, in 7 notations, drawn in a `drawing`. Pick a notation in the menu or below. The other notations are in *Software and process shapes* (`shape-showcase-software`) and *Electrical and electronic shapes* (`shape-showcase-engineering`) and *Mechanical, plant and complex shapes* (`shape-showcase-mechanical`) and *Places, people and planning shapes* (`shape-showcase-places`) and *Clip art* (`shape-showcase-clipart`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
+                "_text": "104 of the shapes org's 841 shapes, in 7 notations, drawn in a `drawing`. Pick a notation in the menu or below. The other notations are in *Software and process shapes* (`shape-showcase-software`) and *Electrical and electronic shapes* (`shape-showcase-engineering`) and *Mechanical, plant and complex shapes* (`shape-showcase-mechanical`) and *Places, people and planning shapes* (`shape-showcase-places`) and *Clip art* (`shape-showcase-clipart`) and *Layouts, people and work* (`shape-showcase-work`) and *Maps, animals, tools and pastimes* (`shape-showcase-world`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
               },
               "notations": {
                 "component": "panel",
@@ -157,7 +157,7 @@
                       "count": {
                         "component": "stat",
                         "_label": "Shapes",
-                        "value": 16
+                        "value": 20
                       },
                       "open": {
                         "component": "link",
@@ -174,7 +174,7 @@
                       "count": {
                         "component": "stat",
                         "_label": "Shapes",
-                        "value": 10
+                        "value": 14
                       },
                       "open": {
                         "component": "link",
@@ -225,7 +225,7 @@
                       "count": {
                         "component": "stat",
                         "_label": "Shapes",
-                        "value": 12
+                        "value": 19
                       },
                       "open": {
                         "component": "link",
@@ -242,7 +242,7 @@
                       "count": {
                         "component": "stat",
                         "_label": "Shapes",
-                        "value": 10
+                        "value": 17
                       },
                       "open": {
                         "component": "link",
@@ -384,7 +384,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "82 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -393,7 +393,7 @@
           "content": {
             "component": "panel",
             "_title": "Infographic figures",
-            "_description": "16 shapes: draw an infographic figure for a slide or report, show levels, stages, scores or awards as a picture. Press a shape to see what it is.",
+            "_description": "20 shapes: draw an infographic figure for a slide or report, show levels, stages, scores or awards as a picture. Press a shape to see what it is.",
             "layout": {
               "type": "column",
               "gap": "md"
@@ -1080,7 +1080,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show a score or level on a dial.\n\nColour slot **step**, drawn 100 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show a score or level on a dial.\n\nColour slot **step**, drawn 100 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `min` on the lowest value, `value` on the value, `max` on the highest value. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -1108,6 +1108,23 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "min": {
+                                        "_text": "1"
+                                      },
+                                      "value": {
+                                        "_text": "2"
+                                      },
+                                      "max": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -1141,7 +1158,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show how full something is as a battery.\n\nColour slot **step**, drawn 100 × 52 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show how full something is as a battery.\n\nColour slot **step**, drawn 100 × 52 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `level` on the level. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -1169,6 +1186,17 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "level": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -1263,7 +1291,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show how far along a task is as a ring.\n\nColour slot **step**, drawn 80 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show how far along a task is as a ring.\n\nColour slot **step**, drawn 80 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `value` on the value. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -1291,6 +1319,332 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "value": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "donutSegments": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Donut chart",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details._title",
+                          "value": "Donut chart"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details._subtitle",
+                          "value": "universal.infographic.donutSegments"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details.children.about._text",
+                          "value": "Show four shares of a whole as a donut.\n\nColour slot **step**, drawn 76 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `segmentA` on the first share, `segmentB` on the second share, `segmentC` on the third share, `segmentD` on the fourth share. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Donut chart",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -56,
+                          "width": 120,
+                          "height": 112
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.infographic.donutSegments",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "segmentA": {
+                                        "_text": "1"
+                                      },
+                                      "segmentB": {
+                                        "_text": "2"
+                                      },
+                                      "segmentC": {
+                                        "_text": "3"
+                                      },
+                                      "segmentD": {
+                                        "_text": "4"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "radialBars": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Radial bars",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details._title",
+                          "value": "Radial bars"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details._subtitle",
+                          "value": "universal.infographic.radialBars"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details.children.about._text",
+                          "value": "Compare three values as arcs round a centre.\n\nColour slot **step**, drawn 84 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `barA` on the outer bar, `barB` on the middle bar, `barC` on the inner bar. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Radial bars",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -60,
+                          "width": 120,
+                          "height": 120
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.infographic.radialBars",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "barA": {
+                                        "_text": "1"
+                                      },
+                                      "barB": {
+                                        "_text": "2"
+                                      },
+                                      "barC": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "stepProgress": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Step progress",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details._title",
+                          "value": "Step progress"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details._subtitle",
+                          "value": "universal.infographic.stepProgress"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details.children.about._text",
+                          "value": "Show which of five steps a process has reached.\n\nColour slot **step**, drawn 124 × 14 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `stepA` on the first step, `stepB` on the second step, `stepC` on the third step, `stepD` on the fourth step, `stepE` on the fifth step. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Step progress",
+                        "viewBox": {
+                          "x": -70,
+                          "y": -40,
+                          "width": 140,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.infographic.stepProgress",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "stepA": {
+                                        "_text": "1"
+                                      },
+                                      "stepB": {
+                                        "_text": "2"
+                                      },
+                                      "stepC": {
+                                        "_text": "3"
+                                      },
+                                      "stepD": {
+                                        "_text": "4"
+                                      },
+                                      "stepE": {
+                                        "_text": "5"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "numberedPin": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Numbered pin",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details._title",
+                          "value": "Numbered pin"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details._subtitle",
+                          "value": "universal.infographic.numberedPin"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.infographic.children.content.children.details.children.about._text",
+                          "value": "Mark a numbered place on a map with a pin.\n\nColour slot **step**, drawn 46 × 78 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `number` on the number. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Numbered pin",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -47,
+                          "width": 120,
+                          "height": 94
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.infographic.numberedPin",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "number": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -1658,7 +2012,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "82 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -1667,7 +2021,7 @@
           "content": {
             "component": "panel",
             "_title": "Data pictograms",
-            "_description": "10 shapes: add a pictogram beside a figure or a heading, illustrate data, money, places or steps. Press a shape to see what it is.",
+            "_description": "14 shapes: add a pictogram beside a figure or a heading, illustrate data, money, places or steps. Press a shape to see what it is.",
             "layout": {
               "type": "column",
               "gap": "md"
@@ -2040,7 +2394,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.pictogram.children.content.children.details.children.about._text",
-                          "value": "Show a conversation, feedback or a chat.\n\nColour slot **data**, drawn 100 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show a conversation, feedback or a chat.\n\nColour slot **data**, drawn 100 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `reply` on the reply, `message` on the message. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -2068,6 +2422,20 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "reply": {
+                                        "_text": "1"
+                                      },
+                                      "message": {
+                                        "_text": "2"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -2223,7 +2591,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.pictogram.children.content.children.details.children.about._text",
-                          "value": "Show choices, options or a hand of cards.\n\nColour slot **data**, drawn 96 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show choices, options or a hand of cards.\n\nColour slot **data**, drawn 96 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `cardC` on the back card, `cardB` on the middle card, `cardA` on the front card. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -2251,6 +2619,23 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "cardC": {
+                                        "_text": "1"
+                                      },
+                                      "cardB": {
+                                        "_text": "2"
+                                      },
+                                      "cardA": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -2322,6 +2707,300 @@
                                       },
                                       "pieceB": {
                                         "_text": "2"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "pieSlices": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Pie chart",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details._title",
+                          "value": "Pie chart"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details._subtitle",
+                          "value": "universal.pictogram.pieSlices"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details.children.about._text",
+                          "value": "Show the shares of a whole as a pie in three.\n\nColour slot **data**, drawn 84 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `sliceA` on the largest share, `sliceB` on the second share, `sliceC` on the smallest share. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Pie chart",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -50,
+                          "width": 120,
+                          "height": 100
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.pictogram.pieSlices",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "sliceA": {
+                                        "_text": "1"
+                                      },
+                                      "sliceB": {
+                                        "_text": "2"
+                                      },
+                                      "sliceC": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "lineChartBadge": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Line chart badge",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details._title",
+                          "value": "Line chart badge"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details._subtitle",
+                          "value": "universal.pictogram.lineChartBadge"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details.children.about._text",
+                          "value": "Show a trend or a metric as a line chart badge.\n\nColour slot **data**, drawn 80 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `title` on the metric. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Line chart badge",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -44,
+                          "width": 120,
+                          "height": 88
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.pictogram.lineChartBadge",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "title": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "personRow": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "People count",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details._title",
+                          "value": "People count"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details._subtitle",
+                          "value": "universal.pictogram.personRow"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details.children.about._text",
+                          "value": "Count people as a row of ten figures.\n\nColour slot **data**, drawn 104 × 32 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `count` on the count. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "People count",
+                        "viewBox": {
+                          "x": -70,
+                          "y": -40,
+                          "width": 140,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.pictogram.personRow",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "count": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "percentageRing": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Percentage ring",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details._title",
+                          "value": "Percentage ring"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details._subtitle",
+                          "value": "universal.pictogram.percentageRing"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.pictogram.children.content.children.details.children.about._text",
+                          "value": "Show a percentage as a ring filled part way.\n\nColour slot **data**, drawn 84 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `percent` on the percentage. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Percentage ring",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -50,
+                          "width": 120,
+                          "height": 100
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.pictogram.percentageRing",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "percent": {
+                                        "_text": "1"
                                       }
                                     }
                                   }
@@ -2449,7 +3128,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "82 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -3331,7 +4010,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "82 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -4213,7 +4892,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "82 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -4222,7 +4901,7 @@
           "content": {
             "component": "panel",
             "_title": "Medical and health",
-            "_description": "12 shapes: illustrate health care, medicine or a clinic, draw medicines, instruments and care equipment. Press a shape to see what it is.",
+            "_description": "19 shapes: illustrate health care, medicine or a clinic, draw medicines, instruments and care equipment. Press a shape to see what it is.",
             "layout": {
               "type": "column",
               "gap": "md"
@@ -4978,6 +5657,444 @@
                         }
                       }
                     }
+                  },
+                  "pillBottle": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Pill bottle",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._title",
+                          "value": "Pill bottle"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._subtitle",
+                          "value": "universal.medical.pillBottle"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details.children.about._text",
+                          "value": "Show a bottle of prescribed pills.\n\nColour slot **system**, drawn 60 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `label` on the label. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Pill bottle",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -50,
+                          "width": 120,
+                          "height": 100
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.medical.pillBottle",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "label": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "xRay": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "X-ray",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._title",
+                          "value": "X-ray"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._subtitle",
+                          "value": "universal.medical.xRay"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details.children.about._text",
+                          "value": "Show an X-ray film of the chest.\n\nColour slot **system**, drawn 80 × 92 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "X-ray",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -54,
+                          "width": 120,
+                          "height": 108
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.medical.xRay",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "crutches": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Crutches",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._title",
+                          "value": "Crutches"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._subtitle",
+                          "value": "universal.medical.crutches"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details.children.about._text",
+                          "value": "Show a pair of crutches for an injury.\n\nColour slot **system**, drawn 68 × 96 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Crutches",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -56,
+                          "width": 120,
+                          "height": 112
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.medical.crutches",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "hospitalBed": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Hospital bed",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._title",
+                          "value": "Hospital bed"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._subtitle",
+                          "value": "universal.medical.hospitalBed"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details.children.about._text",
+                          "value": "Show a hospital bed for a ward or a stay.\n\nColour slot **system**, drawn 104 × 60 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Hospital bed",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.medical.hospitalBed",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "bloodDrop": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Blood drop",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._title",
+                          "value": "Blood drop"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._subtitle",
+                          "value": "universal.medical.bloodDrop"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details.children.about._text",
+                          "value": "Show a drop of blood for a donation or test.\n\nColour slot **system**, drawn 56 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Blood drop",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -48,
+                          "width": 120,
+                          "height": 96
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.medical.bloodDrop",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "virus": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Virus",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._title",
+                          "value": "Virus"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._subtitle",
+                          "value": "universal.medical.virus"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details.children.about._text",
+                          "value": "Show a virus or an infection spreading.\n\nColour slot **system**, drawn 80 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Virus",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -48,
+                          "width": 120,
+                          "height": 96
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.medical.virus",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "faceMask": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Face mask",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._title",
+                          "value": "Face mask"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details._subtitle",
+                          "value": "universal.medical.faceMask"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.medical.children.content.children.details.children.about._text",
+                          "value": "Show a face mask that guards against germs.\n\nColour slot **system**, drawn 100 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Face mask",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.medical.faceMask",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
                   }
                 }
               }
@@ -5095,7 +6212,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "82 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -5104,7 +6221,7 @@
           "content": {
             "component": "panel",
             "_title": "Devices",
-            "_description": "10 shapes: draw a computer, phone or gadget, illustrate electronic devices and equipment. Press a shape to see what it is.",
+            "_description": "17 shapes: draw a computer, phone or gadget, illustrate electronic devices and equipment. Press a shape to see what it is.",
             "layout": {
               "type": "column",
               "gap": "md"
@@ -5738,6 +6855,444 @@
                         }
                       }
                     }
+                  },
+                  "desktopTower": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Desktop tower",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._title",
+                          "value": "Desktop tower"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._subtitle",
+                          "value": "universal.devices.desktopTower"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details.children.about._text",
+                          "value": "Show a desktop computer tower.\n\nColour slot **system**, drawn 56 × 92 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Desktop tower",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -54,
+                          "width": 120,
+                          "height": 108
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.devices.desktopTower",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "keyboard": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Keyboard",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._title",
+                          "value": "Keyboard"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._subtitle",
+                          "value": "universal.devices.keyboard"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details.children.about._text",
+                          "value": "Show a computer keyboard for typing.\n\nColour slot **system**, drawn 104 × 44 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Keyboard",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.devices.keyboard",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "computerMouse": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Computer mouse",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._title",
+                          "value": "Computer mouse"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._subtitle",
+                          "value": "universal.devices.computerMouse"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details.children.about._text",
+                          "value": "Show a computer mouse for pointing and clicking.\n\nColour slot **system**, drawn 48 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Computer mouse",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -50,
+                          "width": 120,
+                          "height": 100
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.devices.computerMouse",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "rackServer": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Rack server",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._title",
+                          "value": "Rack server"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._subtitle",
+                          "value": "universal.devices.rackServer"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details.children.about._text",
+                          "value": "Show a rack-mounted server unit.\n\nColour slot **system**, drawn 104 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Rack server",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.devices.rackServer",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "vrHeadset": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "VR headset",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._title",
+                          "value": "VR headset"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._subtitle",
+                          "value": "universal.devices.vrHeadset"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details.children.about._text",
+                          "value": "Show a virtual reality headset.\n\nColour slot **system**, drawn 100 × 52 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "VR headset",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.devices.vrHeadset",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "smartSpeaker": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Smart speaker",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._title",
+                          "value": "Smart speaker"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._subtitle",
+                          "value": "universal.devices.smartSpeaker"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details.children.about._text",
+                          "value": "Show a voice-controlled smart speaker.\n\nColour slot **system**, drawn 52 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Smart speaker",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -50,
+                          "width": 120,
+                          "height": 100
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.devices.smartSpeaker",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "television": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Television",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._title",
+                          "value": "Television"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details._subtitle",
+                          "value": "universal.devices.television"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.devices.children.content.children.details.children.about._text",
+                          "value": "Show a television set or a screen.\n\nColour slot **system**, drawn 104 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `screen` on the screen. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Television",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -48,
+                          "width": 120,
+                          "height": 96
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.devices.television",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "screen": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
                   }
                 }
               }
@@ -5855,7 +7410,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "82 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -6580,6 +8135,26 @@
           },
           {
             "command": "set",
+            "target": "$.screens.infographic.children.content.children.tiles.children.donutSegments.selected",
+            "value": "{{ $.screens.infographic.children.content.children.details._subtitle == 'universal.infographic.donutSegments' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.infographic.children.content.children.tiles.children.radialBars.selected",
+            "value": "{{ $.screens.infographic.children.content.children.details._subtitle == 'universal.infographic.radialBars' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.infographic.children.content.children.tiles.children.stepProgress.selected",
+            "value": "{{ $.screens.infographic.children.content.children.details._subtitle == 'universal.infographic.stepProgress' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.infographic.children.content.children.tiles.children.numberedPin.selected",
+            "value": "{{ $.screens.infographic.children.content.children.details._subtitle == 'universal.infographic.numberedPin' }}"
+          },
+          {
+            "command": "set",
             "target": "$.screens.infographic.children.content.children.tiles.children.medal.selected",
             "value": "{{ $.screens.infographic.children.content.children.details._subtitle == 'universal.infographic.medal' }}"
           },
@@ -6655,6 +8230,26 @@
             "command": "set",
             "target": "$.screens.pictogram.children.content.children.tiles.children.puzzlePieces.selected",
             "value": "{{ $.screens.pictogram.children.content.children.details._subtitle == 'universal.pictogram.puzzlePieces' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.pictogram.children.content.children.tiles.children.pieSlices.selected",
+            "value": "{{ $.screens.pictogram.children.content.children.details._subtitle == 'universal.pictogram.pieSlices' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.pictogram.children.content.children.tiles.children.lineChartBadge.selected",
+            "value": "{{ $.screens.pictogram.children.content.children.details._subtitle == 'universal.pictogram.lineChartBadge' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.pictogram.children.content.children.tiles.children.personRow.selected",
+            "value": "{{ $.screens.pictogram.children.content.children.details._subtitle == 'universal.pictogram.personRow' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.pictogram.children.content.children.tiles.children.percentageRing.selected",
+            "value": "{{ $.screens.pictogram.children.content.children.details._subtitle == 'universal.pictogram.percentageRing' }}"
           }
         ]
       },
@@ -6859,6 +8454,41 @@
             "command": "set",
             "target": "$.screens.medical.children.content.children.tiles.children.wheelchair.selected",
             "value": "{{ $.screens.medical.children.content.children.details._subtitle == 'universal.medical.wheelchair' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.medical.children.content.children.tiles.children.pillBottle.selected",
+            "value": "{{ $.screens.medical.children.content.children.details._subtitle == 'universal.medical.pillBottle' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.medical.children.content.children.tiles.children.xRay.selected",
+            "value": "{{ $.screens.medical.children.content.children.details._subtitle == 'universal.medical.xRay' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.medical.children.content.children.tiles.children.crutches.selected",
+            "value": "{{ $.screens.medical.children.content.children.details._subtitle == 'universal.medical.crutches' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.medical.children.content.children.tiles.children.hospitalBed.selected",
+            "value": "{{ $.screens.medical.children.content.children.details._subtitle == 'universal.medical.hospitalBed' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.medical.children.content.children.tiles.children.bloodDrop.selected",
+            "value": "{{ $.screens.medical.children.content.children.details._subtitle == 'universal.medical.bloodDrop' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.medical.children.content.children.tiles.children.virus.selected",
+            "value": "{{ $.screens.medical.children.content.children.details._subtitle == 'universal.medical.virus' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.medical.children.content.children.tiles.children.faceMask.selected",
+            "value": "{{ $.screens.medical.children.content.children.details._subtitle == 'universal.medical.faceMask' }}"
           }
         ]
       },
@@ -6917,6 +8547,41 @@
             "command": "set",
             "target": "$.screens.devices.children.content.children.tiles.children.drone.selected",
             "value": "{{ $.screens.devices.children.content.children.details._subtitle == 'universal.devices.drone' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.devices.children.content.children.tiles.children.desktopTower.selected",
+            "value": "{{ $.screens.devices.children.content.children.details._subtitle == 'universal.devices.desktopTower' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.devices.children.content.children.tiles.children.keyboard.selected",
+            "value": "{{ $.screens.devices.children.content.children.details._subtitle == 'universal.devices.keyboard' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.devices.children.content.children.tiles.children.computerMouse.selected",
+            "value": "{{ $.screens.devices.children.content.children.details._subtitle == 'universal.devices.computerMouse' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.devices.children.content.children.tiles.children.rackServer.selected",
+            "value": "{{ $.screens.devices.children.content.children.details._subtitle == 'universal.devices.rackServer' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.devices.children.content.children.tiles.children.vrHeadset.selected",
+            "value": "{{ $.screens.devices.children.content.children.details._subtitle == 'universal.devices.vrHeadset' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.devices.children.content.children.tiles.children.smartSpeaker.selected",
+            "value": "{{ $.screens.devices.children.content.children.details._subtitle == 'universal.devices.smartSpeaker' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.devices.children.content.children.tiles.children.television.selected",
+            "value": "{{ $.screens.devices.children.content.children.details._subtitle == 'universal.devices.television' }}"
           }
         ]
       },

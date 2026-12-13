@@ -121,7 +121,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "87 shapes in 6 notations of @punyts/stateui-2d"
+              "_text": "116 shapes in 6 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -133,7 +133,7 @@
             "children": {
               "intro": {
                 "component": "markdown",
-                "_text": "87 of the shapes org's 658 shapes, in 6 notations, drawn in a `drawing`. Pick a notation in the menu or below. The other notations are in *Software and process shapes* (`shape-showcase-software`) and *Electrical and electronic shapes* (`shape-showcase-engineering`) and *Mechanical, plant and complex shapes* (`shape-showcase-mechanical`) and *Places, people and planning shapes* (`shape-showcase-places`) and *Infographics and subjects* (`shape-showcase-infographics`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
+                "_text": "116 of the shapes org's 841 shapes, in 6 notations, drawn in a `drawing`. Pick a notation in the menu or below. The other notations are in *Software and process shapes* (`shape-showcase-software`) and *Electrical and electronic shapes* (`shape-showcase-engineering`) and *Mechanical, plant and complex shapes* (`shape-showcase-mechanical`) and *Places, people and planning shapes* (`shape-showcase-places`) and *Infographics and subjects* (`shape-showcase-infographics`) and *Layouts, people and work* (`shape-showcase-work`) and *Maps, animals, tools and pastimes* (`shape-showcase-world`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
               },
               "notations": {
                 "component": "panel",
@@ -169,7 +169,7 @@
                       "count": {
                         "component": "stat",
                         "_label": "Shapes",
-                        "value": 16
+                        "value": 24
                       },
                       "open": {
                         "component": "link",
@@ -186,7 +186,7 @@
                       "count": {
                         "component": "stat",
                         "_label": "Shapes",
-                        "value": 14
+                        "value": 21
                       },
                       "open": {
                         "component": "link",
@@ -203,7 +203,7 @@
                       "count": {
                         "component": "stat",
                         "_label": "Shapes",
-                        "value": 14
+                        "value": 21
                       },
                       "open": {
                         "component": "link",
@@ -220,7 +220,7 @@
                       "count": {
                         "component": "stat",
                         "_label": "Shapes",
-                        "value": 12
+                        "value": 19
                       },
                       "open": {
                         "component": "link",
@@ -357,7 +357,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "87 shapes in 6 notations of @punyts/stateui-2d"
+              "_text": "116 shapes in 6 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -1783,7 +1783,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "87 shapes in 6 notations of @punyts/stateui-2d"
+              "_text": "116 shapes in 6 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -1792,7 +1792,7 @@
           "content": {
             "component": "panel",
             "_title": "Weather and nature",
-            "_description": "16 shapes: add weather or nature clip art to a slide, illustrate the sky, plants or landscape simply. Press a shape to see what it is.",
+            "_description": "24 shapes: add weather or nature clip art to a slide, illustrate the sky, plants or landscape simply. Press a shape to see what it is.",
             "layout": {
               "type": "column",
               "gap": "md"
@@ -2792,6 +2792,494 @@
                         }
                       }
                     }
+                  },
+                  "cactus": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Cactus",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._title",
+                          "value": "Cactus"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._subtitle",
+                          "value": "universal.nature.cactus"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details.children.about._text",
+                          "value": "Draw a cactus for a desert or dry land.\n\nColour slot **event**, drawn 64 × 88 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Cactus",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -52,
+                          "width": 120,
+                          "height": 104
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.nature.cactus",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "mushroom": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Mushroom",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._title",
+                          "value": "Mushroom"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._subtitle",
+                          "value": "universal.nature.mushroom"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details.children.about._text",
+                          "value": "Draw a mushroom for a forest or autumn.\n\nColour slot **event**, drawn 76 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Mushroom",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -44,
+                          "width": 120,
+                          "height": 88
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.nature.mushroom",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "sunflower": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Sunflower",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._title",
+                          "value": "Sunflower"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._subtitle",
+                          "value": "universal.nature.sunflower"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details.children.about._text",
+                          "value": "Draw a sunflower for summer or a farm.\n\nColour slot **event**, drawn 64 × 96 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Sunflower",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -56,
+                          "width": 120,
+                          "height": 112
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.nature.sunflower",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "volcano": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Volcano",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._title",
+                          "value": "Volcano"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._subtitle",
+                          "value": "universal.nature.volcano"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details.children.about._text",
+                          "value": "Draw a volcano for an eruption or a hazard.\n\nColour slot **event**, drawn 100 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Volcano",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -50,
+                          "width": 120,
+                          "height": 100
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.nature.volcano",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "desertDunes": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Desert dunes",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._title",
+                          "value": "Desert dunes"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._subtitle",
+                          "value": "universal.nature.desertDunes"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details.children.about._text",
+                          "value": "Draw sand dunes for a desert or heat.\n\nColour slot **event**, drawn 100 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Desert dunes",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.nature.desertDunes",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "campfire": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Campfire",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._title",
+                          "value": "Campfire"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._subtitle",
+                          "value": "universal.nature.campfire"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details.children.about._text",
+                          "value": "Draw a campfire for camping or warmth.\n\nColour slot **event**, drawn 80 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Campfire",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -50,
+                          "width": 120,
+                          "height": 100
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.nature.campfire",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "lightningBolt": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Lightning",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._title",
+                          "value": "Lightning"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._subtitle",
+                          "value": "universal.nature.lightningBolt"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details.children.about._text",
+                          "value": "Draw lightning striking the ground.\n\nColour slot **event**, drawn 72 × 100 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Lightning",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -58,
+                          "width": 120,
+                          "height": 116
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.nature.lightningBolt",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "fogBank": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Fog",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._title",
+                          "value": "Fog"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details._subtitle",
+                          "value": "universal.nature.fogBank"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.nature.children.content.children.details.children.about._text",
+                          "value": "Draw fog or mist for poor visibility.\n\nColour slot **event**, drawn 96 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Fog",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -48,
+                          "width": 120,
+                          "height": 96
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.nature.fogBank",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
                   }
                 }
               }
@@ -2904,7 +3392,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "87 shapes in 6 notations of @punyts/stateui-2d"
+              "_text": "116 shapes in 6 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -2913,7 +3401,7 @@
           "content": {
             "component": "panel",
             "_title": "Transport",
-            "_description": "14 shapes: illustrate travel, delivery or a commute, draw cars, trucks, trains, planes and boats. Press a shape to see what it is.",
+            "_description": "21 shapes: illustrate travel, delivery or a commute, draw cars, trucks, trains, planes and boats. Press a shape to see what it is.",
             "layout": {
               "type": "column",
               "gap": "md"
@@ -3791,6 +4279,455 @@
                         }
                       }
                     }
+                  },
+                  "motorbike": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Motorbike",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._title",
+                          "value": "Motorbike"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._subtitle",
+                          "value": "universal.transport.motorbike"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details.children.about._text",
+                          "value": "Draw a motorbike for riding or a road trip.\n\nColour slot **system**, drawn 104 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Motorbike",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.transport.motorbike",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "taxi": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Taxi",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._title",
+                          "value": "Taxi"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._subtitle",
+                          "value": "universal.transport.taxi"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details.children.about._text",
+                          "value": "Draw a taxi for a cab ride or a pickup.\n\nColour slot **system**, drawn 100 × 66 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `sign` on the roof sign. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Taxi",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -41,
+                          "width": 120,
+                          "height": 82
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.transport.taxi",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "sign": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "fireEngine": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Fire engine",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._title",
+                          "value": "Fire engine"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._subtitle",
+                          "value": "universal.transport.fireEngine"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details.children.about._text",
+                          "value": "Draw a fire engine for firefighting.\n\nColour slot **system**, drawn 110 × 60 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Fire engine",
+                        "viewBox": {
+                          "x": -63,
+                          "y": -40,
+                          "width": 126,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.transport.fireEngine",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "patrolCar": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Patrol car",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._title",
+                          "value": "Patrol car"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._subtitle",
+                          "value": "universal.transport.patrolCar"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details.children.about._text",
+                          "value": "Draw a patrol car for police or security.\n\nColour slot **system**, drawn 100 × 62 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Patrol car",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.transport.patrolCar",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "forklift": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Forklift",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._title",
+                          "value": "Forklift"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._subtitle",
+                          "value": "universal.transport.forklift"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details.children.about._text",
+                          "value": "Draw a forklift for a warehouse or a loading dock.\n\nColour slot **system**, drawn 100 × 78 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Forklift",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -47,
+                          "width": 120,
+                          "height": 94
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.transport.forklift",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "cargoContainer": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Cargo container",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._title",
+                          "value": "Cargo container"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._subtitle",
+                          "value": "universal.transport.cargoContainer"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details.children.about._text",
+                          "value": "Draw a shipping container for freight.\n\nColour slot **system**, drawn 104 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `side` on the container side. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Cargo container",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.transport.cargoContainer",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "side": {
+                                        "_text": "1"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "subwayCar": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Subway car",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._title",
+                          "value": "Subway car"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details._subtitle",
+                          "value": "universal.transport.subwayCar"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.transport.children.content.children.details.children.about._text",
+                          "value": "Draw a subway car for a metro or city rail.\n\nColour slot **system**, drawn 110 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Subway car",
+                        "viewBox": {
+                          "x": -63,
+                          "y": -40,
+                          "width": 126,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.transport.subwayCar",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
                   }
                 }
               }
@@ -3903,7 +4840,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "87 shapes in 6 notations of @punyts/stateui-2d"
+              "_text": "116 shapes in 6 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -3912,7 +4849,7 @@
           "content": {
             "component": "panel",
             "_title": "Buildings and places",
-            "_description": "14 shapes: mark a place, venue or site on a map or plan, draw houses, offices, shops, schools and landmarks. Press a shape to see what it is.",
+            "_description": "21 shapes: mark a place, venue or site on a map or plan, draw houses, offices, shops, schools and landmarks. Press a shape to see what it is.",
             "layout": {
               "type": "column",
               "gap": "md"
@@ -4790,6 +5727,433 @@
                         }
                       }
                     }
+                  },
+                  "barn": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Barn",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._title",
+                          "value": "Barn"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._subtitle",
+                          "value": "universal.buildings.barn"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details.children.about._text",
+                          "value": "Draw a barn for a farm or the countryside.\n\nColour slot **fixture**, drawn 88 × 88 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Barn",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -52,
+                          "width": 120,
+                          "height": 104
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.buildings.barn",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "skylineRow": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Skyline",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._title",
+                          "value": "Skyline"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._subtitle",
+                          "value": "universal.buildings.skylineRow"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details.children.about._text",
+                          "value": "Draw a city skyline for urban life.\n\nColour slot **fixture**, drawn 110 × 88 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Skyline",
+                        "viewBox": {
+                          "x": -63,
+                          "y": -52,
+                          "width": 126,
+                          "height": 104
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.buildings.skylineRow",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "stadium": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Stadium",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._title",
+                          "value": "Stadium"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._subtitle",
+                          "value": "universal.buildings.stadium"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details.children.about._text",
+                          "value": "Draw a stadium for sport or a big event.\n\nColour slot **fixture**, drawn 104 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Stadium",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.buildings.stadium",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "museum": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Museum",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._title",
+                          "value": "Museum"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._subtitle",
+                          "value": "universal.buildings.museum"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details.children.about._text",
+                          "value": "Draw a museum for culture, art or history.\n\nColour slot **fixture**, drawn 96 × 88 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Museum",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -52,
+                          "width": 120,
+                          "height": 104
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.buildings.museum",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "hotel": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Hotel",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._title",
+                          "value": "Hotel"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._subtitle",
+                          "value": "universal.buildings.hotel"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details.children.about._text",
+                          "value": "Draw a hotel for travel or a stay.\n\nColour slot **fixture**, drawn 72 × 100 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Hotel",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -58,
+                          "width": 120,
+                          "height": 116
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.buildings.hotel",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "fuelStation": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Fuel station",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._title",
+                          "value": "Fuel station"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._subtitle",
+                          "value": "universal.buildings.fuelStation"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details.children.about._text",
+                          "value": "Draw a fuel station for driving or a stop.\n\nColour slot **fixture**, drawn 100 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Fuel station",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -48,
+                          "width": 120,
+                          "height": 96
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.buildings.fuelStation",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "windmill": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Windmill",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._title",
+                          "value": "Windmill"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details._subtitle",
+                          "value": "universal.buildings.windmill"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.buildings.children.content.children.details.children.about._text",
+                          "value": "Draw an old windmill with sails for the country.\n\nColour slot **fixture**, drawn 80 × 96 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Windmill",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -56,
+                          "width": 120,
+                          "height": 112
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.buildings.windmill",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
                   }
                 }
               }
@@ -4902,7 +6266,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "87 shapes in 6 notations of @punyts/stateui-2d"
+              "_text": "116 shapes in 6 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -4911,7 +6275,7 @@
           "content": {
             "component": "panel",
             "_title": "Food and drink",
-            "_description": "12 shapes: illustrate a menu, recipe or meal plan, draw fruit, vegetables, snacks and drinks. Press a shape to see what it is.",
+            "_description": "19 shapes: illustrate a menu, recipe or meal plan, draw fruit, vegetables, snacks and drinks. Press a shape to see what it is.",
             "layout": {
               "type": "column",
               "gap": "md"
@@ -5667,6 +7031,433 @@
                         }
                       }
                     }
+                  },
+                  "coffeeBeans": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Coffee beans",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._title",
+                          "value": "Coffee beans"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._subtitle",
+                          "value": "universal.food.coffeeBeans"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details.children.about._text",
+                          "value": "Draw coffee beans for a cafe or a roastery.\n\nColour slot **fixture**, drawn 84 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Coffee beans",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -44,
+                          "width": 120,
+                          "height": 88
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.food.coffeeBeans",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "saladBowl": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Salad bowl",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._title",
+                          "value": "Salad bowl"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._subtitle",
+                          "value": "universal.food.saladBowl"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details.children.about._text",
+                          "value": "Draw a bowl of salad for a healthy meal.\n\nColour slot **fixture**, drawn 88 × 66 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Salad bowl",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -41,
+                          "width": 120,
+                          "height": 82
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.food.saladBowl",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "taco": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Taco",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._title",
+                          "value": "Taco"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._subtitle",
+                          "value": "universal.food.taco"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details.children.about._text",
+                          "value": "Draw a taco for street food or a fiesta.\n\nColour slot **fixture**, drawn 96 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Taco",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -46,
+                          "width": 120,
+                          "height": 92
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.food.taco",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "sushi": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Sushi",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._title",
+                          "value": "Sushi"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._subtitle",
+                          "value": "universal.food.sushi"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details.children.about._text",
+                          "value": "Draw sushi for a Japanese meal.\n\nColour slot **fixture**, drawn 96 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Sushi",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.food.sushi",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "cakeSlice": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Cake slice",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._title",
+                          "value": "Cake slice"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._subtitle",
+                          "value": "universal.food.cakeSlice"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details.children.about._text",
+                          "value": "Draw a slice of cake for a birthday or dessert.\n\nColour slot **fixture**, drawn 84 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Cake slice",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -44,
+                          "width": 120,
+                          "height": 88
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.food.cakeSlice",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "teapot": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Teapot",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._title",
+                          "value": "Teapot"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._subtitle",
+                          "value": "universal.food.teapot"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details.children.about._text",
+                          "value": "Draw a teapot for tea time or a cafe.\n\nColour slot **fixture**, drawn 100 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Teapot",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.food.teapot",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "chefHat": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Chef hat",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._title",
+                          "value": "Chef hat"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details._subtitle",
+                          "value": "universal.food.chefHat"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.food.children.content.children.details.children.about._text",
+                          "value": "Draw a chef hat for cooking or a kitchen.\n\nColour slot **fixture**, drawn 76 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Chef hat",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -44,
+                          "width": 120,
+                          "height": 88
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.food.chefHat",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
                   }
                 }
               }
@@ -5779,7 +7570,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "87 shapes in 6 notations of @punyts/stateui-2d"
+              "_text": "116 shapes in 6 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -6651,6 +8442,46 @@
             "command": "set",
             "target": "$.screens.nature.children.content.children.tiles.children.moonStars.selected",
             "value": "{{ $.screens.nature.children.content.children.details._subtitle == 'universal.nature.moonStars' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.nature.children.content.children.tiles.children.cactus.selected",
+            "value": "{{ $.screens.nature.children.content.children.details._subtitle == 'universal.nature.cactus' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.nature.children.content.children.tiles.children.mushroom.selected",
+            "value": "{{ $.screens.nature.children.content.children.details._subtitle == 'universal.nature.mushroom' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.nature.children.content.children.tiles.children.sunflower.selected",
+            "value": "{{ $.screens.nature.children.content.children.details._subtitle == 'universal.nature.sunflower' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.nature.children.content.children.tiles.children.volcano.selected",
+            "value": "{{ $.screens.nature.children.content.children.details._subtitle == 'universal.nature.volcano' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.nature.children.content.children.tiles.children.desertDunes.selected",
+            "value": "{{ $.screens.nature.children.content.children.details._subtitle == 'universal.nature.desertDunes' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.nature.children.content.children.tiles.children.campfire.selected",
+            "value": "{{ $.screens.nature.children.content.children.details._subtitle == 'universal.nature.campfire' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.nature.children.content.children.tiles.children.lightningBolt.selected",
+            "value": "{{ $.screens.nature.children.content.children.details._subtitle == 'universal.nature.lightningBolt' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.nature.children.content.children.tiles.children.fogBank.selected",
+            "value": "{{ $.screens.nature.children.content.children.details._subtitle == 'universal.nature.fogBank' }}"
           }
         ]
       },
@@ -6729,6 +8560,41 @@
             "command": "set",
             "target": "$.screens.transport.children.content.children.tiles.children.tractor.selected",
             "value": "{{ $.screens.transport.children.content.children.details._subtitle == 'universal.transport.tractor' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.transport.children.content.children.tiles.children.motorbike.selected",
+            "value": "{{ $.screens.transport.children.content.children.details._subtitle == 'universal.transport.motorbike' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.transport.children.content.children.tiles.children.taxi.selected",
+            "value": "{{ $.screens.transport.children.content.children.details._subtitle == 'universal.transport.taxi' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.transport.children.content.children.tiles.children.fireEngine.selected",
+            "value": "{{ $.screens.transport.children.content.children.details._subtitle == 'universal.transport.fireEngine' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.transport.children.content.children.tiles.children.patrolCar.selected",
+            "value": "{{ $.screens.transport.children.content.children.details._subtitle == 'universal.transport.patrolCar' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.transport.children.content.children.tiles.children.forklift.selected",
+            "value": "{{ $.screens.transport.children.content.children.details._subtitle == 'universal.transport.forklift' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.transport.children.content.children.tiles.children.cargoContainer.selected",
+            "value": "{{ $.screens.transport.children.content.children.details._subtitle == 'universal.transport.cargoContainer' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.transport.children.content.children.tiles.children.subwayCar.selected",
+            "value": "{{ $.screens.transport.children.content.children.details._subtitle == 'universal.transport.subwayCar' }}"
           }
         ]
       },
@@ -6807,6 +8673,41 @@
             "command": "set",
             "target": "$.screens.buildings.children.content.children.tiles.children.tent.selected",
             "value": "{{ $.screens.buildings.children.content.children.details._subtitle == 'universal.buildings.tent' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.buildings.children.content.children.tiles.children.barn.selected",
+            "value": "{{ $.screens.buildings.children.content.children.details._subtitle == 'universal.buildings.barn' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.buildings.children.content.children.tiles.children.skylineRow.selected",
+            "value": "{{ $.screens.buildings.children.content.children.details._subtitle == 'universal.buildings.skylineRow' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.buildings.children.content.children.tiles.children.stadium.selected",
+            "value": "{{ $.screens.buildings.children.content.children.details._subtitle == 'universal.buildings.stadium' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.buildings.children.content.children.tiles.children.museum.selected",
+            "value": "{{ $.screens.buildings.children.content.children.details._subtitle == 'universal.buildings.museum' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.buildings.children.content.children.tiles.children.hotel.selected",
+            "value": "{{ $.screens.buildings.children.content.children.details._subtitle == 'universal.buildings.hotel' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.buildings.children.content.children.tiles.children.fuelStation.selected",
+            "value": "{{ $.screens.buildings.children.content.children.details._subtitle == 'universal.buildings.fuelStation' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.buildings.children.content.children.tiles.children.windmill.selected",
+            "value": "{{ $.screens.buildings.children.content.children.details._subtitle == 'universal.buildings.windmill' }}"
           }
         ]
       },
@@ -6875,6 +8776,41 @@
             "command": "set",
             "target": "$.screens.food.children.content.children.tiles.children.soupBowl.selected",
             "value": "{{ $.screens.food.children.content.children.details._subtitle == 'universal.food.soupBowl' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.food.children.content.children.tiles.children.coffeeBeans.selected",
+            "value": "{{ $.screens.food.children.content.children.details._subtitle == 'universal.food.coffeeBeans' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.food.children.content.children.tiles.children.saladBowl.selected",
+            "value": "{{ $.screens.food.children.content.children.details._subtitle == 'universal.food.saladBowl' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.food.children.content.children.tiles.children.taco.selected",
+            "value": "{{ $.screens.food.children.content.children.details._subtitle == 'universal.food.taco' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.food.children.content.children.tiles.children.sushi.selected",
+            "value": "{{ $.screens.food.children.content.children.details._subtitle == 'universal.food.sushi' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.food.children.content.children.tiles.children.cakeSlice.selected",
+            "value": "{{ $.screens.food.children.content.children.details._subtitle == 'universal.food.cakeSlice' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.food.children.content.children.tiles.children.teapot.selected",
+            "value": "{{ $.screens.food.children.content.children.details._subtitle == 'universal.food.teapot' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.food.children.content.children.tiles.children.chefHat.selected",
+            "value": "{{ $.screens.food.children.content.children.details._subtitle == 'universal.food.chefHat' }}"
           }
         ]
       },

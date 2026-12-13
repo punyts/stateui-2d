@@ -51,6 +51,47 @@
             "fill": "{diagram.data.stroke3}",
             "stroke": "transparent",
             "strokeWidth": 0
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "reply": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    4,
+                    -34
+                  ],
+                  [
+                    46,
+                    -21
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.data.text}"
+              },
+              "message": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -46,
+                    -13
+                  ],
+                  [
+                    14,
+                    -3
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.data.text}"
+              }
+            }
           }
         }
       },
@@ -103,6 +144,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.reply._text",
+      "description": "The text on the reply; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.reply.place",
+      "description": "Where the text on the reply sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.message._text",
+      "description": "The text on the message; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.message.place",
+      "description": "Where the text on the message sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Pictogram conversation: show a conversation, feedback or a chat",
@@ -113,7 +170,7 @@
     "illustrate data, money, places or steps"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:3551c9f721b42bf8136ad0f92a0e533d220fe79affd1b5baf52d97a135c9d77f"
+    "version": "1.1.0",
+    "hash": "sha256:7d210be996563d7353fab96355f474a3dc220324a1a7fb6adf5feee17abc4460"
   }
 }

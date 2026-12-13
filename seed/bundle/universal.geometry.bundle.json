@@ -34,14 +34,25 @@
       "universal.geometry.ring",
       "universal.geometry.plaque",
       "universal.geometry.cube",
-      "universal.geometry.teardrop"
+      "universal.geometry.teardrop",
+      "universal.geometry.arrowCurved",
+      "universal.geometry.arrowUturn",
+      "universal.geometry.arrowCircular",
+      "universal.geometry.arrowSplit",
+      "universal.geometry.bracketPair",
+      "universal.geometry.braceLeft",
+      "universal.geometry.calloutRounded",
+      "universal.geometry.calloutShout",
+      "universal.geometry.calloutLine",
+      "universal.geometry.calloutCloud",
+      "universal.geometry.cornerFrame"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:ce7c1b2165875e406d434950639bfaa5e59f7c3ab72e9eedb7f1e5ae76b50bdd"
+    "version": "1.1.0",
+    "hash": "sha256:4456b66aba060f6d051d10d163da6d0fa24baf5f25adaa37ba3b66f4f8289fa5"
   }
 }

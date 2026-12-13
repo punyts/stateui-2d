@@ -44,6 +44,29 @@
             "fill": "{diagram.note.fill2}",
             "stroke": "{diagram.note.stroke2}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "subtitle": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -34,
+                    -4
+                  ],
+                  [
+                    34,
+                    10
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.note.text}"
+              }
+            }
           }
         }
       },
@@ -51,7 +74,7 @@
         "component": "drawText",
         "_text": "Thought bubble",
         "x": 0,
-        "y": -6,
+        "y": -12,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -96,6 +119,14 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.subtitle._text",
+      "description": "The text on the subtitle; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.subtitle.place",
+      "description": "Where the text on the subtitle sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Complex shape thought bubble: draw a thought bubble",
@@ -106,7 +137,7 @@
     "add stars, arrows, callouts and banners to a picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:6d3e93561ed6d26944ffea3027945c0fa4a17015145c57db106098f31be421c2"
+    "version": "1.2.0",
+    "hash": "sha256:f03b02fb3af42f36525140c9e7324c6a6e07234a38d0d1058ade6a97e9938a2f"
   }
 }

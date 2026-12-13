@@ -1,0 +1,246 @@
+{
+  "@part": {
+    "id": "c7c5b5a9-c027-5501-a13c-02f0b021db40",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -50
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            50
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": -3,
+            "y": 0,
+            "children": {
+              "mast": {
+                "component": "rect",
+                "x": -21,
+                "y": -32,
+                "width": 10,
+                "height": 76,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "jib": {
+                "component": "rect",
+                "x": -42,
+                "y": -38,
+                "width": 90,
+                "height": 6,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "apex": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -21,
+                    -38
+                  ],
+                  [
+                    -11,
+                    -38
+                  ],
+                  [
+                    -16,
+                    -50
+                  ]
+                ],
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "base": {
+                "component": "rect",
+                "x": -31,
+                "y": 44,
+                "width": 30,
+                "height": 6,
+                "radius": 1.5,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "truss": {
+            "component": "drawGroup",
+            "x": -3,
+            "y": 0,
+            "children": {
+              "lattice": {
+                "component": "path",
+                "d": "M -21 -32 L -11 -24 L -21 -16 L -11 -8 L -21 0 L -11 8 L -21 16 L -11 24 L -21 32 L -11 40 M -42 -38 L -36 -32 L -30 -38 L -24 -32 L -18 -38 L -12 -32 L -6 -38 L 0 -32 L 6 -38 L 12 -32 L 18 -38 L 24 -32 L 30 -38 L 36 -32 L 42 -38 L 48 -32",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "ties": {
+                "component": "path",
+                "d": "M -16 -50 L 46 -38 M -16 -50 L -40 -38",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "cab": {
+            "component": "drawGroup",
+            "x": -3,
+            "y": 0,
+            "children": {
+              "counterweight": {
+                "component": "rect",
+                "x": -40,
+                "y": -32,
+                "width": 12,
+                "height": 10,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "cab": {
+                "component": "rect",
+                "x": -11,
+                "y": -32,
+                "width": 12,
+                "height": 10,
+                "radius": 1.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "hook": {
+            "component": "drawGroup",
+            "x": -3,
+            "y": 0,
+            "children": {
+              "cable": {
+                "component": "path",
+                "d": "M 32 -32 L 32 10 M 32 10 L 24 16 M 32 10 L 40 16",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "trolley": {
+                "component": "rect",
+                "x": 28,
+                "y": -32,
+                "width": 8,
+                "height": 4,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "load": {
+                "component": "rect",
+                "x": 21,
+                "y": 16,
+                "width": 22,
+                "height": 12,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Tower crane",
+        "x": 0,
+        "y": 62,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 100; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Construction tower crane: show a tower crane for a building site",
+  "category": "graphics",
+  "purposes": [
+    "Show a tower crane for a building site",
+    "illustrate building work, a site or a repair",
+    "draw hand tools, power tools and site equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:263141842cf4d6474af7c70ae2e2529de0a21e2f1884704482daffae67dade79"
+  }
+}

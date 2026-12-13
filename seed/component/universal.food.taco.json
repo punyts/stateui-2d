@@ -1,0 +1,217 @@
+{
+  "@part": {
+    "id": "64d1d07a-9bff-5e50-8300-3d7c58c8a9ff",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            48,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -48,
+            0
+          ]
+        },
+        "children": {
+          "lettuce": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 2,
+            "rotate": -15,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "leaves": {
+                "component": "path",
+                "d": "M -38 -12 Q -36 -24 -28 -19 Q -24 -31 -15 -23 Q -9 -35 -1 -25 Q 5 -37 13 -25 Q 19 -35 25 -23 Q 33 -31 35 -19 Q 41 -24 40 -12 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "fillings": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 2,
+            "rotate": -15,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "first": {
+                "component": "circle",
+                "cx": -18,
+                "cy": -19,
+                "r": 5,
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "second": {
+                "component": "circle",
+                "cx": 4,
+                "cy": -22,
+                "r": 5,
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "third": {
+                "component": "circle",
+                "cx": 24,
+                "cy": -18,
+                "r": 4.5,
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 2,
+            "rotate": -15,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "shell": {
+                "component": "path",
+                "d": "M -40 -14 L 40 -14 A 40 40 0 0 1 -40 -14 Z",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "fold": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 2,
+            "rotate": -15,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "edge": {
+                "component": "path",
+                "d": "M -31 -14 A 31 31 0 0 0 31 -14",
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "spots": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 2,
+            "rotate": -15,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "dots": {
+                "component": "path",
+                "d": "M -26 4 L -24 4 M -12 14 L -10 14 M 6 16 L 8 16 M 20 8 L 22 8 M -4 4 L -2 4 M 12 -2 L 14 -2",
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 2.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Taco",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Food taco: draw a taco for street food or a fiesta",
+  "category": "graphics",
+  "purposes": [
+    "Draw a taco for street food or a fiesta",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:bacf75775261aec963461cf1d879db9c21fa11aa0e891cd4de0e2c1399211791"
+  }
+}

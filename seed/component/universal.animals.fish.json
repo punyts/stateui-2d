@@ -1,0 +1,191 @@
+{
+  "@part": {
+    "id": "b63668c4-3206-5d84-8f77-a3c5dd0821ab",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -26
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            26
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 2,
+            "y": 0,
+            "children": {
+              "tail": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -24,
+                    0
+                  ],
+                  [
+                    -44,
+                    -16
+                  ],
+                  [
+                    -38,
+                    0
+                  ],
+                  [
+                    -44,
+                    16
+                  ]
+                ],
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "body": {
+                "component": "path",
+                "d": "M -28 0 C -16 -22 18 -24 32 0 C 18 24 -16 22 -28 0 Z",
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "fins": {
+            "component": "drawGroup",
+            "x": 2,
+            "y": 0,
+            "children": {
+              "top": {
+                "component": "path",
+                "d": "M -8 -16 C -2 -26 10 -26 14 -17 Z",
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "bottom": {
+                "component": "path",
+                "d": "M -8 15 C -4 23 4 24 8 16 Z",
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "details": {
+            "component": "drawGroup",
+            "x": 2,
+            "y": 0,
+            "children": {
+              "gill": {
+                "component": "path",
+                "d": "M 12 -10 C 16 -4 16 4 12 10",
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "eye": {
+                "component": "circle",
+                "cx": 22,
+                "cy": -4,
+                "r": 4,
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "pupil": {
+                "component": "circle",
+                "cx": 23,
+                "cy": -4,
+                "r": 2,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Fish",
+        "x": 0,
+        "y": 38,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 52; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Animals fish: show a fish for the sea, fishing or a pet",
+  "category": "graphics",
+  "purposes": [
+    "Show a fish for the sea, fishing or a pet",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a3cac3ceebe5976b0e3bc80092c3371495dbb71174c5e9e175e7ee4f8c26e4f4"
+  }
+}

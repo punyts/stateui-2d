@@ -1,0 +1,165 @@
+{
+  "@part": {
+    "id": "5ff640e8-5358-5d5c-bb61-37836659ae9b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 35,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "grooves": {
+            "component": "path",
+            "d": "M 0 -29 A 29 29 0 0 1 29 0 M 0 29 A 29 29 0 0 1 -29 0 M 0 -23 A 23 23 0 0 1 23 0 M 0 23 A 23 23 0 0 1 -23 0",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 0.75,
+            "cap": "round",
+            "join": "round"
+          },
+          "label": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 15,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "hole": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 1.8,
+            "fill": "{diagram.system.stroke3}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "label": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -11,
+                    -11
+                  ],
+                  [
+                    11,
+                    -2
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Vinyl record",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.label._text",
+      "description": "The text on the label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.label.place",
+      "description": "Where the text on the label sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Music vinyl record: draw a vinyl record for music or an album",
+  "category": "graphics",
+  "purposes": [
+    "Draw a vinyl record for music or an album",
+    "add clip art of music, film or a show to a slide",
+    "illustrate a concert, a playlist or a film night"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:2e565807a3be85db257ccea4df008f69a4f5093bc27d16070fff1b3b91000162"
+  }
+}

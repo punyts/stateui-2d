@@ -1,0 +1,135 @@
+{
+  "@part": {
+    "id": "84d63eef-3e42-5570-9f9c-f7c928d7d769",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -24
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            24
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -23
+              ],
+              [
+                26,
+                21
+              ],
+              [
+                -26,
+                21
+              ]
+            ],
+            "fill": "{color.warning.base}",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 2.5,
+            "join": "round"
+          },
+          "magnet": {
+            "component": "path",
+            "d": "M -6 -4 L -6 5 A 6 6 0 0 0 6 5 L 6 -4",
+            "fill": "transparent",
+            "stroke": "{diagram.note.stroke2}",
+            "strokeWidth": 4.5,
+            "cap": "butt",
+            "join": "round"
+          },
+          "poles": {
+            "component": "path",
+            "d": "M -8.25 -4 L -3.75 -4 L -3.75 -1 L -8.25 -1 Z M 3.75 -4 L 8.25 -4 L 8.25 -1 L 3.75 -1 Z",
+            "fill": "{diagram.note.stroke2}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Magnetic field",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Safety magnetic field: warn of a strong magnetic field",
+  "category": "graphics",
+  "purposes": [
+    "Warn of a strong magnetic field",
+    "draw an evacuation or fire safety plan",
+    "mark hazards and safety equipment on a plan"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:fa3951a737be3f2924a82d8cc85a46fb5b9f2029bf6a903a58f51b139bd0016d"
+  }
+}

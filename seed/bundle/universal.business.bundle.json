@@ -1,0 +1,33 @@
+{
+  "@part": {
+    "id": "b8bb994e-6105-57d0-a164-87b73e475c7f",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Business and finance",
+  "summary": "Business and finance shapes: illustrate money, payments or a business deal, draw finance clip art for a slide or report",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.business.moneyBag",
+      "universal.business.safe",
+      "universal.business.receipt",
+      "universal.business.invoice",
+      "universal.business.paymentCard",
+      "universal.business.wallet",
+      "universal.business.cashRegister",
+      "universal.business.growthArrow",
+      "universal.business.scalesOfJustice",
+      "universal.business.signedContract",
+      "universal.business.coinPile",
+      "universal.business.priceTag"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3267e9e9914424dd3c131418228a529b30c3b7bb37d90931f4e66227130ae47a"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "@part": {
+    "id": "1f889516-7f45-58a1-842c-89a5b89b73e7",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -39,
+            "y": -45,
+            "width": 78,
+            "height": 90,
+            "radius": 4,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "film": {
+            "component": "rect",
+            "x": -33,
+            "y": -39,
+            "width": 66,
+            "height": 78,
+            "radius": 2,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "spine": {
+            "component": "path",
+            "d": "M 0 -34 L 0 34",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "ribs": {
+            "component": "path",
+            "d": "M -3 -22 C -12 -28 -24 -24 -25 -12 M 3 -22 C 12 -28 24 -24 25 -12 M -3 -12 C -12 -18 -24 -14 -25 -2 M 3 -12 C 12 -18 24 -14 25 -2 M -3 -2 C -12 -8 -24 -4 -25 8 M 3 -2 C 12 -8 24 -4 25 8 M -3 8 C -12 2 -24 6 -25 18 M 3 8 C 12 2 24 6 25 18 M -3 -30 L -22 -27 M 3 -30 L 22 -27",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "X-ray",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Medical x-ray: show an X-ray film of the chest",
+  "category": "graphics",
+  "purposes": [
+    "Show an X-ray film of the chest",
+    "illustrate health care, medicine or a clinic",
+    "draw medicines, instruments and care equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:401c55b9ffdb7eb0a3940b267990cc54a9a10af95d5057b5997da35e263df683"
+  }
+}

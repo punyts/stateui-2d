@@ -1,0 +1,125 @@
+{
+  "@part": {
+    "id": "8150b99d-dfa2-5129-b6ae-da39fe5a7e09",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -24
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            24
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -24,
+            "y": -24,
+            "width": 48,
+            "height": 48,
+            "radius": 3,
+            "fill": "{color.success.base}",
+            "stroke": "{color.success.base}",
+            "strokeWidth": 1
+          },
+          "handset": {
+            "component": "path",
+            "d": "M -15 -9 C -16 -14 -12 -16 -9 -14 L -6 -8 C -5 -6 -6 -5 -8 -4 C -7 0 -4 5 1 7 C 2 5 3 4 5 5 L 11 8 C 13 11 11 15 6 14 C -4 13 -14 3 -15 -9 Z",
+            "fill": "{color.success.on}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          },
+          "cross": {
+            "component": "path",
+            "d": "M 9 -14 L 9 -4 M 4 -9 L 14 -9",
+            "fill": "transparent",
+            "stroke": "{color.success.on}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Emergency phone",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Safety emergency phone: mark where an emergency telephone is",
+  "category": "graphics",
+  "purposes": [
+    "Mark where an emergency telephone is",
+    "draw an evacuation or fire safety plan",
+    "mark hazards and safety equipment on a plan"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:977ccbcf08a80db2689250626b3345b2de192a8e25fb12a6e4f544c984f4a530"
+  }
+}

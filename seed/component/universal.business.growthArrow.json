@@ -1,0 +1,190 @@
+{
+  "@part": {
+    "id": "56870600-b870-52e4-8f10-ebc1e2df8daa",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "a": {
+                "component": "rect",
+                "x": -34,
+                "y": 16,
+                "width": 12,
+                "height": 14,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "b": {
+                "component": "rect",
+                "x": -16,
+                "y": 6,
+                "width": 12,
+                "height": 24,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "c": {
+                "component": "rect",
+                "x": 2,
+                "y": -4,
+                "width": 12,
+                "height": 34,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "d": {
+                "component": "rect",
+                "x": 20,
+                "y": -16,
+                "width": 12,
+                "height": 46,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "baseline": {
+            "component": "path",
+            "d": "M -42 30 L 42 30",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round"
+          },
+          "arrow": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "shaft": {
+                "component": "path",
+                "d": "M -40 6 L -18 -8 L -4 -2 L 26 -26",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "head": {
+                "component": "polygon",
+                "points": [
+                  [
+                    38,
+                    -35
+                  ],
+                  [
+                    21,
+                    -32
+                  ],
+                  [
+                    31,
+                    -21
+                  ]
+                ],
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Growth arrow",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Business growth arrow: show growth, profit or a rising trend",
+  "category": "graphics",
+  "purposes": [
+    "Show growth, profit or a rising trend",
+    "illustrate money, payments or a business deal",
+    "draw finance clip art for a slide or report"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:73a82ac157990c810c088f25a51c8626be13acaa624f783bbe8b6e3d4ca244e9"
+  }
+}

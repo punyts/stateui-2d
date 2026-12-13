@@ -1,0 +1,170 @@
+{
+  "@part": {
+    "id": "2acfbac3-b31d-5528-af6c-819fd6415837",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "handle": {
+            "component": "drawGroup",
+            "x": -5,
+            "y": 0,
+            "rotate": 30,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "shaft": {
+                "component": "rect",
+                "x": -4,
+                "y": -20,
+                "width": 8,
+                "height": 60,
+                "radius": 3,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": -5,
+            "y": 0,
+            "rotate": 30,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "head": {
+                "component": "path",
+                "d": "M -10 -30 L 16 -30 L 16 -28 L 22 -28 L 22 -18 L 16 -18 L 16 -16 L -10 -16 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "claw": {
+                "component": "path",
+                "d": "M -10 -29 C -18 -30 -24 -26 -28 -18 C -22 -21 -16 -22 -10 -19 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "grip": {
+            "component": "drawGroup",
+            "x": -5,
+            "y": 0,
+            "rotate": 30,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "grip": {
+                "component": "rect",
+                "x": -5,
+                "y": 17,
+                "width": 10,
+                "height": 22,
+                "radius": 3,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Hammer",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Construction hammer: show a hammer for building or fixing things",
+  "category": "graphics",
+  "purposes": [
+    "Show a hammer for building or fixing things",
+    "illustrate building work, a site or a repair",
+    "draw hand tools, power tools and site equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b88d86f31c9d2ed3d6a7f28f3936a0082a11c678538ff66e2d2cb5065341b57f"
+  }
+}

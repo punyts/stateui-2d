@@ -20,14 +20,21 @@
       "universal.medical.ambulance",
       "universal.medical.medicalThermometer",
       "universal.medical.ivBag",
-      "universal.medical.wheelchair"
+      "universal.medical.wheelchair",
+      "universal.medical.pillBottle",
+      "universal.medical.xRay",
+      "universal.medical.crutches",
+      "universal.medical.hospitalBed",
+      "universal.medical.bloodDrop",
+      "universal.medical.virus",
+      "universal.medical.faceMask"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:088c5a576e91cb796cd8a926343856cd2f08cca9aebaa5c2743cb0c5e0b0bb68"
+    "version": "1.1.0",
+    "hash": "sha256:af63f4c73fed695cee271407b7c38a81fc58b5bc02b77bc0b291a1c8d6978b4c"
   }
 }

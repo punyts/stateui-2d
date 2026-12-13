@@ -1,0 +1,380 @@
+{
+  "@part": {
+    "id": "35075fca-88a2-5f79-a0c6-6d7fe5bd7c69",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "body": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -40,
+                    22
+                  ],
+                  [
+                    40,
+                    22
+                  ],
+                  [
+                    34,
+                    -14
+                  ],
+                  [
+                    -34,
+                    -14
+                  ]
+                ],
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "drawer": {
+                "component": "rect",
+                "x": -44,
+                "y": 23,
+                "width": 88,
+                "height": 14,
+                "radius": 2,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "display": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "post": {
+                "component": "rect",
+                "x": 16,
+                "y": -22,
+                "width": 8,
+                "height": 8,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "screen": {
+                "component": "rect",
+                "x": 2,
+                "y": -38,
+                "width": 36,
+                "height": 16,
+                "radius": 2,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "keys": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "k0a": {
+                "component": "rect",
+                "x": -29,
+                "y": -8.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k0b": {
+                "component": "rect",
+                "x": -20,
+                "y": -8.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k0c": {
+                "component": "rect",
+                "x": -11,
+                "y": -8.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k0d": {
+                "component": "rect",
+                "x": -2,
+                "y": -8.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k0e": {
+                "component": "rect",
+                "x": 7,
+                "y": -8.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k1a": {
+                "component": "rect",
+                "x": -30.2,
+                "y": -0.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k1b": {
+                "component": "rect",
+                "x": -21.2,
+                "y": -0.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k1c": {
+                "component": "rect",
+                "x": -12.2,
+                "y": -0.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k1d": {
+                "component": "rect",
+                "x": -3.2,
+                "y": -0.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k1e": {
+                "component": "rect",
+                "x": 5.8,
+                "y": -0.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k2a": {
+                "component": "rect",
+                "x": -31.4,
+                "y": 7.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k2b": {
+                "component": "rect",
+                "x": -22.4,
+                "y": 7.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k2c": {
+                "component": "rect",
+                "x": -13.4,
+                "y": 7.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k2d": {
+                "component": "rect",
+                "x": -4.4,
+                "y": 7.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "k2e": {
+                "component": "rect",
+                "x": 4.6,
+                "y": 7.5,
+                "width": 6,
+                "height": 5,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "handle": {
+            "component": "path",
+            "d": "M -10 30 L 10 30",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "amount": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    4,
+                    -36
+                  ],
+                  [
+                    36,
+                    -24
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Cash register",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.amount._text",
+      "description": "The text on the amount; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.amount.place",
+      "description": "Where the text on the amount sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Business cash register: show a cash register at a till or checkout",
+  "category": "graphics",
+  "purposes": [
+    "Show a cash register at a till or checkout",
+    "illustrate money, payments or a business deal",
+    "draw finance clip art for a slide or report"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:6007bf139c023d244b22693863533d21ced57d528d8e53c9a57c2b287f3249f3"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "@part": {
+    "id": "17b89224-03ae-5075-906c-fde85b11cc84",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -24
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            24
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 22,
+            "fill": "{color.info.base}",
+            "stroke": "{color.info.base}",
+            "strokeWidth": 1
+          },
+          "glove": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "fingers": {
+                "component": "path",
+                "d": "M -9 0 L -9 -10 A 2 2 0 0 1 -5 -10 L -5 0 M -4.5 0 L -4.5 -13 A 2 2 0 0 1 -0.5 -13 L -0.5 0 M 0 0 L 0 -12 A 2 2 0 0 1 4 -12 L 4 0 M 4.5 0 L 4.5 -9 A 2 2 0 0 1 8.5 -9 L 8.5 0",
+                "fill": "{color.info.on}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "palm": {
+                "component": "path",
+                "d": "M -9 -2 L 8.5 -2 L 8.5 6 C 8.5 10 6 12 2 12 L -4 12 C -8 12 -9 9 -11 6 L -16 -1 A 2 2 0 0 1 -12.5 -3 L -9 1 Z",
+                "fill": "{color.info.on}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "cuff": {
+                "component": "rect",
+                "x": -8,
+                "y": 13,
+                "width": 14,
+                "height": 4,
+                "radius": 1,
+                "fill": "{color.info.on}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Wear gloves",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Safety wear gloves: mark an area where gloves are required",
+  "category": "graphics",
+  "purposes": [
+    "Mark an area where gloves are required",
+    "draw an evacuation or fire safety plan",
+    "mark hazards and safety equipment on a plan"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a3dde6dadccebeb1b4e731d23558fc7df548375998c8f1b7e95da148a20c63bf"
+  }
+}

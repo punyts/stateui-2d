@@ -1,0 +1,136 @@
+{
+  "@part": {
+    "id": "ed2dd5eb-08df-5851-83eb-f1bcd4219292",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "smoke": {
+            "component": "path",
+            "d": "M -6 -22 C -18 -22 -20 -34 -10 -36 C -10 -46 6 -48 8 -38 C 18 -42 26 -32 18 -26 C 16 -20 4 -20 -6 -22 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -48,
+                40
+              ],
+              [
+                -12,
+                -14
+              ],
+              [
+                12,
+                -14
+              ],
+              [
+                48,
+                40
+              ]
+            ],
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "lava": {
+            "component": "path",
+            "d": "M -12 -14 L 12 -14 L 14 -11 C 14 -4 18 2 16 8 C 14 12 10 10 10 4 C 10 0 7 -4 4 -4 C 2 4 2 10 0 14 C -2 18 -6 16 -5 10 C -4 4 -5 -2 -8 -4 C -10 2 -14 4 -16 0 C -17 -4 -14 -8 -12 -14 Z",
+            "fill": "{diagram.event.fill3}",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Volcano",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Nature volcano: draw a volcano for an eruption or a hazard",
+  "category": "graphics",
+  "purposes": [
+    "Draw a volcano for an eruption or a hazard",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:416383e8d53dbbeedcded589fc19c6173c1935f3d2946d69414e94b4dabd0390"
+  }
+}

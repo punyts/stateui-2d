@@ -1,0 +1,139 @@
+{
+  "@part": {
+    "id": "7f500f17-157b-5d3c-866d-acc4fd9b6fdf",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "net": {
+            "component": "path",
+            "d": "M -40 -26 L -32 -18 L 32 -18 L 40 -26 L 40 28 L -40 28 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1
+          },
+          "mesh": {
+            "component": "path",
+            "d": "M -24 -18 L -24 28 M -12 -18 L -12 28 M 0 -18 L 0 28 M 12 -18 L 12 28 M 24 -18 L 24 28 M -36 -6 L 36 -6 M -38 6 L 38 6 M -40 18 L 40 18",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 0.75,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -44 30 L -44 -30 L 44 -30 L 44 30 L 38 30 L 38 -24 L -38 -24 L -38 30 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "ground": {
+            "component": "line",
+            "points": [
+              [
+                -48,
+                30
+              ],
+              [
+                48,
+                30
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Goal",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Sports goal: draw a goal with a net for scoring",
+  "category": "graphics",
+  "purposes": [
+    "Draw a goal with a net for scoring",
+    "add clip art of a sport or workout to a slide",
+    "illustrate fitness, training or a game"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:429f4fec79bcb3bb94b32a02bf152a88d86047368a839e01be3bb3d715c18f25"
+  }
+}

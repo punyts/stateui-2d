@@ -1,0 +1,275 @@
+{
+  "@part": {
+    "id": "b2d62238-6426-5b21-af33-babe46266e69",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "board": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "legs": {
+                "component": "path",
+                "d": "M 26 5 L 14 40 M 26 5 L 38 40",
+                "fill": "transparent",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 2.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "panel": {
+                "component": "rect",
+                "x": -1,
+                "y": -33,
+                "width": 54,
+                "height": 38,
+                "radius": 2,
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "rect",
+            "x": -42,
+            "y": -21,
+            "width": 24,
+            "height": 30,
+            "radius": 8,
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5
+          },
+          "limbs": {
+            "component": "drawGroup",
+            "x": -30,
+            "y": 0,
+            "children": {
+              "legL": {
+                "component": "drawGroup",
+                "x": -5.5,
+                "y": 4,
+                "rotate": 3,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "limb": {
+                    "component": "rect",
+                    "x": -4.25,
+                    "y": -2.12,
+                    "width": 8.5,
+                    "height": 36,
+                    "radius": 4.25,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "legR": {
+                "component": "drawGroup",
+                "x": 5.5,
+                "y": 4,
+                "rotate": -3,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "limb": {
+                    "component": "rect",
+                    "x": -4.25,
+                    "y": -2.12,
+                    "width": 8.5,
+                    "height": 36,
+                    "radius": 4.25,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "armL": {
+                "component": "drawGroup",
+                "x": -12,
+                "y": -16,
+                "rotate": 8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "limb": {
+                    "component": "rect",
+                    "x": -3.25,
+                    "y": -1.62,
+                    "width": 6.5,
+                    "height": 25,
+                    "radius": 3.25,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "armR": {
+                "component": "drawGroup",
+                "x": 12,
+                "y": -16,
+                "rotate": -128,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "limb": {
+                    "component": "rect",
+                    "x": -3.25,
+                    "y": -1.62,
+                    "width": 6.5,
+                    "height": 25,
+                    "radius": 3.25,
+                    "fill": "{diagram.actor.fill}",
+                    "stroke": "{diagram.actor.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          },
+          "head": {
+            "component": "circle",
+            "cx": -30,
+            "cy": -31,
+            "r": 9,
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "board": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    1,
+                    -31
+                  ],
+                  [
+                    51,
+                    3
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.actor.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Person presenting",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.board._text",
+      "description": "The text on the board; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.board.place",
+      "description": "Where the text on the board sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "People person presenting: draw a person presenting at a board",
+  "category": "graphics",
+  "purposes": [
+    "Draw a person presenting at a board",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:fa44c703af13c05e99042b8df4256a6c4652962d3cb257d3620845b1b45625b7"
+  }
+}

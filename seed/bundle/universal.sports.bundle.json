@@ -1,0 +1,31 @@
+{
+  "@part": {
+    "id": "b5a33f11-0a9e-5177-9f05-2fcba30316b7",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Sports and fitness",
+  "summary": "Sports and fitness shapes: add clip art of a sport or workout to a slide, illustrate fitness, training or a game",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.sports.runner",
+      "universal.sports.dumbbell",
+      "universal.sports.racingBike",
+      "universal.sports.swimmer",
+      "universal.sports.stopwatch",
+      "universal.sports.whistle",
+      "universal.sports.sportsGoal",
+      "universal.sports.tennisRacket",
+      "universal.sports.kettlebell",
+      "universal.sports.yogaPose"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f039b2431a521fc983925d121641059dbbc4e08925ca4aff2eedd37e5fb37d35"
+  }
+}

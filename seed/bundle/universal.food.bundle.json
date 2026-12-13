@@ -20,14 +20,21 @@
       "universal.food.bottle",
       "universal.food.wineGlass",
       "universal.food.friedEgg",
-      "universal.food.soupBowl"
+      "universal.food.soupBowl",
+      "universal.food.coffeeBeans",
+      "universal.food.saladBowl",
+      "universal.food.taco",
+      "universal.food.sushi",
+      "universal.food.cakeSlice",
+      "universal.food.teapot",
+      "universal.food.chefHat"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:8818ca3d96da62e9f4edc3975951224b00ad5b4f9d7880d2ad783a4afd1ed7d4"
+    "version": "1.1.0",
+    "hash": "sha256:12b9422e5b84ac4e8c3e3ce40a85c94fc97024dd8445f1eace6731032ba7ef2c"
   }
 }

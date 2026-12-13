@@ -92,6 +92,29 @@
                 "strokeWidth": 1.5
               }
             }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "level": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -40,
+                    -10
+                  ],
+                  [
+                    30,
+                    10
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 9,
+                "fill": "{diagram.step.text}"
+              }
+            }
           }
         }
       },
@@ -144,6 +167,14 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.level._text",
+      "description": "The text on the level; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.level.place",
+      "description": "Where the text on the level sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Infographic battery level: show how full something is as a battery",
@@ -154,7 +185,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:ac07cdc0597ed278175436c605dba1296fb9cdb3d9c47b30de6da5275ae491be"
+    "version": "1.1.0",
+    "hash": "sha256:9fa4052c37d928b2331da0d7ad7edf086c2171a011fbccbbeed86bf80d2dfc30"
   }
 }

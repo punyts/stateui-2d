@@ -1,0 +1,476 @@
+{
+  "@part": {
+    "id": "3ef107d3-241f-595d-b29d-922a69143c5b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "limbsA": {
+                "component": "drawGroup",
+                "x": -24,
+                "y": 0,
+                "children": {
+                  "legL": {
+                    "component": "drawGroup",
+                    "x": -5.5,
+                    "y": 4,
+                    "rotate": 3,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -4.25,
+                        "y": -2.12,
+                        "width": 8.5,
+                        "height": 36,
+                        "radius": 4.25,
+                        "fill": "{diagram.actor.fill}",
+                        "stroke": "{diagram.actor.stroke}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  },
+                  "legR": {
+                    "component": "drawGroup",
+                    "x": 5.5,
+                    "y": 4,
+                    "rotate": -3,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -4.25,
+                        "y": -2.12,
+                        "width": 8.5,
+                        "height": 36,
+                        "radius": 4.25,
+                        "fill": "{diagram.actor.fill}",
+                        "stroke": "{diagram.actor.stroke}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  },
+                  "armL": {
+                    "component": "drawGroup",
+                    "x": -12,
+                    "y": -16,
+                    "rotate": 8,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -3.25,
+                        "y": -1.62,
+                        "width": 6.5,
+                        "height": 25,
+                        "radius": 3.25,
+                        "fill": "{diagram.actor.fill}",
+                        "stroke": "{diagram.actor.stroke}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  },
+                  "armR": {
+                    "component": "drawGroup",
+                    "x": 12,
+                    "y": -16,
+                    "rotate": -18,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -3.25,
+                        "y": -1.62,
+                        "width": 6.5,
+                        "height": 25,
+                        "radius": 3.25,
+                        "fill": "{diagram.actor.fill}",
+                        "stroke": "{diagram.actor.stroke}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  }
+                }
+              },
+              "torsoA": {
+                "component": "rect",
+                "x": -36,
+                "y": -21,
+                "width": 24,
+                "height": 30,
+                "radius": 8,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              },
+              "limbsB": {
+                "component": "drawGroup",
+                "x": 24,
+                "y": 0,
+                "children": {
+                  "legL": {
+                    "component": "drawGroup",
+                    "x": -5.5,
+                    "y": 4,
+                    "rotate": 3,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -4.25,
+                        "y": -2.12,
+                        "width": 8.5,
+                        "height": 36,
+                        "radius": 4.25,
+                        "fill": "{diagram.actor.fill}",
+                        "stroke": "{diagram.actor.stroke}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  },
+                  "legR": {
+                    "component": "drawGroup",
+                    "x": 5.5,
+                    "y": 4,
+                    "rotate": -3,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -4.25,
+                        "y": -2.12,
+                        "width": 8.5,
+                        "height": 36,
+                        "radius": 4.25,
+                        "fill": "{diagram.actor.fill}",
+                        "stroke": "{diagram.actor.stroke}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  },
+                  "armL": {
+                    "component": "drawGroup",
+                    "x": -12,
+                    "y": -16,
+                    "rotate": 18,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -3.25,
+                        "y": -1.62,
+                        "width": 6.5,
+                        "height": 25,
+                        "radius": 3.25,
+                        "fill": "{diagram.actor.fill}",
+                        "stroke": "{diagram.actor.stroke}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  },
+                  "armR": {
+                    "component": "drawGroup",
+                    "x": 12,
+                    "y": -16,
+                    "rotate": -8,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -3.25,
+                        "y": -1.62,
+                        "width": 6.5,
+                        "height": 25,
+                        "radius": 3.25,
+                        "fill": "{diagram.actor.fill}",
+                        "stroke": "{diagram.actor.stroke}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  }
+                }
+              },
+              "torsoB": {
+                "component": "rect",
+                "x": 12,
+                "y": -21,
+                "width": 24,
+                "height": 30,
+                "radius": 8,
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "heads": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "a": {
+                "component": "circle",
+                "cx": -24,
+                "cy": -31,
+                "r": 9,
+                "fill": "{diagram.actor.fill2}",
+                "stroke": "{diagram.actor.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "b": {
+                "component": "circle",
+                "cx": 24,
+                "cy": -31,
+                "r": 9,
+                "fill": "{diagram.actor.fill2}",
+                "stroke": "{diagram.actor.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "child": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "limbs": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 12,
+                "children": {
+                  "legL": {
+                    "component": "drawGroup",
+                    "x": -3.85,
+                    "y": 2.8,
+                    "rotate": 3,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -2.97,
+                        "y": -1.49,
+                        "width": 5.95,
+                        "height": 25.2,
+                        "radius": 2.9749999999999996,
+                        "fill": "{diagram.actor.fill3}",
+                        "stroke": "{diagram.actor.stroke3}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  },
+                  "legR": {
+                    "component": "drawGroup",
+                    "x": 3.85,
+                    "y": 2.8,
+                    "rotate": -3,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -2.97,
+                        "y": -1.49,
+                        "width": 5.95,
+                        "height": 25.2,
+                        "radius": 2.9749999999999996,
+                        "fill": "{diagram.actor.fill3}",
+                        "stroke": "{diagram.actor.stroke3}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  },
+                  "armL": {
+                    "component": "drawGroup",
+                    "x": -8.4,
+                    "y": -11.2,
+                    "rotate": 36,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -2.27,
+                        "y": -1.14,
+                        "width": 4.55,
+                        "height": 17.5,
+                        "radius": 2.275,
+                        "fill": "{diagram.actor.fill3}",
+                        "stroke": "{diagram.actor.stroke3}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  },
+                  "armR": {
+                    "component": "drawGroup",
+                    "x": 8.4,
+                    "y": -11.2,
+                    "rotate": -36,
+                    "origin": [
+                      0,
+                      0
+                    ],
+                    "children": {
+                      "limb": {
+                        "component": "rect",
+                        "x": -2.27,
+                        "y": -1.14,
+                        "width": 4.55,
+                        "height": 17.5,
+                        "radius": 2.275,
+                        "fill": "{diagram.actor.fill3}",
+                        "stroke": "{diagram.actor.stroke3}",
+                        "strokeWidth": 1.5
+                      }
+                    }
+                  }
+                }
+              },
+              "torso": {
+                "component": "rect",
+                "x": -8.4,
+                "y": -2.7,
+                "width": 16.8,
+                "height": 21,
+                "radius": 5.6,
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "head": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -9.7,
+                "r": 6.3,
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Family",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "People family: draw a family of two adults and a child",
+  "category": "graphics",
+  "purposes": [
+    "Draw a family of two adults and a child",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:5bc5e953a2d6c3b43e5854d910deda0382caecb9f53235bdb9c893b8100ed5cb"
+  }
+}

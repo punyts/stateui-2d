@@ -126,7 +126,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -138,7 +138,7 @@
             "children": {
               "intro": {
                 "component": "markdown",
-                "_text": "153 of the shapes org's 658 shapes, in 7 notations, drawn in a `drawing`. Pick a notation in the menu or below. The other notations are in *Software and process shapes* (`shape-showcase-software`) and *Electrical and electronic shapes* (`shape-showcase-engineering`) and *Mechanical, plant and complex shapes* (`shape-showcase-mechanical`) and *Clip art* (`shape-showcase-clipart`) and *Infographics and subjects* (`shape-showcase-infographics`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
+                "_text": "163 of the shapes org's 841 shapes, in 7 notations, drawn in a `drawing`. Pick a notation in the menu or below. The other notations are in *Software and process shapes* (`shape-showcase-software`) and *Electrical and electronic shapes* (`shape-showcase-engineering`) and *Mechanical, plant and complex shapes* (`shape-showcase-mechanical`) and *Clip art* (`shape-showcase-clipart`) and *Infographics and subjects* (`shape-showcase-infographics`) and *Layouts, people and work* (`shape-showcase-work`) and *Maps, animals, tools and pastimes* (`shape-showcase-world`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
               },
               "notations": {
                 "component": "panel",
@@ -259,7 +259,7 @@
                       "count": {
                         "component": "stat",
                         "_label": "Shapes",
-                        "value": 18
+                        "value": 28
                       },
                       "open": {
                         "component": "link",
@@ -384,7 +384,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -2303,7 +2303,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -3551,7 +3551,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -4250,7 +4250,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -6108,7 +6108,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -7661,7 +7661,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -9519,7 +9519,7 @@
             "footer": {
               "component": "text",
               "textRole": "caption",
-              "_text": "153 shapes in 7 notations of @punyts/stateui-2d"
+              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -9528,7 +9528,7 @@
           "content": {
             "component": "panel",
             "_title": "Safety and wayfinding",
-            "_description": "18 shapes: draw an evacuation or fire safety plan, mark hazards and safety equipment on a plan. Press a shape to see what it is.",
+            "_description": "28 shapes: draw an evacuation or fire safety plan, mark hazards and safety equipment on a plan. Press a shape to see what it is.",
             "layout": {
               "type": "column",
               "gap": "md"
@@ -10650,6 +10650,616 @@
                         }
                       }
                     }
+                  },
+                  "wetFloor": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Wet floor",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._title",
+                          "value": "Wet floor"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._subtitle",
+                          "value": "universal.safety.wetFloor"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details.children.about._text",
+                          "value": "Warn of a wet floor where people may slip.\n\nColour slot **note**, drawn 48 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Wet floor",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.safety.wetFloor",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "hotSurface": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Hot surface",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._title",
+                          "value": "Hot surface"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._subtitle",
+                          "value": "universal.safety.hotSurface"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details.children.about._text",
+                          "value": "Warn of a hot surface that may burn.\n\nColour slot **note**, drawn 48 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Hot surface",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.safety.hotSurface",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "magneticField": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Magnetic field",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._title",
+                          "value": "Magnetic field"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._subtitle",
+                          "value": "universal.safety.magneticField"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details.children.about._text",
+                          "value": "Warn of a strong magnetic field.\n\nColour slot **note**, drawn 48 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Magnetic field",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.safety.magneticField",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "wearGloves": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Wear gloves",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._title",
+                          "value": "Wear gloves"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._subtitle",
+                          "value": "universal.safety.wearGloves"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details.children.about._text",
+                          "value": "Mark an area where gloves are required.\n\nColour slot **note**, drawn 48 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Wear gloves",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.safety.wearGloves",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "wearEyeProtection": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Wear eye protection",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._title",
+                          "value": "Wear eye protection"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._subtitle",
+                          "value": "universal.safety.wearEyeProtection"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details.children.about._text",
+                          "value": "Mark an area where safety glasses are required.\n\nColour slot **note**, drawn 48 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Wear eye protection",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.safety.wearEyeProtection",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "wearHearingProtection": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Wear ear protection",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._title",
+                          "value": "Wear ear protection"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._subtitle",
+                          "value": "universal.safety.wearHearingProtection"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details.children.about._text",
+                          "value": "Mark an area where ear defenders are required.\n\nColour slot **note**, drawn 48 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Wear ear protection",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.safety.wearHearingProtection",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "noOpenFlame": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "No open flame",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._title",
+                          "value": "No open flame"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._subtitle",
+                          "value": "universal.safety.noOpenFlame"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details.children.about._text",
+                          "value": "Mark an area where open flames are not allowed.\n\nColour slot **note**, drawn 48 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "No open flame",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.safety.noOpenFlame",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "noMobilePhones": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "No mobile phones",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._title",
+                          "value": "No mobile phones"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._subtitle",
+                          "value": "universal.safety.noMobilePhones"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details.children.about._text",
+                          "value": "Mark an area where phones must not be used.\n\nColour slot **note**, drawn 48 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "No mobile phones",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.safety.noMobilePhones",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "eyeWashStation": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Eye wash station",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._title",
+                          "value": "Eye wash station"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._subtitle",
+                          "value": "universal.safety.eyeWashStation"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details.children.about._text",
+                          "value": "Mark where an eye wash station is.\n\nColour slot **note**, drawn 48 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Eye wash station",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.safety.eyeWashStation",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "emergencyPhone": {
+                    "component": "card",
+                    "interactive": true,
+                    "padding": "sm",
+                    "_title": "Emergency phone",
+                    "selected": false,
+                    "placement": {
+                      "basis": "9rem",
+                      "grow": 1,
+                      "maxWidth": "14rem"
+                    },
+                    "on": {
+                      "press": [
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._title",
+                          "value": "Emergency phone"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details._subtitle",
+                          "value": "universal.safety.emergencyPhone"
+                        },
+                        {
+                          "command": "set",
+                          "target": "$.screens.safety.children.content.children.details.children.about._text",
+                          "value": "Mark where an emergency telephone is.\n\nColour slot **note**, drawn 48 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                        }
+                      ]
+                    },
+                    "children": {
+                      "picture": {
+                        "component": "drawing",
+                        "_title": "Emergency phone",
+                        "viewBox": {
+                          "x": -60,
+                          "y": -40,
+                          "width": 120,
+                          "height": 80
+                        },
+                        "theme": {
+                          "drawing": {
+                            "height": "6rem",
+                            "background": "transparent"
+                          }
+                        },
+                        "children": {
+                          "shape": {
+                            "component": "universal.safety.emergencyPhone",
+                            "x": 0,
+                            "y": 0,
+                            "children": {
+                              "label": {
+                                "_text": ""
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
                   }
                 }
               }
@@ -11482,6 +12092,56 @@
             "command": "set",
             "target": "$.screens.safety.children.content.children.tiles.children.escapeRoute.selected",
             "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.escapeRoute' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.safety.children.content.children.tiles.children.wetFloor.selected",
+            "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.wetFloor' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.safety.children.content.children.tiles.children.hotSurface.selected",
+            "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.hotSurface' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.safety.children.content.children.tiles.children.magneticField.selected",
+            "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.magneticField' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.safety.children.content.children.tiles.children.wearGloves.selected",
+            "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.wearGloves' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.safety.children.content.children.tiles.children.wearEyeProtection.selected",
+            "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.wearEyeProtection' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.safety.children.content.children.tiles.children.wearHearingProtection.selected",
+            "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.wearHearingProtection' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.safety.children.content.children.tiles.children.noOpenFlame.selected",
+            "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.noOpenFlame' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.safety.children.content.children.tiles.children.noMobilePhones.selected",
+            "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.noMobilePhones' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.safety.children.content.children.tiles.children.eyeWashStation.selected",
+            "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.eyeWashStation' }}"
+          },
+          {
+            "command": "set",
+            "target": "$.screens.safety.children.content.children.tiles.children.emergencyPhone.selected",
+            "value": "{{ $.screens.safety.children.content.children.details._subtitle == 'universal.safety.emergencyPhone' }}"
           }
         ]
       }

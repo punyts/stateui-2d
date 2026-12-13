@@ -1,0 +1,134 @@
+{
+  "@part": {
+    "id": "a55ec7a8-eac3-5217-874c-49c60977747c",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "cable": {
+            "component": "path",
+            "d": "M 0 -26 C 0 -34 4 -36 8 -38 C 12 -40 12 -42 10 -42",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M 0 -26 C 18 -26 22 -10 22 8 C 22 28 14 38 0 38 C -14 38 -22 28 -22 8 C -22 -10 -18 -26 0 -26 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "buttons": {
+            "component": "path",
+            "d": "M -21.5 -2 C -8 1 8 1 21.5 -2 M 0 -26 L 0 0",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "wheel": {
+            "component": "rect",
+            "x": -2.5,
+            "y": -18.5,
+            "width": 5,
+            "height": 11,
+            "radius": 2.5,
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Computer mouse",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Device computer mouse: show a computer mouse for pointing and clicking",
+  "category": "graphics",
+  "purposes": [
+    "Show a computer mouse for pointing and clicking",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:672319ba9f6d57dd0d0856c5cd4e1e5cc0d3cc40266422c3e52bcd63da05e0ef"
+  }
+}

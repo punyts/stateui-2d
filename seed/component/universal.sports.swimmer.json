@@ -1,0 +1,194 @@
+{
+  "@part": {
+    "id": "b20c768c-5f7d-5480-857d-81fde288f791",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -24
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            24
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "leg": {
+                "component": "rect",
+                "x": -39,
+                "y": -2,
+                "width": 26,
+                "height": 8,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              },
+              "torso": {
+                "component": "rect",
+                "x": -17,
+                "y": -6,
+                "width": 30,
+                "height": 12,
+                "radius": 6,
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "arm": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "edge": {
+                "component": "polyline",
+                "points": [
+                  [
+                    2,
+                    -3
+                  ],
+                  [
+                    10,
+                    -20
+                  ],
+                  [
+                    26,
+                    -16
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 7.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "core": {
+                "component": "polyline",
+                "points": [
+                  [
+                    2,
+                    -3
+                  ],
+                  [
+                    10,
+                    -20
+                  ],
+                  [
+                    26,
+                    -16
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.fill}",
+                "strokeWidth": 4.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "head": {
+            "component": "circle",
+            "cx": 21,
+            "cy": -1,
+            "r": 8,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "water": {
+            "component": "path",
+            "d": "M -44 6 Q -38 0 -32 6 Q -26 12 -20 6 Q -14 0 -8 6 Q -2 12 4 6 Q 10 0 16 6 Q 22 12 28 6 Q 34 0 40 6 Q 42 8 44 8 L 44 24 L -44 24 Z",
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Swimmer",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Sports swimmer: draw a swimmer for swimming or a pool",
+  "category": "graphics",
+  "purposes": [
+    "Draw a swimmer for swimming or a pool",
+    "add clip art of a sport or workout to a slide",
+    "illustrate fitness, training or a game"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:32fe980a3f78baca02c9e60d2079b7eccbadba12709f98f2e6cf2fbe30375408"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "@part": {
+    "id": "3ce7ee5f-ddce-5236-88a4-1e355f510b0a",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 28,
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "minor": {
+            "component": "polygon",
+            "points": [
+              [
+                10.6,
+                -10.6
+              ],
+              [
+                4.2,
+                0
+              ],
+              [
+                10.6,
+                10.6
+              ],
+              [
+                0,
+                4.2
+              ],
+              [
+                -10.6,
+                10.6
+              ],
+              [
+                -4.2,
+                0
+              ],
+              [
+                -10.6,
+                -10.6
+              ],
+              [
+                0,
+                -4.2
+              ]
+            ],
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "star": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -25
+              ],
+              [
+                5,
+                -5
+              ],
+              [
+                25,
+                0
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                0,
+                25
+              ],
+              [
+                -5,
+                5
+              ],
+              [
+                -25,
+                0
+              ],
+              [
+                -5,
+                -5
+              ]
+            ],
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "north": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "point": {
+                "component": "polygon",
+                "points": [
+                  [
+                    0,
+                    -25
+                  ],
+                  [
+                    5,
+                    -5
+                  ],
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    -5,
+                    -5
+                  ]
+                ],
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "letters": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "n": {
+                    "component": "drawText",
+                    "_text": "N",
+                    "x": 0,
+                    "y": -36,
+                    "anchor": "middle",
+                    "baseline": "middle",
+                    "font": "{font.family.sans}",
+                    "fontSize": 10,
+                    "weight": 600,
+                    "fill": "{diagram.event.text}"
+                  },
+                  "e": {
+                    "component": "drawText",
+                    "_text": "E",
+                    "x": 36,
+                    "y": 0,
+                    "anchor": "middle",
+                    "baseline": "middle",
+                    "font": "{font.family.sans}",
+                    "fontSize": 10,
+                    "weight": 600,
+                    "fill": "{diagram.event.text}"
+                  },
+                  "s": {
+                    "component": "drawText",
+                    "_text": "S",
+                    "x": 0,
+                    "y": 36,
+                    "anchor": "middle",
+                    "baseline": "middle",
+                    "font": "{font.family.sans}",
+                    "fontSize": 10,
+                    "weight": 600,
+                    "fill": "{diagram.event.text}"
+                  },
+                  "w": {
+                    "component": "drawText",
+                    "_text": "W",
+                    "x": -36,
+                    "y": 0,
+                    "anchor": "middle",
+                    "baseline": "middle",
+                    "font": "{font.family.sans}",
+                    "fontSize": 10,
+                    "weight": 600,
+                    "fill": "{diagram.event.text}"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Compass rose",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Maps compass rose: show directions or which way north is",
+  "category": "graphics",
+  "purposes": [
+    "Show directions or which way north is",
+    "illustrate a place, a route or a journey",
+    "draw maps, globes and location markers"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:fc42e257c8fde4037a836f8b6127e40a5fb9accbf6b4a4585a1be6c94a184379"
+  }
+}

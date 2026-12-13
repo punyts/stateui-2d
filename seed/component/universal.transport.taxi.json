@@ -1,0 +1,332 @@
+{
+  "@part": {
+    "id": "f5db38e4-f236-5e57-b929-e733efd796b5",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -33
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            33
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 6,
+            "children": {
+              "body": {
+                "component": "path",
+                "d": "M -46 14 L -46 0 Q -46 -7 -39 -8 L -26 -10 L -15 -23 Q -12 -26 -7 -26 L 15 -26 Q 20 -26 23 -22 L 33 -10 L 41 -8 Q 47 -7 47 0 L 47 14 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "windows": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 6,
+            "children": {
+              "glass": {
+                "component": "path",
+                "d": "M -21 -10 L -12 -21 L -2 -21 L -2 -10 Z M 3 -10 L 3 -21 L 15 -21 L 24 -10 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "sign": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 6,
+            "children": {
+              "sign": {
+                "component": "rect",
+                "x": -18,
+                "y": -40,
+                "width": 38,
+                "height": 14,
+                "radius": 2,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "checks": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 6,
+            "children": {
+              "ca": {
+                "component": "rect",
+                "x": -38,
+                "y": -4,
+                "width": 4,
+                "height": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "cb": {
+                "component": "rect",
+                "x": -30,
+                "y": -4,
+                "width": 4,
+                "height": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "cc": {
+                "component": "rect",
+                "x": -22,
+                "y": -4,
+                "width": 4,
+                "height": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "cd": {
+                "component": "rect",
+                "x": -14,
+                "y": -4,
+                "width": 4,
+                "height": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "ce": {
+                "component": "rect",
+                "x": -6,
+                "y": -4,
+                "width": 4,
+                "height": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "cf": {
+                "component": "rect",
+                "x": 2,
+                "y": -4,
+                "width": 4,
+                "height": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "cg": {
+                "component": "rect",
+                "x": 10,
+                "y": -4,
+                "width": 4,
+                "height": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "ch": {
+                "component": "rect",
+                "x": 18,
+                "y": -4,
+                "width": 4,
+                "height": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "ci": {
+                "component": "rect",
+                "x": 26,
+                "y": -4,
+                "width": 4,
+                "height": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "cj": {
+                "component": "rect",
+                "x": 34,
+                "y": -4,
+                "width": 4,
+                "height": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          },
+          "wheels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 6,
+            "children": {
+              "set": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "tyreA": {
+                    "component": "circle",
+                    "cx": -26,
+                    "cy": 14,
+                    "r": 10,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  },
+                  "hubA": {
+                    "component": "circle",
+                    "cx": -26,
+                    "cy": 14,
+                    "r": 4,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  },
+                  "tyreB": {
+                    "component": "circle",
+                    "cx": 27,
+                    "cy": 14,
+                    "r": 10,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  },
+                  "hubB": {
+                    "component": "circle",
+                    "cx": 27,
+                    "cy": 14,
+                    "r": 4,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "sign": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -16,
+                    -33
+                  ],
+                  [
+                    18,
+                    -21
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Taxi",
+        "x": 0,
+        "y": 45,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 66; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.sign._text",
+      "description": "The text on the roof sign; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.sign.place",
+      "description": "Where the text on the roof sign sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Transport taxi: draw a taxi for a cab ride or a pickup",
+  "category": "graphics",
+  "purposes": [
+    "Draw a taxi for a cab ride or a pickup",
+    "illustrate travel, delivery or a commute",
+    "draw cars, trucks, trains, planes and boats"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a13ccbc1d6bd9a80df87aadefd095930f9ce8ef21c5465428a3f0a7c48842109"
+  }
+}

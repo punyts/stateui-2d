@@ -1,0 +1,306 @@
+{
+  "@part": {
+    "id": "8d751a68-cbc6-5048-a3f3-6a021f2a72fd",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            34,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -34,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "drawGroup",
+                "x": -14,
+                "y": 0,
+                "rotate": -8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "frame": {
+                    "component": "path",
+                    "d": "M -8 -38 L -3 12 L 3 12 L 8 -38 M 0 12 L 0 40",
+                    "fill": "transparent",
+                    "stroke": "{diagram.system.stroke}",
+                    "strokeWidth": 3,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              },
+              "right": {
+                "component": "drawGroup",
+                "x": 14,
+                "y": 0,
+                "rotate": 8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "frame": {
+                    "component": "path",
+                    "d": "M -8 -38 L -3 12 L 3 12 L 8 -38 M 0 12 L 0 40",
+                    "fill": "transparent",
+                    "stroke": "{diagram.system.stroke}",
+                    "strokeWidth": 3,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              }
+            }
+          },
+          "pads": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "drawGroup",
+                "x": -14,
+                "y": 0,
+                "rotate": -8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "pad": {
+                    "component": "rect",
+                    "x": -11,
+                    "y": -44.5,
+                    "width": 22,
+                    "height": 7,
+                    "radius": 3.5,
+                    "fill": "{diagram.system.fill2}",
+                    "stroke": "{diagram.system.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "right": {
+                "component": "drawGroup",
+                "x": 14,
+                "y": 0,
+                "rotate": 8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "pad": {
+                    "component": "rect",
+                    "x": -11,
+                    "y": -44.5,
+                    "width": 22,
+                    "height": 7,
+                    "radius": 3.5,
+                    "fill": "{diagram.system.fill2}",
+                    "stroke": "{diagram.system.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          },
+          "grips": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "drawGroup",
+                "x": -14,
+                "y": 0,
+                "rotate": -8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "grip": {
+                    "component": "rect",
+                    "x": -9,
+                    "y": -14.5,
+                    "width": 18,
+                    "height": 5,
+                    "radius": 2.5,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "right": {
+                "component": "drawGroup",
+                "x": 14,
+                "y": 0,
+                "rotate": 8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "grip": {
+                    "component": "rect",
+                    "x": -9,
+                    "y": -14.5,
+                    "width": 18,
+                    "height": 5,
+                    "radius": 2.5,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          },
+          "tips": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "drawGroup",
+                "x": -14,
+                "y": 0,
+                "rotate": -8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "tip": {
+                    "component": "rect",
+                    "x": -4,
+                    "y": 39.5,
+                    "width": 8,
+                    "height": 7,
+                    "radius": 2,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "right": {
+                "component": "drawGroup",
+                "x": 14,
+                "y": 0,
+                "rotate": 8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "tip": {
+                    "component": "rect",
+                    "x": -4,
+                    "y": 39.5,
+                    "width": 8,
+                    "height": 7,
+                    "radius": 2,
+                    "fill": "{diagram.system.fill3}",
+                    "stroke": "{diagram.system.stroke3}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Crutches",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 68 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Medical crutches: show a pair of crutches for an injury",
+  "category": "graphics",
+  "purposes": [
+    "Show a pair of crutches for an injury",
+    "illustrate health care, medicine or a clinic",
+    "draw medicines, instruments and care equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e68a1f423aae985a535db86860a29802ae98caa6979bd607dd710c2e3f04a97e"
+  }
+}

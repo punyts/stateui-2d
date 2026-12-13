@@ -1,0 +1,32 @@
+{
+  "@part": {
+    "id": "d7de95ad-df2d-56b6-bf5b-41e08de15f94",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Music and media",
+  "summary": "Music and media shapes: add clip art of music, film or a show to a slide, illustrate a concert, a playlist or a film night",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.music.guitar",
+      "universal.music.pianoKeys",
+      "universal.music.snareDrum",
+      "universal.music.stageMicrophone",
+      "universal.music.musicNotes",
+      "universal.music.filmReel",
+      "universal.music.clapperboard",
+      "universal.music.playButton",
+      "universal.music.vinylRecord",
+      "universal.music.ticketStub",
+      "universal.music.speakerCabinet"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f5f44e9522af36b960c82ff9ec9cbb4e712f7f7ad47dea842a9a0b9e38dc0e8d"
+  }
+}

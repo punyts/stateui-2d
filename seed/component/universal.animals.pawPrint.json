@@ -1,0 +1,200 @@
+{
+  "@part": {
+    "id": "87a4cf51-98c7-526e-99d1-3ccbdf1d070b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 0 6 C 12 6 22 18 20 24 C 18 31 8 30 0 28 C -8 30 -18 31 -20 24 C -22 18 -12 6 0 6 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "toes": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "a": {
+                "component": "drawGroup",
+                "x": -21,
+                "y": -2,
+                "rotate": -25,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "toe": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 5.5,
+                    "ry": 7.5,
+                    "fill": "{diagram.event.fill2}",
+                    "stroke": "{diagram.event.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "b": {
+                "component": "drawGroup",
+                "x": -8,
+                "y": -18,
+                "rotate": -8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "toe": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 6,
+                    "ry": 8,
+                    "fill": "{diagram.event.fill2}",
+                    "stroke": "{diagram.event.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "c": {
+                "component": "drawGroup",
+                "x": 8,
+                "y": -18,
+                "rotate": 8,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "toe": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 6,
+                    "ry": 8,
+                    "fill": "{diagram.event.fill2}",
+                    "stroke": "{diagram.event.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "d": {
+                "component": "drawGroup",
+                "x": 21,
+                "y": -2,
+                "rotate": 25,
+                "origin": [
+                  0,
+                  0
+                ],
+                "children": {
+                  "toe": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 5.5,
+                    "ry": 7.5,
+                    "fill": "{diagram.event.fill2}",
+                    "stroke": "{diagram.event.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Paw print",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Animals paw print: show a paw print for pets or a trail",
+  "category": "graphics",
+  "purposes": [
+    "Show a paw print for pets or a trail",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:617aad0360cbc5f0b4cb4f3a5d11473106f7eefd55032e5da07bd293966982ae"
+  }
+}

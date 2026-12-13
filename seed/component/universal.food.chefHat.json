@@ -1,0 +1,146 @@
+{
+  "@part": {
+    "id": "1927fc91-5baa-59c3-99d4-3e2735955df8",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            38,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -38,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 6,
+            "children": {
+              "puff": {
+                "component": "path",
+                "d": "M -20 8 C -36 6 -40 -16 -26 -22 C -26 -40 -6 -42 0 -32 C 6 -42 26 -40 26 -22 C 40 -16 36 6 20 8 Z",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "pleats": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 6,
+            "children": {
+              "lines": {
+                "component": "path",
+                "d": "M -11 -12 L -9 8 M 0 -18 L 0 8 M 11 -12 L 9 8",
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "band": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 6,
+            "children": {
+              "band": {
+                "component": "rect",
+                "x": -21,
+                "y": 8,
+                "width": 42,
+                "height": 22,
+                "radius": 2,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Chef hat",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 76 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Food chef hat: draw a chef hat for cooking or a kitchen",
+  "category": "graphics",
+  "purposes": [
+    "Draw a chef hat for cooking or a kitchen",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:fd4b22f68d50686be09394861bdf13727b9622a1fbdb0adb11fddefc4ec1dd28"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "@part": {
+    "id": "436df917-4d31-578f-8bb6-77856ca23812",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "People and gestures",
+  "summary": "People and gestures shapes: add a simple figure of a person to a slide, illustrate a team, a role or a gesture",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.people.personStanding",
+      "universal.people.personSitting",
+      "universal.people.personWalking",
+      "universal.people.personPresenting",
+      "universal.people.personWaving",
+      "universal.people.teamOfThree",
+      "universal.people.familyGroup",
+      "universal.people.handWave",
+      "universal.people.handPoint",
+      "universal.people.thumbsUp",
+      "universal.people.handshake",
+      "universal.people.personSpeaking",
+      "universal.people.personAtDesk",
+      "universal.people.personWithIdea"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e2ae90e8972acfd3c2122984d73b9083f8113db1fe8f6970d19d485103dc33bb"
+  }
+}

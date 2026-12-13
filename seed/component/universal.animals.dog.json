@@ -1,0 +1,228 @@
+{
+  "@part": {
+    "id": "0fab47e9-d9c8-5c79-a0f7-7e2362bcf6e3",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": -2,
+            "y": 2,
+            "children": {
+              "tail": {
+                "component": "path",
+                "d": "M -30 -4 C -38 -8 -40 -18 -36 -24",
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 4,
+                "cap": "round",
+                "join": "round"
+              },
+              "lega": {
+                "component": "rect",
+                "x": -27.5,
+                "y": 6,
+                "width": 7,
+                "height": 22,
+                "radius": 3,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "legb": {
+                "component": "rect",
+                "x": -17.5,
+                "y": 6,
+                "width": 7,
+                "height": 22,
+                "radius": 3,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "legc": {
+                "component": "rect",
+                "x": 2.5,
+                "y": 6,
+                "width": 7,
+                "height": 22,
+                "radius": 3,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "legd": {
+                "component": "rect",
+                "x": 12.5,
+                "y": 6,
+                "width": 7,
+                "height": 22,
+                "radius": 3,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "body": {
+                "component": "rect",
+                "x": -30,
+                "y": -12,
+                "width": 52,
+                "height": 24,
+                "radius": 12,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "head": {
+                "component": "circle",
+                "cx": 26,
+                "cy": -14,
+                "r": 13,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              },
+              "snout": {
+                "component": "rect",
+                "x": 30,
+                "y": -15,
+                "width": 16,
+                "height": 12,
+                "radius": 6,
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "ear": {
+            "component": "drawGroup",
+            "x": -2,
+            "y": 2,
+            "children": {
+              "flap": {
+                "component": "path",
+                "d": "M 18 -26 C 10 -24 8 -12 12 -4 C 16 -2 22 -10 23 -18 Z",
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "face": {
+            "component": "drawGroup",
+            "x": -2,
+            "y": 2,
+            "children": {
+              "eye": {
+                "component": "circle",
+                "cx": 29,
+                "cy": -18,
+                "r": 2,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "nose": {
+                "component": "circle",
+                "cx": 45,
+                "cy": -11,
+                "r": 3,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Dog",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Animals dog: show a dog for pets, walks or a vet",
+  "category": "graphics",
+  "purposes": [
+    "Show a dog for pets, walks or a vet",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a3b2d7d07318fb0fc081e01ee825b0211ec26e385e71c8f6aa81d6e33d8c4b30"
+  }
+}

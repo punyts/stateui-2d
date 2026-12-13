@@ -1,0 +1,377 @@
+{
+  "@part": {
+    "id": "3978b71f-b5ae-5853-84e4-fd2f482f5eda",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "back": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "leg": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "edge": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        2,
+                        8
+                      ],
+                      [
+                        -10,
+                        22
+                      ],
+                      [
+                        -27,
+                        15
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.stroke}",
+                    "strokeWidth": 9,
+                    "cap": "round",
+                    "join": "round"
+                  },
+                  "core": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        2,
+                        8
+                      ],
+                      [
+                        -10,
+                        22
+                      ],
+                      [
+                        -27,
+                        15
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.fill}",
+                    "strokeWidth": 6,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              },
+              "arm": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "edge": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        9,
+                        -14
+                      ],
+                      [
+                        -3,
+                        -5
+                      ],
+                      [
+                        -11,
+                        -15
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.stroke}",
+                    "strokeWidth": 7.5,
+                    "cap": "round",
+                    "join": "round"
+                  },
+                  "core": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        9,
+                        -14
+                      ],
+                      [
+                        -3,
+                        -5
+                      ],
+                      [
+                        -11,
+                        -15
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.fill}",
+                    "strokeWidth": 4.5,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "edge": {
+                "component": "polyline",
+                "points": [
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    9,
+                    -13
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 16,
+                "cap": "round",
+                "join": "round"
+              },
+              "core": {
+                "component": "polyline",
+                "points": [
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    9,
+                    -13
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.fill}",
+                "strokeWidth": 13,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "front": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "leg": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "edge": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        2,
+                        8
+                      ],
+                      [
+                        21,
+                        14
+                      ],
+                      [
+                        13,
+                        34
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.stroke}",
+                    "strokeWidth": 9,
+                    "cap": "round",
+                    "join": "round"
+                  },
+                  "core": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        2,
+                        8
+                      ],
+                      [
+                        21,
+                        14
+                      ],
+                      [
+                        13,
+                        34
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.fill}",
+                    "strokeWidth": 6,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              },
+              "arm": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "edge": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        9,
+                        -14
+                      ],
+                      [
+                        20,
+                        -5
+                      ],
+                      [
+                        28,
+                        -17
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.stroke}",
+                    "strokeWidth": 7.5,
+                    "cap": "round",
+                    "join": "round"
+                  },
+                  "core": {
+                    "component": "polyline",
+                    "points": [
+                      [
+                        9,
+                        -14
+                      ],
+                      [
+                        20,
+                        -5
+                      ],
+                      [
+                        28,
+                        -17
+                      ]
+                    ],
+                    "fill": "transparent",
+                    "stroke": "{diagram.fixture.fill}",
+                    "strokeWidth": 4.5,
+                    "cap": "round",
+                    "join": "round"
+                  }
+                }
+              }
+            }
+          },
+          "head": {
+            "component": "circle",
+            "cx": 15,
+            "cy": -29,
+            "r": 9,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "speed": {
+            "component": "path",
+            "d": "M -40 -10 L -28 -10 M -44 0 L -26 0 M -40 10 L -30 10",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Runner",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Sports runner: draw a running person for speed or a race",
+  "category": "graphics",
+  "purposes": [
+    "Draw a running person for speed or a race",
+    "add clip art of a sport or workout to a slide",
+    "illustrate fitness, training or a game"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:4df344be8eefbd626c3eba5f0b059254e0325fb86960b85c71e012f45c757658"
+  }
+}

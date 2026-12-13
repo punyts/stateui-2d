@@ -1,0 +1,159 @@
+{
+  "@part": {
+    "id": "7b477928-2763-5dd3-ab93-a06bc5efcbc8",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 34,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "face": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 28,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "ticks": {
+            "component": "path",
+            "d": "M 0.00 -21.00 L 0.00 -26.60 M 11.90 -20.61 L 13.30 -23.04 M 20.61 -11.90 L 23.04 -13.30 M 21.00 0.00 L 26.60 0.00 M 20.61 11.90 L 23.04 13.30 M 11.90 20.61 L 13.30 23.04 M 0.00 21.00 L 0.00 26.60 M -11.90 20.61 L -13.30 23.04 M -20.61 11.90 L -23.04 13.30 M -21.00 0.00 L -26.60 0.00 M -20.61 -11.90 L -23.04 -13.30 M -11.90 -20.61 L -13.30 -23.04",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round"
+          },
+          "hands": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "hour": {
+                "component": "path",
+                "d": "M 0 0 L -10 -10",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "minute": {
+                "component": "path",
+                "d": "M 0 0 L 0 -21",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 2.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "hub": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 3,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Wall clock",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Office wall clock: show the time of day, hours or a deadline",
+  "category": "graphics",
+  "purposes": [
+    "Show the time of day, hours or a deadline",
+    "illustrate office work, paperwork or a workplace",
+    "draw office clip art for a guide or slide"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:5aa81edcbc6281ca569fb5dab8cae23f5a77721ea83e6a4028352b830a6eda43"
+  }
+}

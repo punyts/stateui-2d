@@ -1,0 +1,327 @@
+{
+  "@part": {
+    "id": "c71c025d-66b5-571a-a441-12e06a9b2134",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            48,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -48,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -46,
+            "y": -29,
+            "width": 92,
+            "height": 58,
+            "radius": 6,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "chip": {
+            "component": "drawGroup",
+            "x": -28,
+            "y": -8,
+            "children": {
+              "pad": {
+                "component": "rect",
+                "x": -8,
+                "y": -6,
+                "width": 16,
+                "height": 12,
+                "radius": 2,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "contacts": {
+                "component": "path",
+                "d": "M -8 0 L 8 0 M -2 -6 L -2 6 M 2 -6 L 2 6",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "number": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "da": {
+                "component": "circle",
+                "cx": -38,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "db": {
+                "component": "circle",
+                "cx": -33.5,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dc": {
+                "component": "circle",
+                "cx": -29,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dd": {
+                "component": "circle",
+                "cx": -24.5,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "de": {
+                "component": "circle",
+                "cx": -15,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "df": {
+                "component": "circle",
+                "cx": -10.5,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dg": {
+                "component": "circle",
+                "cx": -6,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dh": {
+                "component": "circle",
+                "cx": -1.5,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "di": {
+                "component": "circle",
+                "cx": 8,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dj": {
+                "component": "circle",
+                "cx": 12.5,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dk": {
+                "component": "circle",
+                "cx": 17,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dl": {
+                "component": "circle",
+                "cx": 21.5,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dm": {
+                "component": "circle",
+                "cx": 31,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dn": {
+                "component": "circle",
+                "cx": 35.5,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "do": {
+                "component": "circle",
+                "cx": 40,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dp": {
+                "component": "circle",
+                "cx": 44.5,
+                "cy": 6,
+                "r": 1.6,
+                "fill": "{diagram.system.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          },
+          "waves": {
+            "component": "path",
+            "d": "M 30 -18 A 6 6 0 0 1 30 -8 M 34 -21 A 10 10 0 0 1 34 -5 M 38 -24 A 14 14 0 0 1 38 -2",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "name": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -38,
+                    12
+                  ],
+                  [
+                    18,
+                    24
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Payment card",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.name._text",
+      "description": "The text on the cardholder name; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.name.place",
+      "description": "Where the text on the cardholder name sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "summary": "Business payment card: show a payment card for paying by card",
+  "category": "graphics",
+  "purposes": [
+    "Show a payment card for paying by card",
+    "illustrate money, payments or a business deal",
+    "draw finance clip art for a slide or report"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:bc84499a8aa3c6bed9e697b006aa2884700457ee737beebb4fe92094210f7a9c"
+  }
+}
