@@ -36,6 +36,10 @@
             "x": 0,
             "y": 28,
             "rotate": -22,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "face": {
                 "component": "rect",
@@ -73,6 +77,10 @@
             "x": 0,
             "y": 28,
             "rotate": 22,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "face": {
                 "component": "rect",
@@ -172,7 +180,7 @@
     "illustrate data, money, places or steps"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:1e6f312b4a2a9f0e19934ec8aaced2b981e876562adff48dd1b3099b71b0bae4"
+    "version": "1.1.0",
+    "hash": "sha256:21eb4a68b6b05c8c9aa762e3e3625e47116388032df72eed570be4ca05d1ba16"
   }
 }

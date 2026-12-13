@@ -41,6 +41,10 @@
                 "x": -20,
                 "y": -24,
                 "rotate": -40,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "dome": {
                     "component": "path",
@@ -56,6 +60,10 @@
                 "x": 20,
                 "y": -24,
                 "rotate": 40,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "dome": {
                     "component": "path",
@@ -172,7 +180,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:f106778189fde9e02cda8c115bb1b556226fb7e32c44f56b5c2d56f2f29e133a"
+    "version": "1.1.0",
+    "hash": "sha256:4a74a63e2df3f1d35ced7de543686d1d60cba95683f3e0502dd79b43c0d93a0f"
   }
 }

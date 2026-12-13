@@ -54,6 +54,10 @@
             "x": -100,
             "y": 32,
             "rotate": 180,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -91,6 +95,10 @@
             "x": -60,
             "y": 32,
             "rotate": 180,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -128,6 +136,10 @@
             "x": -20,
             "y": 32,
             "rotate": 180,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -165,6 +177,10 @@
             "x": 20,
             "y": 32,
             "rotate": 180,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -202,6 +218,10 @@
             "x": 60,
             "y": 32,
             "rotate": 180,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -239,6 +259,10 @@
             "x": 100,
             "y": 32,
             "rotate": 180,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -325,7 +349,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:e186ab2d3e223da2edd606ecb39c6b6d720c05bf5ef93d276220a0afea3e8cbd"
+    "version": "1.3.0",
+    "hash": "sha256:b0fa74192c7cb5dabdd793567608c22bbdb05409c9ab67aa0081360900a78395"
   }
 }

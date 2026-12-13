@@ -50,6 +50,10 @@
             "x": 0,
             "y": 22,
             "rotate": 40,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "hand": {
                 "component": "polygon",
@@ -143,7 +147,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:10b7f21655dd2379dfed5b16af97fd106c24b653d4d916255e132151dce6f38a"
+    "version": "1.1.0",
+    "hash": "sha256:44ef3b39c596358ed2c9c065cae26b734af2cb6cf012b8b5061819de3245d9fe"
   }
 }

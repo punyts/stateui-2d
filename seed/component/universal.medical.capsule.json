@@ -36,6 +36,10 @@
             "x": 0,
             "y": 0,
             "rotate": -30,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "left": {
                 "component": "path",
@@ -51,6 +55,10 @@
             "x": 0,
             "y": 0,
             "rotate": -30,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "right": {
                 "component": "path",
@@ -66,6 +74,10 @@
             "x": 0,
             "y": 0,
             "rotate": -30,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "stroke": {
                 "component": "path",
@@ -139,7 +151,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:b631a2c25a4dd5a9a2fcd9ee233d51bf6c355e58d9556014e125d58e2c388283"
+    "version": "1.1.0",
+    "hash": "sha256:70d1f2debfadc2c34610a2b7589e036bfca8f35b1dbc576fbe794dfb3915c641"
   }
 }

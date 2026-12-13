@@ -81,6 +81,10 @@
                 "x": 12,
                 "y": -7,
                 "rotate": 60,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "petal": {
                     "component": "ellipse",
@@ -99,6 +103,10 @@
                 "x": 12,
                 "y": 7,
                 "rotate": 120,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "petal": {
                     "component": "ellipse",
@@ -117,6 +125,10 @@
                 "x": 0,
                 "y": 14,
                 "rotate": 180,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "petal": {
                     "component": "ellipse",
@@ -135,6 +147,10 @@
                 "x": -12,
                 "y": 7,
                 "rotate": 240,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "petal": {
                     "component": "ellipse",
@@ -153,6 +169,10 @@
                 "x": -12,
                 "y": -7,
                 "rotate": 300,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "petal": {
                     "component": "ellipse",
@@ -238,7 +258,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:e541de26dae744d33d98bdf567fcd2604f24b12582b0264b7c220a29fd68834c"
+    "version": "1.1.0",
+    "hash": "sha256:6daa2eb7e8e205b00d140d9996d143a15f7dffc228104e31abd54005b26f4789"
   }
 }

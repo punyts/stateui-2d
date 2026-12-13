@@ -50,6 +50,10 @@
                 "x": -21,
                 "y": 39.5,
                 "rotate": -188,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -68,6 +72,10 @@
                 "x": -17,
                 "y": 31,
                 "rotate": -124,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -86,6 +94,10 @@
                 "x": -36,
                 "y": 26.5,
                 "rotate": -162,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -104,6 +116,10 @@
                 "x": -29,
                 "y": 20.5,
                 "rotate": -98,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -122,6 +138,10 @@
                 "x": -44,
                 "y": 8,
                 "rotate": -136,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -140,6 +160,10 @@
                 "x": -35,
                 "y": 5.5,
                 "rotate": -72,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -158,6 +182,10 @@
                 "x": -43,
                 "y": -12,
                 "rotate": -110,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -176,6 +204,10 @@
                 "x": -34,
                 "y": -10.5,
                 "rotate": -46,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -194,6 +226,10 @@
                 "x": -33,
                 "y": -30,
                 "rotate": -84,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -212,6 +248,10 @@
                 "x": -26,
                 "y": -24,
                 "rotate": -20,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -230,6 +270,10 @@
                 "x": -21,
                 "y": -34,
                 "rotate": -36,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -264,6 +308,10 @@
                 "x": 21,
                 "y": 39.5,
                 "rotate": 8,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -282,6 +330,10 @@
                 "x": 17,
                 "y": 31,
                 "rotate": -56,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -300,6 +352,10 @@
                 "x": 36,
                 "y": 26.5,
                 "rotate": -18,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -318,6 +374,10 @@
                 "x": 29,
                 "y": 20.5,
                 "rotate": -82,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -336,6 +396,10 @@
                 "x": 44,
                 "y": 8,
                 "rotate": -44,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -354,6 +418,10 @@
                 "x": 35,
                 "y": 5.5,
                 "rotate": -108,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -372,6 +440,10 @@
                 "x": 43,
                 "y": -12,
                 "rotate": -70,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -390,6 +462,10 @@
                 "x": 34,
                 "y": -10.5,
                 "rotate": -134,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -408,6 +484,10 @@
                 "x": 33,
                 "y": -30,
                 "rotate": -96,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -426,6 +506,10 @@
                 "x": 26,
                 "y": -24,
                 "rotate": -160,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -444,6 +528,10 @@
                 "x": 21,
                 "y": -34,
                 "rotate": -144,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -561,7 +649,7 @@
     "add frames, ribbons, crowns and ornaments"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:eca06efd7fc142ec206f02fb3797ee652b7d048a56ddf40bc775baba49195704"
+    "version": "1.1.0",
+    "hash": "sha256:8878ed2e3231c16327b032f056da790ece7acc3248de2a9fd66cf3706b844edd"
   }
 }

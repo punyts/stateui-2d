@@ -83,6 +83,10 @@
                 "x": 0,
                 "y": 0,
                 "rotate": 120,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "blade": {
                     "component": "path",
@@ -98,6 +102,10 @@
                 "x": 0,
                 "y": 0,
                 "rotate": 240,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "blade": {
                     "component": "path",
@@ -180,7 +188,7 @@
     "illustrate renewable energy and recycling"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:2b0478bf4a44e0af0b9f1f203a1ee405ee6a350851d26b5e1f1bc913dc0e91b7"
+    "version": "1.1.0",
+    "hash": "sha256:ed8789e5334dcf148226caed469d576019a504a01c03cab2d9764aa73de91cfb"
   }
 }

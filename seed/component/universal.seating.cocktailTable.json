@@ -54,6 +54,10 @@
             "x": 39,
             "y": 0,
             "rotate": 90,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -73,6 +77,10 @@
             "x": 0,
             "y": 39,
             "rotate": 180,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -92,6 +100,10 @@
             "x": -39,
             "y": 0,
             "rotate": 270,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -176,7 +188,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:e0d9547282771476fe056513ff5d662040a764aaea16082e43365c89b2cfae76"
+    "version": "1.3.0",
+    "hash": "sha256:c0146dc7ddea480924a72f6462814560d5e94fbefcccae961f81ccde5f33514b"
   }
 }

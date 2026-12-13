@@ -54,6 +54,10 @@
             "x": 45.25,
             "y": -45.25,
             "rotate": 45,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -73,6 +77,10 @@
             "x": 64,
             "y": 0,
             "rotate": 90,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -92,6 +100,10 @@
             "x": 45.25,
             "y": 45.25,
             "rotate": 135,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -111,6 +123,10 @@
             "x": 0,
             "y": 64,
             "rotate": 180,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -130,6 +146,10 @@
             "x": -45.25,
             "y": 45.25,
             "rotate": 225,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -149,6 +169,10 @@
             "x": -64,
             "y": 0,
             "rotate": 270,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -168,6 +192,10 @@
             "x": -45.25,
             "y": -45.25,
             "rotate": 315,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -252,7 +280,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:953baa043b664e730057ea4e719e18c366389e5bab745ed235db48f255aafd89"
+    "version": "1.3.0",
+    "hash": "sha256:6e1b139dd6a84a754d0a76edc6270617be921c528296d7d61483a1816bf6190f"
   }
 }

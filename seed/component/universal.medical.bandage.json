@@ -36,6 +36,10 @@
             "x": 0,
             "y": 0,
             "rotate": -20,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "strip": {
                 "component": "rect",
@@ -55,6 +59,10 @@
             "x": 0,
             "y": 0,
             "rotate": -20,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "pad": {
                 "component": "rect",
@@ -74,6 +82,10 @@
             "x": 0,
             "y": 0,
             "rotate": -20,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "ha": {
                 "component": "circle",
@@ -192,7 +204,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:8aadf2f64632f8bcb50cb2a705ed718f18694b25a52753038cd5c6dbc4baadb3"
+    "version": "1.1.0",
+    "hash": "sha256:59766b6148a03929d5e3128cefb097ef20eaba421352630d565f546259fc7e60"
   }
 }

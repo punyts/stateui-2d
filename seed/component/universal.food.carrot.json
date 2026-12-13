@@ -41,6 +41,10 @@
                 "x": 0,
                 "y": 0,
                 "rotate": -32,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "blade": {
                     "component": "ellipse",
@@ -76,6 +80,10 @@
                 "x": 0,
                 "y": 0,
                 "rotate": 32,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "blade": {
                     "component": "ellipse",
@@ -168,7 +176,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:97ab6c65f7a11f06726a9fc0d7d8b784667d946a1da22241ac7144c71ff506fb"
+    "version": "1.1.0",
+    "hash": "sha256:f30aad4620284adbb1bb7d078c271489037d02890dbc90cb354a6ffb8f8aac0e"
   }
 }

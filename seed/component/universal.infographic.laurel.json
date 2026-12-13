@@ -66,6 +66,10 @@
                 "x": -20,
                 "y": 37.5,
                 "rotate": -188,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -84,6 +88,10 @@
                 "x": -16.5,
                 "y": 29.5,
                 "rotate": -124,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -102,6 +110,10 @@
                 "x": -34.5,
                 "y": 25,
                 "rotate": -162,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -120,6 +132,10 @@
                 "x": -27.5,
                 "y": 19,
                 "rotate": -98,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -138,6 +154,10 @@
                 "x": -42,
                 "y": 7.5,
                 "rotate": -136,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -156,6 +176,10 @@
                 "x": -33,
                 "y": 5,
                 "rotate": -72,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -174,6 +198,10 @@
                 "x": -41,
                 "y": -12,
                 "rotate": -110,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -192,6 +220,10 @@
                 "x": -32,
                 "y": -10,
                 "rotate": -46,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -210,6 +242,10 @@
                 "x": -31.5,
                 "y": -28.5,
                 "rotate": -84,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -228,6 +264,10 @@
                 "x": -24.5,
                 "y": -23,
                 "rotate": -20,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -246,6 +286,10 @@
                 "x": -20,
                 "y": -32.5,
                 "rotate": -36,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -271,6 +315,10 @@
                 "x": 20,
                 "y": 37.5,
                 "rotate": 8,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -289,6 +337,10 @@
                 "x": 16.5,
                 "y": 29.5,
                 "rotate": -56,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -307,6 +359,10 @@
                 "x": 34.5,
                 "y": 25,
                 "rotate": -18,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -325,6 +381,10 @@
                 "x": 27.5,
                 "y": 19,
                 "rotate": -82,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -343,6 +403,10 @@
                 "x": 42,
                 "y": 7.5,
                 "rotate": -44,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -361,6 +425,10 @@
                 "x": 33,
                 "y": 5,
                 "rotate": -108,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -379,6 +447,10 @@
                 "x": 41,
                 "y": -12,
                 "rotate": -70,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -397,6 +469,10 @@
                 "x": 32,
                 "y": -10,
                 "rotate": -134,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -415,6 +491,10 @@
                 "x": 31.5,
                 "y": -28.5,
                 "rotate": -96,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -433,6 +513,10 @@
                 "x": 24.5,
                 "y": -23,
                 "rotate": -160,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -451,6 +535,10 @@
                 "x": 20,
                 "y": -32.5,
                 "rotate": -144,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -595,7 +683,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:610ea2a5651e9020102acec69a726d44a3f691d2f3a8c142382fdd6eb3e541c1"
+    "version": "1.1.0",
+    "hash": "sha256:2c421bbec164907984b1a08d0bb0d644670e7360eba3485030208ce4c7745b5d"
   }
 }

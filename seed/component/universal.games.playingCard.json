@@ -36,6 +36,10 @@
             "x": -10,
             "y": -2,
             "rotate": -14,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "card": {
                 "component": "rect",
@@ -55,6 +59,10 @@
             "x": 8,
             "y": 2,
             "rotate": 8,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "card": {
                 "component": "rect",
@@ -74,6 +82,10 @@
             "x": 8,
             "y": 2,
             "rotate": 8,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "centre": {
                 "component": "polygon",
@@ -210,7 +222,7 @@
     "draw dice, cards, chess pieces and balls"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:8f36dcb88531c403f619e3eeb95b0669603c5433e1cb8fd9fff743cafbf92c5d"
+    "version": "1.1.0",
+    "hash": "sha256:33d143f99ec4911025a761b820d54a1c53cc3aaed162b59ab68df694164df4e9"
   }
 }

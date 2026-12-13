@@ -52,6 +52,10 @@
             "x": 16,
             "y": 16,
             "rotate": -20,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "pill": {
                 "component": "rect",
@@ -145,7 +149,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:1d52a94d18a436e2fb37b769fcbbf5600b88e672bba2c1dc6817ee9f536f91f7"
+    "version": "1.1.0",
+    "hash": "sha256:5d8954fe35072bf5055e3d76558bdb222e1bfed06d7a6a15f51ad048f6acc1c6"
   }
 }

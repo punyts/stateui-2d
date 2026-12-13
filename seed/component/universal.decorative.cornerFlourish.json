@@ -51,6 +51,10 @@
                 "x": -5,
                 "y": -13,
                 "rotate": 25,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -69,6 +73,10 @@
                 "x": -13,
                 "y": -5,
                 "rotate": 65,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "leaf": {
                     "component": "ellipse",
@@ -179,7 +187,7 @@
     "add frames, ribbons, crowns and ornaments"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:93d72e2bbfe4e6deff9f8275691963a25ebf1f812c2318160683d72195597d6d"
+    "version": "1.1.0",
+    "hash": "sha256:5c44e7c0a3a6102667debbb76571a0f35b9ada7cf904f9e595fd32ec5f635310"
   }
 }

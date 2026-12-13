@@ -36,6 +36,10 @@
             "x": 0,
             "y": 0,
             "rotate": -35,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "glass": {
                 "component": "path",
@@ -51,6 +55,10 @@
             "x": 0,
             "y": 0,
             "rotate": -35,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "column": {
                 "component": "path",
@@ -75,6 +83,10 @@
             "x": 0,
             "y": 0,
             "rotate": -35,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "marks": {
                 "component": "path",
@@ -148,7 +160,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:ef9034d0fc814af362c024d676b6c7a4716d6109be6cd1996027aeb7a066640a"
+    "version": "1.1.0",
+    "hash": "sha256:ae78ede80d53b9561a3b05f05d6d6872347bbe83f168cfeb8feb14fcde09f604"
   }
 }

@@ -54,6 +54,10 @@
             "x": 43.5,
             "y": -59.87,
             "rotate": 36,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -73,6 +77,10 @@
             "x": 70.38,
             "y": -22.87,
             "rotate": 72,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -92,6 +100,10 @@
             "x": 70.38,
             "y": 22.87,
             "rotate": 108,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -111,6 +123,10 @@
             "x": 43.5,
             "y": 59.87,
             "rotate": 144,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -130,6 +146,10 @@
             "x": 0,
             "y": 74,
             "rotate": 180,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -149,6 +169,10 @@
             "x": -43.5,
             "y": 59.87,
             "rotate": 216,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -168,6 +192,10 @@
             "x": -70.38,
             "y": 22.87,
             "rotate": 252,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -187,6 +215,10 @@
             "x": -70.38,
             "y": -22.87,
             "rotate": 288,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -206,6 +238,10 @@
             "x": -43.5,
             "y": -59.87,
             "rotate": 324,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "chair": {
                 "component": "rect",
@@ -290,7 +326,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:57136bc48b7ae96fc4285daeaa2748d58fd6e7f64295d40f06786b5981ccfa1f"
+    "version": "1.3.0",
+    "hash": "sha256:75cc8bef54f0aee21c53a42d7c258de566ebd15b3d79e98c2a471e1376aabccb"
   }
 }

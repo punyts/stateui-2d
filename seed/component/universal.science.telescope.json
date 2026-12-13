@@ -45,6 +45,10 @@
             "x": 0,
             "y": -12,
             "rotate": -28,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "tube": {
                 "component": "path",
@@ -70,6 +74,10 @@
             "x": 0,
             "y": -12,
             "rotate": -28,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "ring": {
                 "component": "rect",
@@ -154,7 +162,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:780449239d349eb3b6c509cf46e0ac4eb3efb82870999063592d66d2a22f83dc"
+    "version": "1.1.0",
+    "hash": "sha256:3c260b291d5c73ba2ec086f4506f49071722de604abd3738895261731f9cea46"
   }
 }

@@ -54,6 +54,10 @@
             "x": -4,
             "y": -16,
             "rotate": 28,
+            "origin": [
+              0,
+              0
+            ],
             "children": {
               "barrel": {
                 "component": "rect",
@@ -160,7 +164,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:e51ef27e4b4b0813deb8f5b86f2aeac0fb45b8f258aad8baaea3df4cc4ebb17f"
+    "version": "1.1.0",
+    "hash": "sha256:4cf98470012f8634b11de8d074d1c9afaa0a8c7dcd9ae6015e0d1819f5ea33e1"
   }
 }

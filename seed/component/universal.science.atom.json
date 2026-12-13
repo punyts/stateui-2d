@@ -53,6 +53,10 @@
                 "x": 0,
                 "y": 0,
                 "rotate": 60,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "o": {
                     "component": "ellipse",
@@ -73,6 +77,10 @@
                 "x": 0,
                 "y": 0,
                 "rotate": 120,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "o": {
                     "component": "ellipse",
@@ -194,7 +202,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:85bb4a065c4c3aa7dd4ab979c27076c5ee70dfeeeb2c975015f35232736c48f4"
+    "version": "1.1.0",
+    "hash": "sha256:c309953d8acd055698788eec538275b446a93c47a121e637e1489232c6f5bed0"
   }
 }

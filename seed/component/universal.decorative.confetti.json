@@ -41,6 +41,10 @@
                 "x": -30,
                 "y": -26,
                 "rotate": -30,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "bit": {
                     "component": "rect",
@@ -60,6 +64,10 @@
                 "x": 12,
                 "y": -30,
                 "rotate": 20,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "bit": {
                     "component": "rect",
@@ -79,6 +87,10 @@
                 "x": 34,
                 "y": 4,
                 "rotate": -50,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "bit": {
                     "component": "rect",
@@ -98,6 +110,10 @@
                 "x": -8,
                 "y": 8,
                 "rotate": 40,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "bit": {
                     "component": "rect",
@@ -117,6 +133,10 @@
                 "x": -34,
                 "y": 22,
                 "rotate": 15,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "bit": {
                     "component": "rect",
@@ -136,6 +156,10 @@
                 "x": 16,
                 "y": 30,
                 "rotate": -15,
+                "origin": [
+                  0,
+                  0
+                ],
                 "children": {
                   "bit": {
                     "component": "rect",
@@ -274,7 +298,7 @@
     "add frames, ribbons, crowns and ornaments"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:0bde209195ea4cc68d1468618676e85a0dd9dcb471affc683bbd761f45f9a5fc"
+    "version": "1.1.0",
+    "hash": "sha256:95c1bbe4d093ce38e2bcbfdd1b6cc218f6438b59ae16aaec8a4d8fce2cd9440f"
   }
 }
