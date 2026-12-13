@@ -1,0 +1,116 @@
+{
+  "@part": {
+    "id": "26f91236-41cd-5843-9334-a8bc5c582bc1",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -28
+          ],
+          "e": [
+            28,
+            0
+          ],
+          "s": [
+            0,
+            28
+          ],
+          "w": [
+            -28,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 0 0 m -18 0 a 18 18 0 1 1 36 0 a 14 14 0 1 1 -28 0 a 10 10 0 1 1 20 0",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "legs": {
+            "component": "path",
+            "d": "M -18 0 L -28 -20 M 18 0 L 28 -20",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Torsion spring",
+        "x": 0,
+        "y": 40,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 56 × 56; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Mechanical torsion spring: show a spring that resists a twist",
+  "category": "graphics",
+  "purposes": [
+    "Show a spring that resists a twist",
+    "draw a mechanism or machine assembly",
+    "sketch gears, springs, bearings and fasteners"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:5cef2ac4ca512c6faca60fb2106ed1f8e70f73b92a5ac0f34e0cbff9ae4e7c25"
+  }
+}

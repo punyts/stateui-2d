@@ -1,0 +1,52 @@
+{
+  "@part": {
+    "id": "6290e82e-8fba-55da-b716-c78f8cfabd2f",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Mechanical parts",
+  "summary": "Mechanical parts shapes: draw a mechanism or machine assembly, sketch gears, springs, bearings and fasteners",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.mechanical.spurGear",
+      "universal.mechanical.gearPair",
+      "universal.mechanical.rack",
+      "universal.mechanical.bevelGear",
+      "universal.mechanical.wormGear",
+      "universal.mechanical.compressionSpring",
+      "universal.mechanical.tensionSpring",
+      "universal.mechanical.torsionSpring",
+      "universal.mechanical.ballBearing",
+      "universal.mechanical.rollerBearing",
+      "universal.mechanical.shaft",
+      "universal.mechanical.pulley",
+      "universal.mechanical.beltDrive",
+      "universal.mechanical.sprocket",
+      "universal.mechanical.cam",
+      "universal.mechanical.pistonCrank",
+      "universal.mechanical.coupling",
+      "universal.mechanical.clutch",
+      "universal.mechanical.brake",
+      "universal.mechanical.hexBolt",
+      "universal.mechanical.hexNut",
+      "universal.mechanical.washer",
+      "universal.mechanical.screw",
+      "universal.mechanical.rivet",
+      "universal.mechanical.lever",
+      "universal.mechanical.fixedSupport",
+      "universal.mechanical.pinJoint",
+      "universal.mechanical.weldSymbol",
+      "universal.mechanical.surfaceFinish",
+      "universal.mechanical.datumFeature",
+      "universal.mechanical.centreMark"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b628f2c62eb31482ab7f8a8b43db1934a8173f41887a2ef5d8ead4af866d7f97"
+  }
+}

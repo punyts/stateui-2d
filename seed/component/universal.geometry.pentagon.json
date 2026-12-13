@@ -1,0 +1,126 @@
+{
+  "@part": {
+    "id": "aa89c3a5-1f9f-51e3-a6ec-2bf3128756a5",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -40
+              ],
+              [
+                38.04,
+                -12.36
+              ],
+              [
+                23.51,
+                32.36
+              ],
+              [
+                -23.51,
+                32.36
+              ],
+              [
+                -38.04,
+                -12.36
+              ]
+            ],
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Pentagon",
+        "x": 0,
+        "y": 4,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Complex shape pentagon: draw a regular pentagon",
+  "category": "graphics",
+  "purposes": [
+    "Draw a regular pentagon",
+    "draw an infographic or illustration",
+    "add stars, arrows, callouts and banners to a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:16d63af5aa91b6239e3f43c17609be918951c272979878fc69291d7954f03451"
+  }
+}

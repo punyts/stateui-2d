@@ -1,0 +1,128 @@
+{
+  "@part": {
+    "id": "4c33cef2-016e-5ed4-b7a2-2c4ea22747a5",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "w": [
+            -48,
+            0
+          ],
+          "e": [
+            48,
+            0
+          ]
+        },
+        "children": {
+          "shafts": {
+            "component": "path",
+            "d": "M -48 0 L -12 0 M 12 0 L 48 0",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 4,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "rect",
+            "x": -12,
+            "y": -18,
+            "width": 10,
+            "height": 36,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "other": {
+            "component": "rect",
+            "x": 2,
+            "y": -18,
+            "width": 10,
+            "height": 36,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "bolts": {
+            "component": "path",
+            "d": "M -12 -12 L 12 -12 M -12 12 L 12 12",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Shaft coupling",
+        "x": 0,
+        "y": 32,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 40; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Mechanical shaft coupling: show a coupling that joins two shafts",
+  "category": "graphics",
+  "purposes": [
+    "Show a coupling that joins two shafts",
+    "draw a mechanism or machine assembly",
+    "sketch gears, springs, bearings and fasteners"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:2952c77b991b05b3927f8df3afc8ce7323b442ca70e45c5ed2fa269242d44b0b"
+  }
+}

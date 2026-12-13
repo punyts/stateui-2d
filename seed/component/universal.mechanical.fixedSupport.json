@@ -1,0 +1,104 @@
+{
+  "@part": {
+    "id": "8dc07a68-34e4-57b9-a431-65b440493759",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -8
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -30 -8 L 30 -8",
+            "fill": "transparent",
+            "stroke": "{diagram.group.stroke}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round"
+          },
+          "hatch": {
+            "component": "path",
+            "d": "M -26 -8 L -32 4 M -14 -8 L -20 4 M -2 -8 L -8 4 M 10 -8 L 4 4 M 22 -8 L 16 4",
+            "fill": "transparent",
+            "stroke": "{diagram.group.stroke}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Fixed support",
+        "x": 0,
+        "y": 24,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.group.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 24; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Mechanical fixed support: show a fixed frame or ground of a mechanism",
+  "category": "graphics",
+  "purposes": [
+    "Show a fixed frame or ground of a mechanism",
+    "draw a mechanism or machine assembly",
+    "sketch gears, springs, bearings and fasteners"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e7fd02c87e25e9c15195543ee75c57469c4d4d15006c5f5089f6a0082f775add"
+  }
+}

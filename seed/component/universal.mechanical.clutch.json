@@ -1,0 +1,126 @@
+{
+  "@part": {
+    "id": "1010934c-068b-54b0-890b-67d91dc595bb",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "w": [
+            -40,
+            0
+          ],
+          "e": [
+            40,
+            0
+          ]
+        },
+        "children": {
+          "shafts": {
+            "component": "path",
+            "d": "M -40 0 L -10 0 M 10 0 L 40 0",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -10 -20 L -10 20",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "plate": {
+            "component": "path",
+            "d": "M 10 -20 L 10 20",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "gap": {
+            "component": "path",
+            "d": "M -4 -6 L 4 0 L -4 6",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Clutch",
+        "x": 0,
+        "y": 34,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 44; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Mechanical clutch: show a clutch that connects and disconnects a drive",
+  "category": "graphics",
+  "purposes": [
+    "Show a clutch that connects and disconnects a drive",
+    "draw a mechanism or machine assembly",
+    "sketch gears, springs, bearings and fasteners"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:2f56c14d04d9e7fe9a80bc9ac9fc7f100729b6cf9a35d7aeb1b36e3e784756e9"
+  }
+}

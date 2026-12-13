@@ -1,6 +1,10 @@
 # Changelog
 
 ## Unreleased
+- **102 more shapes and a tiled showcase.** The shapes org adds `universal.mechanical.*`, `universal.fluidpower.*`,
+  `universal.electronics.*` and `universal.geometry.*`, each with its bundle, and a fourth showcase app,
+  `shape-showcase-mechanical`; every showcase screen shows its shapes as selectable tiles. Test: stateui-mcp
+  `test/shapes.test.ts`.
 - **The shapes paint from diagram slots, at 1.1.0.** Every shape's outline and label take `{diagram.<slot>.*}`, so a
   theme's `diagram` facet colours them by kind; shapes whose colour is their meaning (safety signs, a taken seat, a SWOT
   quadrant) keep their tones. The seed adds five themes, `shape-showcase-<scheme>`, that the showcase apps switch

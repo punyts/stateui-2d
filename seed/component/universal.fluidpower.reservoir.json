@@ -1,0 +1,102 @@
+{
+  "@part": {
+    "id": "8bbbcbe4-37c9-56a7-9496-6f6342e97f99",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -16
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -20 -12 L -20 12 L 20 12 L 20 -12",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5
+          },
+          "line": {
+            "component": "path",
+            "d": "M 0 -16 L 0 8",
+            "fill": "transparent",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Reservoir",
+        "x": 0,
+        "y": 28,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 32; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Fluid power reservoir: show a tank open to the air",
+  "category": "graphics",
+  "purposes": [
+    "Show a tank open to the air",
+    "draw a hydraulic or pneumatic circuit",
+    "show the pumps, cylinders and valves of a machine"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a05a2f6b47cc302f0366ef0e7b444f46eaba711e2eac14278d1bf4f45afa7502"
+  }
+}

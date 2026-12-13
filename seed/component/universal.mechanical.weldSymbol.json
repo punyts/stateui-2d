@@ -1,0 +1,141 @@
+{
+  "@part": {
+    "id": "09712721-9c1c-5a5a-8200-575bc93dc6c1",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "w": [
+            -40,
+            16
+          ],
+          "e": [
+            40,
+            -12
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -40 16 L -20 -12 L 40 -12",
+            "fill": "transparent",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "head": {
+            "component": "polygon",
+            "points": [
+              [
+                -40,
+                16
+              ],
+              [
+                -33,
+                4
+              ],
+              [
+                -29,
+                9
+              ]
+            ],
+            "fill": "{diagram.note.stroke}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          },
+          "fillet": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -12
+              ],
+              [
+                0,
+                -26
+              ],
+              [
+                14,
+                -12
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Weld symbol",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Mechanical weld symbol: mark a fillet weld on a drawing",
+  "category": "graphics",
+  "purposes": [
+    "Mark a fillet weld on a drawing",
+    "draw a mechanism or machine assembly",
+    "sketch gears, springs, bearings and fasteners"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a72a7ef971db2a86cff9bf72fe9bc98a6981c9d39c22ee96e1eef679153d896a"
+  }
+}

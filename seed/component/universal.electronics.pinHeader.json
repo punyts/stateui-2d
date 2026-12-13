@@ -1,0 +1,173 @@
+{
+  "@part": {
+    "id": "9fe23751-57a8-5a09-ad9c-c5f98ed51e45",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "p1": [
+            14,
+            -28
+          ],
+          "p2": [
+            14,
+            -14
+          ],
+          "p3": [
+            14,
+            0
+          ],
+          "p4": [
+            14,
+            14
+          ],
+          "p5": [
+            14,
+            28
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -9,
+            "y": -38,
+            "width": 18,
+            "height": 76,
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5
+          },
+          "pins": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "a": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -28,
+                "r": 3,
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "b": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -14,
+                "r": 3,
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "c": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 3,
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "d": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 14,
+                "r": 3,
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "e": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 28,
+                "r": 3,
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          },
+          "leads": {
+            "component": "path",
+            "d": "M 9 -28 L 14 -28 M 9 -14 L 14 -14 M 9 0 L 14 0 M 9 14 L 14 14 M 9 28 L 14 28",
+            "fill": "transparent",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Pin header",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 28 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Electronics pin header: show a connector with a row of pins",
+  "category": "graphics",
+  "purposes": [
+    "Show a connector with a row of pins",
+    "draw an electronic circuit schematic",
+    "show transistors, amplifiers and chips in a circuit"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:374a3603092db213a8586791ac6ab3fb65eb4207461e97d4cba6dafcd2b5712f"
+  }
+}

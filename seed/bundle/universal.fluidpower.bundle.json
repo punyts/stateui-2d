@@ -1,0 +1,47 @@
+{
+  "@part": {
+    "id": "b65f5083-dae1-569c-850f-d59c98cee214",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Hydraulics and pneumatics",
+  "summary": "Hydraulics and pneumatics shapes: draw a hydraulic or pneumatic circuit, show the pumps, cylinders and valves of a machine",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.fluidpower.hydraulicPump",
+      "universal.fluidpower.variablePump",
+      "universal.fluidpower.hydraulicMotor",
+      "universal.fluidpower.variableMotor",
+      "universal.fluidpower.compressor",
+      "universal.fluidpower.airMotor",
+      "universal.fluidpower.singleCylinder",
+      "universal.fluidpower.doubleCylinder",
+      "universal.fluidpower.valve22",
+      "universal.fluidpower.valve32",
+      "universal.fluidpower.valve42",
+      "universal.fluidpower.valve43",
+      "universal.fluidpower.checkValve",
+      "universal.fluidpower.reliefValve",
+      "universal.fluidpower.flowControl",
+      "universal.fluidpower.filter",
+      "universal.fluidpower.accumulator",
+      "universal.fluidpower.reservoir",
+      "universal.fluidpower.pressureGauge",
+      "universal.fluidpower.cooler",
+      "universal.fluidpower.heater",
+      "universal.fluidpower.quickCoupling",
+      "universal.fluidpower.workingLine",
+      "universal.fluidpower.pilotLine",
+      "universal.fluidpower.drainLine",
+      "universal.fluidpower.lineJunction"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f1f0f6eee65df8c49d46185cb8fcdb0ed9a2161fcc3738a7cb99363615be58e8"
+  }
+}

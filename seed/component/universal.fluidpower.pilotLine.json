@@ -1,0 +1,112 @@
+{
+  "@part": {
+    "id": "533ba7e9-190c-5b22-a9eb-f2acbc887a0d",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "w": [
+            -40,
+            0
+          ],
+          "e": [
+            40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "line",
+            "points": [
+              [
+                -40,
+                0
+              ],
+              [
+                40,
+                0
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.line.stroke}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round",
+            "dash": [
+              8,
+              4
+            ]
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.line.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 4; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Fluid power pilot line: draw a pilot line that signals a valve",
+  "category": "graphics",
+  "purposes": [
+    "Draw a pilot line that signals a valve",
+    "draw a hydraulic or pneumatic circuit",
+    "show the pumps, cylinders and valves of a machine"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:751c7ac079d50f435d814fb5a4fc2ad237b4f0fbb3a57319bda1aa95b0f92371"
+  }
+}

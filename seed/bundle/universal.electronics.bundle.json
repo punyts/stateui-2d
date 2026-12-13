@@ -1,0 +1,40 @@
+{
+  "@part": {
+    "id": "0f08e621-3053-587b-8c1b-1aa64ae1b280",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Electronic components",
+  "summary": "Electronic components shapes: draw an electronic circuit schematic, show transistors, amplifiers and chips in a circuit",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.electronics.nmos",
+      "universal.electronics.pmos",
+      "universal.electronics.jfet",
+      "universal.electronics.opAmp",
+      "universal.electronics.comparator",
+      "universal.electronics.schottky",
+      "universal.electronics.photodiode",
+      "universal.electronics.phototransistor",
+      "universal.electronics.thermistor",
+      "universal.electronics.varistor",
+      "universal.electronics.potentiometer",
+      "universal.electronics.crystal",
+      "universal.electronics.contactNO",
+      "universal.electronics.contactNC",
+      "universal.electronics.ironTransformer",
+      "universal.electronics.integratedCircuit",
+      "universal.electronics.voltageRegulator",
+      "universal.electronics.pinHeader",
+      "universal.electronics.testPoint"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a3d2a857ed4101dc55ac561749535e98409cc1e06e0d963eea2305872b1b4837"
+  }
+}

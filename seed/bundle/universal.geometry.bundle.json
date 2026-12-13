@@ -1,0 +1,47 @@
+{
+  "@part": {
+    "id": "07a312a2-8d5c-5b20-ab1e-86b66e96162a",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Complex shapes",
+  "summary": "Complex shapes shapes: draw an infographic or illustration, add stars, arrows, callouts and banners to a picture",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.geometry.star5",
+      "universal.geometry.star6",
+      "universal.geometry.burst",
+      "universal.geometry.triangle",
+      "universal.geometry.pentagon",
+      "universal.geometry.hexagon",
+      "universal.geometry.octagon",
+      "universal.geometry.trapezoid",
+      "universal.geometry.arrowRight",
+      "universal.geometry.arrowBoth",
+      "universal.geometry.arrowUp",
+      "universal.geometry.chevron",
+      "universal.geometry.callout",
+      "universal.geometry.roundCallout",
+      "universal.geometry.thoughtBubble",
+      "universal.geometry.banner",
+      "universal.geometry.gear",
+      "universal.geometry.cloud",
+      "universal.geometry.heart",
+      "universal.geometry.cross",
+      "universal.geometry.crescent",
+      "universal.geometry.lightning",
+      "universal.geometry.ring",
+      "universal.geometry.plaque",
+      "universal.geometry.cube",
+      "universal.geometry.teardrop"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ce7c1b2165875e406d434950639bfaa5e59f7c3ab72e9eedb7f1e5ae76b50bdd"
+  }
+}

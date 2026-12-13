@@ -1,0 +1,146 @@
+{
+  "@part": {
+    "id": "eb2afcc6-3368-59cc-9fcd-e3984d9f4e45",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "s": [
+            0,
+            24
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -12,
+            "y": -24,
+            "width": 24,
+            "height": 20,
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5
+          },
+          "stem": {
+            "component": "line",
+            "points": [
+              [
+                0,
+                -4
+              ],
+              [
+                0,
+                14
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "foot": {
+            "component": "polygon",
+            "points": [
+              [
+                -8,
+                24
+              ],
+              [
+                8,
+                24
+              ],
+              [
+                0,
+                14
+              ]
+            ],
+            "fill": "{diagram.note.stroke}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          },
+          "letter": {
+            "component": "drawText",
+            "_text": "A",
+            "x": 0,
+            "y": -14,
+            "anchor": "middle",
+            "baseline": "middle",
+            "font": "{font.family.sans}",
+            "fontSize": 12,
+            "weight": 600,
+            "fill": "{diagram.note.text}"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 32 × 52; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Mechanical datum feature: mark a datum feature of a part",
+  "category": "graphics",
+  "purposes": [
+    "Mark a datum feature of a part",
+    "draw a mechanism or machine assembly",
+    "sketch gears, springs, bearings and fasteners"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:06fb2302b000fd857d8ccba2ee7cc9b4f471ef3d8cdec57cc3ca2c34f32d23df"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "@part": {
+    "id": "098bec69-4d11-5fff-8127-cdee084ce60b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "p": [
+            5,
+            18
+          ],
+          "a": [
+            15,
+            18
+          ],
+          "w": [
+            -20,
+            0
+          ],
+          "e": [
+            20,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -20,
+            "y": -10,
+            "width": 40,
+            "height": 20,
+            "fill": "{diagram.decision.fill}",
+            "stroke": "{diagram.decision.stroke}",
+            "strokeWidth": 1.5
+          },
+          "cella": {
+            "component": "path",
+            "d": "M -15 8 L -15 -8 M -17 -4 L -15 -8 L -13 -4 M -5 8 L -5 2 M -8 2 L -2 2",
+            "fill": "transparent",
+            "stroke": "{diagram.decision.stroke}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          },
+          "divb": {
+            "component": "line",
+            "points": [
+              [
+                0,
+                -10
+              ],
+              [
+                0,
+                10
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.decision.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "cellb": {
+            "component": "path",
+            "d": "M 5 8 L 5 2 M 2 2 L 8 2 M 15 8 L 15 2 M 12 2 L 18 2",
+            "fill": "transparent",
+            "stroke": "{diagram.decision.stroke}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          },
+          "ports": {
+            "component": "path",
+            "d": "M 5 10 L 5 18 M 15 10 L 15 18",
+            "fill": "transparent",
+            "stroke": "{diagram.decision.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "2/2 valve",
+        "x": 0,
+        "y": 30,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.decision.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 40 × 36; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Fluid power 2/2 valve: show a two-port two-position directional valve",
+  "category": "graphics",
+  "purposes": [
+    "Show a two-port two-position directional valve",
+    "draw a hydraulic or pneumatic circuit",
+    "show the pumps, cylinders and valves of a machine"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b687d84f918478d15a923df1a908a9b373b540807081d9b5315fb81c4aabba2d"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "@part": {
+    "id": "e3235b76-4d83-578d-8d77-121be19c62fa",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "a": [
+            -38,
+            20
+          ],
+          "b": [
+            14,
+            20
+          ],
+          "e": [
+            44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -44,
+            "y": -12,
+            "width": 64,
+            "height": 24,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "piston": {
+            "component": "line",
+            "points": [
+              [
+                -20,
+                -12
+              ],
+              [
+                -20,
+                12
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "rod": {
+            "component": "path",
+            "d": "M -20 0 L 44 0",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "ports": {
+            "component": "path",
+            "d": "M -38 12 L -38 20 M 14 12 L 14 20",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Double-acting cylinder",
+        "x": 0,
+        "y": 26,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 28; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Fluid power double-acting cylinder: show a cylinder pushed both ways by fluid",
+  "category": "graphics",
+  "purposes": [
+    "Show a cylinder pushed both ways by fluid",
+    "draw a hydraulic or pneumatic circuit",
+    "show the pumps, cylinders and valves of a machine"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:257a225ae05a5b49ded0c000edc5df03bdba2a2058b2afc2655f3a4cad48b1ae"
+  }
+}

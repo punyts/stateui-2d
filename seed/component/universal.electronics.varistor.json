@@ -1,0 +1,130 @@
+{
+  "@part": {
+    "id": "a6e3a8d5-03ad-5aab-80d9-6b325dd13026",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "w": [
+            -30,
+            0
+          ],
+          "e": [
+            30,
+            0
+          ]
+        },
+        "children": {
+          "leads": {
+            "component": "path",
+            "d": "M -30 0 L -14 0 M 14 0 L 30 0",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "rect",
+            "x": -14,
+            "y": -5,
+            "width": 28,
+            "height": 10,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "slope": {
+            "component": "path",
+            "d": "M -16 10 L -10 10 L 12 -10",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          },
+          "letter": {
+            "component": "drawText",
+            "_text": "U",
+            "x": 14,
+            "y": 12,
+            "anchor": "middle",
+            "baseline": "middle",
+            "font": "{font.family.sans}",
+            "fontSize": 8,
+            "weight": 500,
+            "fill": "{diagram.fixture.text}"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Varistor",
+        "x": 0,
+        "y": -26,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 28; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Electronics varistor: show a varistor that clamps a voltage surge",
+  "category": "graphics",
+  "purposes": [
+    "Show a varistor that clamps a voltage surge",
+    "draw an electronic circuit schematic",
+    "show transistors, amplifiers and chips in a circuit"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e9dbbbd06a33ac7f08281d3fb348ca68c5250f898fe9ad29f890a4257ffbe717"
+  }
+}
