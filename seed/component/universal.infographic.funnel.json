@@ -1,0 +1,154 @@
+{
+  "@part": {
+    "id": "6f0a5d4d-981a-5157-9cc4-1fd352a96ce8",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -45
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            45
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -50,
+                -45
+              ],
+              [
+                50,
+                -45
+              ],
+              [
+                38,
+                -21
+              ],
+              [
+                -38,
+                -21
+              ]
+            ],
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "stageB": {
+            "component": "polygon",
+            "points": [
+              [
+                -36.5,
+                -18
+              ],
+              [
+                36.5,
+                -18
+              ],
+              [
+                24.5,
+                6
+              ],
+              [
+                -24.5,
+                6
+              ]
+            ],
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "stageC": {
+            "component": "path",
+            "d": "M -23 9 L 23 9 L 14 27 L 9 30 L 9 45 L -9 45 L -9 30 L -14 27 Z",
+            "fill": "{diagram.step.fill3}",
+            "stroke": "{diagram.step.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Funnel",
+        "x": 0,
+        "y": -33,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 90; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Infographic funnel: show stages that narrow, such as a sales funnel",
+  "category": "graphics",
+  "purposes": [
+    "Show stages that narrow, such as a sales funnel",
+    "draw a conversion funnel",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:7bd6cca3481718383cd46c404005af6ddd87d58c6ba17ad012a72a254fb44473"
+  }
+}

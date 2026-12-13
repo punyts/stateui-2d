@@ -1,0 +1,175 @@
+{
+  "@part": {
+    "id": "af955f4d-a17a-5b88-8562-c164f7fee29d",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            26,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -26,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -10 -18 C -10 -4 -16 12 -18 26 L 18 26 C 16 12 10 -4 10 -18 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "crown": {
+            "component": "path",
+            "d": "M -15 -30 L 15 -30 L 11 -18 L -11 -18 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "cross": {
+            "component": "polygon",
+            "points": [
+              [
+                -2.5,
+                -46
+              ],
+              [
+                2.5,
+                -46
+              ],
+              [
+                2.5,
+                -41.5
+              ],
+              [
+                7,
+                -41.5
+              ],
+              [
+                7,
+                -36.5
+              ],
+              [
+                2.5,
+                -36.5
+              ],
+              [
+                2.5,
+                -30
+              ],
+              [
+                -2.5,
+                -30
+              ],
+              [
+                -2.5,
+                -36.5
+              ],
+              [
+                -7,
+                -36.5
+              ],
+              [
+                -7,
+                -41.5
+              ],
+              [
+                -2.5,
+                -41.5
+              ]
+            ],
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "base": {
+            "component": "path",
+            "d": "M -19 26 L 19 26 Q 23 26 23 30 L 23 40 L -23 40 L -23 30 Q -23 26 -19 26 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "King",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 52 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Game king: show a chess king for the winning piece",
+  "category": "graphics",
+  "purposes": [
+    "Show a chess king for the winning piece",
+    "illustrate a game, tournament or sports event",
+    "draw dice, cards, chess pieces and balls"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:1dc43f2d09ac773f10d8570a8c1b8fc97350138219a4ec0b5ca0f9e979506100"
+  }
+}

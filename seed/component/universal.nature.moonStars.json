@@ -1,0 +1,153 @@
+{
+  "@part": {
+    "id": "a90e2783-e6af-5914-903e-9dd14dae5bf3",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            38,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -38,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": -10,
+            "y": 2,
+            "children": {
+              "crescent": {
+                "component": "path",
+                "d": "M 10 -26.2 A 28 28 0 1 0 10 26.2 A 30 30 0 0 1 10 -26.2 Z",
+                "fill": "{diagram.event.fill}",
+                "stroke": "{diagram.event.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "stars": {
+            "component": "path",
+            "d": "M 22 -28 Q 22 -18 32 -18 Q 22 -18 22 -8 Q 22 -18 12 -18 Q 22 -18 22 -28 Z M 28 7 Q 28 14 35 14 Q 28 14 28 21 Q 28 14 21 14 Q 28 14 28 7 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "twinkles": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "ta": {
+                "component": "circle",
+                "cx": 8,
+                "cy": -28,
+                "r": 2,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "tb": {
+                "component": "circle",
+                "cx": 34,
+                "cy": -2,
+                "r": 2,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "tc": {
+                "component": "circle",
+                "cx": 10,
+                "cy": 26,
+                "r": 2,
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Moon and stars",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 76 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Nature moon and stars: draw a crescent moon and stars for night",
+  "category": "graphics",
+  "purposes": [
+    "Draw a crescent moon and stars for night",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ec63be9463eb228c35874ad7ab76484cf2c24d78ae9d0869f0da28665178b163"
+  }
+}

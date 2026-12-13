@@ -1,0 +1,121 @@
+{
+  "@part": {
+    "id": "f264d96e-d4b7-5fa3-add2-394ac51f4ac6",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -49
+          ],
+          "e": [
+            22,
+            0
+          ],
+          "s": [
+            0,
+            49
+          ],
+          "w": [
+            -22,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -8 22.5 L -8 -41 A 8 8 0 0 1 8 -41 L 8 22.5 A 14 14 0 1 1 -8 22.5 Z",
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "mercury": {
+            "component": "path",
+            "d": "M -3 -22 L 3 -22 L 3 25.5 A 9 9 0 1 1 -3 25.5 Z",
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "ticks": {
+            "component": "path",
+            "d": "M 12 -36 L 18 -36 M 12 -26 L 16 -26 M 12 -16 L 18 -16 M 12 -6 L 16 -6 M 12 4 L 18 4",
+            "fill": "transparent",
+            "stroke": "{diagram.step.stroke3}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Thermometer",
+        "x": 0,
+        "y": 61,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 44 × 98; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Infographic thermometer: show a temperature or a rising level",
+  "category": "graphics",
+  "purposes": [
+    "Show a temperature or a rising level",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:cafd5ce941fff4dcdc5b695b224ce099e7e9fbeee6ede73f25c5878ec6f19093"
+  }
+}

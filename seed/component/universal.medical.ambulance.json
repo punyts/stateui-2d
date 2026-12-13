@@ -1,0 +1,193 @@
+{
+  "@part": {
+    "id": "729b807f-a588-5418-ac4e-b6981103d62b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -46 17 L -46 -21 Q -46 -25 -42 -25 L 10 -25 Q 14 -25 14 -21 L 14 -9 L 30 -9 L 46 7 L 46 17 Q 46 21 42 21 L -42 21 Q -46 21 -46 17 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "stripe": {
+            "component": "rect",
+            "x": -46,
+            "y": 1,
+            "width": 60,
+            "height": 6,
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "window": {
+            "component": "polygon",
+            "points": [
+              [
+                18,
+                -5
+              ],
+              [
+                29,
+                -5
+              ],
+              [
+                40,
+                6
+              ],
+              [
+                18,
+                6
+              ]
+            ],
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "beacon": {
+            "component": "rect",
+            "x": -22,
+            "y": -30,
+            "width": 12,
+            "height": 5,
+            "radius": 1.5,
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "wheels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "rear": {
+                "component": "circle",
+                "cx": -26,
+                "cy": 21,
+                "r": 9,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "front": {
+                "component": "circle",
+                "cx": 28,
+                "cy": 21,
+                "r": 9,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rearHub": {
+                "component": "circle",
+                "cx": -26,
+                "cy": 21,
+                "r": 3,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "frontHub": {
+                "component": "circle",
+                "cx": 28,
+                "cy": 21,
+                "r": 3,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Ambulance",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Medical ambulance: show an ambulance for emergency transport",
+  "category": "graphics",
+  "purposes": [
+    "Show an ambulance for emergency transport",
+    "illustrate health care, medicine or a clinic",
+    "draw medicines, instruments and care equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e758dd93ff001bf6795b15fe8dd1d95f76bd71e288b86ff359fed31c5f346855"
+  }
+}

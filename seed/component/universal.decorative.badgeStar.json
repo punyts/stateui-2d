@@ -1,0 +1,274 @@
+{
+  "@part": {
+    "id": "9e98a56c-89f4-566a-a22f-cb50f3924ace",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -50
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            50
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -50
+              ],
+              [
+                7.5,
+                -42.5
+              ],
+              [
+                17,
+                -47
+              ],
+              [
+                21.5,
+                -37
+              ],
+              [
+                32,
+                -38.5
+              ],
+              [
+                33,
+                -27.5
+              ],
+              [
+                43.5,
+                -25
+              ],
+              [
+                40.5,
+                -14.5
+              ],
+              [
+                49,
+                -8.5
+              ],
+              [
+                43,
+                0
+              ],
+              [
+                49,
+                8.5
+              ],
+              [
+                40.5,
+                14.5
+              ],
+              [
+                43.5,
+                25
+              ],
+              [
+                33,
+                27.5
+              ],
+              [
+                32,
+                38.5
+              ],
+              [
+                21.5,
+                37
+              ],
+              [
+                17,
+                47
+              ],
+              [
+                7.5,
+                42.5
+              ],
+              [
+                0,
+                50
+              ],
+              [
+                -7.5,
+                42.5
+              ],
+              [
+                -17,
+                47
+              ],
+              [
+                -21.5,
+                37
+              ],
+              [
+                -32,
+                38.5
+              ],
+              [
+                -33,
+                27.5
+              ],
+              [
+                -43.5,
+                25
+              ],
+              [
+                -40.5,
+                14.5
+              ],
+              [
+                -49,
+                8.5
+              ],
+              [
+                -43,
+                0
+              ],
+              [
+                -49,
+                -8.5
+              ],
+              [
+                -40.5,
+                -14.5
+              ],
+              [
+                -43.5,
+                -25
+              ],
+              [
+                -33,
+                -27.5
+              ],
+              [
+                -32,
+                -38.5
+              ],
+              [
+                -21.5,
+                -37
+              ],
+              [
+                -17,
+                -47
+              ],
+              [
+                -7.5,
+                -42.5
+              ]
+            ],
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5
+          },
+          "ring": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 38,
+            "fill": "{diagram.note.fill2}",
+            "stroke": "{diagram.note.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "inner": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 35,
+            "fill": "transparent",
+            "stroke": "{diagram.note.stroke3}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round",
+            "dash": [
+              3,
+              2
+            ]
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Star badge",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 100; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Decorative star badge: show a badge, a deal or a seal of quality",
+  "category": "graphics",
+  "purposes": [
+    "Show a badge, a deal or a seal of quality",
+    "decorate a title, a certificate or an invitation",
+    "add frames, ribbons, crowns and ornaments"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:2f9ef2961c7f159b8fd5734a4693fa37deacb471acafbccaefa2a8deaeecf973"
+  }
+}

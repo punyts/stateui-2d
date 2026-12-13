@@ -1,0 +1,152 @@
+{
+  "@part": {
+    "id": "9b8aa52d-de96-52db-94ad-b66f94e442e5",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            54,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -54,
+            0
+          ]
+        },
+        "children": {
+          "funnel": {
+            "component": "polygon",
+            "points": [
+              [
+                -6,
+                -18
+              ],
+              [
+                -8,
+                -30
+              ],
+              [
+                6,
+                -30
+              ],
+              [
+                4,
+                -18
+              ]
+            ],
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "cabins": {
+            "component": "path",
+            "d": "M -32 6 L -32 -8 L 22 -8 L 22 6 Z M -22 -8 L -22 -19 L 12 -19 L 12 -8 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -52 6 L 52 6 L 42 24 L -44 24 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "windows": {
+            "component": "path",
+            "d": "M -26 -4 L -20 -4 L -20 1 L -26 1 Z M -14 -4 L -8 -4 L -8 1 L -14 1 Z M -2 -4 L 4 -4 L 4 1 L -2 1 Z M 10 -4 L 16 -4 L 16 1 L 10 1 Z M -36 13 A 2.5 2.5 0 1 1 -31 13 A 2.5 2.5 0 1 1 -36 13 Z M -16 13 A 2.5 2.5 0 1 1 -11 13 A 2.5 2.5 0 1 1 -16 13 Z M 4 13 A 2.5 2.5 0 1 1 9 13 A 2.5 2.5 0 1 1 4 13 Z M 24 13 A 2.5 2.5 0 1 1 29 13 A 2.5 2.5 0 1 1 24 13 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "waves": {
+            "component": "path",
+            "d": "M -50 30 Q -44 26 -38 30 T -26 30 T -14 30 T -2 30 T 10 30 T 22 30 T 34 30 T 46 30",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Ship",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 108 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Transport ship: draw a ship for sea freight or a cruise",
+  "category": "graphics",
+  "purposes": [
+    "Draw a ship for sea freight or a cruise",
+    "illustrate travel, delivery or a commute",
+    "draw cars, trucks, trains, planes and boats"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:1adda9d6096841801d9e6f28b5457702680b91d732f865abd7ade4af191a6f3d"
+  }
+}

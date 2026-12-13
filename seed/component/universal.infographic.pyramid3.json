@@ -1,0 +1,167 @@
+{
+  "@part": {
+    "id": "5db5fc32-ccf5-567e-9d9e-5226443eef50",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -45
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            45
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -45
+              ],
+              [
+                15.5,
+                -17
+              ],
+              [
+                -15.5,
+                -17
+              ]
+            ],
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "levelB": {
+            "component": "polygon",
+            "points": [
+              [
+                -17,
+                -14
+              ],
+              [
+                17,
+                -14
+              ],
+              [
+                33,
+                14
+              ],
+              [
+                -33,
+                14
+              ]
+            ],
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "levelC": {
+            "component": "polygon",
+            "points": [
+              [
+                -34.5,
+                17
+              ],
+              [
+                34.5,
+                17
+              ],
+              [
+                50,
+                45
+              ],
+              [
+                -50,
+                45
+              ]
+            ],
+            "fill": "{diagram.step.fill3}",
+            "stroke": "{diagram.step.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Pyramid",
+        "x": 0,
+        "y": 32,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 90; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Infographic pyramid: show three levels of a hierarchy as a pyramid",
+  "category": "graphics",
+  "purposes": [
+    "Show three levels of a hierarchy as a pyramid",
+    "draw a three level pyramid",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:54f569a452174a4fa9aadfbaf9ccdd06633ca929d2149e064636365baaefc97c"
+  }
+}

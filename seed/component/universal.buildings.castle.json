@@ -1,0 +1,334 @@
+{
+  "@part": {
+    "id": "6456f7db-7587-526a-853f-1bbed46f11cb",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -44
+          ],
+          "e": [
+            48,
+            0
+          ],
+          "s": [
+            0,
+            44
+          ],
+          "w": [
+            -48,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 5,
+            "children": {
+              "walls": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -46,
+                    36
+                  ],
+                  [
+                    -46,
+                    -34
+                  ],
+                  [
+                    -41,
+                    -34
+                  ],
+                  [
+                    -41,
+                    -29
+                  ],
+                  [
+                    -38.5,
+                    -29
+                  ],
+                  [
+                    -38.5,
+                    -34
+                  ],
+                  [
+                    -33.5,
+                    -34
+                  ],
+                  [
+                    -33.5,
+                    -29
+                  ],
+                  [
+                    -31,
+                    -29
+                  ],
+                  [
+                    -31,
+                    -34
+                  ],
+                  [
+                    -26,
+                    -34
+                  ],
+                  [
+                    -26,
+                    -12
+                  ],
+                  [
+                    -26,
+                    -12
+                  ],
+                  [
+                    -17.6,
+                    -12
+                  ],
+                  [
+                    -17.6,
+                    -7
+                  ],
+                  [
+                    -15.1,
+                    -7
+                  ],
+                  [
+                    -15.1,
+                    -12
+                  ],
+                  [
+                    -6.7,
+                    -12
+                  ],
+                  [
+                    -6.7,
+                    -7
+                  ],
+                  [
+                    -4.2,
+                    -7
+                  ],
+                  [
+                    -4.2,
+                    -12
+                  ],
+                  [
+                    4.2,
+                    -12
+                  ],
+                  [
+                    4.2,
+                    -7
+                  ],
+                  [
+                    6.7,
+                    -7
+                  ],
+                  [
+                    6.7,
+                    -12
+                  ],
+                  [
+                    15.1,
+                    -12
+                  ],
+                  [
+                    15.1,
+                    -7
+                  ],
+                  [
+                    17.6,
+                    -7
+                  ],
+                  [
+                    17.6,
+                    -12
+                  ],
+                  [
+                    26,
+                    -12
+                  ],
+                  [
+                    26,
+                    -34
+                  ],
+                  [
+                    31,
+                    -34
+                  ],
+                  [
+                    31,
+                    -29
+                  ],
+                  [
+                    33.5,
+                    -29
+                  ],
+                  [
+                    33.5,
+                    -34
+                  ],
+                  [
+                    38.5,
+                    -34
+                  ],
+                  [
+                    38.5,
+                    -29
+                  ],
+                  [
+                    41,
+                    -29
+                  ],
+                  [
+                    41,
+                    -34
+                  ],
+                  [
+                    46,
+                    -34
+                  ],
+                  [
+                    46,
+                    36
+                  ]
+                ],
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "gate": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 5,
+            "children": {
+              "arch": {
+                "component": "path",
+                "d": "M -10 36 L -10 20 A 10 10 0 0 1 10 20 L 10 36 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "slits": {
+                "component": "path",
+                "d": "M -38 -17 L -34 -17 L -34 -7 L -38 -7 Z M 34 -17 L 38 -17 L 38 -7 L 34 -7 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "flag": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 5,
+            "children": {
+              "pole": {
+                "component": "path",
+                "d": "M -36 -34 L -36 -46",
+                "fill": "transparent",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "pennant": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -36,
+                    -46
+                  ],
+                  [
+                    -24,
+                    -42.5
+                  ],
+                  [
+                    -36,
+                    -39
+                  ]
+                ],
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Castle",
+        "x": 0,
+        "y": 56,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Building castle: draw a castle for history, a fort or a fairy tale",
+  "category": "graphics",
+  "purposes": [
+    "Draw a castle for history, a fort or a fairy tale",
+    "mark a place, venue or site on a map or plan",
+    "draw houses, offices, shops, schools and landmarks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:dd0e966f8d3cd9df9c0401b3356aea93a0729f0b4968b60c03430294c525ce23"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "@part": {
+    "id": "b367abc0-1530-54d6-a1d5-16824a1657fa",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "saucer": {
+            "component": "path",
+            "d": "M -32 24 Q -32 31 -20 31 L 20 31 Q 32 31 32 24 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "handle": {
+                "component": "path",
+                "d": "M 17 -10 C 32 -10 32 12 15 12 L 15.5 7 C 25 7 25 -5 17.5 -5 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "cup": {
+                "component": "path",
+                "d": "M -22 -16 L 18 -16 L 15 14 Q 14 24 4 24 L -8 24 Q -18 24 -19 14 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "steam": {
+            "component": "path",
+            "d": "M -10 -22 C -14 -28 -6 -32 -10 -38 M 2 -22 C -2 -28 6 -32 2 -38",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Coffee cup",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Object coffee cup: draw a cup of coffee for a break",
+  "category": "graphics",
+  "purposes": [
+    "Draw a cup of coffee for a break",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:c30c71104e94f7250ecf233f04c8227aa23db1ee7f1878774e13834fa7c4d196"
+  }
+}

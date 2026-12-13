@@ -1,0 +1,129 @@
+{
+  "@part": {
+    "id": "853b61be-acb0-5674-9335-7685dc66b774",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            48,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -48,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 0 -43 A 8 8 0 0 1 13.5 -41 A 8 8 0 0 1 25.5 -35 A 8 8 0 0 1 35 -25.5 A 8 8 0 0 1 41 -13.5 A 8 8 0 0 1 43 0 A 8 8 0 0 1 41 13.5 A 8 8 0 0 1 35 25.5 A 8 8 0 0 1 25.5 35 A 8 8 0 0 1 13.5 41 A 8 8 0 0 1 0 43 A 8 8 0 0 1 -13.5 41 A 8 8 0 0 1 -25.5 35 A 8 8 0 0 1 -35 25.5 A 8 8 0 0 1 -41 13.5 A 8 8 0 0 1 -43 0 A 8 8 0 0 1 -41 -13.5 A 8 8 0 0 1 -35 -25.5 A 8 8 0 0 1 -25.5 -35 A 8 8 0 0 1 -13.5 -41 A 8 8 0 0 1 0 -43 Z",
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "ring": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 35,
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "inner": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 30,
+            "fill": "transparent",
+            "stroke": "{diagram.step.stroke3}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round",
+            "dash": [
+              3,
+              2
+            ]
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Seal",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Infographic seal: show an official seal or a guarantee",
+  "category": "graphics",
+  "purposes": [
+    "Show an official seal or a guarantee",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:5f54a0ed25bf5c1eb2b6547fea85aaf884cd7d522de1efd3e057c14e3d6cedcc"
+  }
+}

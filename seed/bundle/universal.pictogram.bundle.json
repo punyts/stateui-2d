@@ -1,0 +1,31 @@
+{
+  "@part": {
+    "id": "420953b5-4423-5b0c-9142-b3f950ccf252",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Data pictograms",
+  "summary": "Data pictograms shapes: add a pictogram beside a figure or a heading, illustrate data, money, places or steps",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.pictogram.barTrio",
+      "universal.pictogram.coinStack",
+      "universal.pictogram.banknote",
+      "universal.pictogram.chartBoard",
+      "universal.pictogram.mapPin",
+      "universal.pictogram.speechPair",
+      "universal.pictogram.stepMarker",
+      "universal.pictogram.milestoneFlag",
+      "universal.pictogram.cardFan",
+      "universal.pictogram.puzzlePieces"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f466aa6b7c846fb054064fcc26a86614ef7413c8029506d13c4d4475c58880bc"
+  }
+}

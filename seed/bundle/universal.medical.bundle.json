@@ -1,0 +1,33 @@
+{
+  "@part": {
+    "id": "7e863ea4-a30f-55ca-acf5-d6dafae5a4b3",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Medical and health",
+  "summary": "Medical and health shapes: illustrate health care, medicine or a clinic, draw medicines, instruments and care equipment",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.medical.capsule",
+      "universal.medical.tablet",
+      "universal.medical.syringe",
+      "universal.medical.stethoscope",
+      "universal.medical.heartOrgan",
+      "universal.medical.tooth",
+      "universal.medical.bandage",
+      "universal.medical.firstAidKit",
+      "universal.medical.ambulance",
+      "universal.medical.medicalThermometer",
+      "universal.medical.ivBag",
+      "universal.medical.wheelchair"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:088c5a576e91cb796cd8a926343856cd2f08cca9aebaa5c2743cb0c5e0b0bb68"
+  }
+}

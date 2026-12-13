@@ -1,0 +1,215 @@
+{
+  "@part": {
+    "id": "ae069853-d5ee-5a9d-ade5-2d08e220624d",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -24
+          ],
+          "e": [
+            65,
+            0
+          ],
+          "s": [
+            0,
+            24
+          ],
+          "w": [
+            -65,
+            0
+          ]
+        },
+        "children": {
+          "ends": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -40,
+                    -1
+                  ],
+                  [
+                    -64,
+                    -1
+                  ],
+                  [
+                    -56,
+                    10
+                  ],
+                  [
+                    -64,
+                    21
+                  ],
+                  [
+                    -40,
+                    21
+                  ]
+                ],
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "right": {
+                "component": "polygon",
+                "points": [
+                  [
+                    40,
+                    -1
+                  ],
+                  [
+                    64,
+                    -1
+                  ],
+                  [
+                    56,
+                    10
+                  ],
+                  [
+                    64,
+                    21
+                  ],
+                  [
+                    40,
+                    21
+                  ]
+                ],
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "folds": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -46,
+                    11
+                  ],
+                  [
+                    -40,
+                    11
+                  ],
+                  [
+                    -40,
+                    21
+                  ]
+                ],
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "right": {
+                "component": "polygon",
+                "points": [
+                  [
+                    46,
+                    11
+                  ],
+                  [
+                    40,
+                    11
+                  ],
+                  [
+                    40,
+                    21
+                  ]
+                ],
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -46 -15 Q 0 -27 46 -15 L 46 11 Q 0 -1 -46 11 Z",
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Folded ribbon",
+        "x": 0,
+        "y": -4,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 10,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 130 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Decorative folded ribbon: draw a curved ribbon with folded ends for a title",
+  "category": "graphics",
+  "purposes": [
+    "Draw a curved ribbon with folded ends for a title",
+    "decorate a title, a certificate or an invitation",
+    "add frames, ribbons, crowns and ornaments"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:7f328c400ea26be804fc02e76e09caa2a641d60853d7fb45a8a7f88e6fc69861"
+  }
+}

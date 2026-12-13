@@ -1,0 +1,35 @@
+{
+  "@part": {
+    "id": "2a9ad84d-b0d2-5e80-98cb-b1954f47fae6",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Buildings and places",
+  "summary": "Buildings and places shapes: mark a place, venue or site on a map or plan, draw houses, offices, shops, schools and landmarks",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.buildings.house",
+      "universal.buildings.apartmentBlock",
+      "universal.buildings.officeTower",
+      "universal.buildings.factory",
+      "universal.buildings.warehouse",
+      "universal.buildings.shop",
+      "universal.buildings.hospital",
+      "universal.buildings.school",
+      "universal.buildings.bank",
+      "universal.buildings.church",
+      "universal.buildings.castle",
+      "universal.buildings.lighthouse",
+      "universal.buildings.bridge",
+      "universal.buildings.tent"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:9c66d26faac356e1453b1b9bd1ed14a50c137805e7215c2d00c4e4ef8756dd7e"
+  }
+}

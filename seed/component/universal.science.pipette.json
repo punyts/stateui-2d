@@ -1,0 +1,137 @@
+{
+  "@part": {
+    "id": "db80b6f2-29df-5a9a-8b0e-4b48ccc4cecb",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            20,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -20,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -5 -24 L 5 -24 L 5 20 L 1.5 32 L -1.5 32 L -5 20 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "bulb": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "top": {
+                "component": "path",
+                "d": "M -8 -24 L -8 -38 A 8 8 0 0 1 8 -38 L 8 -24 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "collar": {
+                "component": "rect",
+                "x": -9,
+                "y": -26.5,
+                "width": 18,
+                "height": 5,
+                "radius": 1.5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "liquid": {
+            "component": "path",
+            "d": "M -5 4 L 5 4 L 5 20 L 1.5 32 L -1.5 32 L -5 20 Z M 0 36 C 3 40 4.5 42 4.5 43.5 A 4.5 4.5 0 0 1 -4.5 43.5 C -4.5 42 -3 40 0 36 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Pipette",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 40 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Science pipette: show a dropper pipette releasing a drop",
+  "category": "graphics",
+  "purposes": [
+    "Show a dropper pipette releasing a drop",
+    "illustrate a science lesson or lab procedure",
+    "draw lab glassware, instruments and models"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:12ec1346c96a38f8d55f9ddff20206bf5ef6b68630ce50b8d551bc73ac22144c"
+  }
+}

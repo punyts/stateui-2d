@@ -1,0 +1,180 @@
+{
+  "@part": {
+    "id": "363bf7fc-f9d1-51e6-8bef-8892f54efa76",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            30,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -30,
+            0
+          ]
+        },
+        "children": {
+          "handle": {
+            "component": "path",
+            "d": "M -12 -12 L -12 -22 A 12 12 0 0 1 12 -22 L 12 -12",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -26,
+                -14
+              ],
+              [
+                26,
+                -14
+              ],
+              [
+                30,
+                36
+              ],
+              [
+                -30,
+                36
+              ]
+            ],
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "band": {
+            "component": "polygon",
+            "points": [
+              [
+                -26.4,
+                -14
+              ],
+              [
+                26.4,
+                -14
+              ],
+              [
+                27.2,
+                -4
+              ],
+              [
+                -27.2,
+                -4
+              ]
+            ],
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "holes": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "circle",
+                "cx": -12,
+                "cy": -9,
+                "r": 2.2,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "right": {
+                "component": "circle",
+                "cx": 12,
+                "cy": -9,
+                "r": 2.2,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Shopping bag",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Object shopping bag: draw a shopping bag for a store or a sale",
+  "category": "graphics",
+  "purposes": [
+    "Draw a shopping bag for a store or a sale",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a7686b5b46f19b86e094958d57de44678368847acf9e37bd5af203d12e57aded"
+  }
+}

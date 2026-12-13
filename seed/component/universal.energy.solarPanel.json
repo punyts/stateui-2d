@@ -1,0 +1,140 @@
+{
+  "@part": {
+    "id": "12891fef-7cdc-5e4a-a24c-a287b2b707a5",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "stand": {
+            "component": "path",
+            "d": "M -4 16 L -8 34 M 4 16 L 8 34 M -18 36 L 18 36",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -40,
+                -36
+              ],
+              [
+                40,
+                -36
+              ],
+              [
+                48,
+                18
+              ],
+              [
+                -48,
+                18
+              ]
+            ],
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "cells": {
+            "component": "path",
+            "d": "M -20 -36 L -24 18 M 0 -36 L 0 18 M 20 -36 L 24 18 M -42.5 -18 L 42.5 -18 M -45.5 0 L 45.5 0",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Solar panel",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Energy solar panel: show a solar panel that makes electricity",
+  "category": "graphics",
+  "purposes": [
+    "Show a solar panel that makes electricity",
+    "draw power generation, storage and the grid",
+    "illustrate renewable energy and recycling"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:6a1f460e70e4b7bcab76af1ddc25a116bea4aa7fa6dfa3196f8bfe79fede156f"
+  }
+}

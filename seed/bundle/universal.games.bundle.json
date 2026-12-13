@@ -1,0 +1,31 @@
+{
+  "@part": {
+    "id": "2bee95f4-2da9-580b-9f2a-6a62dc5bccad",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Games and sport",
+  "summary": "Games and sport shapes: illustrate a game, tournament or sports event, draw dice, cards, chess pieces and balls",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.games.dice",
+      "universal.games.playingCard",
+      "universal.games.pawn",
+      "universal.games.rook",
+      "universal.games.knight",
+      "universal.games.king",
+      "universal.games.football",
+      "universal.games.basketball",
+      "universal.games.tennisBall",
+      "universal.games.podium"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:78ffa948fec0be09bb048966ba0a3c5853828b5ad5f5fb96f31e3ac50bb5e410"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "@part": {
+    "id": "d9fb0bb7-3ef0-5f9d-bbee-be54f61ddcc5",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            28,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -28,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -18,
+                -4
+              ],
+              [
+                18,
+                -4
+              ],
+              [
+                0,
+                40
+              ]
+            ],
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "waffle": {
+            "component": "path",
+            "d": "M -6 -4 L 6 25.5 M 6 -4 L 12 10.5 M 6 -4 L -6 25.5 M -6 -4 L -12 10.5",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "scoop": {
+            "component": "path",
+            "d": "M -20 -4 C -27 -4 -27 -15 -20 -17 C -21 -38 21 -38 20 -17 C 27 -15 27 -4 20 -4 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "sprinkles": {
+            "component": "path",
+            "d": "M -10 -24 L -7 -21 M 2 -30 L 6 -30 M 10 -20 L 12 -24 M -2 -14 L 1 -17",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Ice cream",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 56 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Food ice cream: draw an ice cream cone for a sweet treat",
+  "category": "graphics",
+  "purposes": [
+    "Draw an ice cream cone for a sweet treat",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:97fcf79e686f73d6be1d0bcc5c894068ccd06ff2aae41fb9bfbc8447e4794c6b"
+  }
+}

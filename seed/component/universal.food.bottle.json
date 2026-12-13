@@ -1,0 +1,126 @@
+{
+  "@part": {
+    "id": "34cf8222-e71c-5978-b36d-5c0748e129da",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            20,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -20,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -6 -41 L 6 -41 L 6 -28 C 6 -20 16 -16 16 -4 L 16 41 C 16 45 14 47 10 47 L -10 47 C -14 47 -16 45 -16 41 L -16 -4 C -16 -16 -6 -20 -6 -28 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "wrapper": {
+            "component": "rect",
+            "x": -16,
+            "y": 4,
+            "width": 32,
+            "height": 24,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "cap": {
+            "component": "rect",
+            "x": -7.5,
+            "y": -49,
+            "width": 15,
+            "height": 8,
+            "radius": 1.5,
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Bottle",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 40 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Food bottle: draw a bottle for a drink or a beverage",
+  "category": "graphics",
+  "purposes": [
+    "Draw a bottle for a drink or a beverage",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b119880b1b078dde097003e6dd6b7cdc8566164681e4223b3ad67af9399fb221"
+  }
+}

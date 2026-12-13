@@ -1,0 +1,133 @@
+{
+  "@part": {
+    "id": "697de3b2-2fb4-5333-a17a-7ff929d28035",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            48,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -48,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -48 22 C -40 16 -32 16 -24 22 C -16 16 -8 16 0 22 C 8 16 16 16 24 22 C 32 16 40 16 48 22 L 48 34 Q 48 36 46 36 L -46 36 Q -48 36 -48 34 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "sand": {
+            "component": "path",
+            "d": "M -34 24 C -26 8 26 8 34 24 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "palm": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stem": {
+                "component": "path",
+                "d": "M 0 14 C 2 0 2 -12 -2 -22 L 2 -22 C 6 -12 6 0 4 14 Z",
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "fronds": {
+                "component": "path",
+                "d": "M 0 -22 Q -13 -33 -26 -14 Q -13 -24 0 -22 Z M 0 -22 Q 13 -33 26 -14 Q 13 -24 0 -22 Z M 0 -22 Q -9 -18 -18 -4 Q -9 -9 0 -22 Z M 0 -22 Q 9 -18 18 -4 Q 9 -9 0 -22 Z M 0 -22 Q 1 -34 2 -36 Q 1 -25 0 -22 Z",
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Island",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Nature island: draw a desert island for a holiday or escape",
+  "category": "graphics",
+  "purposes": [
+    "Draw a desert island for a holiday or escape",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:261aeb8a0280e371cac56e50ea2034628f0c44e0dd3b15f06b96c07483714ea7"
+  }
+}

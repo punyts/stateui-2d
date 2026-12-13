@@ -1,0 +1,184 @@
+{
+  "@part": {
+    "id": "87c144e0-b6a1-5065-ad2d-54aeccbf554e",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -31
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            31
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -44 13 L -44 -9 Q -44 -13 -40 -13 L 10 -13 L 10 -27 L 6 -27 L 6 -31 L 46 -31 L 46 -27 L 42 -27 L 42 13 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "chimney": {
+            "component": "path",
+            "d": "M -35 -13 L -37 -27 L -23 -27 L -25 -13 Z M -10 -13 A 6 6 0 0 1 2 -13 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "window": {
+            "component": "rect",
+            "x": 17,
+            "y": -24,
+            "width": 18,
+            "height": 12,
+            "radius": 2,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "wheels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "tyreA": {
+                "component": "circle",
+                "cx": -30,
+                "cy": 18,
+                "r": 8,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hubA": {
+                "component": "circle",
+                "cx": -30,
+                "cy": 18,
+                "r": 3,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "tyreB": {
+                "component": "circle",
+                "cx": -10,
+                "cy": 18,
+                "r": 8,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hubB": {
+                "component": "circle",
+                "cx": -10,
+                "cy": 18,
+                "r": 3,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "tyreC": {
+                "component": "circle",
+                "cx": 26,
+                "cy": 18,
+                "r": 11,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hubC": {
+                "component": "circle",
+                "cx": 26,
+                "cy": 18,
+                "r": 4.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Train",
+        "x": 0,
+        "y": 43,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 62; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Transport train: draw a train for rail travel or a railway",
+  "category": "graphics",
+  "purposes": [
+    "Draw a train for rail travel or a railway",
+    "illustrate travel, delivery or a commute",
+    "draw cars, trucks, trains, planes and boats"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b177bd6d2995fd721c7075aff5d53bed378c020662620cb8e17d5f0b5529b9f4"
+  }
+}

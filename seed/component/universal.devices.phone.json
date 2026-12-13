@@ -1,0 +1,129 @@
+{
+  "@part": {
+    "id": "3f184cee-c7f3-526d-b6be-a70e0b264297",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            22,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -22,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -21,
+            "y": -39,
+            "width": 42,
+            "height": 78,
+            "radius": 7,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "screen": {
+            "component": "rect",
+            "x": -17,
+            "y": -31,
+            "width": 34,
+            "height": 60,
+            "radius": 2,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "details": {
+            "component": "path",
+            "d": "M -5 -35 L 5 -35 M -6 34 L 6 34",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Phone",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 44 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Device phone: show a mobile phone",
+  "category": "graphics",
+  "purposes": [
+    "Show a mobile phone",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d00f0411e9df76d5277016ed0d69033aecf78ea716c57c78ae9196b39a43e9a4"
+  }
+}

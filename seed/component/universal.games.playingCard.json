@@ -1,0 +1,216 @@
+{
+  "@part": {
+    "id": "5d49d772-b10b-5084-9219-2d46901f2c4a",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            38,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -38,
+            0
+          ]
+        },
+        "children": {
+          "behind": {
+            "component": "drawGroup",
+            "x": -10,
+            "y": -2,
+            "rotate": -14,
+            "children": {
+              "card": {
+                "component": "rect",
+                "x": -22,
+                "y": -31,
+                "width": 44,
+                "height": 62,
+                "radius": 5,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 8,
+            "y": 2,
+            "rotate": 8,
+            "children": {
+              "card": {
+                "component": "rect",
+                "x": -22,
+                "y": -31,
+                "width": 44,
+                "height": 62,
+                "radius": 5,
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "pips": {
+            "component": "drawGroup",
+            "x": 8,
+            "y": 2,
+            "rotate": 8,
+            "children": {
+              "centre": {
+                "component": "polygon",
+                "points": [
+                  [
+                    0,
+                    -12
+                  ],
+                  [
+                    9,
+                    0
+                  ],
+                  [
+                    0,
+                    12
+                  ],
+                  [
+                    -9,
+                    0
+                  ]
+                ],
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "corner": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -15,
+                    -27
+                  ],
+                  [
+                    -11.5,
+                    -22
+                  ],
+                  [
+                    -15,
+                    -17
+                  ],
+                  [
+                    -18.5,
+                    -22
+                  ]
+                ],
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "other": {
+                "component": "polygon",
+                "points": [
+                  [
+                    15,
+                    17
+                  ],
+                  [
+                    18.5,
+                    22
+                  ],
+                  [
+                    15,
+                    27
+                  ],
+                  [
+                    11.5,
+                    22
+                  ]
+                ],
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Playing cards",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 76 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Game playing cards: show playing cards for a card game",
+  "category": "graphics",
+  "purposes": [
+    "Show playing cards for a card game",
+    "illustrate a game, tournament or sports event",
+    "draw dice, cards, chess pieces and balls"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:8f36dcb88531c403f619e3eeb95b0669603c5433e1cb8fd9fff743cafbf92c5d"
+  }
+}

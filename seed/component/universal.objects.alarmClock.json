@@ -1,0 +1,178 @@
+{
+  "@part": {
+    "id": "e309b394-1eeb-55b3-8db6-d8ff6c202f6c",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "bells": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "drawGroup",
+                "x": -20,
+                "y": -24,
+                "rotate": -40,
+                "children": {
+                  "dome": {
+                    "component": "path",
+                    "d": "M -10 0 A 10 10 0 0 1 10 0 Z",
+                    "fill": "{diagram.system.fill2}",
+                    "stroke": "{diagram.system.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "right": {
+                "component": "drawGroup",
+                "x": 20,
+                "y": -24,
+                "rotate": 40,
+                "children": {
+                  "dome": {
+                    "component": "path",
+                    "d": "M -10 0 A 10 10 0 0 1 10 0 Z",
+                    "fill": "{diagram.system.fill2}",
+                    "stroke": "{diagram.system.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "legs": {
+                "component": "path",
+                "d": "M -15 20 L -22 32 M 15 20 L 22 32",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 26,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "hands": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "arms": {
+                "component": "path",
+                "d": "M 0 -16 L 0 0 L 11 6",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "pin": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 2,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Alarm clock",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Object alarm clock: draw an alarm clock for time or a deadline",
+  "category": "graphics",
+  "purposes": [
+    "Draw an alarm clock for time or a deadline",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f106778189fde9e02cda8c115bb1b556226fb7e32c44f56b5c2d56f2f29e133a"
+  }
+}

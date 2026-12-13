@@ -1,0 +1,567 @@
+{
+  "@part": {
+    "id": "12877590-7034-5c34-8692-e03515b3aaa2",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "s": [
+            0,
+            51
+          ],
+          "w": [
+            -50,
+            0
+          ],
+          "e": [
+            50,
+            0
+          ]
+        },
+        "children": {
+          "left": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stem": {
+                "component": "path",
+                "d": "M -3 40 A 40 40 0 0 1 -25.5 -30.5",
+                "fill": "transparent",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "outerA": {
+                "component": "drawGroup",
+                "x": -21,
+                "y": 39.5,
+                "rotate": -188,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "innerA": {
+                "component": "drawGroup",
+                "x": -17,
+                "y": 31,
+                "rotate": -124,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "outerB": {
+                "component": "drawGroup",
+                "x": -36,
+                "y": 26.5,
+                "rotate": -162,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "innerB": {
+                "component": "drawGroup",
+                "x": -29,
+                "y": 20.5,
+                "rotate": -98,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "outerC": {
+                "component": "drawGroup",
+                "x": -44,
+                "y": 8,
+                "rotate": -136,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "innerC": {
+                "component": "drawGroup",
+                "x": -35,
+                "y": 5.5,
+                "rotate": -72,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "outerD": {
+                "component": "drawGroup",
+                "x": -43,
+                "y": -12,
+                "rotate": -110,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "innerD": {
+                "component": "drawGroup",
+                "x": -34,
+                "y": -10.5,
+                "rotate": -46,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "outerE": {
+                "component": "drawGroup",
+                "x": -33,
+                "y": -30,
+                "rotate": -84,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "innerE": {
+                "component": "drawGroup",
+                "x": -26,
+                "y": -24,
+                "rotate": -20,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "tip": {
+                "component": "drawGroup",
+                "x": -21,
+                "y": -34,
+                "rotate": -36,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          },
+          "right": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stem": {
+                "component": "path",
+                "d": "M 3 40 A 40 40 0 0 0 25.5 -30.5",
+                "fill": "transparent",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "outerA": {
+                "component": "drawGroup",
+                "x": 21,
+                "y": 39.5,
+                "rotate": 8,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "innerA": {
+                "component": "drawGroup",
+                "x": 17,
+                "y": 31,
+                "rotate": -56,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "outerB": {
+                "component": "drawGroup",
+                "x": 36,
+                "y": 26.5,
+                "rotate": -18,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "innerB": {
+                "component": "drawGroup",
+                "x": 29,
+                "y": 20.5,
+                "rotate": -82,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "outerC": {
+                "component": "drawGroup",
+                "x": 44,
+                "y": 8,
+                "rotate": -44,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "innerC": {
+                "component": "drawGroup",
+                "x": 35,
+                "y": 5.5,
+                "rotate": -108,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "outerD": {
+                "component": "drawGroup",
+                "x": 43,
+                "y": -12,
+                "rotate": -70,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "innerD": {
+                "component": "drawGroup",
+                "x": 34,
+                "y": -10.5,
+                "rotate": -134,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "outerE": {
+                "component": "drawGroup",
+                "x": 33,
+                "y": -30,
+                "rotate": -96,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "innerE": {
+                "component": "drawGroup",
+                "x": 26,
+                "y": -24,
+                "rotate": -160,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "tip": {
+                "component": "drawGroup",
+                "x": 21,
+                "y": -34,
+                "rotate": -144,
+                "children": {
+                  "leaf": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 7,
+                    "ry": 3,
+                    "fill": "{diagram.note.fill2}",
+                    "stroke": "{diagram.note.stroke2}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          },
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 29,
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5
+          },
+          "bow": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 41,
+            "children": {
+              "loops": {
+                "component": "path",
+                "d": "M 0 0 C -6 -8 -14 -6 -12 0 C -14 6 -6 8 0 0 C 6 -8 14 -6 12 0 C 14 6 6 8 0 0 Z",
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "tails": {
+                "component": "path",
+                "d": "M -2 2 L -7 10 M 2 2 L 7 10",
+                "fill": "transparent",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "knot": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 2.5,
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Wreath",
+        "x": 0,
+        "y": -2,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 100; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Decorative wreath: frame a name or an award in a wreath",
+  "category": "graphics",
+  "purposes": [
+    "Frame a name or an award in a wreath",
+    "decorate a title, a certificate or an invitation",
+    "add frames, ribbons, crowns and ornaments"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:eca06efd7fc142ec206f02fb3797ee652b7d048a56ddf40bc775baba49195704"
+  }
+}

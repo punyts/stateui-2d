@@ -1,0 +1,37 @@
+{
+  "@part": {
+    "id": "8b3de970-c433-5f20-a6c2-989c651f83ff",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Infographic figures",
+  "summary": "Infographic figures shapes: draw an infographic figure for a slide or report, show levels, stages, scores or awards as a picture",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.infographic.pyramid3",
+      "universal.infographic.pyramid4",
+      "universal.infographic.pyramid5",
+      "universal.infographic.funnel",
+      "universal.infographic.bullseye",
+      "universal.infographic.layerStack",
+      "universal.infographic.onion",
+      "universal.infographic.staircase",
+      "universal.infographic.gauge",
+      "universal.infographic.batteryLevel",
+      "universal.infographic.thermometer",
+      "universal.infographic.progressRing",
+      "universal.infographic.medal",
+      "universal.infographic.rosette",
+      "universal.infographic.seal",
+      "universal.infographic.laurel"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:cfd9e5fd74f204c19de59ef268891f2ec93e62260ad88bb0f1ccb40db1500c9e"
+  }
+}

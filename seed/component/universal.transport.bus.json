@@ -1,0 +1,159 @@
+{
+  "@part": {
+    "id": "9be83c80-eb15-5832-b1f8-a47a1b292142",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -29
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            29
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -50,
+            "y": -26,
+            "width": 100,
+            "height": 44,
+            "radius": 6,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "windows": {
+            "component": "path",
+            "d": "M -42 -20 L -26 -20 L -26 -6 L -42 -6 Z M -20 -20 L -4 -20 L -4 -6 L -20 -6 Z M 2 -20 L 18 -20 L 18 -6 L 2 -6 Z M 26 -20 L 44 -20 L 44 -2 L 26 -2 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "wheels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "tyreA": {
+                "component": "circle",
+                "cx": -30,
+                "cy": 18,
+                "r": 9,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hubA": {
+                "component": "circle",
+                "cx": -30,
+                "cy": 18,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "tyreB": {
+                "component": "circle",
+                "cx": 30,
+                "cy": 18,
+                "r": 9,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hubB": {
+                "component": "circle",
+                "cx": 30,
+                "cy": 18,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Bus",
+        "x": 0,
+        "y": 41,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 58; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Transport bus: draw a bus for public transport or a school run",
+  "category": "graphics",
+  "purposes": [
+    "Draw a bus for public transport or a school run",
+    "illustrate travel, delivery or a commute",
+    "draw cars, trucks, trains, planes and boats"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:07fa964c306807a1838344f7637bb624d53f650ed8562f4172411acaedebd229"
+  }
+}

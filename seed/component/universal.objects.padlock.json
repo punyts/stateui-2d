@@ -1,0 +1,143 @@
+{
+  "@part": {
+    "id": "bfb54812-a3aa-5e30-a6bd-157965b187de",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -33
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            33
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "shackle": {
+            "component": "path",
+            "d": "M -16 -2 L -16 -16 A 16 16 0 0 1 16 -16 L 16 -2 L 10 -2 L 10 -16 A 10 10 0 0 0 -10 -16 L -10 -2 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "rect",
+            "x": -24,
+            "y": -4,
+            "width": 48,
+            "height": 36,
+            "radius": 5,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "keyhole": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "hole": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 10,
+                "r": 4,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "slot": {
+                "component": "rect",
+                "x": -1.75,
+                "y": 11,
+                "width": 3.5,
+                "height": 10,
+                "radius": 1.5,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Padlock",
+        "x": 0,
+        "y": 45,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 66; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Object padlock: draw a padlock for security or privacy",
+  "category": "graphics",
+  "purposes": [
+    "Draw a padlock for security or privacy",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:c8d60a0fbdcf6c45d8a231ec0ae3aa8a79f3b48d79e91dfeee907d33e586343f"
+  }
+}

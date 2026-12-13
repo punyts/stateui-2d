@@ -1,0 +1,178 @@
+{
+  "@part": {
+    "id": "eb40cddc-04de-5918-acce-9f63207c3cee",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            48,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -48,
+            0
+          ]
+        },
+        "children": {
+          "cardC": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 28,
+            "rotate": -22,
+            "children": {
+              "face": {
+                "component": "rect",
+                "x": -19,
+                "y": -57,
+                "width": 38,
+                "height": 54,
+                "radius": 4,
+                "fill": "{diagram.data.fill3}",
+                "stroke": "{diagram.data.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "cardB": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 28,
+            "children": {
+              "face": {
+                "component": "rect",
+                "x": -19,
+                "y": -57,
+                "width": 38,
+                "height": 54,
+                "radius": 4,
+                "fill": "{diagram.data.fill2}",
+                "stroke": "{diagram.data.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 28,
+            "rotate": 22,
+            "children": {
+              "face": {
+                "component": "rect",
+                "x": -19,
+                "y": -57,
+                "width": 38,
+                "height": 54,
+                "radius": 4,
+                "fill": "{diagram.data.fill}",
+                "stroke": "{diagram.data.stroke}",
+                "strokeWidth": 1.5
+              },
+              "pip": {
+                "component": "polygon",
+                "points": [
+                  [
+                    0,
+                    -40
+                  ],
+                  [
+                    7,
+                    -30
+                  ],
+                  [
+                    0,
+                    -20
+                  ],
+                  [
+                    -7,
+                    -30
+                  ]
+                ],
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Card fan",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Pictogram card fan: show choices, options or a hand of cards",
+  "category": "graphics",
+  "purposes": [
+    "Show choices, options or a hand of cards",
+    "add a pictogram beside a figure or a heading",
+    "illustrate data, money, places or steps"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:1e6f312b4a2a9f0e19934ec8aaced2b981e876562adff48dd1b3099b71b0bae4"
+  }
+}

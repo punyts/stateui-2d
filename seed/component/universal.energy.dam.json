@@ -1,0 +1,147 @@
+{
+  "@part": {
+    "id": "a6bfd3b8-6d28-5f94-994f-dbeca7ff8013",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "water": {
+            "component": "path",
+            "d": "M -50 -14 Q -45 -17.5 -40 -14 Q -35 -10.5 -30 -14 Q -25 -17.5 -20 -14 L -15 -14 L -18 32 L -50 32 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -14,
+                -30
+              ],
+              [
+                -2,
+                -30
+              ],
+              [
+                30,
+                32
+              ],
+              [
+                -18,
+                32
+              ]
+            ],
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "gate": {
+            "component": "rect",
+            "x": -2,
+            "y": 18,
+            "width": 8,
+            "height": 8,
+            "radius": 1,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "river": {
+            "component": "path",
+            "d": "M 30 32 L 32 25 Q 41 21.5 50 25 L 50 32 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Dam",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Energy dam: show a hydroelectric dam holding back water",
+  "category": "graphics",
+  "purposes": [
+    "Show a hydroelectric dam holding back water",
+    "draw power generation, storage and the grid",
+    "illustrate renewable energy and recycling"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:08a150f1c407c129e47c137fbafcdf757ab1d0dca900716a527ba3b0b28df638"
+  }
+}

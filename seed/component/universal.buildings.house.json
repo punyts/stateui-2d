@@ -1,0 +1,155 @@
+{
+  "@part": {
+    "id": "d020896e-561a-5526-b294-93465233ac0c",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "chimney": {
+            "component": "rect",
+            "x": 14,
+            "y": -30,
+            "width": 8,
+            "height": 16,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "rect",
+            "x": -28,
+            "y": -5,
+            "width": 56,
+            "height": 40,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "roof": {
+            "component": "polygon",
+            "points": [
+              [
+                -36,
+                -3
+              ],
+              [
+                0,
+                -35
+              ],
+              [
+                36,
+                -3
+              ]
+            ],
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "windows": {
+            "component": "path",
+            "d": "M -20 4 L -8 4 L -8 16 L -20 16 Z M -14 4 L -14 16 M -20 10 L -8 10",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "door": {
+            "component": "rect",
+            "x": 6,
+            "y": 15,
+            "width": 12,
+            "height": 20,
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "House",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Building house: draw a house for a home or a residence",
+  "category": "graphics",
+  "purposes": [
+    "Draw a house for a home or a residence",
+    "mark a place, venue or site on a map or plan",
+    "draw houses, offices, shops, schools and landmarks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:06dc59a61efc5490d2f366057dc53aa31f29da6cd4050e00ade35daa35b8a298"
+  }
+}

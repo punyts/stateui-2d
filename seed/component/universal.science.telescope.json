@@ -1,0 +1,160 @@
+{
+  "@part": {
+    "id": "bc127e98-b614-5c4f-bf37-0b5456425b3a",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "tripod": {
+            "component": "path",
+            "d": "M 0 -6 L -26 40 M 0 -6 L 0 40 M 0 -6 L 26 40",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -12,
+            "rotate": -28,
+            "children": {
+              "tube": {
+                "component": "path",
+                "d": "M -34 -5 L 28 -10 L 28 10 L -34 5 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "eyepiece": {
+                "component": "rect",
+                "x": -42,
+                "y": -3.5,
+                "width": 8,
+                "height": 7,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "lens": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -12,
+            "rotate": -28,
+            "children": {
+              "ring": {
+                "component": "rect",
+                "x": 27.5,
+                "y": -13,
+                "width": 7,
+                "height": 26,
+                "radius": 2,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "mount": {
+            "component": "circle",
+            "cx": 0,
+            "cy": -6,
+            "r": 4,
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Telescope",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Science telescope: show a telescope on a tripod for stargazing",
+  "category": "graphics",
+  "purposes": [
+    "Show a telescope on a tripod for stargazing",
+    "illustrate a science lesson or lab procedure",
+    "draw lab glassware, instruments and models"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:780449239d349eb3b6c509cf46e0ac4eb3efb82870999063592d66d2a22f83dc"
+  }
+}

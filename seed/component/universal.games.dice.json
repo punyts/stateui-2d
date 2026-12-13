@@ -1,0 +1,225 @@
+{
+  "@part": {
+    "id": "4f8887b8-6506-5d2f-90e3-23b8dd93b4b3",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            34,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -34,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -36
+              ],
+              [
+                31,
+                -18
+              ],
+              [
+                31,
+                18
+              ],
+              [
+                0,
+                36
+              ],
+              [
+                -31,
+                18
+              ],
+              [
+                -31,
+                -18
+              ]
+            ],
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "top": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -36
+              ],
+              [
+                31,
+                -18
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                -31,
+                -18
+              ]
+            ],
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "lines": {
+            "component": "path",
+            "d": "M 0 0 L 0 36",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "pips": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "up": {
+                "component": "ellipse",
+                "cx": 0,
+                "cy": -18,
+                "rx": 5.5,
+                "ry": 3,
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "leftA": {
+                "component": "circle",
+                "cx": -22.5,
+                "cy": -3,
+                "r": 3.5,
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "leftB": {
+                "component": "circle",
+                "cx": -8.5,
+                "cy": 21,
+                "r": 3.5,
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "rightA": {
+                "component": "circle",
+                "cx": 8,
+                "cy": 4.5,
+                "r": 3.5,
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "rightB": {
+                "component": "circle",
+                "cx": 15.5,
+                "cy": 9,
+                "r": 3.5,
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "rightC": {
+                "component": "circle",
+                "cx": 23.5,
+                "cy": 13.5,
+                "r": 3.5,
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Dice",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 68 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Game dice: show a die for a game of chance",
+  "category": "graphics",
+  "purposes": [
+    "Show a die for a game of chance",
+    "illustrate a game, tournament or sports event",
+    "draw dice, cards, chess pieces and balls"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:246fb68d04c6e63e94020cb3e9f8d9e0f45af468e543bd9aaac8abb8c6569632"
+  }
+}

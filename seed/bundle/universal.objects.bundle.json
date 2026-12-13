@@ -1,0 +1,42 @@
+{
+  "@part": {
+    "id": "6d6cd6a6-3ca8-543b-94b6-ba3f82930c6a",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Objects",
+  "summary": "Objects shapes: add clip art of an everyday object to a slide, illustrate an idea with a simple object picture",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.objects.lightbulb",
+      "universal.objects.rocket",
+      "universal.objects.trophy",
+      "universal.objects.giftBox",
+      "universal.objects.padlock",
+      "universal.objects.key",
+      "universal.objects.magnifier",
+      "universal.objects.alarmClock",
+      "universal.objects.hourglass",
+      "universal.objects.briefcase",
+      "universal.objects.coffeeCup",
+      "universal.objects.bookStack",
+      "universal.objects.pencil",
+      "universal.objects.megaphone",
+      "universal.objects.camera",
+      "universal.objects.headphones",
+      "universal.objects.piggyBank",
+      "universal.objects.shoppingBag",
+      "universal.objects.envelope",
+      "universal.objects.calendarPage",
+      "universal.objects.targetArrow"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:1ba5086c0a28db1a4caf001aa9170ac211956ef68852e480c038d86fea521030"
+  }
+}

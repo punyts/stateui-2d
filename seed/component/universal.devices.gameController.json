@@ -1,0 +1,164 @@
+{
+  "@part": {
+    "id": "e9e258df-0ebd-5d72-aff9-f5f18a3d294e",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -28 -24 L 28 -24 C 42 -24 48 -14 49 0 L 50 12 C 51 26 38 31 30 22 L 23 14 L -23 14 L -30 22 C -38 31 -51 26 -50 12 L -49 0 C -48 -14 -42 -24 -28 -24 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "dpad": {
+            "component": "path",
+            "d": "M -32 -14 L -26 -14 L -26 -8 L -20 -8 L -20 -2 L -26 -2 L -26 4 L -32 4 L -32 -2 L -38 -2 L -38 -8 L -32 -8 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "buttons": {
+            "component": "drawGroup",
+            "x": 29,
+            "y": -5,
+            "children": {
+              "top": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -7,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "right": {
+                "component": "circle",
+                "cx": 7,
+                "cy": 0,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "bottom": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 7,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "left": {
+                "component": "circle",
+                "cx": -7,
+                "cy": 0,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "sticks": {
+            "component": "path",
+            "d": "M -6 -12 L -2 -12 M 2 -12 L 6 -12",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Game controller",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Device game controller: show a video game controller or gamepad",
+  "category": "graphics",
+  "purposes": [
+    "Show a video game controller or gamepad",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f187fd80696ff7dec486f47df8c590520040ba041e4998833c6bab6c892ec83e"
+  }
+}

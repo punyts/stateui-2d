@@ -1,0 +1,121 @@
+{
+  "@part": {
+    "id": "fe427e10-1e0b-56b7-bbd4-38404523cad5",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            48,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -48,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -44 -14 L 0 -36 L 44 -14 Z M -42 -14 L 42 -14 L 42 -8 L -42 -8 Z M -42 25 L 42 25 L 42 31 L -42 31 Z M -46 31 L 46 31 L 46 37 L -46 37 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "columns": {
+            "component": "path",
+            "d": "M -36 -8 L -28 -8 L -28 25 L -36 25 Z M -20 -8 L -12 -8 L -12 25 L -20 25 Z M -4 -8 L 4 -8 L 4 25 L -4 25 Z M 12 -8 L 20 -8 L 20 25 L 12 25 Z M 28 -8 L 36 -8 L 36 25 L 28 25 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "emblem": {
+            "component": "circle",
+            "cx": 0,
+            "cy": -21,
+            "r": 4.5,
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Bank",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Building bank: draw a bank for finance or a public institution",
+  "category": "graphics",
+  "purposes": [
+    "Draw a bank for finance or a public institution",
+    "mark a place, venue or site on a map or plan",
+    "draw houses, offices, shops, schools and landmarks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:d6677aecfd26a87ff0bd696275c78a71942a7816e07e938dc32d14e815e37d6f"
+  }
+}

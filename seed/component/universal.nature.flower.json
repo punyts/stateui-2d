@@ -1,0 +1,244 @@
+{
+  "@part": {
+    "id": "92b8fa03-505d-53e5-a979-e1e9f145c020",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -44
+          ],
+          "e": [
+            30,
+            0
+          ],
+          "s": [
+            0,
+            44
+          ],
+          "w": [
+            -30,
+            0
+          ]
+        },
+        "children": {
+          "stem": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stalk": {
+                "component": "path",
+                "d": "M 0 -10 C 0 10 -2 26 0 44",
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 2.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "leaf": {
+                "component": "path",
+                "d": "M 0 30 C 4 18 16 14 22 16 C 18 26 8 30 0 30 Z",
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -18,
+            "children": {
+              "pa": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": -14,
+                "children": {
+                  "petal": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 8,
+                    "ry": 12,
+                    "fill": "{diagram.event.fill}",
+                    "stroke": "{diagram.event.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "pb": {
+                "component": "drawGroup",
+                "x": 12,
+                "y": -7,
+                "rotate": 60,
+                "children": {
+                  "petal": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 8,
+                    "ry": 12,
+                    "fill": "{diagram.event.fill}",
+                    "stroke": "{diagram.event.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "pc": {
+                "component": "drawGroup",
+                "x": 12,
+                "y": 7,
+                "rotate": 120,
+                "children": {
+                  "petal": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 8,
+                    "ry": 12,
+                    "fill": "{diagram.event.fill}",
+                    "stroke": "{diagram.event.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "pd": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 14,
+                "rotate": 180,
+                "children": {
+                  "petal": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 8,
+                    "ry": 12,
+                    "fill": "{diagram.event.fill}",
+                    "stroke": "{diagram.event.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "pe": {
+                "component": "drawGroup",
+                "x": -12,
+                "y": 7,
+                "rotate": 240,
+                "children": {
+                  "petal": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 8,
+                    "ry": 12,
+                    "fill": "{diagram.event.fill}",
+                    "stroke": "{diagram.event.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              },
+              "pf": {
+                "component": "drawGroup",
+                "x": -12,
+                "y": -7,
+                "rotate": 300,
+                "children": {
+                  "petal": {
+                    "component": "ellipse",
+                    "cx": 0,
+                    "cy": 0,
+                    "rx": 8,
+                    "ry": 12,
+                    "fill": "{diagram.event.fill}",
+                    "stroke": "{diagram.event.stroke}",
+                    "strokeWidth": 1.5
+                  }
+                }
+              }
+            }
+          },
+          "centre": {
+            "component": "circle",
+            "cx": 0,
+            "cy": -18,
+            "r": 8,
+            "fill": "{diagram.event.fill3}",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Flower",
+        "x": 0,
+        "y": 56,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Nature flower: draw a flower for spring or care",
+  "category": "graphics",
+  "purposes": [
+    "Draw a flower for spring or care",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e541de26dae744d33d98bdf567fcd2604f24b12582b0264b7c220a29fd68834c"
+  }
+}

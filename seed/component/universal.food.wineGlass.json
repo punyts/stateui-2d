@@ -1,0 +1,128 @@
+{
+  "@part": {
+    "id": "d3ad1f56-b559-550d-b4a4-c359ba68e2ab",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            28,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -28,
+            0
+          ]
+        },
+        "children": {
+          "stem": {
+            "component": "path",
+            "d": "M -2 -2 L 2 -2 L 2 34 C 8 34 16 35 16 38 C 16 41 -16 41 -16 38 C -16 35 -8 34 -2 34 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -20 -40 L 20 -40 C 22 -20 16 -4 0 -2 C -16 -4 -22 -20 -20 -40 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "wine": {
+            "component": "path",
+            "d": "M -19.5 -24 L 19.5 -24 C 18.5 -12 13 -3.5 0 -2.5 C -13 -3.5 -18.5 -12 -19.5 -24 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "shine": {
+            "component": "path",
+            "d": "M -13 -35 C -14 -29 -13 -24 -11 -20",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Wine glass",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 56 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Food wine glass: draw a wine glass for drinks or a toast",
+  "category": "graphics",
+  "purposes": [
+    "Draw a wine glass for drinks or a toast",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:2cecb29ed6a6d88d09760965cb8e907534cb38bca50b5ae84e37a04807bffb78"
+  }
+}

@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- **169 more shapes and two showcase apps.** The shapes org adds clip art (objects, weather and nature, transport, buildings, food, games), infographic figures, pictograms, decorative shapes and science, medical, device and energy pictures, each notation with its bundle, and the apps `shape-showcase-clipart` and `shape-showcase-infographics`. Test: stateui-mcp `test/shapes.test.ts`.
 - **The shapes paint their parts in tone layers.** The shapes seed's parts use the diagram slots' `fill2`/`stroke2` and `fill3`/`stroke3`, so a duotone or tritone scheme colours a shape's parts; the cube, banner and thought bubble are split into parts. Test: stateui-mcp `test/shapes.test.ts`.
 - **102 more shapes and a tiled showcase.** The shapes org adds `universal.mechanical.*`, `universal.fluidpower.*`,
   `universal.electronics.*` and `universal.geometry.*`, each with its bundle, and a fourth showcase app,

@@ -1,0 +1,119 @@
+{
+  "@part": {
+    "id": "664aabe9-5621-53a6-aad1-53b643ae8df1",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "tubes": {
+            "component": "path",
+            "d": "M -30 -36 L -30 22 A 6 6 0 0 0 -18 22 L -18 -36 Z M -6 -36 L -6 22 A 6 6 0 0 0 6 22 L 6 -36 Z M 18 -36 L 18 22 A 6 6 0 0 0 30 22 L 30 -36 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "liquid": {
+            "component": "path",
+            "d": "M -30 0 L -18 0 L -18 22 A 6 6 0 0 1 -30 22 Z M -6 10 L 6 10 L 6 22 A 6 6 0 0 1 -6 22 Z M 18 -8 L 30 -8 L 30 22 A 6 6 0 0 1 18 22 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -42 -16 L 42 -16 Q 44 -16 44 -14 L 44 -8 Q 44 -6 42 -6 L -42 -6 Q -44 -6 -44 -8 L -44 -14 Q -44 -16 -42 -16 Z M -40 -6 L -34 -6 L -34 32 L -40 32 Z M 34 -6 L 40 -6 L 40 32 L 34 32 Z M -44 32 L 44 32 Q 46 32 46 34 L 46 38 Q 46 40 44 40 L -44 40 Q -46 40 -46 38 L -46 34 Q -46 32 -44 32 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Test tubes",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Science test tubes: show test tubes standing in a rack",
+  "category": "graphics",
+  "purposes": [
+    "Show test tubes standing in a rack",
+    "illustrate a science lesson or lab procedure",
+    "draw lab glassware, instruments and models"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a9c93de158f46ad9176a45daf4ad774701ed17abee4941c423ea494187987167"
+  }
+}

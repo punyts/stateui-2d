@@ -1,0 +1,157 @@
+{
+  "@part": {
+    "id": "ffd87753-62cb-50c7-b51c-93b0ee9f22f7",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            45,
+            6
+          ],
+          "s": [
+            0,
+            35
+          ],
+          "w": [
+            -45,
+            6
+          ]
+        },
+        "children": {
+          "terminals": {
+            "component": "path",
+            "d": "M -32 -26 L -32 -32 L -20 -32 L -20 -26 M 20 -26 L 20 -32 L 32 -32 L 32 -26",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "rect",
+            "x": -45,
+            "y": -23,
+            "width": 90,
+            "height": 58,
+            "radius": 4,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "signs": {
+            "component": "path",
+            "d": "M -30 -14 L -22 -14 M -26 -18 L -26 -10 M 22 -14 L 30 -14",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round"
+          },
+          "charge": {
+            "component": "polygon",
+            "points": [
+              [
+                3,
+                -6
+              ],
+              [
+                -9,
+                11
+              ],
+              [
+                -1,
+                11
+              ],
+              [
+                -4,
+                25
+              ],
+              [
+                9,
+                7
+              ],
+              [
+                1,
+                7
+              ]
+            ],
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Battery",
+        "x": 0,
+        "y": 47,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 70; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Energy battery: show a car or storage battery",
+  "category": "graphics",
+  "purposes": [
+    "Show a car or storage battery",
+    "draw power generation, storage and the grid",
+    "illustrate renewable energy and recycling"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:35229afd7ff5e8375d1caa4b84a3b5201b992c1f4aec921f3c2d5d97a51bb9c2"
+  }
+}

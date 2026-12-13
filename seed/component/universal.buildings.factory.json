@@ -1,0 +1,128 @@
+{
+  "@part": {
+    "id": "329cc092-475f-55d9-9f2d-56b61c62df68",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "chimneys": {
+            "component": "path",
+            "d": "M 20 -24 L 30 -24 L 30 4 L 20 4 Z M 35.5 -18 L 44.5 -18 L 44.5 4 L 35.5 4 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -50 38 L -50 4 L -30 -8 L -30 4 L -10 -8 L -10 4 L 10 -8 L 10 4 L 50 4 L 50 38 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "windows": {
+            "component": "path",
+            "d": "M -43 12 L -33 12 L -33 20 L -43 20 Z M -27 12 L -17 12 L -17 20 L -27 20 Z M -11 12 L -1 12 L -1 20 L -11 20 Z M 5 12 L 15 12 L 15 20 L 5 20 Z M 27 16 L 41 16 L 41 38 L 27 38 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "smoke": {
+            "component": "path",
+            "d": "M 25 -28 C 20 -31 30 -35 25 -40 M 40 -22 C 35 -25 45 -29 40 -34",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Factory",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Building factory: draw a factory for manufacturing or industry",
+  "category": "graphics",
+  "purposes": [
+    "Draw a factory for manufacturing or industry",
+    "mark a place, venue or site on a map or plan",
+    "draw houses, offices, shops, schools and landmarks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b05f6f8405a18bf5b509d0a6a8d2415b39c4217aed11d06c36dd1bf0de53d3ba"
+  }
+}

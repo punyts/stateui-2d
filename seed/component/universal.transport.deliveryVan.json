@@ -1,0 +1,162 @@
+{
+  "@part": {
+    "id": "df36f9be-1672-55b6-9b4d-becaf8290825",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -28
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            28
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -48 16 L -48 -21 Q -48 -25 -44 -25 L 22 -25 Q 27 -25 30 -21 L 43 -4 Q 48 -2 48 4 L 48 16 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "windows": {
+            "component": "path",
+            "d": "M 24 -20 Q 26 -20 28 -18 L 39 -4 L 24 -4 Z M 18 -20 L 18 14",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "parcel": {
+            "component": "path",
+            "d": "M -32 -16 L -6 -16 L -6 4 L -32 4 Z M -19 -16 L -19 4",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "wheels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "tyreA": {
+                "component": "circle",
+                "cx": -28,
+                "cy": 17,
+                "r": 9,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hubA": {
+                "component": "circle",
+                "cx": -28,
+                "cy": 17,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "tyreB": {
+                "component": "circle",
+                "cx": 30,
+                "cy": 17,
+                "r": 9,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hubB": {
+                "component": "circle",
+                "cx": 30,
+                "cy": 17,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Delivery van",
+        "x": 0,
+        "y": 40,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 56; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Transport delivery van: draw a delivery van for parcels and couriers",
+  "category": "graphics",
+  "purposes": [
+    "Draw a delivery van for parcels and couriers",
+    "illustrate travel, delivery or a commute",
+    "draw cars, trucks, trains, planes and boats"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:60421002203bc21d0f742b8dd85205e25a431729947f50899303a704ebf57c00"
+  }
+}

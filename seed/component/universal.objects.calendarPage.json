@@ -1,0 +1,271 @@
+{
+  "@part": {
+    "id": "3dd5978a-4f14-542f-bc51-1a824e74f43e",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            30,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -30,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -30,
+            "y": -26,
+            "width": 60,
+            "height": 60,
+            "radius": 4,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "header": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "band": {
+                "component": "path",
+                "d": "M -30 -12 L -30 -22 Q -30 -26 -26 -26 L 26 -26 Q 30 -26 30 -22 L 30 -12 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rings": {
+                "component": "path",
+                "d": "M -16 -34 L -16 -20 M 16 -34 L 16 -20",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 4,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "days": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "daa": {
+                "component": "rect",
+                "x": -22,
+                "y": -4.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "dab": {
+                "component": "rect",
+                "x": -10,
+                "y": -4.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "dac": {
+                "component": "rect",
+                "x": 2,
+                "y": -4.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "dad": {
+                "component": "rect",
+                "x": 14,
+                "y": -4.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "dba": {
+                "component": "rect",
+                "x": -22,
+                "y": 6.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "dbb": {
+                "component": "rect",
+                "x": -10,
+                "y": 6.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "dbc": {
+                "component": "rect",
+                "x": 2,
+                "y": 6.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "dbd": {
+                "component": "rect",
+                "x": 14,
+                "y": 6.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "dca": {
+                "component": "rect",
+                "x": -22,
+                "y": 17.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "dcb": {
+                "component": "rect",
+                "x": -10,
+                "y": 17.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "dcc": {
+                "component": "rect",
+                "x": 2,
+                "y": 17.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "dcd": {
+                "component": "rect",
+                "x": 14,
+                "y": 17.5,
+                "width": 8,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Calendar page",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Object calendar page: draw a calendar page for a date or schedule",
+  "category": "graphics",
+  "purposes": [
+    "Draw a calendar page for a date or schedule",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3b77831963285065900965d97dcb18d9ca3184173bfc8cacafbcf8b9ac922941"
+  }
+}

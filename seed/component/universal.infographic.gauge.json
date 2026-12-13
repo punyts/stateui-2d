@@ -1,0 +1,149 @@
+{
+  "@part": {
+    "id": "cf6248d5-cf4e-523e-b718-57dc47e5bce7",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -28
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            28
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -48 22 A 48 48 0 0 1 48 22 Z",
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "band": {
+            "component": "path",
+            "d": "M -40 20.5 A 40 40 0 0 1 -21 -12 L -16 -3.5 A 30 30 0 0 0 -30 21 Z M -19 -13.5 A 40 40 0 0 1 19 -13.5 L 14 -4.5 A 30 30 0 0 0 -14 -4.5 Z M 21 -12 A 40 40 0 0 1 40 20.5 L 30 21 A 30 30 0 0 0 16 -3.5 Z",
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "needle": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 22,
+            "rotate": 40,
+            "children": {
+              "hand": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -3.5,
+                    0
+                  ],
+                  [
+                    0,
+                    -36
+                  ],
+                  [
+                    3.5,
+                    0
+                  ]
+                ],
+                "fill": "{diagram.step.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "hub": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 5,
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Gauge",
+        "x": 0,
+        "y": 40,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 56; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Infographic gauge: show a score or level on a dial",
+  "category": "graphics",
+  "purposes": [
+    "Show a score or level on a dial",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:10b7f21655dd2379dfed5b16af97fd106c24b653d4d916255e132151dce6f38a"
+  }
+}

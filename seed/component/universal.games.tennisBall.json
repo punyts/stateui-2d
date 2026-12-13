@@ -1,0 +1,125 @@
+{
+  "@part": {
+    "id": "981f5f01-88c6-5209-8114-5b2332721353",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            30,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -30,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 28,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "seam": {
+            "component": "path",
+            "d": "M -14 -24 C -2 -10 -2 10 -14 24 M 14 -24 C 2 -10 2 10 14 24",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "shine": {
+            "component": "path",
+            "d": "M -20 -6 C -21 -12 -19 -16 -15 -19",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Tennis ball",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Game tennis ball: show a tennis ball for a match",
+  "category": "graphics",
+  "purposes": [
+    "Show a tennis ball for a match",
+    "illustrate a game, tournament or sports event",
+    "draw dice, cards, chess pieces and balls"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:166754f2e00d1d3e798032615b1ab8e21201db3373259501e157f1fe6f85889e"
+  }
+}

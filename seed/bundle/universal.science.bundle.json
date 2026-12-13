@@ -1,0 +1,33 @@
+{
+  "@part": {
+    "id": "35d8dc8e-b705-5bd2-aff0-beb7ecce63ad",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Science and lab",
+  "summary": "Science and lab shapes: illustrate a science lesson or lab procedure, draw lab glassware, instruments and models",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.science.beaker",
+      "universal.science.flask",
+      "universal.science.testTubes",
+      "universal.science.microscope",
+      "universal.science.atom",
+      "universal.science.dnaHelix",
+      "universal.science.molecule",
+      "universal.science.magnet",
+      "universal.science.telescope",
+      "universal.science.petriDish",
+      "universal.science.burner",
+      "universal.science.pipette"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:21b17de9da5cf4429bbd165556429682a29aacf2b1b97fe30ebd37b46e79cf9a"
+  }
+}

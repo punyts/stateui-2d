@@ -1,0 +1,206 @@
+{
+  "@part": {
+    "id": "de3ad155-3cb2-5cf6-b586-395a7c010c3b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "s": [
+            0,
+            26
+          ],
+          "w": [
+            -44,
+            0
+          ],
+          "e": [
+            44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -38,
+                24
+              ],
+              [
+                -44,
+                -20
+              ],
+              [
+                -22,
+                0
+              ],
+              [
+                0,
+                -28
+              ],
+              [
+                22,
+                0
+              ],
+              [
+                44,
+                -20
+              ],
+              [
+                38,
+                24
+              ]
+            ],
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5
+          },
+          "band": {
+            "component": "rect",
+            "x": -39,
+            "y": 14,
+            "width": 78,
+            "height": 12,
+            "radius": 2,
+            "fill": "{diagram.note.fill3}",
+            "stroke": "{diagram.note.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "jewels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "circle",
+                "cx": -44,
+                "cy": -24,
+                "r": 4,
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "top": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -32,
+                "r": 4,
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "right": {
+                "component": "circle",
+                "cx": 44,
+                "cy": -24,
+                "r": 4,
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "bandLeft": {
+                "component": "circle",
+                "cx": -20,
+                "cy": 20,
+                "r": 2.5,
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "bandMid": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 20,
+                "r": 3,
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "bandRight": {
+                "component": "circle",
+                "cx": 20,
+                "cy": 20,
+                "r": 2.5,
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Crown",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Decorative crown: show the top rank, a leader or a premium plan",
+  "category": "graphics",
+  "purposes": [
+    "Show the top rank, a leader or a premium plan",
+    "decorate a title, a certificate or an invitation",
+    "add frames, ribbons, crowns and ornaments"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:935e74775e6d4a95c4b9ab3b09f077ef708146a9a7d689ac8cf3edd0c5e35c0b"
+  }
+}

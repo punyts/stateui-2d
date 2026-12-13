@@ -1,0 +1,167 @@
+{
+  "@part": {
+    "id": "d3dfa58d-245c-5e81-b209-e5eeb64760c7",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -22
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            22
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -40 -4 A 40 15 0 0 1 40 -4 L 40 4 A 40 15 0 0 1 -40 4 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "rim": {
+            "component": "path",
+            "d": "M -40 -4 A 40 15 0 0 0 40 -4",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "agar": {
+            "component": "ellipse",
+            "cx": 0,
+            "cy": -4,
+            "rx": 35,
+            "ry": 11,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "colonies": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "one": {
+                "component": "circle",
+                "cx": -16,
+                "cy": -6,
+                "r": 4,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "two": {
+                "component": "circle",
+                "cx": 4,
+                "cy": -10,
+                "r": 3,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "three": {
+                "component": "circle",
+                "cx": 16,
+                "cy": -1,
+                "r": 5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "four": {
+                "component": "circle",
+                "cx": -2,
+                "cy": 2,
+                "r": 2.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Petri dish",
+        "x": 0,
+        "y": 34,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 44; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Science petri dish: show a petri dish growing cultures",
+  "category": "graphics",
+  "purposes": [
+    "Show a petri dish growing cultures",
+    "illustrate a science lesson or lab procedure",
+    "draw lab glassware, instruments and models"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ef8cc7cc7b61cffecb62b644c4c2bf227ca0b12eda1fc0320ee6015eb00223e5"
+  }
+}

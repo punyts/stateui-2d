@@ -1,0 +1,214 @@
+{
+  "@part": {
+    "id": "3227c839-4709-5baa-ac6e-970a7bfd362d",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -50
+          ],
+          "e": [
+            55,
+            0
+          ],
+          "s": [
+            0,
+            50
+          ],
+          "w": [
+            -55,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -50
+              ],
+              [
+                10,
+                -32
+              ],
+              [
+                -10,
+                -32
+              ]
+            ],
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "levelB": {
+            "component": "polygon",
+            "points": [
+              [
+                -11.5,
+                -29.5
+              ],
+              [
+                11.5,
+                -29.5
+              ],
+              [
+                21,
+                -11.5
+              ],
+              [
+                -21,
+                -11.5
+              ]
+            ],
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "levelC": {
+            "component": "polygon",
+            "points": [
+              [
+                -22.5,
+                -9
+              ],
+              [
+                22.5,
+                -9
+              ],
+              [
+                32.5,
+                9
+              ],
+              [
+                -32.5,
+                9
+              ]
+            ],
+            "fill": "{diagram.step.fill3}",
+            "stroke": "{diagram.step.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "levelD": {
+            "component": "polygon",
+            "points": [
+              [
+                -34,
+                11.5
+              ],
+              [
+                34,
+                11.5
+              ],
+              [
+                43.5,
+                29.5
+              ],
+              [
+                -43.5,
+                29.5
+              ]
+            ],
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "levelE": {
+            "component": "polygon",
+            "points": [
+              [
+                -45,
+                32
+              ],
+              [
+                45,
+                32
+              ],
+              [
+                55,
+                50
+              ],
+              [
+                -55,
+                50
+              ]
+            ],
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Five levels",
+        "x": 0,
+        "y": 41.5,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 110 × 100; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Infographic five levels: show five levels of a hierarchy as a pyramid",
+  "category": "graphics",
+  "purposes": [
+    "Show five levels of a hierarchy as a pyramid",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:4a788aeb3741dc6e706363ecd93730085e8fcab52ea689e1ab68b0be3b759db0"
+  }
+}

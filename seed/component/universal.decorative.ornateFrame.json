@@ -1,0 +1,127 @@
+{
+  "@part": {
+    "id": "bd44b51b-d7c9-5f21-8856-8fbaa00a1799",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            60,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -60,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -50 -42 L 50 -42 A 10 10 0 0 0 60 -32 L 60 32 A 10 10 0 0 0 50 42 L -50 42 A 10 10 0 0 0 -60 32 L -60 -32 A 10 10 0 0 0 -50 -42 Z",
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5
+          },
+          "inner": {
+            "component": "rect",
+            "x": -45,
+            "y": -27,
+            "width": 90,
+            "height": 54,
+            "radius": 3,
+            "fill": "transparent",
+            "stroke": "{diagram.note.stroke2}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          },
+          "corners": {
+            "component": "path",
+            "d": "M 46 -42 A 14 14 0 0 0 60 -28 M 60 28 A 14 14 0 0 0 46 42 M -46 42 A 14 14 0 0 0 -60 28 M -60 -28 A 14 14 0 0 0 -46 -42",
+            "fill": "transparent",
+            "stroke": "{diagram.note.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Ornate frame",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 120 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Decorative ornate frame: frame a title or a quote with cut corners",
+  "category": "graphics",
+  "purposes": [
+    "Frame a title or a quote with cut corners",
+    "decorate a title, a certificate or an invitation",
+    "add frames, ribbons, crowns and ornaments"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:08709ecd841bd9a8b9088cd89e26e2ad742011a778f9cc84a8bff63e40a3c1c9"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "@part": {
+    "id": "fc83ec59-87b9-5f04-ae8f-5f3a3b92641d",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Food and drink",
+  "summary": "Food and drink shapes: illustrate a menu, recipe or meal plan, draw fruit, vegetables, snacks and drinks",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.food.apple",
+      "universal.food.pizzaSlice",
+      "universal.food.burger",
+      "universal.food.cupcake",
+      "universal.food.iceCream",
+      "universal.food.carrot",
+      "universal.food.bread",
+      "universal.food.cheese",
+      "universal.food.bottle",
+      "universal.food.wineGlass",
+      "universal.food.friedEgg",
+      "universal.food.soupBowl"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:8818ca3d96da62e9f4edc3975951224b00ad5b4f9d7880d2ad783a4afd1ed7d4"
+  }
+}

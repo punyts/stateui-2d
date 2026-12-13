@@ -1,0 +1,190 @@
+{
+  "@part": {
+    "id": "b26168b7-b9a6-5ed2-8722-e0c606328b5b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            34,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -34,
+            0
+          ]
+        },
+        "children": {
+          "handles": {
+            "component": "path",
+            "d": "M -19 -24 C -32 -24 -32 -6 -12 -4 M 19 -24 C 32 -24 32 -6 12 -4",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round"
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stem": {
+                "component": "rect",
+                "x": -4,
+                "y": 8,
+                "width": 8,
+                "height": 12,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "plinth": {
+                "component": "rect",
+                "x": -16,
+                "y": 20,
+                "width": 32,
+                "height": 9,
+                "radius": 2,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              },
+              "cup": {
+                "component": "path",
+                "d": "M -20 -32 L 20 -32 L 20 -16 C 20 0 10 8 0 8 C -10 8 -20 0 -20 -16 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "star": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -22
+              ],
+              [
+                2,
+                -17
+              ],
+              [
+                7.5,
+                -16.5
+              ],
+              [
+                3.5,
+                -13
+              ],
+              [
+                4.5,
+                -7.5
+              ],
+              [
+                0,
+                -10.5
+              ],
+              [
+                -4.5,
+                -7.5
+              ],
+              [
+                -3.5,
+                -13
+              ],
+              [
+                -7.5,
+                -16.5
+              ],
+              [
+                -2,
+                -17
+              ]
+            ],
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Trophy",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 68 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Object trophy: draw a trophy cup for a win or an award",
+  "category": "graphics",
+  "purposes": [
+    "Draw a trophy cup for a win or an award",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:63c3af5deeec6a81c62665403ac3796e34ae0de05f5e63e484de71da6f995e7c"
+  }
+}

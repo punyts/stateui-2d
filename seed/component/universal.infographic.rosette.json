@@ -1,0 +1,202 @@
+{
+  "@part": {
+    "id": "67ca955f-5a67-5e8b-8db0-67199c7d9ff0",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "tails": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -16,
+                    -2
+                  ],
+                  [
+                    -2,
+                    4
+                  ],
+                  [
+                    -10,
+                    48
+                  ],
+                  [
+                    -17,
+                    40
+                  ],
+                  [
+                    -25,
+                    45
+                  ]
+                ],
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "right": {
+                "component": "polygon",
+                "points": [
+                  [
+                    16,
+                    -2
+                  ],
+                  [
+                    2,
+                    4
+                  ],
+                  [
+                    10,
+                    48
+                  ],
+                  [
+                    17,
+                    40
+                  ],
+                  [
+                    25,
+                    45
+                  ]
+                ],
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -16,
+            "children": {
+              "petals": {
+                "component": "path",
+                "d": "M 0 -30 A 8.5 8.5 0 0 1 13 -27 A 8.5 8.5 0 0 1 23.5 -18.5 A 8.5 8.5 0 0 1 29 -6.5 A 8.5 8.5 0 0 1 29 6.5 A 8.5 8.5 0 0 1 23.5 18.5 A 8.5 8.5 0 0 1 13 27 A 8.5 8.5 0 0 1 0 30 A 8.5 8.5 0 0 1 -13 27 A 8.5 8.5 0 0 1 -23.5 18.5 A 8.5 8.5 0 0 1 -29 6.5 A 8.5 8.5 0 0 1 -29 -6.5 A 8.5 8.5 0 0 1 -23.5 -18.5 A 8.5 8.5 0 0 1 -13 -27 A 8.5 8.5 0 0 1 0 -30 Z",
+                "fill": "{diagram.step.fill}",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "centre": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -16,
+            "children": {
+              "disc": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 19,
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "inner": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 14,
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Rosette",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Infographic rosette: show a prize rosette or a winner",
+  "category": "graphics",
+  "purposes": [
+    "Show a prize rosette or a winner",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:e45bc48a29ca6ff2fd444fa53af23a579aab8b04306cba4ddb1ab0f59bb48f90"
+  }
+}

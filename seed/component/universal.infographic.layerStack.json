@@ -1,0 +1,281 @@
+{
+  "@part": {
+    "id": "d7d35d6b-8787-5fa2-a204-6c0d3c4ba6a9",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "s": [
+            0,
+            45
+          ],
+          "w": [
+            -45,
+            -2
+          ],
+          "e": [
+            45,
+            -2
+          ]
+        },
+        "children": {
+          "slabC": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "face": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -45,
+                    20
+                  ],
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    45,
+                    20
+                  ],
+                  [
+                    45,
+                    27
+                  ],
+                  [
+                    0,
+                    45
+                  ],
+                  [
+                    -45,
+                    27
+                  ]
+                ],
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "edge": {
+                "component": "polyline",
+                "points": [
+                  [
+                    -45,
+                    20
+                  ],
+                  [
+                    0,
+                    38
+                  ],
+                  [
+                    45,
+                    20
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "slabB": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "face": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -45,
+                    -2
+                  ],
+                  [
+                    0,
+                    -20
+                  ],
+                  [
+                    45,
+                    -2
+                  ],
+                  [
+                    45,
+                    5
+                  ],
+                  [
+                    0,
+                    23
+                  ],
+                  [
+                    -45,
+                    5
+                  ]
+                ],
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "edge": {
+                "component": "polyline",
+                "points": [
+                  [
+                    -45,
+                    -2
+                  ],
+                  [
+                    0,
+                    16
+                  ],
+                  [
+                    45,
+                    -2
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "face": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -45,
+                    -24
+                  ],
+                  [
+                    0,
+                    -42
+                  ],
+                  [
+                    45,
+                    -24
+                  ],
+                  [
+                    45,
+                    -17
+                  ],
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    -45,
+                    -17
+                  ]
+                ],
+                "fill": "{diagram.step.fill}",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5
+              },
+              "edge": {
+                "component": "polyline",
+                "points": [
+                  [
+                    -45,
+                    -24
+                  ],
+                  [
+                    0,
+                    -6
+                  ],
+                  [
+                    45,
+                    -24
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Layer stack",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Infographic layer stack: show stacked layers of a system or a model",
+  "category": "graphics",
+  "purposes": [
+    "Show stacked layers of a system or a model",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:53fd367e1f589a5d352c447214e053bccf3ffed0790b2c845c575e45b4a18c96"
+  }
+}

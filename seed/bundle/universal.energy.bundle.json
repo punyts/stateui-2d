@@ -1,0 +1,31 @@
+{
+  "@part": {
+    "id": "b8b96d99-8af3-5463-9896-fba1e977dc14",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Energy and environment",
+  "summary": "Energy and environment shapes: draw power generation, storage and the grid, illustrate renewable energy and recycling",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.energy.solarPanel",
+      "universal.energy.windTurbine",
+      "universal.energy.carBattery",
+      "universal.energy.plugSocket",
+      "universal.energy.evCharger",
+      "universal.energy.pylon",
+      "universal.energy.dam",
+      "universal.energy.recyclingBins",
+      "universal.energy.waterDrop",
+      "universal.energy.ecoLeaf"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:b410f105ad70010d64e9a3886eae16af31d7b5c3f932f4be4ac3d41bfef0403c"
+  }
+}

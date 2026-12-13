@@ -1,0 +1,132 @@
+{
+  "@part": {
+    "id": "dbc167ae-c578-50a7-8924-31b4aea5a5c7",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -28
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            28
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -38 -8 C -38 -32 38 -32 38 -8 Z M -38 12 L 38 12 L 38 18 C 38 24 34 26 30 26 L -30 26 C -34 26 -38 24 -38 18 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "patty": {
+            "component": "rect",
+            "x": -41,
+            "y": -1.5,
+            "width": 82,
+            "height": 11,
+            "radius": 5.5,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "greens": {
+            "component": "path",
+            "d": "M -42 -9 L 42 -9 L 42 -3 Q 35 2 28 -3 Q 21 2 14 -3 Q 7 2 0 -3 Q -7 2 -14 -3 Q -21 2 -28 -3 Q -35 2 -42 -3 Z",
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "seeds": {
+            "component": "path",
+            "d": "M -16 -20 L -12 -21 M 2 -24 L 6 -24 M 16 -19 L 20 -18 M -4 -15 L 0 -15",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Burger",
+        "x": 0,
+        "y": 40,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 56; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Food burger: draw a burger for fast food or a takeaway",
+  "category": "graphics",
+  "purposes": [
+    "Draw a burger for fast food or a takeaway",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:1517453d9d5ebcf9b78b5574dbfa8bb316fc33174212be70dace3b67ef19655b"
+  }
+}

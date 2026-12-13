@@ -1,0 +1,158 @@
+{
+  "@part": {
+    "id": "b4726d68-d1d9-54b4-9a78-2b5c9de282ce",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            34,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -34,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 32,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "lines": {
+            "component": "path",
+            "d": "M 0 -10.5 L 0 -20 M 10 -3.5 L 19 -6 M 6 8.5 L 11.5 16 M -6 8.5 L -11.5 16 M -10 -3.5 L -19 -6",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "patches": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "centre": {
+                "component": "polygon",
+                "points": [
+                  [
+                    0,
+                    -11
+                  ],
+                  [
+                    10.46,
+                    -3.4
+                  ],
+                  [
+                    6.47,
+                    8.9
+                  ],
+                  [
+                    -6.47,
+                    8.9
+                  ],
+                  [
+                    -10.46,
+                    -3.4
+                  ]
+                ],
+                "fill": "{diagram.fixture.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "edge": {
+                "component": "path",
+                "d": "M 0 -20 L -7 -24.5 L -13 -29 A 32 32 0 0 1 13 -29 L 7 -24.5 Z M 19 -6 L 21 -14.5 L 24 -21.5 A 32 32 0 0 1 32 3.5 L 25.5 -1 Z M 11.5 16 L 20 16 L 27.5 16 A 32 32 0 0 1 6.5 31.5 L 9 24 Z M -11.5 16 L -9 24 L -6.5 31.5 A 32 32 0 0 1 -27.5 16 L -20 16 Z M -19 -6 L -25.5 -1 L -32 3.5 A 32 32 0 0 1 -24 -21.5 L -21 -14.5 Z",
+                "fill": "{diagram.fixture.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Football",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 68 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Game football: show a football for soccer",
+  "category": "graphics",
+  "purposes": [
+    "Show a football for soccer",
+    "illustrate a game, tournament or sports event",
+    "draw dice, cards, chess pieces and balls"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:2a1202efbe0d8260d8b2cef8cfc881b5320a00226c24dd4008934b5649432e98"
+  }
+}

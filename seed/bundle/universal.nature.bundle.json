@@ -1,0 +1,37 @@
+{
+  "@part": {
+    "id": "6345118e-fe25-54c7-8073-0fe2aa80f314",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Weather and nature",
+  "summary": "Weather and nature shapes: add weather or nature clip art to a slide, illustrate the sky, plants or landscape simply",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.nature.sun",
+      "universal.nature.partlyCloudy",
+      "universal.nature.rainCloud",
+      "universal.nature.snowCloud",
+      "universal.nature.stormCloud",
+      "universal.nature.rainbow",
+      "universal.nature.snowflake",
+      "universal.nature.tree",
+      "universal.nature.pineTree",
+      "universal.nature.palmTree",
+      "universal.nature.flower",
+      "universal.nature.leaf",
+      "universal.nature.mountains",
+      "universal.nature.waves",
+      "universal.nature.island",
+      "universal.nature.moonStars"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:335419420b0d12c5e0b79af602c78323e08fd081ebe6bf50c80e6704481c1c3b"
+  }
+}

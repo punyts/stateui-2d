@@ -1,0 +1,148 @@
+{
+  "@part": {
+    "id": "a244f2fc-6c33-5cb3-b328-7c36efc64af3",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "drops": {
+            "component": "path",
+            "d": "M -20 13 C -15 19 -15 26 -20 26 C -25 26 -25 19 -20 13 Z M 20 13 C 25 19 25 26 20 26 C 15 26 15 19 20 13 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -24 -6 C -40 -6 -40 -26 -24 -24 C -22 -40 -2 -44 4 -32 C 10 -42 30 -38 27 -22 C 40 -22 40 -6 26 -6 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5
+          },
+          "bolt": {
+            "component": "polygon",
+            "points": [
+              [
+                4,
+                -8
+              ],
+              [
+                -8,
+                14
+              ],
+              [
+                0,
+                14
+              ],
+              [
+                -4,
+                34
+              ],
+              [
+                10,
+                8
+              ],
+              [
+                2,
+                8
+              ],
+              [
+                8,
+                -8
+              ]
+            ],
+            "fill": "{diagram.event.fill3}",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Storm cloud",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Nature storm cloud: draw a storm cloud with lightning",
+  "category": "graphics",
+  "purposes": [
+    "Draw a storm cloud with lightning",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3b7221d8baa4b5234ee696ab134ba375c8acbb59c10353919536cb120d509e93"
+  }
+}

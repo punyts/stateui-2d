@@ -1,0 +1,31 @@
+{
+  "@part": {
+    "id": "7c8baa07-4c8f-58fe-bea2-0b7c60467584",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Devices",
+  "summary": "Devices shapes: draw a computer, phone or gadget, illustrate electronic devices and equipment",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.devices.laptop",
+      "universal.devices.phone",
+      "universal.devices.tablet",
+      "universal.devices.monitor",
+      "universal.devices.smartwatch",
+      "universal.devices.gameController",
+      "universal.devices.desktopPrinter",
+      "universal.devices.speaker",
+      "universal.devices.wifiRouter",
+      "universal.devices.drone"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3bf3337a9fac2427361be1ac1bcedca192c3514e20a0d98e95bee5a49a39f65c"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "@part": {
+    "id": "58ac0b6a-58de-5da3-a4ff-05df66e00e50",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "wheels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "rear": {
+                "component": "circle",
+                "cx": -30,
+                "cy": 8,
+                "r": 18,
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              },
+              "front": {
+                "component": "circle",
+                "cx": 30,
+                "cy": 8,
+                "r": 18,
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round"
+              },
+              "hubs": {
+                "component": "path",
+                "d": "M -32 8 A 2 2 0 1 1 -28 8 A 2 2 0 1 1 -32 8 Z M 28 8 A 2 2 0 1 1 32 8 A 2 2 0 1 1 28 8 Z",
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -30 8 L 0 8 L -8 -16 Z M -8 -16 L 21 -16 L 0 8 M 21 -16 L 30 8 M 21 -16 L 19 -24",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 2.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "seat": {
+            "component": "path",
+            "d": "M -15 -19 L -2 -19 M 13 -25 L 26 -25",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 3.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Bicycle",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Transport bicycle: draw a bicycle for cycling or a green commute",
+  "category": "graphics",
+  "purposes": [
+    "Draw a bicycle for cycling or a green commute",
+    "illustrate travel, delivery or a commute",
+    "draw cars, trucks, trains, planes and boats"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:330fd4d4e058f8633d7f5e3b4914e9394d532e291fa01b66af4fe8eb7151c3cd"
+  }
+}

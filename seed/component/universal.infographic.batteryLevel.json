@@ -1,0 +1,160 @@
+{
+  "@part": {
+    "id": "17421e67-8dad-51be-b90a-e59ca28b17f4",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -26
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            26
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -49,
+            "y": -24,
+            "width": 88,
+            "height": 48,
+            "radius": 6,
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "terminals": {
+            "component": "rect",
+            "x": 39,
+            "y": -9,
+            "width": 8,
+            "height": 18,
+            "radius": 2,
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "level": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "cellA": {
+                "component": "rect",
+                "x": -45,
+                "y": -17,
+                "width": 22,
+                "height": 34,
+                "radius": 2,
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "cellB": {
+                "component": "rect",
+                "x": -20,
+                "y": -17,
+                "width": 22,
+                "height": 34,
+                "radius": 2,
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "cellC": {
+                "component": "rect",
+                "x": 5,
+                "y": -17,
+                "width": 22,
+                "height": 34,
+                "radius": 2,
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Battery level",
+        "x": 0,
+        "y": 38,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 52; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Infographic battery level: show how full something is as a battery",
+  "category": "graphics",
+  "purposes": [
+    "Show how full something is as a battery",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ac07cdc0597ed278175436c605dba1296fb9cdb3d9c47b30de6da5275ae491be"
+  }
+}

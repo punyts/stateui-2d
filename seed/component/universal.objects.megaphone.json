@@ -1,0 +1,166 @@
+{
+  "@part": {
+    "id": "a532066a-22c4-5f78-8407-a32b3642de7b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "grip": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "handle": {
+                "component": "path",
+                "d": "M -14 6 L -10 26 L -3 26 L -5 4 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "end": {
+                "component": "rect",
+                "x": -36,
+                "y": -11,
+                "width": 12,
+                "height": 22,
+                "radius": 3,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -26,
+                -10
+              ],
+              [
+                18,
+                -28
+              ],
+              [
+                18,
+                28
+              ],
+              [
+                -26,
+                10
+              ]
+            ],
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5
+          },
+          "mouth": {
+            "component": "ellipse",
+            "cx": 18,
+            "cy": 0,
+            "rx": 5,
+            "ry": 28,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "sound": {
+            "component": "path",
+            "d": "M 28 -10 Q 32 0 28 10 M 34 -18 Q 40 0 34 18",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Megaphone",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Object megaphone: draw a megaphone for an announcement",
+  "category": "graphics",
+  "purposes": [
+    "Draw a megaphone for an announcement",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:79ebc9fb33ac012193e66ef9a8db4655e895fd07f3b5ce9988b9052065a573e9"
+  }
+}

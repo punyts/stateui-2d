@@ -144,7 +144,7 @@
             "children": {
               "intro": {
                 "component": "markdown",
-                "_text": "122 of the shapes org's 489 shapes, in 7 notations, drawn in a `drawing`, and the drawing's own controls. Pick a notation in the menu or below. The other notations are in *Electrical and electronic shapes* (`shape-showcase-engineering`) and *Mechanical, plant and complex shapes* (`shape-showcase-mechanical`) and *Places, people and planning shapes* (`shape-showcase-places`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
+                "_text": "122 of the shapes org's 658 shapes, in 7 notations, drawn in a `drawing`, and the drawing's own controls. Pick a notation in the menu or below. The other notations are in *Electrical and electronic shapes* (`shape-showcase-engineering`) and *Mechanical, plant and complex shapes* (`shape-showcase-mechanical`) and *Places, people and planning shapes* (`shape-showcase-places`) and *Clip art* (`shape-showcase-clipart`) and *Infographics and subjects* (`shape-showcase-infographics`).\n\nEach shape is a composed component a drawing places by name (`universal.flowchart.process`) at an `x` and `y`, with its text in `children.label._text`. Connectors join shapes by their anchors. This showcase is an ordinary app: open it with `ui_get` to see how each screen is built."
               },
               "notations": {
                 "component": "panel",

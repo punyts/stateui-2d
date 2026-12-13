@@ -1,0 +1,35 @@
+{
+  "@part": {
+    "id": "151ab644-4aaf-5895-a313-d7c67b4e3390",
+    "kind": "bundles",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "title": "Transport",
+  "summary": "Transport shapes: illustrate travel, delivery or a commute, draw cars, trucks, trains, planes and boats",
+  "sources": [],
+  "parts": {
+    "components": [
+      "universal.transport.car",
+      "universal.transport.bus",
+      "universal.transport.truck",
+      "universal.transport.bicycle",
+      "universal.transport.scooter",
+      "universal.transport.train",
+      "universal.transport.plane",
+      "universal.transport.helicopter",
+      "universal.transport.ship",
+      "universal.transport.sailboat",
+      "universal.transport.hotAirBalloon",
+      "universal.transport.spaceRocket",
+      "universal.transport.deliveryVan",
+      "universal.transport.tractor"
+    ]
+  },
+  "terms": {
+    "licence": "free"
+  },
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:8ddc206efc2f2b065617e474ddae8ce6626f44f6c04f955a00edcf04f255eda9"
+  }
+}

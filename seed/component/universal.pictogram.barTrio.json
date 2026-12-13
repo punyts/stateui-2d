@@ -1,0 +1,149 @@
+{
+  "@part": {
+    "id": "83f2fe4a-8ae4-5367-af08-94f7e561a577",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -33,
+            "y": 5,
+            "width": 18,
+            "height": 30,
+            "radius": 2,
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5
+          },
+          "barB": {
+            "component": "rect",
+            "x": -9,
+            "y": -13,
+            "width": 18,
+            "height": 48,
+            "radius": 2,
+            "fill": "{diagram.data.fill2}",
+            "stroke": "{diagram.data.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "barC": {
+            "component": "rect",
+            "x": 15,
+            "y": -31,
+            "width": 18,
+            "height": 66,
+            "radius": 2,
+            "fill": "{diagram.data.fill3}",
+            "stroke": "{diagram.data.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "axis": {
+            "component": "line",
+            "points": [
+              [
+                -42,
+                36
+              ],
+              [
+                42,
+                36
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Bar chart",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Pictogram bar chart: show growth as three rising bars",
+  "category": "graphics",
+  "purposes": [
+    "Show growth as three rising bars",
+    "add a pictogram beside a figure or a heading",
+    "illustrate data, money, places or steps"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:fbf97d4b4fba2c0bca3b18d9e7e26f883120c561a3bbe28a7ef5229a1151d127"
+  }
+}

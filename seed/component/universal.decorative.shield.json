@@ -1,0 +1,163 @@
+{
+  "@part": {
+    "id": "48ff6b30-30c0-5b08-98a1-6dfdd2a1d620",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -36 -42 L 36 -42 L 36 -2 C 36 22 18 36 0 46 C -18 36 -36 22 -36 -2 Z",
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5
+          },
+          "band": {
+            "component": "rect",
+            "x": -36,
+            "y": -19,
+            "width": 72,
+            "height": 14,
+            "fill": "{diagram.note.fill2}",
+            "stroke": "{diagram.note.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "star": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                7
+              ],
+              [
+                2.5,
+                13.5
+              ],
+              [
+                9.5,
+                14
+              ],
+              [
+                4,
+                18.5
+              ],
+              [
+                6,
+                25
+              ],
+              [
+                0,
+                21
+              ],
+              [
+                -6,
+                25
+              ],
+              [
+                -4,
+                18.5
+              ],
+              [
+                -9.5,
+                14
+              ],
+              [
+                -2.5,
+                13.5
+              ]
+            ],
+            "fill": "{diagram.note.fill3}",
+            "stroke": "{diagram.note.stroke3}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Shield",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    }
+  ],
+  "summary": "Decorative shield: show protection, security or a crest",
+  "category": "graphics",
+  "purposes": [
+    "Show protection, security or a crest",
+    "decorate a title, a certificate or an invitation",
+    "add frames, ribbons, crowns and ornaments"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:111308877c44453e79a43201fc163bd0fe9c1c3627996f42877eaa80d3417c5b"
+  }
+}
