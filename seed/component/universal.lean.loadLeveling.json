@@ -37,8 +37,8 @@
             "y": -15,
             "width": 56,
             "height": 30,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           },
           "mark": {
@@ -51,7 +51,7 @@
             "font": "{font.family.sans}",
             "fontSize": 12,
             "weight": 600,
-            "fill": "{color.text.base}"
+            "fill": "{diagram.fixture.text}"
           }
         }
       },
@@ -64,7 +64,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -114,7 +114,7 @@
     "find waste in a production or service flow"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:c369b5b31dff849b39a16cd8a0b88b3f473eb2f58eab470519f01653614f4cb6"
+    "version": "1.1.0",
+    "hash": "sha256:1f2ea0f603067b21da1a3965bf9ba7a13bfe6e949b8279fd0651e2c80d20f23e"
   }
 }

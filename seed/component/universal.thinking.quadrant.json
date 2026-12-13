@@ -37,15 +37,15 @@
             "y": -200,
             "width": 400,
             "height": 400,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.group.fill}",
+            "stroke": "{diagram.group.stroke}",
             "strokeWidth": 1.5
           },
           "axes": {
             "component": "path",
             "d": "M 0 -200 L 0 200 M -200 0 L 200 0",
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.group.stroke}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -61,7 +61,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.group.text}"
       }
     }
   },
@@ -111,7 +111,7 @@
     "plan a strategy, journey or roadmap"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:36e44f766f30a041c9af1d99eff86a51ba4274c2af267d99ed07947a5019c4ff"
+    "version": "1.1.0",
+    "hash": "sha256:31ac0e1aafc9adf8ff4de5857ea5713baa7800ace993024280044021d08135ea"
   }
 }

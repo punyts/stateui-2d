@@ -43,8 +43,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -62,8 +62,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -81,8 +81,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -100,8 +100,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -111,8 +111,8 @@
             "cx": 0,
             "cy": 0,
             "r": 25,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -126,7 +126,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -176,7 +176,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:03314111a1a5e7a70ba0da8b23612f968dc8cddc5c085e14fcda6fb3308277cb"
+    "version": "1.1.0",
+    "hash": "sha256:50ece2e2f26d6d16ebae7160a0dd173b90a0ab7690dd04c44938929996485bd4"
   }
 }

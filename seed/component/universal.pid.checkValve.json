@@ -27,7 +27,7 @@
             "component": "path",
             "d": "M -24 0 L -14 0 M 14 0 L 24 0",
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -52,8 +52,8 @@
                 9
               ]
             ],
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           },
           "flow": {
@@ -76,7 +76,7 @@
                 9
               ]
             ],
-            "fill": "{color.text.base}",
+            "fill": "{diagram.fixture.stroke}",
             "stroke": "transparent",
             "strokeWidth": 0
           }
@@ -91,7 +91,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -141,7 +141,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:921824ac9b6b3d645a025fc73c538512981cd3d46cb80c5d358b4c983f386282"
+    "version": "1.1.0",
+    "hash": "sha256:f2472ba3249938ae10e5ffbb8dacaf9082a4cb32225678122f6da0be694a8847"
   }
 }

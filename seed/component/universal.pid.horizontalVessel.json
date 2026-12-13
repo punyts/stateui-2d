@@ -34,8 +34,8 @@
           "outline": {
             "component": "path",
             "d": "M -40 -25 L 40 -25 A 20 25 0 0 1 40 25 L -40 25 A 20 25 0 0 1 -40 -25 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -49,7 +49,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -99,7 +99,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:2c3e30570db944cbcc8add4d34bbdf01c6dd7f15430b143a358ba9be110b51a5"
+    "version": "1.1.0",
+    "hash": "sha256:191e32674cef882bae5e578411752e890965659f78e45fd555f9630b377f8a3d"
   }
 }

@@ -38,8 +38,8 @@
             "width": 28,
             "height": 18,
             "radius": 4,
-            "fill": "{color.info.soft}",
-            "stroke": "{color.info.base}",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -53,7 +53,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 9,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.data.text}"
       }
     }
   },
@@ -103,7 +103,7 @@
     "model the tables and keys of a database"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:85339cab79ab4b619d46269198835dafe52896388d1dd002211c756fc2fa530b"
+    "version": "1.1.0",
+    "hash": "sha256:04d69886247df4dbff8143ec479c98cd1b1c145c8ae2ba0fcffc6896a530aa18"
   }
 }

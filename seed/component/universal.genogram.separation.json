@@ -40,7 +40,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.line.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -58,7 +58,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.line.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -74,7 +74,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.line.text}"
       }
     }
   },
@@ -124,7 +124,7 @@
     "record a family medical history"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:95397f6cdf5810b6f8aadde6f976ac811691fa8cb9592d4bb895988ec9a1c3db"
+    "version": "1.1.0",
+    "hash": "sha256:16ee1bc1ba9bae24e045a5728aa602bfec142ae908dbcc8dfd01fd0b9f367c8c"
   }
 }

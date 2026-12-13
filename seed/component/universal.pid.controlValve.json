@@ -27,7 +27,7 @@
             "component": "path",
             "d": "M -24 0 L -14 0 M 14 0 L 24 0",
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -52,8 +52,8 @@
                 9
               ]
             ],
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           },
           "stem": {
@@ -69,7 +69,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -77,8 +77,8 @@
           "actuator": {
             "component": "path",
             "d": "M -10 -20 A 10 8 0 0 1 10 -20 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -92,7 +92,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -142,7 +142,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:797855c05549642da3e22599e8d31614528513af26900a7f30836aef18f8e08e"
+    "version": "1.1.0",
+    "hash": "sha256:703ff504db83bf5480deb0c344fcdf676db98743dc9d03132e8b4cf5745c8ddf"
   }
 }

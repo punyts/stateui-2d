@@ -38,7 +38,7 @@
             "width": 300,
             "height": 220,
             "fill": "transparent",
-            "stroke": "{color.border.base}",
+            "stroke": "{diagram.group.stroke}",
             "strokeWidth": 0.75,
             "cap": "round",
             "join": "round",
@@ -58,7 +58,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.group.text}"
       }
     }
   },
@@ -108,7 +108,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:f88b7ed5ba1cb09d67b8163858be80f20f3060eae91c6ec2f8bfe6affa6eafba"
+    "version": "1.1.0",
+    "hash": "sha256:cf0f26260498ac66584724f585e92e41a2d711a7b3c2da3bf1c66db36e6b7320"
   }
 }

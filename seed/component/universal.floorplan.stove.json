@@ -37,8 +37,8 @@
             "y": -30,
             "width": 60,
             "height": 60,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "rings": {
@@ -52,7 +52,7 @@
                 "cy": -14,
                 "r": 9,
                 "fill": "transparent",
-                "stroke": "{color.text.base}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1,
                 "cap": "round",
                 "join": "round"
@@ -63,7 +63,7 @@
                 "cy": -14,
                 "r": 9,
                 "fill": "transparent",
-                "stroke": "{color.text.base}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1,
                 "cap": "round",
                 "join": "round"
@@ -74,7 +74,7 @@
                 "cy": 14,
                 "r": 9,
                 "fill": "transparent",
-                "stroke": "{color.text.base}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1,
                 "cap": "round",
                 "join": "round"
@@ -85,7 +85,7 @@
                 "cy": 14,
                 "r": 9,
                 "fill": "transparent",
-                "stroke": "{color.text.base}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1,
                 "cap": "round",
                 "join": "round"
@@ -103,7 +103,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -153,7 +153,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:5b8ca1e10d2e7a962b5269db80c2025b8afab747725b241c71ea6b56dadea556"
+    "version": "1.1.0",
+    "hash": "sha256:6b5282ea3cc19fa37db5264810deca0e75e181b6950205a973b5d80d21fd1c1e"
   }
 }

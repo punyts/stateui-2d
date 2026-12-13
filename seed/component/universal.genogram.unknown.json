@@ -51,8 +51,8 @@
                 0
               ]
             ],
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.text.base}",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -66,7 +66,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.actor.text}"
       }
     }
   },
@@ -116,7 +116,7 @@
     "record a family medical history"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:0071ebf31079a8f87ddd71685af5f6746b823f8b1452e931fbed5ebc0fc6c15f"
+    "version": "1.1.0",
+    "hash": "sha256:cca652de9525cfac82cee6737fe80d0832771d7c5164c5f84e2af9b4c86d07f9"
   }
 }

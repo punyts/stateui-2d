@@ -62,7 +62,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -112,7 +112,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:97b9afa55fb12fde37195084e051c9ced8ed2eb311e5b3cf67335f4d36c64b53"
+    "version": "1.0.1",
+    "hash": "sha256:6c759f56861acdfc22230eec3b3a8cb37f9aef69e5e85ead4d08139a28077a26"
   }
 }

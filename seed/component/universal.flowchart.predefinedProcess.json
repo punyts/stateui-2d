@@ -37,8 +37,8 @@
             "y": -30,
             "width": 120,
             "height": 60,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5
           },
           "left": {
@@ -54,7 +54,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -72,7 +72,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -88,7 +88,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 12,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.system.text}"
       }
     }
   },
@@ -138,7 +138,7 @@
     "map the steps and decisions of a workflow"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:ce704e986902dc288a08ba2230ecda21e57de6c7d46f14184315cf9fb3d53c40"
+    "version": "1.1.0",
+    "hash": "sha256:762b10d58365a3a7686beca1559fcf846c2a562959d39e1166be486182302cd3"
   }
 }

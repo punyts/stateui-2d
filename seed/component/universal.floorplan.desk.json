@@ -38,8 +38,8 @@
             "width": 140,
             "height": 70,
             "radius": 2,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           }
         }
@@ -53,7 +53,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -103,7 +103,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:e7fcab3e5b44e7f605ea1de95b896b45a09a1f82d7c4c28f53f4be0c1e6b279d"
+    "version": "1.1.0",
+    "hash": "sha256:7d9b3b51087ad7fe4c91aa240c906e71d55ab7cff193182e234dbb643253af5b"
   }
 }

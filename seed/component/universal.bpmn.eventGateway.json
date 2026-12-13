@@ -51,8 +51,8 @@
                 0
               ]
             ],
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.decision.fill}",
+            "stroke": "{diagram.decision.stroke}",
             "strokeWidth": 1.5
           },
           "marker": {
@@ -66,7 +66,7 @@
                 "cy": 0,
                 "r": 12,
                 "fill": "transparent",
-                "stroke": "{color.text.base}",
+                "stroke": "{diagram.decision.stroke}",
                 "strokeWidth": 1.2,
                 "cap": "round",
                 "join": "round"
@@ -77,7 +77,7 @@
                 "cy": 0,
                 "r": 9.5,
                 "fill": "transparent",
-                "stroke": "{color.text.base}",
+                "stroke": "{diagram.decision.stroke}",
                 "strokeWidth": 1.2,
                 "cap": "round",
                 "join": "round"
@@ -107,7 +107,7 @@
                   ]
                 ],
                 "fill": "transparent",
-                "stroke": "{color.text.base}",
+                "stroke": "{diagram.decision.stroke}",
                 "strokeWidth": 1.2,
                 "cap": "round",
                 "join": "round"
@@ -125,7 +125,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.decision.text}"
       }
     }
   },
@@ -175,7 +175,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:663c7d123fb795f7acb47d5d3ee82d0b4e9757f03cd3841e99eb504391c3c006"
+    "version": "1.1.0",
+    "hash": "sha256:74068f872b15b16783ca700c739345c899fd943d721673a6086cf0450843d07f"
   }
 }

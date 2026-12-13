@@ -22,8 +22,8 @@
           "outline": {
             "component": "path",
             "d": "M -20 -10 L 8 -10 L 20 0 L 8 10 L -20 10 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -37,7 +37,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 9,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.event.text}"
       }
     }
   },
@@ -87,7 +87,7 @@
     "teach boolean logic with gates"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:7d4b7ec012efb9efe290fb83a84b60f157d702eb0ba18331d9fd2f2adcbcd52a"
+    "version": "1.1.0",
+    "hash": "sha256:30519426b9690d21144038d9e0a727aa85f96d7d68b8bac63fdc8ee0795ff113"
   }
 }

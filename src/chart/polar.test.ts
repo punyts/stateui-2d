@@ -110,6 +110,6 @@ describe('buildHeatmap', () => {
 
         // Assert
         expect(cell?.properties['opacity']).toBeCloseTo(1, 2);
-        expect(cell?.properties['fill']).toBe('{color.data.categorical.1}');
+        expect(cell?.properties['fill']).toBe('{color.data.categorical.1.base}');
     });
 });

@@ -38,15 +38,15 @@
             "width": 48,
             "height": 40,
             "radius": 2,
-            "fill": "{color.danger.soft}",
-            "stroke": "{color.danger.base}",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5
           },
           "bricks": {
             "component": "path",
             "d": "M -24 -7 L 24 -7 M -24 6 L 24 6 M -8 -20 L -8 -7 M 10 -7 L 10 6 M -8 6 L -8 20",
             "fill": "transparent",
-            "stroke": "{color.danger.base}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.2,
             "cap": "round",
             "join": "round"
@@ -62,7 +62,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.system.text}"
       }
     }
   },
@@ -112,7 +112,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:b292d7d6c31da1d8f9d5aaf21168765e42c38c4f536d486d66433f6bf809e5f2"
+    "version": "1.1.0",
+    "hash": "sha256:7b59ea10bc66a6993f385c58024d924c2a68b0796ca91ef7ac498ffce413fd8e"
   }
 }

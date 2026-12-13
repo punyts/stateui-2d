@@ -39,8 +39,8 @@
               "page": {
                 "component": "path",
                 "d": "M -54 -24 L 54 -24 L 54 18 C 27 6 -27 30 -54 18 Z",
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.data.fill}",
+                "stroke": "{diagram.data.stroke}",
                 "strokeWidth": 1.5
               }
             }
@@ -48,8 +48,8 @@
           "outline": {
             "component": "path",
             "d": "M -54 -24 L 54 -24 L 54 18 C 27 6 -27 30 -54 18 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -63,7 +63,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 12,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.data.text}"
       }
     }
   },
@@ -113,7 +113,7 @@
     "map the steps and decisions of a workflow"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:6f719b63f4995a5fec82d102cc80d6d2671250510b4e158a91822085ea30dd13"
+    "version": "1.1.0",
+    "hash": "sha256:0ced2539a48ed4b59732f4aa5bf601bb069c8b5f6cbe237d6dbb7082794b39a4"
   }
 }

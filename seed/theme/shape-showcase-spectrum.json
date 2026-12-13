@@ -1,0 +1,61 @@
+{
+  "@part": {
+    "id": "8e43ad88-9edc-5113-88c1-f760cfa8a9bb",
+    "kind": "themes",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tokens": {
+    "diagram": {
+      "step": {
+        "fill": "{color.data.categorical.1.soft}",
+        "stroke": "{color.data.categorical.1.base}",
+        "text": "{color.text.base}"
+      },
+      "decision": {
+        "fill": "{color.data.categorical.2.soft}",
+        "stroke": "{color.data.categorical.2.base}",
+        "text": "{color.text.base}"
+      },
+      "event": {
+        "fill": "{color.data.categorical.3.soft}",
+        "stroke": "{color.data.categorical.3.base}",
+        "text": "{color.text.base}"
+      },
+      "data": {
+        "fill": "{color.data.categorical.4.soft}",
+        "stroke": "{color.data.categorical.4.base}",
+        "text": "{color.text.base}"
+      },
+      "actor": {
+        "fill": "{color.data.categorical.5.soft}",
+        "stroke": "{color.data.categorical.5.base}",
+        "text": "{color.text.base}"
+      },
+      "system": {
+        "fill": "{color.data.categorical.6.soft}",
+        "stroke": "{color.data.categorical.6.base}",
+        "text": "{color.text.base}"
+      },
+      "group": {
+        "fill": "{color.surface.sunken}",
+        "stroke": "{color.border.strong}",
+        "text": "{color.text.base}"
+      },
+      "note": {
+        "fill": "{color.data.categorical.7.soft}",
+        "stroke": "{color.data.categorical.7.base}",
+        "text": "{color.text.base}"
+      },
+      "fixture": {
+        "fill": "{color.data.categorical.8.soft}",
+        "stroke": "{color.data.categorical.8.base}",
+        "text": "{color.text.base}"
+      },
+      "line": {
+        "fill": "{color.surface.raised}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      }
+    }
+  }
+}

@@ -34,15 +34,15 @@
           "outline": {
             "component": "path",
             "d": "M -35 -45 L 35 -45 L 35 45 L -35 45 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5
           },
           "clock": {
             "component": "path",
             "d": "M -35 14 L -27 20 L -35 26",
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.2,
             "cap": "round",
             "join": "round"
@@ -51,7 +51,7 @@
             "component": "path",
             "d": "M -45 -25 L -35 -25 M -45 20 L -35 20 M 35 -25 L 45 -25 M 35 25 L 45 25",
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -67,7 +67,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.system.text}"
       }
     }
   },
@@ -117,7 +117,7 @@
     "teach boolean logic with gates"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:d5fdb3cec8b2ebb5ef87fef6784f2f39fdfd062224dc9a80e6379d90a44adbfd"
+    "version": "1.1.0",
+    "hash": "sha256:d3443b31b788f1d1652c82f40cb56ec05852b3c82d892f7bc2a317de2d7bc08e"
   }
 }

@@ -36,8 +36,8 @@
             "cx": 0,
             "cy": 0,
             "r": 18,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
             "strokeWidth": 1.5
           },
           "inner": {
@@ -46,7 +46,7 @@
             "cy": 0,
             "r": 14.5,
             "fill": "transparent",
-            "stroke": "{color.border.strong}",
+            "stroke": "{diagram.event.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -60,7 +60,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.event.text}"
       }
     }
   },
@@ -110,7 +110,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:9fe2143d08052cc483a9c170eaa3c97ee9e652492f8bf075e0b1d2de2ba5cf26"
+    "version": "1.1.0",
+    "hash": "sha256:5e0d1ffe08d5fbacaae4e2756aff363ad449746d4740fb280dc50f55566f0e05"
   }
 }

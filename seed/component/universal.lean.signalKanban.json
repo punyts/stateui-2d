@@ -47,8 +47,8 @@
                 20
               ]
             ],
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -62,7 +62,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.note.text}"
       }
     }
   },
@@ -112,7 +112,7 @@
     "find waste in a production or service flow"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:9c126c51d22e36a0abd9c3b0d1616842487fa1b8bd98a40c281df2952ff30974"
+    "version": "1.1.0",
+    "hash": "sha256:298fb88cb080e4ca959182b979fcc768e9a26429a3c13693e11034148785024b"
   }
 }

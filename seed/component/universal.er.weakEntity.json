@@ -37,8 +37,8 @@
             "y": -28,
             "width": 120,
             "height": 56,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           },
           "inner": {
@@ -48,7 +48,7 @@
             "width": 110,
             "height": 46,
             "fill": "transparent",
-            "stroke": "{color.border.strong}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -62,7 +62,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.data.text}"
       }
     }
   },
@@ -112,7 +112,7 @@
     "model the tables and keys of a database"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:3c0fd244669a81cdd6b20d5c08c38f52b4b9de4679bacc4c173921d764e167ed"
+    "version": "1.1.0",
+    "hash": "sha256:6b7a08ac3c36de831ab8c217a982e6c5e2b7fed3c16e4cbd300871ceccab78b1"
   }
 }

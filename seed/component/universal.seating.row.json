@@ -30,8 +30,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "seatb": {
@@ -41,8 +41,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "seatc": {
@@ -52,8 +52,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "seatd": {
@@ -63,8 +63,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "seate": {
@@ -74,8 +74,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "seatf": {
@@ -85,8 +85,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "seatg": {
@@ -96,8 +96,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "seath": {
@@ -107,8 +107,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "seati": {
@@ -118,8 +118,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "seatj": {
@@ -129,8 +129,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           }
         }
@@ -144,7 +144,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 9,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -194,7 +194,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:4068ae70d45bfd5358a7ab92361b25987f8d4b138a91cd3e307f3e11ef1d3fc9"
+    "version": "1.1.0",
+    "hash": "sha256:ea39df33eb1e249697c55757dcb1c56f5b1ab39e60e572cb4f4edaee65a22aba"
   }
 }

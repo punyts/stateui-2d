@@ -36,7 +36,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.line.stroke}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round",
@@ -56,7 +56,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.line.text}"
       }
     }
   },
@@ -106,7 +106,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:be861b5120ce7b21d27f20c8da32dcfb3f157e78087bcf1d74bb0b594697c35b"
+    "version": "1.1.0",
+    "hash": "sha256:a8273196eda8706a71ad8e943b6ca71048bcad171c4e5770898c23199cdddf8a"
   }
 }

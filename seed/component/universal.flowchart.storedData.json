@@ -34,8 +34,8 @@
           "outline": {
             "component": "path",
             "d": "M -45 -30 L 60 -30 A 15 30 0 0 0 60 30 L -45 30 A 15 30 0 0 1 -45 -30 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -49,7 +49,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 12,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.data.text}"
       }
     }
   },
@@ -99,7 +99,7 @@
     "map the steps and decisions of a workflow"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:b5f1c58e7f3b7f8364e78cb3440698ce66d2d6b3184fff8474f98fad3cd9bac8"
+    "version": "1.1.0",
+    "hash": "sha256:fa6c15dde3c669e2d543807b2a04a236e6e5894c63affb70b7d4183d44682a2e"
   }
 }

@@ -1,0 +1,61 @@
+{
+  "@part": {
+    "id": "5b0b97db-1757-5656-8741-e4afa190dd50",
+    "kind": "themes",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tokens": {
+    "diagram": {
+      "step": {
+        "fill": "{color.surface.base}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      },
+      "decision": {
+        "fill": "{color.surface.base}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      },
+      "event": {
+        "fill": "{color.surface.base}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      },
+      "data": {
+        "fill": "{color.surface.base}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      },
+      "actor": {
+        "fill": "{color.surface.base}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      },
+      "system": {
+        "fill": "{color.surface.base}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      },
+      "group": {
+        "fill": "{color.surface.base}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      },
+      "note": {
+        "fill": "{color.surface.base}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      },
+      "fixture": {
+        "fill": "{color.surface.base}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      },
+      "line": {
+        "fill": "{color.surface.base}",
+        "stroke": "{color.text.base}",
+        "text": "{color.text.base}"
+      }
+    }
+  }
+}

@@ -36,8 +36,8 @@
             "cx": 0,
             "cy": 0,
             "r": 15,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -51,7 +51,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 9,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.event.text}"
       }
     }
   },
@@ -101,7 +101,7 @@
     "model concurrent behaviour with a Petri net"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:831dd738ec5e664980cc7d9cb3e366b777b182795231f9995b7e78117acc2734"
+    "version": "1.1.0",
+    "hash": "sha256:549ee4f96a282bdabae572f823750b0b4924b7062e4f31b6a0feb9890740c3de"
   }
 }

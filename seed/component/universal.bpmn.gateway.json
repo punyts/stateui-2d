@@ -51,8 +51,8 @@
                 0
               ]
             ],
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.decision.fill}",
+            "stroke": "{diagram.decision.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -66,7 +66,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.decision.text}"
       }
     }
   },
@@ -116,7 +116,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:c338d142b81a66965cbd952a55b525687f4d9c16f57d3739ae3048adc63be097"
+    "version": "1.1.0",
+    "hash": "sha256:f6f326125b7c3a26a89cf5b6a4ef7cbdd5f4685be27249460e8f32a434c7bd71"
   }
 }

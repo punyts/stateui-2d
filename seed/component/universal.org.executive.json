@@ -38,8 +38,8 @@
             "width": 180,
             "height": 70,
             "radius": 8,
-            "fill": "{color.accent.soft}",
-            "stroke": "{color.accent.base}",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5
           },
           "avatar": {
@@ -52,8 +52,8 @@
                 "cx": 0,
                 "cy": 0,
                 "r": 20,
-                "fill": "{color.accent.soft}",
-                "stroke": "{color.accent.base}",
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
                 "strokeWidth": 1.5
               },
               "head": {
@@ -61,15 +61,15 @@
                 "cx": 0,
                 "cy": -4,
                 "r": 7,
-                "fill": "{color.accent.base}",
-                "stroke": "{color.accent.base}",
+                "fill": "{diagram.actor.stroke}",
+                "stroke": "{diagram.actor.stroke}",
                 "strokeWidth": 1.5
               },
               "shoulders": {
                 "component": "path",
                 "d": "M -12 14 C -12 4 12 4 12 14",
                 "fill": "transparent",
-                "stroke": "{color.accent.base}",
+                "stroke": "{diagram.actor.stroke}",
                 "strokeWidth": 1.5,
                 "cap": "round",
                 "join": "round"
@@ -87,7 +87,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.actor.text}"
       }
     }
   },
@@ -137,7 +137,7 @@
     "show who reports to whom in a team"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:dfb39a6ea3f33dea6a8e8d6897630bbaeb7a1d64269b312ba940680db84193ea"
+    "version": "1.1.0",
+    "hash": "sha256:fe97aa65b2d1e8a1fa848919d559e194486a37b0fe2587a6083bc0c2176fbfb4"
   }
 }

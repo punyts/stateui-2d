@@ -38,8 +38,8 @@
             "width": 120,
             "height": 60,
             "radius": 14,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -53,7 +53,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 12,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.step.text}"
       }
     }
   },
@@ -103,7 +103,7 @@
     "model classes, states or use cases in UML"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:0138da8d86e31044731e772ebe14f56754f11ab3044c14d24d5a71cde6c6ce05"
+    "version": "1.1.0",
+    "hash": "sha256:08a61890a8d02ba71a0bb00006be9b5050348bdeff27a33c3d95759520e303e0"
   }
 }

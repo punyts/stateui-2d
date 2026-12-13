@@ -41,15 +41,15 @@
                 "cx": 0,
                 "cy": -9,
                 "r": 8,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
                 "strokeWidth": 1.5
               },
               "body": {
                 "component": "path",
                 "d": "M -16 18 C -16 4 16 4 16 18 Z",
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.actor.fill}",
+                "stroke": "{diagram.actor.stroke}",
                 "strokeWidth": 1.5
               }
             }
@@ -57,8 +57,8 @@
           "outline": {
             "component": "path",
             "d": "M -24 20 C -24 6 8 6 8 20 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5
           },
           "head": {
@@ -66,8 +66,8 @@
             "cx": -8,
             "cy": -6,
             "r": 8,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -81,7 +81,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.actor.text}"
       }
     }
   },
@@ -131,7 +131,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:94b5f975abbdbc1075f07315e783047216cc1e21094b1743842018dce40ee6a9"
+    "version": "1.1.0",
+    "hash": "sha256:b9d2c70adfa757912a760c4d95a74e1b793492dc2e5171a1e768c20b9a06970b"
   }
 }

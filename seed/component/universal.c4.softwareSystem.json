@@ -38,8 +38,8 @@
             "width": 160,
             "height": 100,
             "radius": 8,
-            "fill": "{color.accent.soft}",
-            "stroke": "{color.accent.base}",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -53,7 +53,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.system.text}"
       }
     }
   },
@@ -103,7 +103,7 @@
     "show systems, containers and their users"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:31a9187f3507567334ca351b0f61ff6f1525d6f4ede10c05fd09e91b6d34f23d"
+    "version": "1.1.0",
+    "hash": "sha256:57ffa3b7eb81e7bef6ecb5186d1561ee256293e06b48f4ddf6ce47de2214aa7c"
   }
 }

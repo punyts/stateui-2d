@@ -34,8 +34,8 @@
           "outline": {
             "component": "path",
             "d": "M -100 -30 L 100 -30 L 100 30 L 70 30 L 70 0 L -70 0 L -70 30 L -100 30 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -49,7 +49,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 12,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -99,7 +99,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:3aa6e382eef1500961c1ec4f0c3961777da697dd9b9d6caf269938628a33388c"
+    "version": "1.1.0",
+    "hash": "sha256:e5ce86dd2817ad0d99684dfbb9d4264616946f302f56b2ad5227d95ff33ca69d"
   }
 }

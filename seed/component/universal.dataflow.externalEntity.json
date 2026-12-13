@@ -37,8 +37,8 @@
             "y": -30,
             "width": 120,
             "height": 60,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -52,7 +52,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 12,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.actor.text}"
       }
     }
   },
@@ -102,7 +102,7 @@
     "show where data comes from and where it goes"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:673f8c5e3808fc386027fcf5134bb008c2a4b905e1bbf0b789962a5c964730fb"
+    "version": "1.1.0",
+    "hash": "sha256:0a32d2dd293e12af99584294ce167f9bd21372d3a258eb6c82dc4f9cea02ad0e"
   }
 }

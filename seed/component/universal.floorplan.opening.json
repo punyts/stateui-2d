@@ -27,7 +27,7 @@
             "component": "path",
             "d": "M -45 -6 L -45 6 M 45 -6 L 45 6",
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 2,
             "cap": "round",
             "join": "round"
@@ -43,7 +43,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -93,7 +93,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:62dbe0d0e47026527f634354409ea790678ca28d21853fa9fcad9d6a7fc69a5c"
+    "version": "1.1.0",
+    "hash": "sha256:f38ff1bd43ee16d3bd90ff2286dad5d8cc7a6704c49b41fe2aa37475986e2d78"
   }
 }

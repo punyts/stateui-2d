@@ -37,7 +37,7 @@
             "y": -3,
             "width": 200,
             "height": 6,
-            "fill": "{color.text.base}",
+            "fill": "{diagram.line.stroke}",
             "stroke": "transparent",
             "strokeWidth": 0
           }
@@ -52,7 +52,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.line.text}"
       }
     }
   },
@@ -102,7 +102,7 @@
     "draw a single-line diagram of a power system"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:49b1a7683373576d4f38f5fe0eae579d67d4ec05be26740fcd722c036eaf541c"
+    "version": "1.1.0",
+    "hash": "sha256:28dfa91810d01f01400f242cb40d4ecb11e11b5e7f67e6a359b216f52c876d65"
   }
 }

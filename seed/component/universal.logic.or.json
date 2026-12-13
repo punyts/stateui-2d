@@ -31,7 +31,7 @@
             "component": "path",
             "d": "M -36 -10 L -18 -10 M -36 10 L -18 10 M 22 0 L 36 0",
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.decision.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -39,8 +39,8 @@
           "outline": {
             "component": "path",
             "d": "M -22 -20 C -10 -20 8 -18 22 0 C 8 18 -10 20 -22 20 C -14 8 -14 -8 -22 -20 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.decision.fill}",
+            "stroke": "{diagram.decision.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -54,7 +54,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.decision.text}"
       }
     }
   },
@@ -104,7 +104,7 @@
     "teach boolean logic with gates"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:44e0da8d5ba36824bba97492d4b3f991661564d359cc5b1e67dc5f3a12438b54"
+    "version": "1.1.0",
+    "hash": "sha256:1834c2e2e2db384f3aea8d5d29e65aa0515b60078d52528fd569b02352f6dac2"
   }
 }

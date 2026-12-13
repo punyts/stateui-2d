@@ -34,15 +34,15 @@
           "outline": {
             "component": "path",
             "d": "M -20 -18 A 20 6 0 0 1 20 -18 L 20 18 A 20 6 0 0 1 -20 18 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           },
           "rims": {
             "component": "path",
             "d": "M -20 -18 A 20 6 0 0 0 20 -18 M -20 -6 A 20 6 0 0 0 20 -6 M -20 6 A 20 6 0 0 0 20 6",
             "fill": "transparent",
-            "stroke": "{color.border.strong}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -56,7 +56,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.data.text}"
       }
     }
   },
@@ -106,7 +106,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:81d9a25ec8305d5e9a16248efdbe52012e6f31e7b20cfeb27e4923038ded127e"
+    "version": "1.1.0",
+    "hash": "sha256:43095ca6cf5b9ef21766a994932a4c78e48b04cbc918ecbb49579ad3172f85ee"
   }
 }

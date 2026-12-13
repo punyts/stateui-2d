@@ -34,8 +34,8 @@
           "outline": {
             "component": "path",
             "d": "M -20 -30 L 20 -30 L 20 30 L -20 30 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           },
           "mesh": {
@@ -51,7 +51,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round",
@@ -71,7 +71,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -121,7 +121,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:053c41ee7e7719e83e4ad4a2cb3851c68070ffefa11429f507200d6ab744ce68"
+    "version": "1.1.0",
+    "hash": "sha256:0e86aa2061caf29f4c1f5e6dcae425ff39bc73ffa3c62546f20f0a870116fa6f"
   }
 }

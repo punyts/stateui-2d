@@ -36,7 +36,7 @@
             "cx": 0,
             "cy": 0,
             "r": 22,
-            "fill": "{color.surface.raised}",
+            "fill": "{diagram.note.fill}",
             "stroke": "{color.danger.base}",
             "strokeWidth": 5
           },
@@ -46,7 +46,7 @@
             "y": -2.5,
             "width": 22,
             "height": 5,
-            "fill": "{color.text.base}",
+            "fill": "{diagram.note.stroke}",
             "stroke": "transparent",
             "strokeWidth": 0
           },
@@ -79,7 +79,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.note.text}"
       }
     }
   },
@@ -129,7 +129,7 @@
     "mark hazards and safety equipment on a plan"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:11bd2e4b3f9b36cabd1022f8c971110c77661d5f2b6392e8ff31e46a7723ad2b"
+    "version": "1.1.0",
+    "hash": "sha256:53c05175894ed67f9e2e6948ec97f173ea1dc4daa202ba18dd6627fec2e1a9de"
   }
 }

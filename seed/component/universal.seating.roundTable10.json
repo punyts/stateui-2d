@@ -43,8 +43,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -62,8 +62,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -81,8 +81,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -100,8 +100,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -119,8 +119,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -138,8 +138,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -157,8 +157,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -176,8 +176,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -195,8 +195,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -214,8 +214,8 @@
                 "width": 16,
                 "height": 14,
                 "radius": 4,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.2
               }
             }
@@ -225,8 +225,8 @@
             "cx": 0,
             "cy": 0,
             "r": 60,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -240,7 +240,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -290,7 +290,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:3e1211456ee05809d6599be3f3cdf000f4c650238942989da9d4eb84a872a934"
+    "version": "1.1.0",
+    "hash": "sha256:655af0284b92e13081a176a1a381debf03f27798c059822fe2033b549b29e05e"
   }
 }

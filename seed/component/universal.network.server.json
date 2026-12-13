@@ -38,15 +38,15 @@
             "width": 36,
             "height": 48,
             "radius": 3,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5
           },
           "bays": {
             "component": "path",
             "d": "M -12 -12 L 12 -12 M -12 0 L 12 0 M -12 12 L 12 12",
             "fill": "transparent",
-            "stroke": "{color.text.muted}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.2,
             "cap": "round",
             "join": "round"
@@ -71,7 +71,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.system.text}"
       }
     }
   },
@@ -121,7 +121,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:91de3070fed1b8707c24da53a0a2b7eab0e3f2e241f4318cccb0b34cd6ae9d3c"
+    "version": "1.1.0",
+    "hash": "sha256:1496d2b91b1f9f94ac4f6a6856ce5631bc9ddc75d86deeb8e314831de806815f"
   }
 }

@@ -38,8 +38,8 @@
             "width": 48,
             "height": 22,
             "radius": 3,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           },
           "paper": {
@@ -48,8 +48,8 @@
             "y": -19,
             "width": 28,
             "height": 10,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           },
           "tray": {
@@ -58,8 +58,8 @@
             "y": 11.5,
             "width": 28,
             "height": 9,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -73,7 +73,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -123,7 +123,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:d0ab97388e82023b3ff0972a831bc1cb0458289150d4967def3f08560a03abdd"
+    "version": "1.1.0",
+    "hash": "sha256:82b88472b2e3c63eeb2b9ea548a27f16f126ab0d448fb2cd494cae1a95a5055c"
   }
 }

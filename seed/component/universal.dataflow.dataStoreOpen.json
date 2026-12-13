@@ -44,7 +44,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -62,7 +62,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -78,7 +78,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 9,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.data.text}"
       }
     }
   },
@@ -128,7 +128,7 @@
     "show where data comes from and where it goes"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:b099a7cd11c147477193157ea77aef6666fef1fd4a5447de8c418694945d8ccc"
+    "version": "1.1.0",
+    "hash": "sha256:1cb2471f18e3210d289b84ae6cf1f72aa94e7efee0ab7cf67dc4385b55268a03"
   }
 }

@@ -36,8 +36,8 @@
             "cx": 0,
             "cy": 0,
             "r": 18,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
             "strokeWidth": 3.5
           }
         }
@@ -51,7 +51,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.event.text}"
       }
     }
   },
@@ -101,7 +101,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:4d4153d6260488c04a1fe3e21b638d541cad429f8e7e33b589b94b3e4540bf68"
+    "version": "1.1.0",
+    "hash": "sha256:d65d90e46f19f37d63807ecdefa8a9859b283a1edfa46962196ededc35db8848"
   }
 }

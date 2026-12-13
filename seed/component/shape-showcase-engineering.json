@@ -5,6 +5,15 @@
     "createdAt": "2026-11-06T00:00:00.000Z"
   },
   "title": "Engineering shapes",
+  "uses": {
+    "themes": [
+      "shape-showcase-mono",
+      "shape-showcase-outline",
+      "shape-showcase-duotone",
+      "shape-showcase-tritone",
+      "shape-showcase-spectrum"
+    ]
+  },
   "start": "home",
   "app": {
     "_title": "Engineering shapes",
@@ -23,6 +32,7 @@
         "children": {
           "header": {
             "component": "toolbar",
+            "align": "between",
             "placement": {
               "region": "n"
             },
@@ -31,6 +41,38 @@
                 "component": "text",
                 "textRole": "title",
                 "_text": "Engineering shapes"
+              },
+              "scheme": {
+                "component": "segmented",
+                "size": "sm",
+                "_label": "Shape colours",
+                "options": {
+                  "shape-showcase-mono": {
+                    "_label": "Mono"
+                  },
+                  "shape-showcase-outline": {
+                    "_label": "Outline"
+                  },
+                  "shape-showcase-duotone": {
+                    "_label": "Duotone"
+                  },
+                  "shape-showcase-tritone": {
+                    "_label": "Tritone"
+                  },
+                  "shape-showcase-spectrum": {
+                    "_label": "Spectrum"
+                  }
+                },
+                "value": "{{ $.theme.active.theme }}",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.theme.active.theme",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -182,6 +224,7 @@
         "children": {
           "header": {
             "component": "toolbar",
+            "align": "between",
             "placement": {
               "region": "n"
             },
@@ -190,6 +233,38 @@
                 "component": "text",
                 "textRole": "title",
                 "_text": "Engineering shapes"
+              },
+              "scheme": {
+                "component": "segmented",
+                "size": "sm",
+                "_label": "Shape colours",
+                "options": {
+                  "shape-showcase-mono": {
+                    "_label": "Mono"
+                  },
+                  "shape-showcase-outline": {
+                    "_label": "Outline"
+                  },
+                  "shape-showcase-duotone": {
+                    "_label": "Duotone"
+                  },
+                  "shape-showcase-tritone": {
+                    "_label": "Tritone"
+                  },
+                  "shape-showcase-spectrum": {
+                    "_label": "Spectrum"
+                  }
+                },
+                "value": "{{ $.theme.active.theme }}",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.theme.active.theme",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -793,6 +868,7 @@
         "children": {
           "header": {
             "component": "toolbar",
+            "align": "between",
             "placement": {
               "region": "n"
             },
@@ -801,6 +877,38 @@
                 "component": "text",
                 "textRole": "title",
                 "_text": "Engineering shapes"
+              },
+              "scheme": {
+                "component": "segmented",
+                "size": "sm",
+                "_label": "Shape colours",
+                "options": {
+                  "shape-showcase-mono": {
+                    "_label": "Mono"
+                  },
+                  "shape-showcase-outline": {
+                    "_label": "Outline"
+                  },
+                  "shape-showcase-duotone": {
+                    "_label": "Duotone"
+                  },
+                  "shape-showcase-tritone": {
+                    "_label": "Tritone"
+                  },
+                  "shape-showcase-spectrum": {
+                    "_label": "Spectrum"
+                  }
+                },
+                "value": "{{ $.theme.active.theme }}",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.theme.active.theme",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -1411,6 +1519,7 @@
         "children": {
           "header": {
             "component": "toolbar",
+            "align": "between",
             "placement": {
               "region": "n"
             },
@@ -1419,6 +1528,38 @@
                 "component": "text",
                 "textRole": "title",
                 "_text": "Engineering shapes"
+              },
+              "scheme": {
+                "component": "segmented",
+                "size": "sm",
+                "_label": "Shape colours",
+                "options": {
+                  "shape-showcase-mono": {
+                    "_label": "Mono"
+                  },
+                  "shape-showcase-outline": {
+                    "_label": "Outline"
+                  },
+                  "shape-showcase-duotone": {
+                    "_label": "Duotone"
+                  },
+                  "shape-showcase-tritone": {
+                    "_label": "Tritone"
+                  },
+                  "shape-showcase-spectrum": {
+                    "_label": "Spectrum"
+                  }
+                },
+                "value": "{{ $.theme.active.theme }}",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.theme.active.theme",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -1709,6 +1850,7 @@
         "children": {
           "header": {
             "component": "toolbar",
+            "align": "between",
             "placement": {
               "region": "n"
             },
@@ -1717,6 +1859,38 @@
                 "component": "text",
                 "textRole": "title",
                 "_text": "Engineering shapes"
+              },
+              "scheme": {
+                "component": "segmented",
+                "size": "sm",
+                "_label": "Shape colours",
+                "options": {
+                  "shape-showcase-mono": {
+                    "_label": "Mono"
+                  },
+                  "shape-showcase-outline": {
+                    "_label": "Outline"
+                  },
+                  "shape-showcase-duotone": {
+                    "_label": "Duotone"
+                  },
+                  "shape-showcase-tritone": {
+                    "_label": "Tritone"
+                  },
+                  "shape-showcase-spectrum": {
+                    "_label": "Spectrum"
+                  }
+                },
+                "value": "{{ $.theme.active.theme }}",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.theme.active.theme",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },

@@ -38,8 +38,8 @@
             "width": 22,
             "height": 20,
             "radius": 5,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           }
         }
@@ -53,7 +53,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 9,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -103,7 +103,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:5c053380221191f8015a77cd535fb67af1ad908ca3a1693965e3fe3f2da3823e"
+    "version": "1.1.0",
+    "hash": "sha256:c1063b6a0504618e4bc843cdf7d4de5127dc068b6a0271bd9515087a42e18fa6"
   }
 }

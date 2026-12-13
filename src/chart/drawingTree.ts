@@ -25,7 +25,7 @@ const THICK = 2;
 const AREA_OPACITY = 0.2;
 
 /** The series colour token of a colour class number (1 to 8; a higher one starts again, as `seriesClass` does) */
-export const seriesToken = (n: number): string => `{color.data.categorical.${((n - 1) % SERIES_COLORS) + 1}}`;
+export const seriesToken = (n: number): string => `{color.data.categorical.${((n - 1) % SERIES_COLORS) + 1}.base}`;
 
 /**
  * The paint of a mark by its kind (the first word of its class), as `chart.view.css` gave it: bars and slices fill,

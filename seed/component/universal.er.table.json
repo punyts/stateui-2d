@@ -38,8 +38,8 @@
             "width": 180,
             "height": 116,
             "radius": 4,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           },
           "header": {
@@ -55,7 +55,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -73,7 +73,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.border.base}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 0.75,
             "cap": "round",
             "join": "round"
@@ -91,7 +91,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.border.base}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 0.75,
             "cap": "round",
             "join": "round"
@@ -109,7 +109,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.border.base}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 0.75,
             "cap": "round",
             "join": "round"
@@ -125,7 +125,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.data.text}"
       }
     }
   },
@@ -175,7 +175,7 @@
     "model the tables and keys of a database"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:3f5a18d01b489fae2e481634389d16c885d3c563c0ddff4aede7011950cd49ec"
+    "version": "1.1.0",
+    "hash": "sha256:73cb3e7c236cc875b4e9130143846d83297edda378c113c4999ad5cee94b60c5"
   }
 }

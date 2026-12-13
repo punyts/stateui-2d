@@ -53,7 +53,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.group.text}"
       }
     }
   },
@@ -103,7 +103,7 @@
     "plan a strategy, journey or roadmap"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:01dbf7c528e422fb94fd5a35de88ea2301e49715ce172d1f924cf972ba38f8f8"
+    "version": "1.0.1",
+    "hash": "sha256:8cd2c0cce457bcb4db7e3d57c115c274d88806d9f86664dc8d4a9fa88bae9315"
   }
 }

@@ -36,8 +36,8 @@
             "cx": 0,
             "cy": 0,
             "r": 45,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -51,7 +51,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.step.text}"
       }
     }
   },
@@ -101,7 +101,7 @@
     "show where data comes from and where it goes"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:eb92f7bc683bc46e8f54f4f42b882671e1375f3372e3c2a5d67461fb589353c9"
+    "version": "1.1.0",
+    "hash": "sha256:a0719b994c6e22f994625f3b452845809f53f8fbe4312e6f95869c5f5a9f617a"
   }
 }

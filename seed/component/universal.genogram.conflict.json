@@ -80,7 +80,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.line.text}"
       }
     }
   },
@@ -130,7 +130,7 @@
     "record a family medical history"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:5417d0c6207e692d33b41e56b6a3537e0ab3e045a7a616d9b0b1540b606d9bbb"
+    "version": "1.2.0",
+    "hash": "sha256:641df5e1ad2fbb7b9270c512e21c6400a2f3a4ee3d83ab44f90e1881c089d28e"
   }
 }

@@ -22,8 +22,8 @@
           "outline": {
             "component": "path",
             "d": "M -90 -45 L 90 -45 L 90 25 L -10 25 L -40 50 L -35 25 L -90 25 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -37,7 +37,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.note.text}"
       }
     }
   },
@@ -87,7 +87,7 @@
     "plan a strategy, journey or roadmap"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:209fdf840b69e5c755b81618131f363edbe92818abed677afd8febb83f54ea44"
+    "version": "1.1.0",
+    "hash": "sha256:99a1b854ef553b1245edac6f40d8add3416ffba1e5cb51e0d4ac5c13e9a72284"
   }
 }

@@ -34,15 +34,15 @@
           "outline": {
             "component": "path",
             "d": "M -40 45 L -40 -15 L -15 -45 L 15 -45 L 40 -15 L 40 45 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           },
           "coil": {
             "component": "path",
             "d": "M -25 35 L -25 -5 L -15 -5 L -15 35 L -5 35 L -5 -5 L 5 -5 L 5 35 L 15 35 L 15 -5 L 25 -5 L 25 35",
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -58,7 +58,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -108,7 +108,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:4ec155c8da6c7b1c8bf51c63f3deae56a4eeb82d8f102459b75d22ef5df890f7"
+    "version": "1.1.0",
+    "hash": "sha256:13807b9ebc4f3e2e330a79c4943dd8f7a6691c79cd5309d26314a9238e4adcc8"
   }
 }

@@ -37,8 +37,8 @@
             "y": -30,
             "width": 120,
             "height": 60,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -52,7 +52,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 12,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.step.text}"
       }
     }
   },
@@ -102,7 +102,7 @@
     "map the steps and decisions of a workflow"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:fab8eb9bb4579e75136fcb742b94c05ae9dc23e0c67a5deaacc82901dbd02034"
+    "version": "1.1.0",
+    "hash": "sha256:1b48fb6620c501d3fb42937a11b9d056175d7f4192ee7e9c2c5a927f4aba5f59"
   }
 }

@@ -37,8 +37,8 @@
             "y": -35,
             "width": 70,
             "height": 70,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "door": {
@@ -54,7 +54,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -70,7 +70,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -120,7 +120,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:39beb80c50b3db7405e373bb23a5e5626e69012e53be06d4024faaa23a78b7a2"
+    "version": "1.1.0",
+    "hash": "sha256:02bacce3488beacd1b08e2358792988c57411a861d16c9855c4fd980136c1a27"
   }
 }

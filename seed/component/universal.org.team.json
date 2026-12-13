@@ -39,7 +39,7 @@
             "height": 200,
             "radius": 12,
             "fill": "transparent",
-            "stroke": "{color.neutral.base}",
+            "stroke": "{diagram.group.stroke}",
             "strokeWidth": 1.5,
             "dash": [
               8,
@@ -59,7 +59,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.neutral.base}",
+            "stroke": "{diagram.group.stroke}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -75,7 +75,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.group.text}"
       }
     }
   },
@@ -125,7 +125,7 @@
     "show who reports to whom in a team"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:7c84d76de15d4e00bf57d1c788f4ff884de4b7bfd185a7cd54e49aa098fdbe23"
+    "version": "1.1.0",
+    "hash": "sha256:1fa1440afe9ad3f0ad68ed4118504d032b16028a907141f0424e6319466046e6"
   }
 }

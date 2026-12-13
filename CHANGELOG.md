@@ -1,6 +1,11 @@
 # Changelog
 
 ## Unreleased
+- **The shapes paint from diagram slots, at 1.1.0.** Every shape's outline and label take `{diagram.<slot>.*}`, so a
+  theme's `diagram` facet colours them by kind; shapes whose colour is their meaning (safety signs, a taken seat, a SWOT
+  quadrant) keep their tones. The seed adds five themes, `shape-showcase-<scheme>`, that the showcase apps switch
+  between. Test: stateui-mcp `test/shapes.test.ts`.
+- **Breaking: chart series read `color.data.categorical.<n>.base`.** Test: `src/chart/drawingTree.test.ts`.
 - **Fix: the showcase apps' drawings no longer letterbox.** The three `shape-showcase-*` apps are rebuilt with
   `fit: "width"` on every drawing, so each takes its viewBox's aspect ratio at any width. Existing workspace copies keep
   the old sizing. Test: stateui-mcp `test/shapes.test.ts` (the seed is the build of its sources).

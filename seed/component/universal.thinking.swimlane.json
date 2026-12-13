@@ -37,8 +37,8 @@
             "y": -60,
             "width": 800,
             "height": 120,
-            "fill": "{color.surface.sunken}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.group.fill}",
+            "stroke": "{diagram.group.stroke}",
             "strokeWidth": 1.5
           },
           "head": {
@@ -47,8 +47,8 @@
             "y": -60,
             "width": 120,
             "height": 120,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.group.fill}",
+            "stroke": "{diagram.group.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -62,7 +62,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.group.text}"
       }
     }
   },
@@ -112,7 +112,7 @@
     "plan a strategy, journey or roadmap"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:7dcf463e0c099cace3011c612dbf37838d8666722880eb1ca723d080513ae593"
+    "version": "1.1.0",
+    "hash": "sha256:84050772a18ddd5208e2383149c9c4131e454b747331f771707c9077eafd1975"
   }
 }

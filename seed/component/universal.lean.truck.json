@@ -37,8 +37,8 @@
             "y": -17,
             "width": 44,
             "height": 26,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           },
           "cab": {
@@ -65,8 +65,8 @@
                 9
               ]
             ],
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           },
           "wheels": {
@@ -79,8 +79,8 @@
                 "cx": -22,
                 "cy": 0,
                 "r": 5,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.5
               },
               "b": {
@@ -88,8 +88,8 @@
                 "cx": 22,
                 "cy": 0,
                 "r": 5,
-                "fill": "{color.surface.raised}",
-                "stroke": "{color.border.strong}",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
                 "strokeWidth": 1.5
               }
             }
@@ -105,7 +105,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -155,7 +155,7 @@
     "find waste in a production or service flow"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:b0a1e15b3f20816f281263ab1492d16f7210c63c126d1c55df08bd104e0e37a2"
+    "version": "1.1.0",
+    "hash": "sha256:5566b0f778b684cef98c56859ac3003b56fc979f91c298e5ba5eccbc1da6b8f9"
   }
 }

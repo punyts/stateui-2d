@@ -34,15 +34,15 @@
           "outline": {
             "component": "path",
             "d": "M -68 -35 L 68 -35 A 12 35 0 0 1 68 35 L -68 35 A 12 35 0 0 1 -68 -35 Z",
-            "fill": "{color.info.soft}",
-            "stroke": "{color.info.base}",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           },
           "end": {
             "component": "path",
             "d": "M 68 -35 A 12 35 0 0 0 68 35",
             "fill": "transparent",
-            "stroke": "{color.info.base}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -56,7 +56,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.data.text}"
       }
     }
   },
@@ -106,7 +106,7 @@
     "show systems, containers and their users"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:d65fb9ac31e18ad7108e0974c6376f2440f65ce80b96358565260e83e7ae222b"
+    "version": "1.1.0",
+    "hash": "sha256:b315f5f4d382f3c0a87218da8dfaf99842262aaeeb8bfd90efac93854bbf9cf9"
   }
 }

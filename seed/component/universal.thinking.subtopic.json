@@ -36,7 +36,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.accent.base}",
+            "stroke": "{diagram.step.stroke}",
             "strokeWidth": 2,
             "cap": "round",
             "join": "round"
@@ -52,7 +52,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 9,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.step.text}"
       }
     }
   },
@@ -102,7 +102,7 @@
     "plan a strategy, journey or roadmap"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:b656ef7917e4bdc305afc9d7bb1ccbaefa131e0e8cf5fe4dd9e8dac3aa80bdba"
+    "version": "1.1.0",
+    "hash": "sha256:0a9acd65c82b5aea58a2404fe4b7e71d07cdf5fdbff744d955d7fae75c959c6d"
   }
 }

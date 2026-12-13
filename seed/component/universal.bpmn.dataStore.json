@@ -34,15 +34,15 @@
           "outline": {
             "component": "path",
             "d": "M -25 -16 A 25 6 0 0 1 25 -16 L 25 16 A 25 6 0 0 1 -25 16 Z",
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           },
           "rims": {
             "component": "path",
             "d": "M -25 -16 A 25 6 0 0 0 25 -16 M -25 -11 A 25 6 0 0 0 25 -11 M -25 -6 A 25 6 0 0 0 25 -6",
             "fill": "transparent",
-            "stroke": "{color.border.strong}",
+            "stroke": "{diagram.data.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -56,7 +56,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.data.text}"
       }
     }
   },
@@ -106,7 +106,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:54404b77410215450cfd39b8cf32a152bdde9fcb8c8a9922615a4078fc5807ab"
+    "version": "1.1.0",
+    "hash": "sha256:bf979ae875458566ab5c370b3242e8afa0d5d08b24cf32f145f3da9cd9df8bc5"
   }
 }

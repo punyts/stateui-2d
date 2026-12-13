@@ -38,8 +38,8 @@
             "width": 90,
             "height": 200,
             "radius": 4,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "pillow": {
@@ -49,8 +49,8 @@
             "width": 64,
             "height": 28,
             "radius": 8,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.2
           },
           "sheet": {
@@ -66,7 +66,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1,
             "cap": "round",
             "join": "round"
@@ -82,7 +82,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -132,7 +132,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:9255847ce2a5fd4512e5a4961965e4420813b6e76d719ff17554ab367c9b7171"
+    "version": "1.1.0",
+    "hash": "sha256:aeb8509dc48805b914789c33789c9c8a363776e9f2f961363e1f53f06d778574"
   }
 }

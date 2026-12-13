@@ -36,8 +36,8 @@
             "cx": 0,
             "cy": 0,
             "r": 18,
-            "fill": "{color.accent.base}",
-            "stroke": "{color.accent.base}",
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
             "strokeWidth": 1.5
           }
         }
@@ -51,7 +51,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 9,
-        "fill": "{color.accent.on}"
+        "fill": "{diagram.note.text}"
       }
     }
   },
@@ -101,7 +101,7 @@
     "show who reports to whom in a team"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:a1660653aade0e5d468d8d8437331e022e0f661d5625a34ab6cb7757ca72da07"
+    "version": "1.2.0",
+    "hash": "sha256:65dee3eed2347e3a298b59f8a357ca4af2a3e83d015c4ab41059f6a47080066e"
   }
 }

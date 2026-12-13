@@ -66,7 +66,7 @@ describe('sceneToTree', () => {
         expect(Object.keys(data)).toHaveLength(6);
         const bar = group(shapes, 'marks').children.find((shape) => shape.key === 'bar:b:1') as ShapeTree;
         expect(bar.path).toBe('marks.bar:b:1');
-        expect(bar.properties.fill).toBe('{color.data.categorical.2}');
+        expect(bar.properties.fill).toBe('{color.data.categorical.2.base}');
         expect(bar.properties.stroke).toBeUndefined();
         expect(bar.attrs).toEqual({ class: 'bar', 'data-series': 'b', 'data-index': '1', role: 'img', 'aria-label': 'B, Feb: 15', tabindex: '-1', 'data-point': 'bar:b:1' });
         expect(data['marks.bar:b:1']).toMatchObject({ id: 'bar:b:1', series: 1, index: 1, title: 'Feb' });
@@ -82,10 +82,10 @@ describe('sceneToTree', () => {
         expect(kinds(marks)).toEqual({ path: 2, circle: 6 });
         expect(Object.keys(data)).toHaveLength(6);
         const line = marks.children.find((shape) => shape.key === 'line:a') as ShapeTree;
-        expect(line.properties).toMatchObject({ fill: 'transparent', stroke: '{color.data.categorical.1}', strokeWidth: 2, cap: 'round', join: 'round' });
+        expect(line.properties).toMatchObject({ fill: 'transparent', stroke: '{color.data.categorical.1.base}', strokeWidth: 2, cap: 'round', join: 'round' });
         expect(line.attrs).toEqual({ class: 'line', 'data-series': 'a' });
         const dot = marks.children.find((shape) => shape.key === 'dot:b:2') as ShapeTree;
-        expect(dot.properties).toMatchObject({ fill: '{color.data.categorical.2}', stroke: '{color.surface.base}', r: 3 });
+        expect(dot.properties).toMatchObject({ fill: '{color.data.categorical.2.base}', stroke: '{color.surface.base}', r: 3 });
         expect(data['marks.dot:b:2']).toMatchObject({ id: 'dot:b:2', series: 1, index: 2, title: 'Mar' });
         expect(data['marks.line:a']).toBeUndefined();
     });
@@ -98,7 +98,7 @@ describe('sceneToTree', () => {
         // Assert
         expect(kinds(marks)).toEqual({ path: 4, circle: 6 });
         const area = marks.children.find((shape) => shape.key === 'area:b') as ShapeTree;
-        expect(area.properties).toMatchObject({ fill: '{color.data.categorical.2}', opacity: 0.2 });
+        expect(area.properties).toMatchObject({ fill: '{color.data.categorical.2.base}', opacity: 0.2 });
         expect(area.properties.stroke).toBeUndefined();
         expect(area.attrs?.class).toBe('area');
     });
@@ -113,7 +113,7 @@ describe('sceneToTree', () => {
         expect(kinds(group(shapes, 'marks'))).toEqual({ path: 3 });
         expect(Object.keys(data)).toEqual(['marks.slice:0', 'marks.slice:1', 'marks.slice:2']);
         const slice = group(shapes, 'marks').children[2] as ShapeTree;
-        expect(slice.properties).toMatchObject({ fill: '{color.data.categorical.3}', stroke: '{color.surface.base}', strokeWidth: 1 });
+        expect(slice.properties).toMatchObject({ fill: '{color.data.categorical.3.base}', stroke: '{color.surface.base}', strokeWidth: 1 });
         const label = group(shapes, 'axes').children.find((shape) => shape.key === 'total-label') as ShapeTree;
         expect(label.properties).toMatchObject({ _text: 'Total', baseline: 'hanging', anchor: 'middle' });
         expect(data['marks.slice:1']?.rows.map((row) => row.label)).toEqual(['A', 'Share']);
@@ -137,8 +137,8 @@ describe('sceneToTree', () => {
         const fills = group(shapes, 'marks').children.map((shape) => shape.properties.fill);
 
         // Assert
-        expect(fills).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 1, 2].map((n) => `{color.data.categorical.${n}}`));
-        expect(seriesToken(9)).toBe('{color.data.categorical.1}');
+        expect(fills).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 1, 2].map((n) => `{color.data.categorical.${n}.base}`));
+        expect(seriesToken(9)).toBe('{color.data.categorical.1.base}');
     });
 
     it('should start every path with the given path', () => {
@@ -192,7 +192,7 @@ describe('sceneToTree', () => {
         expect(issues).toEqual([]);
         for (const path of Object.keys(data)) expect(renderer.elementOf(path)?.getAttribute('data-point')).toBe(data[path]?.id);
         const first = renderer.elementOf(Object.keys(data)[0] as string) as Element;
-        expect(first.getAttribute('fill')).toBe('var(--ui-color-data-categorical-1)');
+        expect(first.getAttribute('fill')).toBe('var(--ui-color-data-categorical-1-base)');
         expect(target.querySelectorAll('rect').length).toBe(type === 'bar' ? 6 : 0);
         renderer.dispose();
     });

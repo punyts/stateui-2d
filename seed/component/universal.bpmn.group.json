@@ -39,7 +39,7 @@
             "height": 140,
             "radius": 10,
             "fill": "transparent",
-            "stroke": "{color.border.strong}",
+            "stroke": "{diagram.group.stroke}",
             "strokeWidth": 1.5,
             "dash": [
               8,
@@ -59,7 +59,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.group.text}"
       }
     }
   },
@@ -109,7 +109,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:533f6765261d49203c2602017dd233b5e8e043cb1d8d2a61198ccd909542596c"
+    "version": "1.1.0",
+    "hash": "sha256:bb1d13944410f4281e7826fffb789a4baf33f4b68fd8f7aeeddfc3efa2a99231"
   }
 }

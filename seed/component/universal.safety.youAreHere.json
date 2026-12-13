@@ -46,7 +46,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.event.text}"
       }
     }
   },
@@ -96,7 +96,7 @@
     "mark hazards and safety equipment on a plan"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:c0830398d891b9aebf5b0816093202a088e99eb56ddad2f685137daf6bbc3667"
+    "version": "1.0.1",
+    "hash": "sha256:3e503679581f8a8c7993a4565aed137a68829a4fd9c1fbb3ee400a53d375d7ae"
   }
 }

@@ -38,15 +38,15 @@
             "width": 160,
             "height": 100,
             "radius": 8,
-            "fill": "{color.info.soft}",
-            "stroke": "{color.info.base}",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5
           },
           "bar": {
             "component": "path",
             "d": "M -80 -30 L 80 -30",
             "fill": "transparent",
-            "stroke": "{color.info.base}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5
           },
           "dots": {
@@ -59,8 +59,8 @@
                 "cx": 0,
                 "cy": 0,
                 "r": 2.5,
-                "fill": "{color.info.base}",
-                "stroke": "{color.info.base}",
+                "fill": "{diagram.system.stroke}",
+                "stroke": "{diagram.system.stroke}",
                 "strokeWidth": 1.5
               },
               "b": {
@@ -68,8 +68,8 @@
                 "cx": 8,
                 "cy": 0,
                 "r": 2.5,
-                "fill": "{color.info.base}",
-                "stroke": "{color.info.base}",
+                "fill": "{diagram.system.stroke}",
+                "stroke": "{diagram.system.stroke}",
                 "strokeWidth": 1.5
               },
               "c": {
@@ -77,8 +77,8 @@
                 "cx": 16,
                 "cy": 0,
                 "r": 2.5,
-                "fill": "{color.info.base}",
-                "stroke": "{color.info.base}",
+                "fill": "{diagram.system.stroke}",
+                "stroke": "{diagram.system.stroke}",
                 "strokeWidth": 1.5
               }
             }
@@ -94,7 +94,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.system.text}"
       }
     }
   },
@@ -144,7 +144,7 @@
     "show systems, containers and their users"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:490455cb427266aabd8451b4e626fe662c30c2a4b37cd8fce55d480e704bc854"
+    "version": "1.1.0",
+    "hash": "sha256:bed26df9da4a42ae4f1a34e2329ab87009f36c44eb369ba48d1a9100d5dbd5ed"
   }
 }

@@ -36,7 +36,7 @@
               ]
             ],
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.line.stroke}",
             "strokeWidth": 2,
             "cap": "round",
             "join": "round"
@@ -52,7 +52,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.line.text}"
       }
     }
   },
@@ -102,7 +102,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:3b1353f3d7481717fc30a3a591400c9368cf7965cbf1bbafa5753148711aea0e"
+    "version": "1.1.0",
+    "hash": "sha256:69daf98d76a9a19b27aaeb92de65d2963f725e7e82955aa163ce6d2a6a1e9e68"
   }
 }

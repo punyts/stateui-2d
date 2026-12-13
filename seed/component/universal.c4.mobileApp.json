@@ -38,15 +38,15 @@
             "width": 90,
             "height": 140,
             "radius": 14,
-            "fill": "{color.info.soft}",
-            "stroke": "{color.info.base}",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5
           },
           "speaker": {
             "component": "path",
             "d": "M -10 -60 L 10 -60",
-            "fill": "{color.info.soft}",
-            "stroke": "{color.info.base}",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 3,
             "cap": "round"
           }
@@ -61,7 +61,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 13,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.system.text}"
       }
     }
   },
@@ -111,7 +111,7 @@
     "show systems, containers and their users"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:00cd37c208059bff95fe43217f27d342042e3bdda771a1586da82b7f6490cb5a"
+    "version": "1.1.0",
+    "hash": "sha256:4f2281428de403f89aaf8b2a032aad51daa84a9635bd5bc804b6240bc41eea34"
   }
 }

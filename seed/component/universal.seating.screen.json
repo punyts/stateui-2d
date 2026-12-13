@@ -37,15 +37,15 @@
             "y": -4,
             "width": 200,
             "height": 8,
-            "fill": "{color.surface.sunken}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5
           },
           "legs": {
             "component": "path",
             "d": "M -90 4 L -90 8 M 90 4 L 90 8",
             "fill": "transparent",
-            "stroke": "{color.text.base}",
+            "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
@@ -61,7 +61,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.fixture.text}"
       }
     }
   },
@@ -111,7 +111,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:3267595b117cfd4d6e579cec92e66934f3f33a236437433cb6ee77a68fc5c591"
+    "version": "1.1.0",
+    "hash": "sha256:104775e2126cd932b731531ac818140c87fd7e781446b13bd710b405874940ec"
   }
 }

@@ -37,8 +37,8 @@
             "y": -30,
             "width": 120,
             "height": 60,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.border.strong}",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5
           },
           "icon": {
@@ -71,7 +71,7 @@
                   ]
                 ],
                 "fill": "transparent",
-                "stroke": "{color.text.base}",
+                "stroke": "{diagram.system.stroke}",
                 "strokeWidth": 1.2,
                 "cap": "round",
                 "join": "round"
@@ -89,7 +89,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 12,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.system.text}"
       }
     }
   },
@@ -139,7 +139,7 @@
     "model classes, states or use cases in UML"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:9afff36a98838358deb911f068fb5d5ac8fc31c3c1f3e706b28ddd7c3548f1ba"
+    "version": "1.1.0",
+    "hash": "sha256:071fad995a65fede599df6a43b8f3163e45a2d0d42ba0987ff1bc9d0af6ddb86"
   }
 }

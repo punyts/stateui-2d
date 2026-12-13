@@ -36,8 +36,8 @@
             "cx": 0,
             "cy": 0,
             "r": 20,
-            "fill": "{color.surface.raised}",
-            "stroke": "{color.text.base}",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5
           },
           "arrow": {
@@ -58,7 +58,7 @@
                   ]
                 ],
                 "fill": "transparent",
-                "stroke": "{color.text.base}",
+                "stroke": "{diagram.actor.stroke}",
                 "strokeWidth": 1.5,
                 "cap": "round",
                 "join": "round"
@@ -79,7 +79,7 @@
                     -5
                   ]
                 ],
-                "fill": "{color.text.base}",
+                "fill": "{diagram.actor.stroke}",
                 "stroke": "transparent",
                 "strokeWidth": 0
               }
@@ -96,7 +96,7 @@
         "baseline": "middle",
         "font": "{font.family.sans}",
         "fontSize": 11,
-        "fill": "{color.text.base}"
+        "fill": "{diagram.actor.text}"
       }
     }
   },
@@ -146,7 +146,7 @@
     "record a family medical history"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:4ea0665ad5d0373832cf35a4a815c929358f03c591bb2084ebe15ee8063c3c5f"
+    "version": "1.1.0",
+    "hash": "sha256:f07fb06ed6ef61e01b41df0e8cf537a4fd7f3e2ffdf8e1dc9df1d649c311b19c"
   }
 }
