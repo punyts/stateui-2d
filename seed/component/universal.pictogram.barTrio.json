@@ -81,6 +81,65 @@
             "strokeWidth": 1.5,
             "cap": "round",
             "join": "round"
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "barA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -33,
+                    5
+                  ],
+                  [
+                    -15,
+                    35
+                  ]
+                ],
+                "place": "top",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.data.text}"
+              },
+              "barB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -9,
+                    -13
+                  ],
+                  [
+                    9,
+                    35
+                  ]
+                ],
+                "place": "top",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.data.text}"
+              },
+              "barC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    15,
+                    -31
+                  ],
+                  [
+                    33,
+                    35
+                  ]
+                ],
+                "place": "top",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.data.text}"
+              }
+            }
           }
         }
       },
@@ -133,6 +192,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.barA._text",
+      "description": "The text on the first bar; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.barA.place",
+      "description": "Where the text on the first bar sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.barB._text",
+      "description": "The text on the second bar; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.barB.place",
+      "description": "Where the text on the second bar sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.barC._text",
+      "description": "The text on the third bar; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.barC.place",
+      "description": "Where the text on the third bar sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Pictogram bar chart: show growth as three rising bars",
@@ -143,7 +226,7 @@
     "illustrate data, money, places or steps"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:fbf97d4b4fba2c0bca3b18d9e7e26f883120c561a3bbe28a7ef5229a1151d127"
+    "version": "1.1.0",
+    "hash": "sha256:eb4f7d363c8d0e91d95f2638e826da28250d862195c8423f4e2f184b9fb16ef1"
   }
 }

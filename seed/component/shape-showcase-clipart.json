@@ -6388,7 +6388,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.games.children.content.children.details.children.about._text",
-                          "value": "Show a winners' podium for first, second and third.\n\nColour slot **fixture**, drawn 94 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show a winners' podium for first, second and third.\n\nColour slot **fixture**, drawn 94 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `first` on first place, `second` on second place, `third` on third place. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -6397,10 +6397,10 @@
                         "component": "drawing",
                         "_title": "Podium",
                         "viewBox": {
-                          "x": -60,
-                          "y": -46,
-                          "width": 120,
-                          "height": 92
+                          "x": -65,
+                          "y": -56,
+                          "width": 130,
+                          "height": 112
                         },
                         "theme": {
                           "drawing": {
@@ -6416,6 +6416,23 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "first": {
+                                        "_text": "1"
+                                      },
+                                      "second": {
+                                        "_text": "2"
+                                      },
+                                      "third": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }

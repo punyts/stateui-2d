@@ -44,6 +44,47 @@
             "fill": "{diagram.data.fill2}",
             "stroke": "{diagram.data.stroke2}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "pieceA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -46,
+                    -22
+                  ],
+                  [
+                    -2,
+                    26
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.data.text}"
+              },
+              "pieceB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    2,
+                    -22
+                  ],
+                  [
+                    46,
+                    26
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.data.text}"
+              }
+            }
           }
         }
       },
@@ -96,6 +137,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.pieceA._text",
+      "description": "The text on the left piece; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.pieceA.place",
+      "description": "Where the text on the left piece sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.pieceB._text",
+      "description": "The text on the right piece; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.pieceB.place",
+      "description": "Where the text on the right piece sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Pictogram puzzle pieces: show parts that fit together or a solution",
@@ -106,7 +163,7 @@
     "illustrate data, money, places or steps"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:8b8735b6762d4053ab13ea26d30758e3a33a8abcb108b6d7eefcc70f14bface8"
+    "version": "1.1.0",
+    "hash": "sha256:5d53fe4bb97e7324e84019829fd776b8526bba9d0cd5588af5508889bd225608"
   }
 }

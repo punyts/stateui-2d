@@ -9,6 +9,7 @@ import {
     invert,
     localBounds,
     multiply,
+    placeOnBox,
     preserveAspectRatioOf,
     readFit,
     readViewBox,
@@ -310,5 +311,35 @@ describe('hit testing', () => {
     it('should skip a shape scaled to nothing', () => {
         // Assert
         expect(hitTest([shape('circle', 'c', { cx: 0, cy: 0, r: 5, scale: 0 })], 0, 0)).toBeUndefined();
+    });
+});
+
+describe('placed text', () => {
+    it('should place a text centred in its box or just outside each edge', () => {
+        // Arrange
+        const box: [number, number][] = [[10, 20], [50, 40]];
+
+        // Act
+        const places = (['center', 'top', 'bottom', 'left', 'right'] as const).map((place) => placeOnBox(box, place, 10));
+
+        // Assert
+        expect(places).toEqual([
+            { x: 30, y: 30, anchor: 'middle', baseline: 'middle' },
+            { x: 30, y: 16, anchor: 'middle', baseline: 'alphabetic' },
+            { x: 30, y: 44, anchor: 'middle', baseline: 'hanging' },
+            { x: 6, y: 30, anchor: 'end', baseline: 'middle' },
+            { x: 54, y: 30, anchor: 'start', baseline: 'middle' }
+        ]);
+    });
+
+    it('should measure a placed text from its box and place, not its x and y', () => {
+        // Arrange
+        const text = shape('drawText', 't', { _text: 'abcd', x: 500, y: 500, fontSize: 10, box: [[10, 20], [50, 40]], place: 'right' });
+
+        // Act
+        const bounds = localBounds(text);
+
+        // Assert
+        close(bounds, { x: 54, y: 25, width: 24, height: 10 });
     });
 });

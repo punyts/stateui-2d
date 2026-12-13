@@ -98,6 +98,65 @@
             "fill": "{diagram.step.fill3}",
             "stroke": "{diagram.step.stroke3}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "levelA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -50,
+                    -45
+                  ],
+                  [
+                    50,
+                    -17
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "levelB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -50,
+                    -14
+                  ],
+                  [
+                    50,
+                    14
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "levelC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -50,
+                    17
+                  ],
+                  [
+                    50,
+                    45
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              }
+            }
           }
         }
       },
@@ -150,6 +209,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.levelA._text",
+      "description": "The text on the top level; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.levelA.place",
+      "description": "Where the text on the top level sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.levelB._text",
+      "description": "The text on the second level; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.levelB.place",
+      "description": "Where the text on the second level sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.levelC._text",
+      "description": "The text on the bottom level; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.levelC.place",
+      "description": "Where the text on the bottom level sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Infographic pyramid: show three levels of a hierarchy as a pyramid",
@@ -161,7 +244,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:54f569a452174a4fa9aadfbaf9ccdd06633ca929d2149e064636365baaefc97c"
+    "version": "1.1.0",
+    "hash": "sha256:4beb27b148482e05205903bdc9a52e850be4594d51e90178039a08645a81ec53"
   }
 }

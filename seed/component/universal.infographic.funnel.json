@@ -85,6 +85,65 @@
             "fill": "{diagram.step.fill3}",
             "stroke": "{diagram.step.stroke3}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "stageA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -50,
+                    -45
+                  ],
+                  [
+                    50,
+                    -21
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "stageB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -50,
+                    -18
+                  ],
+                  [
+                    50,
+                    6
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "stageC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -50,
+                    9
+                  ],
+                  [
+                    50,
+                    30
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 9,
+                "fill": "{diagram.step.text}"
+              }
+            }
           }
         }
       },
@@ -137,6 +196,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.stageA._text",
+      "description": "The text on the first stage; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stageA.place",
+      "description": "Where the text on the first stage sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stageB._text",
+      "description": "The text on the second stage; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stageB.place",
+      "description": "Where the text on the second stage sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stageC._text",
+      "description": "The text on the last stage; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stageC.place",
+      "description": "Where the text on the last stage sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Infographic funnel: show stages that narrow, such as a sales funnel",
@@ -148,7 +231,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:7bd6cca3481718383cd46c404005af6ddd87d58c6ba17ad012a72a254fb44473"
+    "version": "1.1.0",
+    "hash": "sha256:6d284841fd8a91e085767a6712ede6ed92224e97a79c51a61159ec0b16157bc3"
   }
 }

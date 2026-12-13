@@ -444,7 +444,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show three levels of a hierarchy as a pyramid.\n\nColour slot **step**, drawn 100 × 90 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show three levels of a hierarchy as a pyramid.\n\nColour slot **step**, drawn 100 × 90 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `levelA` on the top level, `levelB` on the second level, `levelC` on the bottom level. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -472,6 +472,23 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "levelA": {
+                                        "_text": "1"
+                                      },
+                                      "levelB": {
+                                        "_text": "2"
+                                      },
+                                      "levelC": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -505,7 +522,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show four levels of a hierarchy as a pyramid.\n\nColour slot **step**, drawn 104 × 96 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show four levels of a hierarchy as a pyramid.\n\nColour slot **step**, drawn 104 × 96 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `levelA` on the top level, `levelB` on the second level, `levelC` on the third level, `levelD` on the bottom level. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -533,6 +550,26 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "levelA": {
+                                        "_text": "1"
+                                      },
+                                      "levelB": {
+                                        "_text": "2"
+                                      },
+                                      "levelC": {
+                                        "_text": "3"
+                                      },
+                                      "levelD": {
+                                        "_text": "4"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -566,7 +603,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show five levels of a hierarchy as a pyramid.\n\nColour slot **step**, drawn 110 × 100 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show five levels of a hierarchy as a pyramid.\n\nColour slot **step**, drawn 110 × 100 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `levelA` on the top level, `levelB` on the second level, `levelC` on the third level, `levelD` on the fourth level, `levelE` on the bottom level. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -594,6 +631,29 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "levelA": {
+                                        "_text": "1"
+                                      },
+                                      "levelB": {
+                                        "_text": "2"
+                                      },
+                                      "levelC": {
+                                        "_text": "3"
+                                      },
+                                      "levelD": {
+                                        "_text": "4"
+                                      },
+                                      "levelE": {
+                                        "_text": "5"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -627,7 +687,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show stages that narrow, such as a sales funnel.\n\nColour slot **step**, drawn 100 × 90 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show stages that narrow, such as a sales funnel.\n\nColour slot **step**, drawn 100 × 90 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `stageA` on the first stage, `stageB` on the second stage, `stageC` on the last stage. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -655,6 +715,23 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "stageA": {
+                                        "_text": "1"
+                                      },
+                                      "stageB": {
+                                        "_text": "2"
+                                      },
+                                      "stageC": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -688,7 +765,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show a target or goal as rings.\n\nColour slot **step**, drawn 88 × 88 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show a target or goal as rings.\n\nColour slot **step**, drawn 88 × 88 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `ringA` on the outer ring, `ringB` on the second ring, `ringC` on the inner ring, `centre` on the centre. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -716,6 +793,26 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "ringA": {
+                                        "_text": "1"
+                                      },
+                                      "ringB": {
+                                        "_text": "2"
+                                      },
+                                      "ringC": {
+                                        "_text": "3"
+                                      },
+                                      "centre": {
+                                        "_text": "4"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -749,7 +846,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show stacked layers of a system or a model.\n\nColour slot **step**, drawn 92 × 92 units, anchors `n`, `s`, `w`, `e`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show stacked layers of a system or a model.\n\nColour slot **step**, drawn 92 × 92 units, anchors `n`, `s`, `w`, `e`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `top` on the top layer, `middle` on the middle layer, `bottom` on the bottom layer. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -777,6 +874,23 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "top": {
+                                        "_text": "1"
+                                      },
+                                      "middle": {
+                                        "_text": "2"
+                                      },
+                                      "bottom": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -810,7 +924,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show layers nested inside each other.\n\nColour slot **step**, drawn 92 × 92 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show layers nested inside each other.\n\nColour slot **step**, drawn 92 × 92 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `outer` on the outer layer, `middle` on the middle layer, `core` on the core. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -838,6 +952,23 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "outer": {
+                                        "_text": "1"
+                                      },
+                                      "middle": {
+                                        "_text": "2"
+                                      },
+                                      "core": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -871,7 +1002,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.infographic.children.content.children.details.children.about._text",
-                          "value": "Show steps rising toward a goal.\n\nColour slot **step**, drawn 100 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show steps rising toward a goal.\n\nColour slot **step**, drawn 100 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `stepA` on the first step, `stepB` on the second step, `stepC` on the top step. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -880,10 +1011,10 @@
                         "component": "drawing",
                         "_title": "Staircase",
                         "viewBox": {
-                          "x": -60,
-                          "y": -48,
-                          "width": 120,
-                          "height": 96
+                          "x": -68,
+                          "y": -58,
+                          "width": 136,
+                          "height": 116
                         },
                         "theme": {
                           "drawing": {
@@ -899,6 +1030,23 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "stepA": {
+                                        "_text": "1"
+                                      },
+                                      "stepB": {
+                                        "_text": "2"
+                                      },
+                                      "stepC": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -1570,7 +1718,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.pictogram.children.content.children.details.children.about._text",
-                          "value": "Show growth as three rising bars.\n\nColour slot **data**, drawn 88 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show growth as three rising bars.\n\nColour slot **data**, drawn 88 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `barA` on the first bar, `barB` on the second bar, `barC` on the third bar. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -1579,10 +1727,10 @@
                         "component": "drawing",
                         "_title": "Bar chart",
                         "viewBox": {
-                          "x": -60,
-                          "y": -46,
-                          "width": 120,
-                          "height": 92
+                          "x": -62,
+                          "y": -56,
+                          "width": 124,
+                          "height": 112
                         },
                         "theme": {
                           "drawing": {
@@ -1598,6 +1746,23 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "barA": {
+                                        "_text": "1"
+                                      },
+                                      "barB": {
+                                        "_text": "2"
+                                      },
+                                      "barC": {
+                                        "_text": "3"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }
@@ -2119,7 +2284,7 @@
                         {
                           "command": "set",
                           "target": "$.screens.pictogram.children.content.children.details.children.about._text",
-                          "value": "Show parts that fit together or a solution.\n\nColour slot **data**, drawn 100 × 76 units, anchors `n`, `s`, `w`, `e`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                          "value": "Show parts that fit together or a solution.\n\nColour slot **data**, drawn 100 × 76 units, anchors `n`, `s`, `w`, `e`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `pieceA` on the left piece, `pieceB` on the right piece. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                         }
                       ]
                     },
@@ -2147,6 +2312,20 @@
                             "children": {
                               "label": {
                                 "_text": ""
+                              },
+                              "body": {
+                                "children": {
+                                  "texts": {
+                                    "children": {
+                                      "pieceA": {
+                                        "_text": "1"
+                                      },
+                                      "pieceB": {
+                                        "_text": "2"
+                                      }
+                                    }
+                                  }
+                                }
                               }
                             }
                           }

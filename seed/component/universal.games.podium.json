@@ -158,6 +158,65 @@
             "fill": "{diagram.fixture.fill3}",
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "first": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -15,
+                    -16
+                  ],
+                  [
+                    15,
+                    36
+                  ]
+                ],
+                "place": "bottom",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.fixture.text}"
+              },
+              "second": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -45,
+                    2
+                  ],
+                  [
+                    -15,
+                    36
+                  ]
+                ],
+                "place": "bottom",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.fixture.text}"
+              },
+              "third": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    15,
+                    12
+                  ],
+                  [
+                    45,
+                    36
+                  ]
+                ],
+                "place": "bottom",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.fixture.text}"
+              }
+            }
           }
         }
       },
@@ -210,6 +269,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.first._text",
+      "description": "The text on first place; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.first.place",
+      "description": "Where the text on first place sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.second._text",
+      "description": "The text on second place; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.second.place",
+      "description": "Where the text on second place sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.third._text",
+      "description": "The text on third place; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.third.place",
+      "description": "Where the text on third place sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Game podium: show a winners' podium for first, second and third",
@@ -220,7 +303,7 @@
     "draw dice, cards, chess pieces and balls"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:b396775388d5123032070b5a9586317c928b63e9b290a33d52ecca3d4b4bfd08"
+    "version": "1.1.0",
+    "hash": "sha256:6d4aa5db1f6a6fdba42264ceb2a9ba1ac0e18c3d94d521b206a45c8b56cba166"
   }
 }

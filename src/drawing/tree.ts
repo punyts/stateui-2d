@@ -111,7 +111,7 @@ export const SHAPE_PROPERTIES: Readonly<Record<ShapeKind, readonly string[]>> = 
         polyline: ['points'],
         polygon: ['points'],
         path: ['d'],
-        drawText: ['_text', 'anchor', 'baseline', 'font', 'fontSize', 'weight'],
+        drawText: ['_text', 'anchor', 'baseline', 'box', 'place', 'font', 'fontSize', 'weight'],
         drawImage: ['src', 'raster', 'width', 'height', 'fit'],
         drawGroup: ['anchors', 'arrange'],
         drawRepeat: ['records'],

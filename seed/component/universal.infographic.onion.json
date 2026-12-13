@@ -57,6 +57,65 @@
             "fill": "{diagram.step.fill3}",
             "stroke": "{diagram.step.stroke3}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "outer": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -45,
+                    -45
+                  ],
+                  [
+                    45,
+                    -19
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "middle": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -45,
+                    -19
+                  ],
+                  [
+                    45,
+                    9
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "core": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -45,
+                    9
+                  ],
+                  [
+                    45,
+                    45
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              }
+            }
           }
         }
       },
@@ -109,6 +168,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.outer._text",
+      "description": "The text on the outer layer; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.outer.place",
+      "description": "Where the text on the outer layer sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.middle._text",
+      "description": "The text on the middle layer; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.middle.place",
+      "description": "Where the text on the middle layer sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.core._text",
+      "description": "The text on the core; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.core.place",
+      "description": "Where the text on the core sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Infographic onion: show layers nested inside each other",
@@ -119,7 +202,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:acb10c045085ad3a15224a84313606747a3cefb78356dad6943b3d716224a22d"
+    "version": "1.1.0",
+    "hash": "sha256:8f373b326e8196a1fa3dceb23009aad0d3a4dd4c4759dbf8ed42d2830b7144ce"
   }
 }

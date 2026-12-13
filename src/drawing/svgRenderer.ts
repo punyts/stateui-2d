@@ -1,5 +1,5 @@
 import { createAnimations } from './animate.js';
-import { FITS, IDENTITY, boundsAt, hitTest, preserveAspectRatioOf, readFit, readViewBox, transformOf } from './geometry.js';
+import { DEFAULT_TEXT_SIZE, FITS, IDENTITY, PLACES, boundsAt, placeOnBox, hitTest, preserveAspectRatioOf, readFit, readViewBox, transformOf } from './geometry.js';
 import type { Bounds, Matrix, ViewBox } from './geometry.js';
 import { createShapeDrag, dragAxes } from './drag.js';
 import { RasterSources, createImageLoader, imageSourceOf, loadImageUrl } from './images.js';
@@ -262,10 +262,13 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
                 break;
             }
             case 'drawText': {
-                put('x', read.number('x'));
-                put('y', read.number('y'));
-                attrs['text-anchor'] = read.word('anchor', ANCHORS) ?? 'start';
-                attrs['dominant-baseline'] = read.word('baseline', BASELINES) ?? 'alphabetic';
+                const box = read.points('box', 2);
+                const place = read.word('place', PLACES);
+                const placed = box !== undefined && place !== undefined ? placeOnBox(box, place, read.number('fontSize', 0) ?? DEFAULT_TEXT_SIZE) : undefined;
+                put('x', placed?.x ?? read.number('x'));
+                put('y', placed?.y ?? read.number('y'));
+                attrs['text-anchor'] = placed?.anchor ?? read.word('anchor', ANCHORS) ?? 'start';
+                attrs['dominant-baseline'] = placed?.baseline ?? read.word('baseline', BASELINES) ?? 'alphabetic';
                 const font = read.fontProperty('font');
                 if (font !== undefined) attrs['font-family'] = `var(${font})`;
                 put('font-size', read.number('fontSize', 0));

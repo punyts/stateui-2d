@@ -66,6 +66,83 @@
             "fill": "{diagram.step.fill}",
             "stroke": "{diagram.step.stroke}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "ringA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -44,
+                    -44
+                  ],
+                  [
+                    44,
+                    -31
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "ringB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -44,
+                    -31
+                  ],
+                  [
+                    44,
+                    -18
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "ringC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -44,
+                    -18
+                  ],
+                  [
+                    44,
+                    -6
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "centre": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -44,
+                    -6
+                  ],
+                  [
+                    44,
+                    6
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              }
+            }
           }
         }
       },
@@ -118,6 +195,38 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.ringA._text",
+      "description": "The text on the outer ring; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.ringA.place",
+      "description": "Where the text on the outer ring sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.ringB._text",
+      "description": "The text on the second ring; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.ringB.place",
+      "description": "Where the text on the second ring sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.ringC._text",
+      "description": "The text on the inner ring; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.ringC.place",
+      "description": "Where the text on the inner ring sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.centre._text",
+      "description": "The text on the centre; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.centre.place",
+      "description": "Where the text on the centre sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Infographic bullseye: show a target or goal as rings",
@@ -128,7 +237,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:30cd3ff811552a67a4d806fb25cab9c00dc74a5607416412d1255f5046c7259b"
+    "version": "1.1.0",
+    "hash": "sha256:ebda783b37b9b676706e64e9254f2d1e7bf610154f0d865f44125d7715d1893b"
   }
 }

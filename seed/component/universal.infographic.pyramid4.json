@@ -122,6 +122,83 @@
             "fill": "{diagram.step.fill}",
             "stroke": "{diagram.step.stroke}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "levelA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -52,
+                    -48
+                  ],
+                  [
+                    52,
+                    -26
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 10,
+                "fill": "{diagram.step.text}"
+              },
+              "levelB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -52,
+                    -23
+                  ],
+                  [
+                    52,
+                    -1
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 10,
+                "fill": "{diagram.step.text}"
+              },
+              "levelC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -52,
+                    1.5
+                  ],
+                  [
+                    52,
+                    23.5
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 10,
+                "fill": "{diagram.step.text}"
+              },
+              "levelD": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -52,
+                    26.5
+                  ],
+                  [
+                    52,
+                    48.5
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 10,
+                "fill": "{diagram.step.text}"
+              }
+            }
           }
         }
       },
@@ -174,6 +251,38 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.levelA._text",
+      "description": "The text on the top level; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.levelA.place",
+      "description": "Where the text on the top level sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.levelB._text",
+      "description": "The text on the second level; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.levelB.place",
+      "description": "Where the text on the second level sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.levelC._text",
+      "description": "The text on the third level; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.levelC.place",
+      "description": "Where the text on the third level sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.levelD._text",
+      "description": "The text on the bottom level; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.levelD.place",
+      "description": "Where the text on the bottom level sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Infographic four levels: show four levels of a hierarchy as a pyramid",
@@ -184,7 +293,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:a024c2e2c4cef5de7d6e83ccc64a74b455ae7eaa1b5683d57f5d0bea13835cca"
+    "version": "1.1.0",
+    "hash": "sha256:af7ae215887feda8acebba961befe6467352f6f5e9ac5483e5539236ebac606e"
   }
 }

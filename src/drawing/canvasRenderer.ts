@@ -1,5 +1,5 @@
 import { createAnimations } from './animate.js';
-import { FITS, IDENTITY, boundsAt, fitViewBox, hitTest, localBounds, multiply, readFit, readViewBox, toDrawing, transformBounds, transformOf } from './geometry.js';
+import { DEFAULT_TEXT_SIZE, FITS, IDENTITY, PLACES, boundsAt, placeOnBox, fitViewBox, hitTest, localBounds, multiply, readFit, readViewBox, toDrawing, transformBounds, transformOf } from './geometry.js';
 import type { Bounds, Fit, Matrix, ViewBox, Viewport } from './geometry.js';
 import { buildPath } from './canvasPath.js';
 import { createShapeDrag, dragAxes } from './drag.js';
@@ -381,12 +381,15 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
             return { kind: 'path', path, closed };
         }
         const text = read.text('_text');
-        const align = ALIGN[read.word('anchor', ANCHORS) ?? 'start'];
-        const baseline = read.word('baseline', BASELINES) ?? 'alphabetic';
-        const fontProperty = read.fontProperty('font');
         const fontSize = read.number('fontSize', 0);
+        const box = read.points('box', 2);
+        const place = read.word('place', PLACES);
+        const placed = box !== undefined && place !== undefined ? placeOnBox(box, place, fontSize ?? DEFAULT_TEXT_SIZE) : undefined;
+        const align = ALIGN[placed?.anchor ?? read.word('anchor', ANCHORS) ?? 'start'];
+        const baseline = placed?.baseline ?? read.word('baseline', BASELINES) ?? 'alphabetic';
+        const fontProperty = read.fontProperty('font');
         const weight = read.number('weight', 100);
-        return { kind: 'text', text, x: read.number('x') ?? 0, y: read.number('y') ?? 0, align, baseline, fontProperty, fontSize, weight };
+        return { kind: 'text', text, x: placed?.x ?? read.number('x') ?? 0, y: placed?.y ?? read.number('y') ?? 0, align, baseline, fontProperty, fontSize, weight };
     };
 
     /** Draws a leaf shape in its own coordinates (its transform already applied) */

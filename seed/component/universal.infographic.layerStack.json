@@ -213,6 +213,65 @@
                 "join": "round"
               }
             }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "top": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -45,
+                    -42
+                  ],
+                  [
+                    45,
+                    1
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "middle": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -45,
+                    1
+                  ],
+                  [
+                    45,
+                    23
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 10,
+                "fill": "{diagram.step.text}"
+              },
+              "bottom": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -45,
+                    23
+                  ],
+                  [
+                    45,
+                    45
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 10,
+                "fill": "{diagram.step.text}"
+              }
+            }
           }
         }
       },
@@ -265,6 +324,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.top._text",
+      "description": "The text on the top layer; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.top.place",
+      "description": "Where the text on the top layer sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.middle._text",
+      "description": "The text on the middle layer; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.middle.place",
+      "description": "Where the text on the middle layer sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.bottom._text",
+      "description": "The text on the bottom layer; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.bottom.place",
+      "description": "Where the text on the bottom layer sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Infographic layer stack: show stacked layers of a system or a model",
@@ -275,7 +358,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:53fd367e1f589a5d352c447214e053bccf3ffed0790b2c845c575e45b4a18c96"
+    "version": "1.1.0",
+    "hash": "sha256:ef99e8d5af8da213ec9e808a7d40c263d429055294b69cb0bc962c1b4cbabb27"
   }
 }

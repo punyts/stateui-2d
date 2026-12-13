@@ -44,6 +44,52 @@ export const DEFAULT_TEXT_SIZE = 16;
 /** The width of one character of `drawText` as a share of its size; nothing reads layout, so text bounds are an estimate */
 export const TEXT_ADVANCE = 0.6;
 
+/** The words a `drawText`'s `place` takes: where the text sits on its `box` */
+export const PLACES = ['center', 'top', 'bottom', 'left', 'right'] as const;
+
+/** The share of its font size a placed text keeps off its box's edge */
+export const PLACE_GAP = 0.4;
+
+/** Where a text sits: its point, which part of the text is at the point across, and which line of it is at the point down */
+export interface TextPosition {
+    readonly x: number;
+    readonly y: number;
+    readonly anchor: 'start' | 'middle' | 'end';
+    readonly baseline: 'alphabetic' | 'middle' | 'hanging';
+}
+
+/**
+ * Where a text with a `box` (two corners) and a `place` sits: centred in the box, or just outside one of its edges, at
+ * that edge's middle, kept off it by `PLACE_GAP` of the font size
+ */
+export function placeOnBox(box: readonly (readonly [number, number])[], place: (typeof PLACES)[number], size: number): TextPosition {
+    const [[x1, y1], [x2, y2]] = box as readonly [readonly [number, number], readonly [number, number]];
+    const left = Math.min(x1, x2);
+    const right = Math.max(x1, x2);
+    const top = Math.min(y1, y2);
+    const bottom = Math.max(y1, y2);
+    const cx = (left + right) / 2;
+    const cy = (top + bottom) / 2;
+    const gap = size * PLACE_GAP;
+    switch (place) {
+        case 'top': return { x: cx, y: top - gap, anchor: 'middle', baseline: 'alphabetic' };
+        case 'bottom': return { x: cx, y: bottom + gap, anchor: 'middle', baseline: 'hanging' };
+        case 'left': return { x: left - gap, y: cy, anchor: 'end', baseline: 'middle' };
+        case 'right': return { x: right + gap, y: cy, anchor: 'start', baseline: 'middle' };
+        default: return { x: cx, y: cy, anchor: 'middle', baseline: 'middle' };
+    }
+}
+
+/** The `box` and `place` of a `drawText` as its position, or undefined when either is missing or unusable */
+export function placedTextOf(shape: ShapeTree, size: number): TextPosition | undefined {
+    const place = shape.properties.place;
+    if (typeof place !== 'string' || !(PLACES as readonly string[]).includes(place)) return undefined;
+    const box = shape.properties.box;
+    if (!Array.isArray(box) || box.length !== 2) return undefined;
+    const corners = pointsOf({ ...shape, properties: { points: box } } as ShapeTree);
+    return corners.length === 2 ? placeOnBox(corners, place as (typeof PLACES)[number], size) : undefined;
+}
+
 /** The kinds whose `x` and `y` are their own position, not a transform offset */
 const POSITIONED: ReadonlySet<ShapeKind> = new Set(['rect', 'drawText', 'drawImage']);
 
@@ -229,15 +275,16 @@ export function transformBounds(m: Matrix, box: Bounds): Bounds {
     ])!;
 }
 
-/** The box of a `drawText`, estimated from its text length, `fontSize`, `anchor` (`start`, `middle`, `end`) and `baseline` */
+/** The box of a `drawText`, estimated from its text length, `fontSize`, `anchor` (`start`, `middle`, `end`) and `baseline`, or from its `box` and `place` */
 function textBounds(shape: ShapeTree): Bounds {
     const size = sizeOf(shape, 'fontSize') ?? DEFAULT_TEXT_SIZE;
     const text = shape.properties._text;
     const width = (typeof text === 'string' ? text.length : 0) * size * TEXT_ADVANCE;
-    const anchor = shape.properties.anchor;
-    const baseline = shape.properties.baseline;
-    const x = numberOf(shape, 'x') - (anchor === 'middle' ? width / 2 : anchor === 'end' ? width : 0);
-    const top = numberOf(shape, 'y') - (baseline === 'hanging' ? 0 : baseline === 'middle' ? size / 2 : size * 0.8);
+    const placed = placedTextOf(shape, size);
+    const anchor = placed?.anchor ?? shape.properties.anchor;
+    const baseline = placed?.baseline ?? shape.properties.baseline;
+    const x = (placed?.x ?? numberOf(shape, 'x')) - (anchor === 'middle' ? width / 2 : anchor === 'end' ? width : 0);
+    const top = (placed?.y ?? numberOf(shape, 'y')) - (baseline === 'hanging' ? 0 : baseline === 'middle' ? size / 2 : size * 0.8);
     return { x, y: top, width, height: size };
 }
 

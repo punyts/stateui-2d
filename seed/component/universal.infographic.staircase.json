@@ -60,6 +60,65 @@
             "fill": "{diagram.step.fill3}",
             "stroke": "{diagram.step.stroke3}",
             "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "stepA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -49,
+                    14
+                  ],
+                  [
+                    -17,
+                    40
+                  ]
+                ],
+                "place": "top",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "stepB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -16,
+                    -12
+                  ],
+                  [
+                    16,
+                    40
+                  ]
+                ],
+                "place": "top",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "stepC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    17,
+                    -38
+                  ],
+                  [
+                    49,
+                    40
+                  ]
+                ],
+                "place": "top",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              }
+            }
           }
         }
       },
@@ -112,6 +171,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.texts.children.stepA._text",
+      "description": "The text on the first step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepA.place",
+      "description": "Where the text on the first step sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stepB._text",
+      "description": "The text on the second step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepB.place",
+      "description": "Where the text on the second step sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stepC._text",
+      "description": "The text on the top step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepC.place",
+      "description": "Where the text on the top step sits: center, or just outside its top, bottom, left or right"
     }
   ],
   "summary": "Infographic staircase: show steps rising toward a goal",
@@ -122,7 +205,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:ea0eed7f58dd057d8e92ae34bf041f9a25ef5e71e2fbdada65b61701375bf8ed"
+    "version": "1.1.0",
+    "hash": "sha256:1eb8d9f42c4bcace979748d88ce546d0446944058dcac54d8e1c58487b719f4a"
   }
 }
