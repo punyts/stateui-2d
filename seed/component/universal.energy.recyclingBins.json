@@ -37,14 +37,18 @@
             "d": "M -45 -18 L -19 -18 L -21 34 L -43 34 Z M -13 -18 L 13 -18 L 11 34 L -11 34 Z M 19 -18 L 45 -18 L 43 34 L 21 34 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "lids": {
             "component": "path",
             "d": "M -47 -24 L -17 -24 L -17 -18 L -47 -18 Z M -15 -24 L 15 -24 L 15 -18 L -15 -18 Z M 17 -24 L 47 -24 L 47 -18 L 17 -18 Z M -36 -24 L -36 -28 L -28 -28 L -28 -24 M -4 -24 L -4 -28 L 4 -28 L 4 -24 M 28 -24 L 28 -28 L 36 -28 L 36 -24",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#15803d",
+            "ownStroke": "#166534"
           },
           "marks": {
             "component": "path",
@@ -53,7 +57,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#ffffff"
           }
         }
       },
@@ -120,6 +125,30 @@
       "description": "A line colour of the marks part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lids.ownFill",
+      "description": "The own fill of the lids part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lids.ownStroke",
+      "description": "The own line colour of the lids part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.ownStroke",
+      "description": "The own line colour of the marks part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -140,7 +169,7 @@
     "illustrate renewable energy and recycling"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:1027eb58e4f8d3a62e5e17d62b817ed38da78dc2c289fc782a05a8a4ae1f3d48"
+    "version": "1.2.0",
+    "hash": "sha256:6bf00a900dc9a3a915e277f96a656142d39cf9f7b09c371f6052fcf3631da024"
   }
 }

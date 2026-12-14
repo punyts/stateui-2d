@@ -39,14 +39,17 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 2.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#94a3b8"
           },
           "outline": {
             "component": "path",
             "d": "M -32 -16 Q 0 -26 32 -16 L 33 12 Q 0 28 -33 12 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#7dd3fc",
+            "ownStroke": "#0284c7"
           },
           "pleats": {
             "component": "path",
@@ -55,7 +58,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#0284c7"
           },
           "wire": {
             "component": "path",
@@ -64,7 +68,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 3,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#64748b"
           }
         }
       },
@@ -131,6 +136,30 @@
       "description": "A line colour of the wire part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.loops.ownStroke",
+      "description": "The own line colour of the loops part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pleats.ownStroke",
+      "description": "The own line colour of the pleats part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wire.ownStroke",
+      "description": "The own line colour of the wire part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -151,7 +180,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:850f369d75e3b31f15c46aff56d202e2ed6be88ab57228eaf772a680bc1af870"
+    "version": "1.2.0",
+    "hash": "sha256:b63ab5d0acb9acbc7e1b0d7136d2721ff71d0a161af81af0e7abd9623d1682e9"
   }
 }

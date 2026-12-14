@@ -50,7 +50,9 @@
             ],
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f59e0b",
+            "ownStroke": "#b45309"
           },
           "waffle": {
             "component": "path",
@@ -59,14 +61,17 @@
             "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#b45309"
           },
           "scoop": {
             "component": "path",
             "d": "M -20 -4 C -27 -4 -27 -15 -20 -17 C -21 -38 21 -38 20 -17 C 27 -15 27 -4 20 -4 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f9a8d4",
+            "ownStroke": "#db2777"
           },
           "sprinkles": {
             "component": "path",
@@ -75,7 +80,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#7c3aed"
           }
         }
       },
@@ -146,6 +152,34 @@
       "description": "A line colour of the sprinkles part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.waffle.ownStroke",
+      "description": "The own line colour of the waffle part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.scoop.ownFill",
+      "description": "The own fill of the scoop part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.scoop.ownStroke",
+      "description": "The own line colour of the scoop part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sprinkles.ownStroke",
+      "description": "The own line colour of the sprinkles part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -166,7 +200,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b316ae1e57dfb8b9fb9f5991f54655cdf5ba2ff06ffa128b6d12f66a54e33af6"
+    "version": "1.2.0",
+    "hash": "sha256:b8dd71312995f875554422b9a6ec86b1ca4d09faa010c8d97dc3ceeb73f91336"
   }
 }

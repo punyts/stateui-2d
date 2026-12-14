@@ -47,7 +47,9 @@
                 "d": "M 0 -14 L -26 -14 A 14 14 0 0 0 -26 14 L 0 14 Z",
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               }
             }
           },
@@ -66,7 +68,9 @@
                 "d": "M 0 -14 L 26 -14 A 14 14 0 0 1 26 14 L 0 14 Z",
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#94a3b8"
               }
             }
           },
@@ -87,7 +91,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 2.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#fecaca"
               }
             }
           }
@@ -164,6 +169,30 @@
       "description": "A line colour of the shine part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.left.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.left.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.other.children.right.ownFill",
+      "description": "The own fill of the other part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.other.children.right.ownStroke",
+      "description": "The own line colour of the other part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.children.stroke.ownStroke",
+      "description": "The own line colour of the shine part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -184,7 +213,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:529a553a054d1f92296d2de6c091b8300fc7e23443e84f82b0c3e1e77fa202cc"
+    "version": "1.3.0",
+    "hash": "sha256:10da89e781932fde4463a8807ecb256101569294eb1c059211b3d00884eebd23"
   }
 }

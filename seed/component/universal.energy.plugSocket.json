@@ -41,7 +41,9 @@
             "radius": 12,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f8fafc",
+            "ownStroke": "#94a3b8"
           },
           "face": {
             "component": "circle",
@@ -50,7 +52,9 @@
             "r": 27,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#94a3b8"
           },
           "holes": {
             "component": "drawGroup",
@@ -66,7 +70,8 @@
                 "radius": 2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "right": {
                 "component": "rect",
@@ -77,14 +82,16 @@
                 "radius": 2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "ground": {
                 "component": "path",
                 "d": "M -4 16 L -4 12 A 4 4 0 0 1 4 12 L 4 16 Z",
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               }
             }
           }
@@ -161,6 +168,38 @@
       "description": "A fill of the holes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.ownFill",
+      "description": "The own fill of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.ownStroke",
+      "description": "The own line colour of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.left.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.right.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.ground.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -181,7 +220,7 @@
     "illustrate renewable energy and recycling"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:776fe6d21e76cb27b5a7cfcb9570c39d4e7ab468dd77f838caaad5b13855d61d"
+    "version": "1.2.0",
+    "hash": "sha256:3c2461f0e36fa41d46898a51faf7072acab419044000c3814d9687a3ce57c4db"
   }
 }

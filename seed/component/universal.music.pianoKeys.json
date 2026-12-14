@@ -41,7 +41,9 @@
             "radius": 3,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#374151"
           },
           "white": {
             "component": "path",
@@ -50,7 +52,8 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#6b7280"
           },
           "black": {
             "component": "drawGroup",
@@ -66,7 +69,8 @@
                 "radius": 1,
                 "fill": "{diagram.system.stroke2}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#111827"
               },
               "b": {
                 "component": "rect",
@@ -77,7 +81,8 @@
                 "radius": 1,
                 "fill": "{diagram.system.stroke2}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#111827"
               },
               "c": {
                 "component": "rect",
@@ -88,7 +93,8 @@
                 "radius": 1,
                 "fill": "{diagram.system.stroke2}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#111827"
               },
               "d": {
                 "component": "rect",
@@ -99,7 +105,8 @@
                 "radius": 1,
                 "fill": "{diagram.system.stroke2}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#111827"
               },
               "e": {
                 "component": "rect",
@@ -110,7 +117,8 @@
                 "radius": 1,
                 "fill": "{diagram.system.stroke2}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#111827"
               }
             }
           }
@@ -191,6 +199,42 @@
       "description": "A fill of the black part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.white.ownStroke",
+      "description": "The own line colour of the white part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.black.children.a.ownFill",
+      "description": "The own fill of the black part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.black.children.b.ownFill",
+      "description": "The own fill of the black part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.black.children.c.ownFill",
+      "description": "The own fill of the black part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.black.children.d.ownFill",
+      "description": "The own fill of the black part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.black.children.e.ownFill",
+      "description": "The own fill of the black part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -211,7 +255,7 @@
     "illustrate a concert, a playlist or a film night"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:a0493c5ccb6852d0c15dcb16f6b71be2d092f82f9564acf0ba1d33a96460c40c"
+    "version": "1.2.0",
+    "hash": "sha256:cf6b4cf8270a22b32f7696c93b765b280d0abfcf920dda18765b0e69524ebb48"
   }
 }

@@ -59,14 +59,18 @@
                 ],
                 "fill": "{diagram.event.fill}",
                 "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f97316",
+                "ownStroke": "#c2410c"
               },
               "body": {
                 "component": "path",
                 "d": "M -28 0 C -16 -22 18 -24 32 0 C 18 24 -16 22 -28 0 Z",
                 "fill": "{diagram.event.fill}",
                 "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f97316",
+                "ownStroke": "#c2410c"
               }
             }
           },
@@ -80,14 +84,18 @@
                 "d": "M -8 -16 C -2 -26 10 -26 14 -17 Z",
                 "fill": "{diagram.event.fill2}",
                 "stroke": "{diagram.event.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fb923c",
+                "ownStroke": "#c2410c"
               },
               "bottom": {
                 "component": "path",
                 "d": "M -8 15 C -4 23 4 24 8 16 Z",
                 "fill": "{diagram.event.fill2}",
                 "stroke": "{diagram.event.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fb923c",
+                "ownStroke": "#c2410c"
               }
             }
           },
@@ -103,7 +111,8 @@
                 "stroke": "{diagram.event.stroke3}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#c2410c"
               },
               "eye": {
                 "component": "circle",
@@ -112,7 +121,9 @@
                 "r": 4,
                 "fill": "{diagram.event.fill3}",
                 "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#c2410c"
               },
               "pupil": {
                 "component": "circle",
@@ -121,7 +132,8 @@
                 "r": 2,
                 "fill": "{diagram.event.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#111827"
               }
             }
           }
@@ -226,6 +238,58 @@
       "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.tail.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.tail.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.body.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.body.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fins.children.top.ownFill",
+      "description": "The own fill of the fins part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fins.children.top.ownStroke",
+      "description": "The own line colour of the fins part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fins.children.bottom.ownFill",
+      "description": "The own fill of the fins part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fins.children.bottom.ownStroke",
+      "description": "The own line colour of the fins part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.gill.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.eye.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.eye.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.pupil.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -246,7 +310,7 @@
     "add a friendly animal picture to a page"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:7aa96e570ab350aaae35273aee9ced56851c5bc80afc01a657b5ab0e3ba226cd"
+    "version": "1.2.0",
+    "hash": "sha256:e26ca8b53a19e893197464ef7f6e223cb4f888dd35d7c4909557f14b8285ddd6"
   }
 }

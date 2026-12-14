@@ -56,7 +56,9 @@
                     "radius": 4.5,
                     "fill": "{diagram.actor.fill}",
                     "stroke": "{diagram.actor.stroke}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#e0a774",
+                    "ownStroke": "#9c6338"
                   }
                 }
               },
@@ -69,7 +71,9 @@
                 "radius": 4,
                 "fill": "{diagram.actor.fill}",
                 "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e0a774",
+                "ownStroke": "#9c6338"
               },
               "middle": {
                 "component": "rect",
@@ -80,7 +84,9 @@
                 "radius": 4,
                 "fill": "{diagram.actor.fill}",
                 "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e0a774",
+                "ownStroke": "#9c6338"
               },
               "ring": {
                 "component": "rect",
@@ -91,7 +97,9 @@
                 "radius": 4,
                 "fill": "{diagram.actor.fill}",
                 "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e0a774",
+                "ownStroke": "#9c6338"
               },
               "little": {
                 "component": "rect",
@@ -102,7 +110,9 @@
                 "radius": 3.5,
                 "fill": "{diagram.actor.fill}",
                 "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e0a774",
+                "ownStroke": "#9c6338"
               },
               "palm": {
                 "component": "rect",
@@ -113,7 +123,9 @@
                 "radius": 10,
                 "fill": "{diagram.actor.fill}",
                 "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e0a774",
+                "ownStroke": "#9c6338"
               }
             }
           },
@@ -126,7 +138,9 @@
             "radius": 2,
             "fill": "{diagram.actor.fill2}",
             "stroke": "{diagram.actor.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#2563eb",
+            "ownStroke": "#1e3a8a"
           },
           "motion": {
             "component": "path",
@@ -135,7 +149,8 @@
             "stroke": "{diagram.actor.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#64748b"
           }
         }
       },
@@ -250,6 +265,70 @@
       "description": "A line colour of the motion part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.thumb.children.finger.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.thumb.children.finger.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.index.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.index.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.middle.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.middle.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.ring.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.ring.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.little.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.little.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.palm.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.palm.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cuff.ownFill",
+      "description": "The own fill of the cuff part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cuff.ownStroke",
+      "description": "The own line colour of the cuff part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.motion.ownStroke",
+      "description": "The own line colour of the motion part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -270,7 +349,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:ccaaf4770a9d32ab45e78a40409cc9401cb4b7fbef2c11801ea8da5fa3d9691d"
+    "version": "1.2.0",
+    "hash": "sha256:f3fd5b92897abeb9d86a3261bb6ec8a514fe3a8109218c0924c88ab2f63de5af"
   }
 }

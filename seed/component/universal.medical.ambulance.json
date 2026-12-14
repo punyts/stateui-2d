@@ -37,7 +37,9 @@
             "d": "M -46 17 L -46 -21 Q -46 -25 -42 -25 L 10 -25 Q 14 -25 14 -21 L 14 -9 L 30 -9 L 46 7 L 46 17 Q 46 21 42 21 L -42 21 Q -46 21 -46 17 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#64748b"
           },
           "stripe": {
             "component": "rect",
@@ -47,7 +49,9 @@
             "height": 6,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#b91c1c"
           },
           "window": {
             "component": "polygon",
@@ -71,7 +75,9 @@
             ],
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#bae6fd",
+            "ownStroke": "#0369a1"
           },
           "beacon": {
             "component": "rect",
@@ -82,7 +88,9 @@
             "radius": 1.5,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1d4ed8"
           },
           "wheels": {
             "component": "drawGroup",
@@ -96,7 +104,9 @@
                 "r": 9,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "front": {
                 "component": "circle",
@@ -105,7 +115,9 @@
                 "r": 9,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "rearHub": {
                 "component": "circle",
@@ -114,7 +126,9 @@
                 "r": 3,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#cbd5e1",
+                "ownStroke": "#64748b"
               },
               "frontHub": {
                 "component": "circle",
@@ -123,7 +137,9 @@
                 "r": 3,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#cbd5e1",
+                "ownStroke": "#64748b"
               }
             }
           }
@@ -236,6 +252,74 @@
       "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stripe.ownFill",
+      "description": "The own fill of the stripe part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stripe.ownStroke",
+      "description": "The own line colour of the stripe part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.window.ownFill",
+      "description": "The own fill of the window part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.window.ownStroke",
+      "description": "The own line colour of the window part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.beacon.ownFill",
+      "description": "The own fill of the beacon part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.beacon.ownStroke",
+      "description": "The own line colour of the beacon part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rear.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rear.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.front.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.front.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rearHub.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rearHub.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.frontHub.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.frontHub.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -256,7 +340,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:6097f7da3009a09200b4c9fe952a144a9fb750892b0181d9222e228691fb6e7e"
+    "version": "1.2.0",
+    "hash": "sha256:3185a273c8de7cdf2199d079e791ea1e677444f9b1acfd15c6c81b709a987dc3"
   }
 }

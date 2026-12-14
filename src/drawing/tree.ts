@@ -75,6 +75,12 @@ export interface ReadShapeTreeOptions {
 const SHARED_PROPERTIES = [
     'fill',
     'stroke',
+    'ownFill',
+    'ownStroke',
+    'pattern',
+    'patternColor',
+    'ownPatternColor',
+    'patternSize',
     'strokeWidth',
     'opacity',
     'dash',
@@ -88,6 +94,7 @@ const SHARED_PROPERTIES = [
     'effect',
     'effectColor',
     'shading',
+    'colors',
     'interactive',
     '_label',
     'draggable',
@@ -99,7 +106,7 @@ const SHARED_PROPERTIES = [
 ] as const;
 
 /** The shared properties a connector declares: the paint and interaction partials and `hidden`; a connector has no transform or motion */
-const CONNECTOR_SHARED = ['fill', 'stroke', 'strokeWidth', 'opacity', 'dash', 'cap', 'join', 'interactive', '_label', 'draggable', 'bounds', 'step', 'hidden'] as const;
+const CONNECTOR_SHARED = ['fill', 'stroke', 'ownFill', 'ownStroke', 'pattern', 'patternColor', 'ownPatternColor', 'patternSize', 'strokeWidth', 'opacity', 'dash', 'cap', 'join', 'interactive', '_label', 'draggable', 'bounds', 'step', 'hidden'] as const;
 
 /**
  * The properties each 2D shape declares (its own and the partials'), node slots (`clip`, `row`) left out. A test

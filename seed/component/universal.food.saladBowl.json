@@ -37,7 +37,9 @@
             "d": "M -36 0 C -42 -12 -32 -20 -24 -14 C -24 -28 -8 -30 -4 -20 C 0 -32 20 -30 18 -16 C 28 -22 40 -14 36 0 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "tomatoes": {
             "component": "drawGroup",
@@ -51,7 +53,9 @@
                 "r": 5.5,
                 "fill": "{diagram.fixture.fill3}",
                 "stroke": "{diagram.fixture.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               },
               "right": {
                 "component": "circle",
@@ -60,7 +64,9 @@
                 "r": 5,
                 "fill": "{diagram.fixture.fill3}",
                 "stroke": "{diagram.fixture.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               },
               "leaf": {
                 "component": "path",
@@ -69,7 +75,8 @@
                 "stroke": "{diagram.fixture.stroke3}",
                 "strokeWidth": 2,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#15803d"
               }
             }
           },
@@ -78,7 +85,9 @@
             "d": "M -42 -3 L 42 -3 C 42 17 24 27 0 27 C -24 27 -42 17 -42 -3 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#d97706",
+            "ownStroke": "#92400e"
           },
           "base": {
             "component": "rect",
@@ -89,7 +98,9 @@
             "radius": 1.5,
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#b45309",
+            "ownStroke": "#78350f"
           }
         }
       },
@@ -180,6 +191,54 @@
       "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.greens.ownFill",
+      "description": "The own fill of the greens part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.greens.ownStroke",
+      "description": "The own line colour of the greens part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tomatoes.children.left.ownFill",
+      "description": "The own fill of the tomatoes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tomatoes.children.left.ownStroke",
+      "description": "The own line colour of the tomatoes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tomatoes.children.right.ownFill",
+      "description": "The own fill of the tomatoes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tomatoes.children.right.ownStroke",
+      "description": "The own line colour of the tomatoes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tomatoes.children.leaf.ownStroke",
+      "description": "The own line colour of the tomatoes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownFill",
+      "description": "The own fill of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownStroke",
+      "description": "The own line colour of the base part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -200,7 +259,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:e2a0c988e5f4b15ca47064ade6551a500cda03aacbff2c7d919a1792cace62dd"
+    "version": "1.2.0",
+    "hash": "sha256:6c75da5a2cb437c3663f42ebab872c2120fe9184acd51e4691a6d48180d037e2"
   }
 }

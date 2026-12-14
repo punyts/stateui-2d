@@ -40,7 +40,9 @@
             "height": 16,
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#b91c1c",
+            "ownStroke": "#7f1d1d"
           },
           "outline": {
             "component": "rect",
@@ -50,7 +52,9 @@
             "height": 40,
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fde68a",
+            "ownStroke": "#b45309"
           },
           "roof": {
             "component": "polygon",
@@ -70,14 +74,18 @@
             ],
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "windows": {
             "component": "path",
             "d": "M -20 4 L -8 4 L -8 16 L -20 16 Z M -14 4 L -14 16 M -20 10 L -8 10",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#bae6fd",
+            "ownStroke": "#0369a1"
           },
           "door": {
             "component": "rect",
@@ -87,7 +95,9 @@
             "height": 20,
             "fill": "{diagram.fixture.fill3}",
             "stroke": "{diagram.fixture.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#92400e",
+            "ownStroke": "#78350f"
           }
         }
       },
@@ -174,6 +184,50 @@
       "description": "A line colour of the door part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.chimney.ownFill",
+      "description": "The own fill of the chimney part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.chimney.ownStroke",
+      "description": "The own line colour of the chimney part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.ownFill",
+      "description": "The own fill of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.ownStroke",
+      "description": "The own line colour of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.door.ownFill",
+      "description": "The own fill of the door part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.door.ownStroke",
+      "description": "The own line colour of the door part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -194,7 +248,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:46e81425c95540c230a305be685fb9c5ad104fdaf4c0dc1a513d332d766aeea4"
+    "version": "1.2.0",
+    "hash": "sha256:6061cf0ac79791976478be59e5c2a0153d3b37edb8c78d578fe43ea4dbd31cd7"
   }
 }

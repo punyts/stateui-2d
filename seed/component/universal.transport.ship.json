@@ -54,28 +54,36 @@
             ],
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#b91c1c"
           },
           "cabins": {
             "component": "path",
             "d": "M -32 6 L -32 -8 L 22 -8 L 22 6 Z M -22 -8 L -22 -19 L 12 -19 L 12 -8 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f8fafc",
+            "ownStroke": "#64748b"
           },
           "outline": {
             "component": "path",
             "d": "M -52 6 L 52 6 L 42 24 L -44 24 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#2563eb",
+            "ownStroke": "#1e3a8a"
           },
           "windows": {
             "component": "path",
             "d": "M -26 -4 L -20 -4 L -20 1 L -26 1 Z M -14 -4 L -8 -4 L -8 1 L -14 1 Z M -2 -4 L 4 -4 L 4 1 L -2 1 Z M 10 -4 L 16 -4 L 16 1 L 10 1 Z M -36 13 A 2.5 2.5 0 1 1 -31 13 A 2.5 2.5 0 1 1 -36 13 Z M -16 13 A 2.5 2.5 0 1 1 -11 13 A 2.5 2.5 0 1 1 -16 13 Z M 4 13 A 2.5 2.5 0 1 1 9 13 A 2.5 2.5 0 1 1 4 13 Z M 24 13 A 2.5 2.5 0 1 1 29 13 A 2.5 2.5 0 1 1 24 13 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#bae6fd",
+            "ownStroke": "#0369a1"
           },
           "waves": {
             "component": "path",
@@ -84,7 +92,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#0ea5e9"
           }
         }
       },
@@ -167,6 +176,46 @@
       "description": "A line colour of the waves part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.funnel.ownFill",
+      "description": "The own fill of the funnel part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.funnel.ownStroke",
+      "description": "The own line colour of the funnel part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cabins.ownFill",
+      "description": "The own fill of the cabins part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cabins.ownStroke",
+      "description": "The own line colour of the cabins part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.waves.ownStroke",
+      "description": "The own line colour of the waves part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -187,7 +236,7 @@
     "draw cars, trucks, trains, planes and boats"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:84e08086167019eb422c8aa2b0592ba1fa50778eed4efc4d91198988764381e3"
+    "version": "1.2.0",
+    "hash": "sha256:0390c1a63e38846c93fb8698c6892f3a1e0d08098a9ff746d53885f5b71aea14"
   }
 }

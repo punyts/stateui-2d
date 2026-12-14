@@ -41,7 +41,9 @@
             "radius": 2,
             "fill": "{diagram.actor.fill2}",
             "stroke": "{diagram.actor.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "outline": {
             "component": "drawGroup",
@@ -57,7 +59,9 @@
                 "radius": 4.5,
                 "fill": "{diagram.actor.fill}",
                 "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#c68642",
+                "ownStroke": "#87562a"
               },
               "fist": {
                 "component": "rect",
@@ -68,7 +72,9 @@
                 "radius": 9,
                 "fill": "{diagram.actor.fill}",
                 "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#c68642",
+                "ownStroke": "#87562a"
               },
               "thumb": {
                 "component": "rect",
@@ -79,7 +85,9 @@
                 "radius": 4,
                 "fill": "{diagram.actor.fill}",
                 "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#c68642",
+                "ownStroke": "#87562a"
               }
             }
           },
@@ -90,7 +98,8 @@
             "stroke": "{diagram.actor.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#87562a"
           }
         }
       },
@@ -181,6 +190,46 @@
       "description": "A line colour of the folds part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.cuff.ownFill",
+      "description": "The own fill of the cuff part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cuff.ownStroke",
+      "description": "The own line colour of the cuff part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.index.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.index.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.fist.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.fist.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.thumb.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.thumb.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.folds.ownStroke",
+      "description": "The own line colour of the folds part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -201,7 +250,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:8f9420f87f03179a170f1615bd021f0784d046077e82976dcc7dcf027d2bd673"
+    "version": "1.2.0",
+    "hash": "sha256:900abde79884382c3ff30f379897d9282e1d5f67ab0d8189f9f27cc750360126"
   }
 }

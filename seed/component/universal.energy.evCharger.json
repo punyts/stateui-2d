@@ -41,7 +41,9 @@
             "radius": 6,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "screen": {
             "component": "rect",
@@ -52,7 +54,9 @@
             "radius": 2,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#1e3a8a",
+            "ownStroke": "#14532d"
           },
           "bolt": {
             "component": "polygon",
@@ -84,7 +88,8 @@
             ],
             "fill": "{diagram.system.stroke3}",
             "stroke": "transparent",
-            "strokeWidth": 0
+            "strokeWidth": 0,
+            "ownFill": "#facc15"
           },
           "cable": {
             "component": "path",
@@ -93,14 +98,17 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 2.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#334155"
           },
           "plug": {
             "component": "path",
             "d": "M 26 4 L 38 4 L 38 -8 Q 38 -14 32 -14 Q 26 -14 26 -8 Z M 30 -14 L 30 -19 M 34 -14 L 34 -19",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
           }
         }
       },
@@ -179,6 +187,42 @@
       "description": "A line colour of the plug part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.screen.ownFill",
+      "description": "The own fill of the screen part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.screen.ownStroke",
+      "description": "The own line colour of the screen part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bolt.ownFill",
+      "description": "The own fill of the bolt part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cable.ownStroke",
+      "description": "The own line colour of the cable part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.plug.ownFill",
+      "description": "The own fill of the plug part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.plug.ownStroke",
+      "description": "The own line colour of the plug part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -199,7 +243,7 @@
     "illustrate renewable energy and recycling"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:77ac5db0572f9bbc3167bbb2192a575854e9bd598ab23c3b43817172b0a6e697"
+    "version": "1.2.0",
+    "hash": "sha256:f60146bce26f732d9bfecfd8c29ba5f659481ce9f794899dde56a69d2bef5447"
   }
 }

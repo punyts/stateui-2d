@@ -41,7 +41,9 @@
             "radius": 6,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f97316",
+            "ownStroke": "#c2410c"
           },
           "cap": {
             "component": "rect",
@@ -52,7 +54,9 @@
             "radius": 3,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#94a3b8"
           },
           "ridges": {
             "component": "path",
@@ -61,7 +65,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#94a3b8"
           },
           "label": {
             "component": "rect",
@@ -71,7 +76,9 @@
             "height": 30,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#c2410c"
           },
           "texts": {
             "component": "drawGroup",
@@ -169,6 +176,38 @@
       "description": "A line colour of the label part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cap.ownFill",
+      "description": "The own fill of the cap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cap.ownStroke",
+      "description": "The own line colour of the cap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ridges.ownStroke",
+      "description": "The own line colour of the ridges part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.label.ownFill",
+      "description": "The own fill of the label part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.label.ownStroke",
+      "description": "The own line colour of the label part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -197,7 +236,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:3a43b6b8e19755f1e76fa18e53550dfb0f28ee66cd97176e1caa759fdcbf34b3"
+    "version": "1.2.0",
+    "hash": "sha256:39b063e4f31f633d99c733b86fc4cd7b75f31af49d65b57009b6a3d6d9cc8167"
   }
 }

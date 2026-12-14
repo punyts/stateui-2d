@@ -39,14 +39,17 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 2.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#15803d"
           },
           "outline": {
             "component": "path",
             "d": "M -26 28 C -36 -10 -2 -40 36 -40 C 38 -2 12 34 -26 28 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "circuit": {
             "component": "path",
@@ -55,7 +58,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#dcfce7"
           },
           "nodes": {
             "component": "drawGroup",
@@ -69,7 +73,9 @@
                 "r": 2.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#15803d"
               },
               "b": {
                 "component": "circle",
@@ -78,7 +84,9 @@
                 "r": 2.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#15803d"
               },
               "c": {
                 "component": "circle",
@@ -87,7 +95,9 @@
                 "r": 2.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#15803d"
               }
             }
           }
@@ -176,6 +186,50 @@
       "description": "A line colour of the nodes part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.stem.ownStroke",
+      "description": "The own line colour of the stem part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.circuit.ownStroke",
+      "description": "The own line colour of the circuit part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.nodes.children.a.ownFill",
+      "description": "The own fill of the nodes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.nodes.children.a.ownStroke",
+      "description": "The own line colour of the nodes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.nodes.children.b.ownFill",
+      "description": "The own fill of the nodes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.nodes.children.b.ownStroke",
+      "description": "The own line colour of the nodes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.nodes.children.c.ownFill",
+      "description": "The own fill of the nodes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.nodes.children.c.ownStroke",
+      "description": "The own line colour of the nodes part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -196,7 +250,7 @@
     "illustrate renewable energy and recycling"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:4c72c6d82484ddfc084f40317051317d2223a3af2bc0e5192bb1a64bd7c68f87"
+    "version": "1.2.0",
+    "hash": "sha256:89b4fae30a6199ba3303d0df9f13ad53134b06f5d46f6e8d5dfad257f8b04072"
   }
 }

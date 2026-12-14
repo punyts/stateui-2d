@@ -39,7 +39,9 @@
             "r": 32,
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f97316",
+            "ownStroke": "#9a3412"
           },
           "seams": {
             "component": "path",
@@ -48,7 +50,8 @@
             "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#7c2d12"
           }
         }
       },
@@ -107,6 +110,22 @@
       "description": "A line colour of the seams part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.seams.ownStroke",
+      "description": "The own line colour of the seams part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -127,7 +146,7 @@
     "draw dice, cards, chess pieces and balls"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:74678b27860e71fbb3c53f271acb41d4356610762f31084357366f46fe54d9cd"
+    "version": "1.2.0",
+    "hash": "sha256:7244e8765fe79d9fbf8d72c6da6003486f3dadad07133009534fd9349f36eafe"
   }
 }

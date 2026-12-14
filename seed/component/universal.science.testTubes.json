@@ -37,21 +37,27 @@
             "d": "M -30 -36 L -30 22 A 6 6 0 0 0 -18 22 L -18 -36 Z M -6 -36 L -6 22 A 6 6 0 0 0 6 22 L 6 -36 Z M 18 -36 L 18 22 A 6 6 0 0 0 30 22 L 30 -36 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e0f2fe",
+            "ownStroke": "#0369a1"
           },
           "liquid": {
             "component": "path",
             "d": "M -30 0 L -18 0 L -18 22 A 6 6 0 0 1 -30 22 Z M -6 10 L 6 10 L 6 22 A 6 6 0 0 1 -6 22 Z M 18 -8 L 30 -8 L 30 22 A 6 6 0 0 1 18 22 Z",
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f43f5e",
+            "ownStroke": "#be123c"
           },
           "outline": {
             "component": "path",
             "d": "M -42 -16 L 42 -16 Q 44 -16 44 -14 L 44 -8 Q 44 -6 42 -6 L -42 -6 Q -44 -6 -44 -8 L -44 -14 Q -44 -16 -42 -16 Z M -40 -6 L -34 -6 L -34 32 L -40 32 Z M 34 -6 L 40 -6 L 40 32 L 34 32 Z M -44 32 L 44 32 Q 46 32 46 34 L 46 38 Q 46 40 44 40 L -44 40 Q -46 40 -46 38 L -46 34 Q -46 32 -44 32 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#d97706",
+            "ownStroke": "#92400e"
           }
         }
       },
@@ -122,6 +128,34 @@
       "description": "A line colour of the liquid part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.tubes.ownFill",
+      "description": "The own fill of the tubes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tubes.ownStroke",
+      "description": "The own line colour of the tubes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.liquid.ownFill",
+      "description": "The own fill of the liquid part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.liquid.ownStroke",
+      "description": "The own line colour of the liquid part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -142,7 +176,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:dc3f09ceb205f02809beabd4b64e47f96602110b25fd7ab8e8936f163ffb7221"
+    "version": "1.2.0",
+    "hash": "sha256:1922a72b0c89e7124b01a9ce83e9af98a2c4554117e6721b609c58e6152f83a5"
   }
 }

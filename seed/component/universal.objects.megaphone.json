@@ -42,7 +42,9 @@
                 "d": "M -14 6 L -10 26 L -3 26 L -5 4 Z",
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#475569",
+                "ownStroke": "#334155"
               },
               "end": {
                 "component": "rect",
@@ -53,7 +55,9 @@
                 "radius": 3,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#475569",
+                "ownStroke": "#334155"
               }
             }
           },
@@ -79,7 +83,9 @@
             ],
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#b91c1c"
           },
           "mouth": {
             "component": "ellipse",
@@ -89,7 +95,9 @@
             "ry": 28,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fca5a5",
+            "ownStroke": "#b91c1c"
           },
           "sound": {
             "component": "path",
@@ -98,7 +106,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#f97316"
           }
         }
       },
@@ -181,6 +190,46 @@
       "description": "A line colour of the sound part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.grip.children.handle.ownFill",
+      "description": "The own fill of the grip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grip.children.handle.ownStroke",
+      "description": "The own line colour of the grip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grip.children.end.ownFill",
+      "description": "The own fill of the grip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grip.children.end.ownStroke",
+      "description": "The own line colour of the grip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mouth.ownFill",
+      "description": "The own fill of the mouth part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mouth.ownStroke",
+      "description": "The own line colour of the mouth part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sound.ownStroke",
+      "description": "The own line colour of the sound part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -201,7 +250,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:7b10dbfbdf012c41e35dfae62a2d845c437397eae7505a9c8eef1653915b0ba9"
+    "version": "1.2.0",
+    "hash": "sha256:835066005d34271710b697253ce7b5768ef318b785e3d7e4746575cb65467e55"
   }
 }

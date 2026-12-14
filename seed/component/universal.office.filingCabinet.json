@@ -41,7 +41,9 @@
             "radius": 3,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#64748b",
+            "ownStroke": "#334155"
           },
           "drawers": {
             "component": "drawGroup",
@@ -57,7 +59,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#94a3b8",
+                "ownStroke": "#334155"
               },
               "db": {
                 "component": "rect",
@@ -68,7 +72,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#94a3b8",
+                "ownStroke": "#334155"
               },
               "dc": {
                 "component": "rect",
@@ -79,7 +85,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#94a3b8",
+                "ownStroke": "#334155"
               }
             }
           },
@@ -97,7 +105,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#475569"
               },
               "hb": {
                 "component": "rect",
@@ -108,7 +118,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#475569"
               },
               "hc": {
                 "component": "rect",
@@ -119,7 +131,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#475569"
               }
             }
           },
@@ -135,7 +149,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 3,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#334155"
               },
               "pb": {
                 "component": "path",
@@ -144,7 +159,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 3,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#334155"
               },
               "pc": {
                 "component": "path",
@@ -153,7 +169,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 3,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#334155"
               }
             }
           },
@@ -329,6 +346,78 @@
       "description": "A line colour of the handles part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.da.ownFill",
+      "description": "The own fill of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.da.ownStroke",
+      "description": "The own line colour of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.db.ownFill",
+      "description": "The own fill of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.db.ownStroke",
+      "description": "The own line colour of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.dc.ownFill",
+      "description": "The own fill of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.dc.ownStroke",
+      "description": "The own line colour of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.ha.ownFill",
+      "description": "The own fill of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.ha.ownStroke",
+      "description": "The own line colour of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.hb.ownFill",
+      "description": "The own fill of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.hb.ownStroke",
+      "description": "The own line colour of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.hc.ownFill",
+      "description": "The own fill of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.hc.ownStroke",
+      "description": "The own line colour of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handles.children.pa.ownStroke",
+      "description": "The own line colour of the handles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handles.children.pb.ownStroke",
+      "description": "The own line colour of the handles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handles.children.pc.ownStroke",
+      "description": "The own line colour of the handles part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -373,7 +462,7 @@
     "draw office clip art for a guide or slide"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:baf6d87bd2b5650d3a94637d9e8ee58e4f0c54456ee69c035ebd8bbb65b6df6f"
+    "version": "1.2.0",
+    "hash": "sha256:d041feb784077ec010e45fdc50ae5ae4459b5f3de21bc7f9978a03dc35f8e3eb"
   }
 }

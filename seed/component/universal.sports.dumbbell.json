@@ -41,7 +41,9 @@
             "radius": 3,
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#9ca3af",
+            "ownStroke": "#4b5563"
           },
           "outline": {
             "component": "drawGroup",
@@ -57,7 +59,9 @@
                 "radius": 3,
                 "fill": "{diagram.fixture.fill}",
                 "stroke": "{diagram.fixture.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#991b1b"
               },
               "outerL": {
                 "component": "rect",
@@ -68,7 +72,9 @@
                 "radius": 3,
                 "fill": "{diagram.fixture.fill}",
                 "stroke": "{diagram.fixture.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#dc2626",
+                "ownStroke": "#991b1b"
               },
               "innerR": {
                 "component": "rect",
@@ -79,7 +85,9 @@
                 "radius": 3,
                 "fill": "{diagram.fixture.fill}",
                 "stroke": "{diagram.fixture.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#991b1b"
               },
               "outerR": {
                 "component": "rect",
@@ -90,7 +98,9 @@
                 "radius": 3,
                 "fill": "{diagram.fixture.fill}",
                 "stroke": "{diagram.fixture.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#dc2626",
+                "ownStroke": "#991b1b"
               }
             }
           },
@@ -101,7 +111,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#6b7280"
           }
         }
       },
@@ -200,6 +211,54 @@
       "description": "A line colour of the grip part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.bar.ownFill",
+      "description": "The own fill of the bar part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bar.ownStroke",
+      "description": "The own line colour of the bar part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.innerL.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.innerL.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.outerL.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.outerL.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.innerR.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.innerR.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.outerR.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.outerR.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grip.ownStroke",
+      "description": "The own line colour of the grip part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -220,7 +279,7 @@
     "illustrate fitness, training or a game"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:73feff4718c6291f3c9acf29d1f67fd7fde52703871c0396da0ab814b9a62658"
+    "version": "1.2.0",
+    "hash": "sha256:04ed82de5bed1b3746107303a980add5ac0142437421add514e80f8ae38df89e"
   }
 }

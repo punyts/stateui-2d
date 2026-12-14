@@ -39,7 +39,9 @@
             "r": 26,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#cbd5e1",
+            "ownStroke": "#334155"
           },
           "rim": {
             "component": "circle",
@@ -50,7 +52,8 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#475569"
           },
           "frame": {
             "component": "path",
@@ -59,7 +62,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 3.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#2563eb"
           },
           "caster": {
             "component": "circle",
@@ -68,7 +72,9 @@
             "r": 6,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
           },
           "hub": {
             "component": "circle",
@@ -77,7 +83,8 @@
             "r": 4,
             "fill": "{diagram.system.stroke3}",
             "stroke": "transparent",
-            "strokeWidth": 0
+            "strokeWidth": 0,
+            "ownFill": "#2563eb"
           }
         }
       },
@@ -152,6 +159,38 @@
       "description": "A fill of the hub part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rim.ownStroke",
+      "description": "The own line colour of the rim part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.frame.ownStroke",
+      "description": "The own line colour of the frame part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.caster.ownFill",
+      "description": "The own fill of the caster part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.caster.ownStroke",
+      "description": "The own line colour of the caster part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hub.ownFill",
+      "description": "The own fill of the hub part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -172,7 +211,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:c1e594e585ed8d381f41c4bdd65f910316d9d6beb49544b3f0d8b1afb3616ec4"
+    "version": "1.2.0",
+    "hash": "sha256:d996e93dc1d26983d574e9d3481dfea2b1f1afb907de9afb91b5994fb0fb0bbe"
   }
 }

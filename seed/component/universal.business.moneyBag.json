@@ -37,14 +37,18 @@
             "d": "M -8 -22 C -30 -8 -32 12 -28 24 C -24 34 24 34 28 24 C 32 12 30 -8 8 -22 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "neck": {
             "component": "path",
             "d": "M -8 -22 L -16 -32 Q -8 -28 0 -33 Q 8 -28 16 -32 L 8 -22 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#16a34a",
+            "ownStroke": "#15803d"
           },
           "tie": {
             "component": "rect",
@@ -55,7 +59,9 @@
             "radius": 2,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f59e0b",
+            "ownStroke": "#b45309"
           },
           "sign": {
             "component": "drawText",
@@ -67,7 +73,8 @@
             "font": "{font.family.sans}",
             "fontSize": 22,
             "weight": 700,
-            "fill": "{diagram.system.text}"
+            "fill": "{diagram.system.text}",
+            "ownFill": "#ffffff"
           }
         }
       },
@@ -142,6 +149,38 @@
       "description": "A fill of the sign part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.neck.ownFill",
+      "description": "The own fill of the neck part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.neck.ownStroke",
+      "description": "The own line colour of the neck part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tie.ownFill",
+      "description": "The own fill of the tie part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tie.ownStroke",
+      "description": "The own line colour of the tie part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sign.ownFill",
+      "description": "The own fill of the sign part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -162,7 +201,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b43ed572a2cfe908ac27170aefba8db046ba62bfa4de98a9b2dc211ed417b1eb"
+    "version": "1.2.0",
+    "hash": "sha256:205ee7221ce21573435897e3a07488f3455d0dcec645f8e53e8e51fe249244ec"
   }
 }

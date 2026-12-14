@@ -41,7 +41,9 @@
             "radius": 2,
             "fill": "{diagram.actor.fill2}",
             "stroke": "{diagram.actor.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#16a34a",
+            "ownStroke": "#14532d"
           },
           "outline": {
             "component": "drawGroup",
@@ -57,7 +59,9 @@
                 "radius": 5.5,
                 "fill": "{diagram.actor.fill}",
                 "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f5c9a0",
+                "ownStroke": "#b9805a"
               },
               "fist": {
                 "component": "rect",
@@ -68,7 +72,9 @@
                 "radius": 9,
                 "fill": "{diagram.actor.fill}",
                 "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f5c9a0",
+                "ownStroke": "#b9805a"
               }
             }
           },
@@ -79,7 +85,8 @@
             "stroke": "{diagram.actor.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#b9805a"
           }
         }
       },
@@ -162,6 +169,38 @@
       "description": "A line colour of the folds part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.cuff.ownFill",
+      "description": "The own fill of the cuff part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cuff.ownStroke",
+      "description": "The own line colour of the cuff part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.thumb.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.thumb.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.fist.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.fist.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.folds.ownStroke",
+      "description": "The own line colour of the folds part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -182,7 +221,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:bd50f322bb8b44b482f5f6131e2338fee56375dc6159c516ec5d2c9d63df709e"
+    "version": "1.2.0",
+    "hash": "sha256:15564477f6c8b2f3144e37141a2468afc6cb1635cd7a135f22197291ada15bba"
   }
 }

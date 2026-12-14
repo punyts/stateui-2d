@@ -37,7 +37,9 @@
             "d": "M -6 -28 C 12 -34 30 -24 32 -8 C 40 4 30 26 10 26 C -2 32 -24 30 -32 16 C -42 2 -30 -22 -6 -28 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f8fafc",
+            "ownStroke": "#94a3b8"
           },
           "yolk": {
             "component": "circle",
@@ -46,7 +48,9 @@
             "r": 12,
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#facc15",
+            "ownStroke": "#d97706"
           },
           "shine": {
             "component": "path",
@@ -55,7 +59,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#fef9c3"
           }
         }
       },
@@ -122,6 +127,30 @@
       "description": "A line colour of the shine part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.yolk.ownFill",
+      "description": "The own fill of the yolk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.yolk.ownStroke",
+      "description": "The own line colour of the yolk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.ownStroke",
+      "description": "The own line colour of the shine part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -142,7 +171,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:a9c09b54c80fc84273382ffbcef8aa42aeee735ecd5e7519691b6f22fc83137f"
+    "version": "1.2.0",
+    "hash": "sha256:7b1beed11ab39a40260ba3f7f847979551686e09f20172dda08419966bb80010"
   }
 }

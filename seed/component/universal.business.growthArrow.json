@@ -45,7 +45,9 @@
                 "height": 14,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#60a5fa",
+                "ownStroke": "#1d4ed8"
               },
               "b": {
                 "component": "rect",
@@ -55,7 +57,9 @@
                 "height": 24,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#3b82f6",
+                "ownStroke": "#1d4ed8"
               },
               "c": {
                 "component": "rect",
@@ -65,7 +69,9 @@
                 "height": 34,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#2563eb",
+                "ownStroke": "#1e40af"
               },
               "d": {
                 "component": "rect",
@@ -75,7 +81,9 @@
                 "height": 46,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#1d4ed8",
+                "ownStroke": "#1e3a8a"
               }
             }
           },
@@ -86,7 +94,8 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#64748b"
           },
           "arrow": {
             "component": "drawGroup",
@@ -100,7 +109,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 3.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#16a34a"
               },
               "head": {
                 "component": "polygon",
@@ -120,7 +130,9 @@
                 ],
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#16a34a",
+                "ownStroke": "#15803d"
               }
             }
           }
@@ -225,6 +237,58 @@
       "description": "A line colour of the arrow part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.a.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.a.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.b.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.b.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.c.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.c.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.d.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.d.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.baseline.ownStroke",
+      "description": "The own line colour of the baseline part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.arrow.children.shaft.ownStroke",
+      "description": "The own line colour of the arrow part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.arrow.children.head.ownFill",
+      "description": "The own fill of the arrow part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.arrow.children.head.ownStroke",
+      "description": "The own line colour of the arrow part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -245,7 +309,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:8e8a142262214cc0e94758020ec4d424f23a5e554610c6a23cab146943aae536"
+    "version": "1.2.0",
+    "hash": "sha256:0a5b00dd40e022355436862707738bb21b0dfc362b9b427bcf258eaf67a8ca2f"
   }
 }

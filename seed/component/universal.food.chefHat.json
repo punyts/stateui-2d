@@ -42,7 +42,9 @@
                 "d": "M -20 8 C -36 6 -40 -16 -26 -22 C -26 -40 -6 -42 0 -32 C 6 -42 26 -40 26 -22 C 40 -16 36 6 20 8 Z",
                 "fill": "{diagram.fixture.fill}",
                 "stroke": "{diagram.fixture.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f8fafc",
+                "ownStroke": "#94a3b8"
               }
             }
           },
@@ -58,7 +60,8 @@
                 "stroke": "{diagram.fixture.stroke3}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#cbd5e1"
               }
             }
           },
@@ -76,7 +79,9 @@
                 "radius": 2,
                 "fill": "{diagram.fixture.fill2}",
                 "stroke": "{diagram.fixture.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               }
             }
           }
@@ -153,6 +158,30 @@
       "description": "A line colour of the band part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.puff.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.puff.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pleats.children.lines.ownStroke",
+      "description": "The own line colour of the pleats part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.band.children.band.ownFill",
+      "description": "The own fill of the band part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.band.children.band.ownStroke",
+      "description": "The own line colour of the band part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -173,7 +202,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:71bc3c1e48f3d3010a267259d17a7abea4314a6a7c6f47deb58e89e921241eb9"
+    "version": "1.2.0",
+    "hash": "sha256:0870de7149b146197c4ff887063f3b1713433e2299b75730aee62e8e798d7d60"
   }
 }

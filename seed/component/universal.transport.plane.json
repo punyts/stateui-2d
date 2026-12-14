@@ -54,21 +54,27 @@
             ],
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#2563eb",
+            "ownStroke": "#1e40af"
           },
           "outline": {
             "component": "path",
             "d": "M -50 2 C -50 -6 -42 -8 -32 -8 L 34 -8 C 46 -8 54 -2 54 2 C 54 6 48 8 40 8 L -40 8 C -46 8 -50 6 -50 2 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f8fafc",
+            "ownStroke": "#64748b"
           },
           "windows": {
             "component": "path",
             "d": "M 38 -5 L 46 -5 L 50 -1 L 38 -1 Z M -24 -4 L -20 -4 L -20 0 L -24 0 Z M -14 -4 L -10 -4 L -10 0 L -14 0 Z M -4 -4 L 0 -4 L 0 0 L -4 0 Z M 6 -4 L 10 -4 L 10 0 L 6 0 Z M 16 -4 L 20 -4 L 20 0 L 16 0 Z M 26 -4 L 30 -4 L 30 0 L 26 0 Z",
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#38bdf8",
+            "ownStroke": "#0369a1"
           },
           "wing": {
             "component": "polygon",
@@ -92,7 +98,9 @@
             ],
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1e40af"
           }
         }
       },
@@ -171,6 +179,42 @@
       "description": "A line colour of the wing part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.tail.ownFill",
+      "description": "The own fill of the tail part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tail.ownStroke",
+      "description": "The own line colour of the tail part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wing.ownFill",
+      "description": "The own fill of the wing part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wing.ownStroke",
+      "description": "The own line colour of the wing part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -191,7 +235,7 @@
     "draw cars, trucks, trains, planes and boats"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:2f4b47f0c4a0a0837e13e8239cd3e391c0ed1eaf2c4bdd2a2430b9bc08d81cc0"
+    "version": "1.2.0",
+    "hash": "sha256:2d4a19acf11e9bfe1048d4c50b8c8352118a14a615b0a14477b6c87fbc86da67"
   }
 }

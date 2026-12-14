@@ -37,7 +37,9 @@
             "d": "M -24 -4 L -24 14 Q 0 26 24 14 L 24 -4 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#1e3a8a",
+            "ownStroke": "#172554"
           },
           "board": {
             "component": "polygon",
@@ -61,7 +63,9 @@
             ],
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#1e40af",
+            "ownStroke": "#172554"
           },
           "tassel": {
             "component": "drawGroup",
@@ -75,7 +79,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#f59e0b"
               },
               "end": {
                 "component": "polygon",
@@ -99,7 +104,9 @@
                 ],
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fbbf24",
+                "ownStroke": "#b45309"
               },
               "button": {
                 "component": "circle",
@@ -108,7 +115,8 @@
                 "r": 3,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#f59e0b"
               }
             }
           }
@@ -189,6 +197,42 @@
       "description": "A fill of the tassel part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.board.ownFill",
+      "description": "The own fill of the board part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.board.ownStroke",
+      "description": "The own line colour of the board part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tassel.children.cord.ownStroke",
+      "description": "The own line colour of the tassel part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tassel.children.end.ownFill",
+      "description": "The own fill of the tassel part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tassel.children.end.ownStroke",
+      "description": "The own line colour of the tassel part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tassel.children.button.ownFill",
+      "description": "The own fill of the tassel part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -209,7 +253,7 @@
     "draw classroom clip art for a lesson or course"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:2bb494e42b4a4ef99c9440258da4044d327d89dc0ad3bb5bc9a49c0557a38f87"
+    "version": "1.2.0",
+    "hash": "sha256:e5bc81ab5601cb812d5c4a9a9613fb1fc5312ec052d6c3f2e8b8d97cee36ac9f"
   }
 }

@@ -37,7 +37,9 @@
             "d": "M -52 14 L -52 -14 L 22 -14 L 22 -22 L 40 -22 Q 44 -22 46 -18 L 54 -4 L 54 14 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "ladder": {
             "component": "path",
@@ -46,21 +48,26 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#94a3b8"
           },
           "window": {
             "component": "path",
             "d": "M 28 -18 L 39 -18 Q 41 -18 42 -16 L 48 -5 L 28 -5 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#bae6fd",
+            "ownStroke": "#0369a1"
           },
           "doors": {
             "component": "path",
             "d": "M -46 -8 L -30 -8 L -30 6 L -46 6 Z M -24 -8 L -8 -8 L -8 6 L -24 6 Z M -2 -8 L 14 -8 L 14 6 L -2 6 Z M 31 -26 L 37 -26 L 37 -22 L 31 -22 Z",
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f87171",
+            "ownStroke": "#991b1b"
           },
           "wheels": {
             "component": "drawGroup",
@@ -74,7 +81,9 @@
                 "r": 9,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "hubA": {
                 "component": "circle",
@@ -83,7 +92,9 @@
                 "r": 3.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#cbd5e1",
+                "ownStroke": "#64748b"
               },
               "tyreB": {
                 "component": "circle",
@@ -92,7 +103,9 @@
                 "r": 9,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "hubB": {
                 "component": "circle",
@@ -101,7 +114,9 @@
                 "r": 3.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#cbd5e1",
+                "ownStroke": "#64748b"
               },
               "tyreC": {
                 "component": "circle",
@@ -110,7 +125,9 @@
                 "r": 9,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "hubC": {
                 "component": "circle",
@@ -119,7 +136,9 @@
                 "r": 3.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#cbd5e1",
+                "ownStroke": "#64748b"
               }
             }
           }
@@ -244,6 +263,86 @@
       "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ladder.ownStroke",
+      "description": "The own line colour of the ladder part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.window.ownFill",
+      "description": "The own fill of the window part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.window.ownStroke",
+      "description": "The own line colour of the window part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.doors.ownFill",
+      "description": "The own fill of the doors part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.doors.ownStroke",
+      "description": "The own line colour of the doors part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.tyreA.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.tyreA.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.hubA.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.hubA.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.tyreB.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.tyreB.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.hubB.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.hubB.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.tyreC.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.tyreC.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.hubC.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.hubC.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -264,7 +363,7 @@
     "draw cars, trucks, trains, planes and boats"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:8d46979e026f68c8ca13581baccb173d787628cb69b7ad25b17103f573eeffed"
+    "version": "1.2.0",
+    "hash": "sha256:44460399bf7f02c5c7a7d3cecf10d420ce010b66f6e974836fa6bfc00040bb60"
   }
 }

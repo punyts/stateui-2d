@@ -42,7 +42,9 @@
                 "d": "M 8 26 Q 24 36 42 30 L 44 36 Q 22 44 4 32 Z",
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#b45309",
+                "ownStroke": "#78350f"
               }
             }
           },
@@ -53,7 +55,9 @@
             "r": 32,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#9ca3af",
+            "ownStroke": "#4b5563"
           },
           "holes": {
             "component": "drawGroup",
@@ -67,7 +71,9 @@
                 "r": 7,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#374151",
+                "ownStroke": "#4b5563"
               },
               "b": {
                 "component": "circle",
@@ -76,7 +82,9 @@
                 "r": 7,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#374151",
+                "ownStroke": "#4b5563"
               },
               "c": {
                 "component": "circle",
@@ -85,7 +93,9 @@
                 "r": 7,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#374151",
+                "ownStroke": "#4b5563"
               },
               "d": {
                 "component": "circle",
@@ -94,7 +104,9 @@
                 "r": 7,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#374151",
+                "ownStroke": "#4b5563"
               },
               "e": {
                 "component": "circle",
@@ -103,7 +115,9 @@
                 "r": 7,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#374151",
+                "ownStroke": "#4b5563"
               }
             }
           },
@@ -114,7 +128,8 @@
             "r": 3.5,
             "fill": "{diagram.system.stroke3}",
             "stroke": "transparent",
-            "strokeWidth": 0
+            "strokeWidth": 0,
+            "ownFill": "#1f2937"
           }
         }
       },
@@ -221,6 +236,70 @@
       "description": "A fill of the hub part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.strip.children.film.ownFill",
+      "description": "The own fill of the strip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.strip.children.film.ownStroke",
+      "description": "The own line colour of the strip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.a.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.a.ownStroke",
+      "description": "The own line colour of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.b.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.b.ownStroke",
+      "description": "The own line colour of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.c.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.c.ownStroke",
+      "description": "The own line colour of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.d.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.d.ownStroke",
+      "description": "The own line colour of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.e.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.e.ownStroke",
+      "description": "The own line colour of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hub.ownFill",
+      "description": "The own fill of the hub part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -241,7 +320,7 @@
     "illustrate a concert, a playlist or a film night"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:d36e240b8ebe91347795de2887b405f28bb5a8337a8eaf9e1d1b03c5b0e5d3f5"
+    "version": "1.2.0",
+    "hash": "sha256:ee6d43f19458e444c40e9394d3f56b8f5aa39840c0bd4caafd46eb9c2787a2d6"
   }
 }

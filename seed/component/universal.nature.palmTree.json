@@ -42,7 +42,9 @@
                 "d": "M -2 -24 C 4 -4 6 18 2 42 L 12 42 C 16 18 12 -6 4 -24 Z",
                 "fill": "{diagram.event.fill2}",
                 "stroke": "{diagram.event.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#b45309",
+                "ownStroke": "#78350f"
               },
               "rings": {
                 "component": "path",
@@ -51,7 +53,8 @@
                 "stroke": "{diagram.event.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#78350f"
               }
             }
           },
@@ -60,7 +63,9 @@
             "d": "M 1 -26 Q -18 -41 -37 -18 Q -18 -32 1 -26 Z M 1 -26 Q -14 -22 -29 -4 Q -14 -13 1 -26 Z M 1 -26 Q 20 -41 39 -18 Q 20 -32 1 -26 Z M 1 -26 Q 16 -22 31 -4 Q 16 -13 1 -26 Z M 1 -26 Q -2 -41 -5 -42 Q -2 -32 1 -26 Z M 1 -26 Q 7 -40 13 -40 Q 7 -31 1 -26 Z",
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "coconuts": {
             "component": "drawGroup",
@@ -74,7 +79,9 @@
                 "r": 4,
                 "fill": "{diagram.event.fill3}",
                 "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#78350f",
+                "ownStroke": "#451a03"
               },
               "cb": {
                 "component": "circle",
@@ -83,7 +90,9 @@
                 "r": 4,
                 "fill": "{diagram.event.fill3}",
                 "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#78350f",
+                "ownStroke": "#451a03"
               }
             }
           }
@@ -168,6 +177,46 @@
       "description": "A line colour of the coconuts part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.trunk.children.stem.ownFill",
+      "description": "The own fill of the trunk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.trunk.children.stem.ownStroke",
+      "description": "The own line colour of the trunk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.trunk.children.rings.ownStroke",
+      "description": "The own line colour of the trunk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.coconuts.children.ca.ownFill",
+      "description": "The own fill of the coconuts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.coconuts.children.ca.ownStroke",
+      "description": "The own line colour of the coconuts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.coconuts.children.cb.ownFill",
+      "description": "The own fill of the coconuts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.coconuts.children.cb.ownStroke",
+      "description": "The own line colour of the coconuts part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -188,7 +237,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:913c9d81ffa560451c604da318ee03b2568eaed58395b035e540b06580f8bc19"
+    "version": "1.2.0",
+    "hash": "sha256:d181179c1dea8099720bd2c5e1cbf5ffe8159c2d3ea1540671c8a53a2597d0d5"
   }
 }

@@ -137,6 +137,60 @@
                     }
                   ]
                 }
+              },
+              "colours": {
+                "component": "segmented",
+                "@id": "colours",
+                "size": "sm",
+                "_label": "Clip art colours",
+                "options": {
+                  "own": {
+                    "_label": "Own colours"
+                  },
+                  "theme": {
+                    "_label": "Theme"
+                  }
+                },
+                "value": "own",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.colours.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -431,6 +485,60 @@
                     }
                   ]
                 }
+              },
+              "colours": {
+                "component": "segmented",
+                "@id": "colours",
+                "size": "sm",
+                "_label": "Clip art colours",
+                "options": {
+                  "own": {
+                    "_label": "Own colours"
+                  },
+                  "theme": {
+                    "_label": "Theme"
+                  }
+                },
+                "value": "own",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.colours.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -560,6 +668,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -622,6 +731,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -684,6 +794,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -746,6 +857,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -808,6 +920,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -870,6 +983,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -932,6 +1046,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -994,6 +1109,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1056,6 +1172,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1118,6 +1235,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1180,6 +1298,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1242,6 +1361,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1304,6 +1424,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1366,6 +1487,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1428,6 +1550,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1490,6 +1613,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1552,6 +1676,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1614,6 +1739,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1676,6 +1802,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1738,6 +1865,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1800,6 +1928,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1936,6 +2065,60 @@
                     }
                   ]
                 }
+              },
+              "colours": {
+                "component": "segmented",
+                "@id": "colours",
+                "size": "sm",
+                "_label": "Clip art colours",
+                "options": {
+                  "own": {
+                    "_label": "Own colours"
+                  },
+                  "theme": {
+                    "_label": "Theme"
+                  }
+                },
+                "value": "own",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.colours.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -2065,6 +2248,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2127,6 +2311,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2189,6 +2374,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2251,6 +2437,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2313,6 +2500,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2375,6 +2563,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2437,6 +2626,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2499,6 +2689,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2561,6 +2752,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2623,6 +2815,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2685,6 +2878,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2747,6 +2941,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2809,6 +3004,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2871,6 +3067,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2933,6 +3130,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2995,6 +3193,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3057,6 +3256,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3119,6 +3319,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3181,6 +3382,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3243,6 +3445,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3305,6 +3508,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3367,6 +3571,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3429,6 +3634,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3491,6 +3697,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3627,6 +3834,60 @@
                     }
                   ]
                 }
+              },
+              "colours": {
+                "component": "segmented",
+                "@id": "colours",
+                "size": "sm",
+                "_label": "Clip art colours",
+                "options": {
+                  "own": {
+                    "_label": "Own colours"
+                  },
+                  "theme": {
+                    "_label": "Theme"
+                  }
+                },
+                "value": "own",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.colours.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -3756,6 +4017,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3818,6 +4080,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3880,6 +4143,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3942,6 +4206,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4004,6 +4269,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4066,6 +4332,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4128,6 +4395,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4190,6 +4458,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4252,6 +4521,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4314,6 +4584,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4376,6 +4647,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4438,6 +4710,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4500,6 +4773,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4562,6 +4836,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4624,6 +4899,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4686,6 +4962,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4759,6 +5036,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4821,6 +5099,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4883,6 +5162,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4945,6 +5225,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5018,6 +5299,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5154,6 +5436,60 @@
                     }
                   ]
                 }
+              },
+              "colours": {
+                "component": "segmented",
+                "@id": "colours",
+                "size": "sm",
+                "_label": "Clip art colours",
+                "options": {
+                  "own": {
+                    "_label": "Own colours"
+                  },
+                  "theme": {
+                    "_label": "Theme"
+                  }
+                },
+                "value": "own",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.colours.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -5283,6 +5619,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5345,6 +5682,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5407,6 +5745,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5469,6 +5808,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5531,6 +5871,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5593,6 +5934,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5655,6 +5997,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5717,6 +6060,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5779,6 +6123,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5841,6 +6186,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5903,6 +6249,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5965,6 +6312,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6027,6 +6375,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6089,6 +6438,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6151,6 +6501,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6213,6 +6564,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6275,6 +6627,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6337,6 +6690,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6399,6 +6753,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6461,6 +6816,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6523,6 +6879,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6659,6 +7016,60 @@
                     }
                   ]
                 }
+              },
+              "colours": {
+                "component": "segmented",
+                "@id": "colours",
+                "size": "sm",
+                "_label": "Clip art colours",
+                "options": {
+                  "own": {
+                    "_label": "Own colours"
+                  },
+                  "theme": {
+                    "_label": "Theme"
+                  }
+                },
+                "value": "own",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.colours.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -6788,6 +7199,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6850,6 +7262,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6912,6 +7325,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6974,6 +7388,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7036,6 +7451,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7098,6 +7514,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7160,6 +7577,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7222,6 +7640,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7284,6 +7703,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7346,6 +7766,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7408,6 +7829,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7470,6 +7892,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7532,6 +7955,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7594,6 +8018,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7656,6 +8081,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7718,6 +8144,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7780,6 +8207,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7842,6 +8270,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7904,6 +8333,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8040,6 +8470,60 @@
                     }
                   ]
                 }
+              },
+              "colours": {
+                "component": "segmented",
+                "@id": "colours",
+                "size": "sm",
+                "_label": "Clip art colours",
+                "options": {
+                  "own": {
+                    "_label": "Own colours"
+                  },
+                  "theme": {
+                    "_label": "Theme"
+                  }
+                },
+                "value": "own",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.colours.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.colours.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -8169,6 +8653,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8231,6 +8716,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8293,6 +8779,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8355,6 +8842,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8417,6 +8905,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8479,6 +8968,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8541,6 +9031,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8603,6 +9094,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8665,6 +9157,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8727,6 +9220,7 @@
                             "x": 0,
                             "y": 0,
                             "<-effect": "#effects.value",
+                            "<-colors": "#colours.value",
                             "children": {
                               "label": {
                                 "_text": ""

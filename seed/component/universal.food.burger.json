@@ -37,7 +37,9 @@
             "d": "M -38 -8 C -38 -32 38 -32 38 -8 Z M -38 12 L 38 12 L 38 18 C 38 24 34 26 30 26 L -30 26 C -34 26 -38 24 -38 18 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f59e0b",
+            "ownStroke": "#b45309"
           },
           "patty": {
             "component": "rect",
@@ -48,14 +50,18 @@
             "radius": 5.5,
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#78350f",
+            "ownStroke": "#451a03"
           },
           "greens": {
             "component": "path",
             "d": "M -42 -9 L 42 -9 L 42 -3 Q 35 2 28 -3 Q 21 2 14 -3 Q 7 2 0 -3 Q -7 2 -14 -3 Q -21 2 -28 -3 Q -35 2 -42 -3 Z",
             "fill": "{diagram.fixture.fill3}",
             "stroke": "{diagram.fixture.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "seeds": {
             "component": "path",
@@ -64,7 +70,8 @@
             "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#fef3c7"
           }
         }
       },
@@ -139,6 +146,38 @@
       "description": "A line colour of the seeds part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.patty.ownFill",
+      "description": "The own fill of the patty part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.patty.ownStroke",
+      "description": "The own line colour of the patty part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.greens.ownFill",
+      "description": "The own fill of the greens part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.greens.ownStroke",
+      "description": "The own line colour of the greens part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.seeds.ownStroke",
+      "description": "The own line colour of the seeds part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -159,7 +198,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:703ab6d97a8adbd47282c45e0ab2c1b3126cc643f6b4680080d4133a3be308cb"
+    "version": "1.2.0",
+    "hash": "sha256:7714c62e1cf8bd44e236f50bd3d3e1d4fb083e6671a054bc10425decbebd56a3"
   }
 }

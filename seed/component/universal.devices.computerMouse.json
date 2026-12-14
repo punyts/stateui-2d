@@ -39,14 +39,17 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#475569"
           },
           "outline": {
             "component": "path",
             "d": "M 0 -26 C 18 -26 22 -10 22 8 C 22 28 14 38 0 38 C -14 38 -22 28 -22 8 C -22 -10 -18 -26 0 -26 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#64748b"
           },
           "buttons": {
             "component": "path",
@@ -55,7 +58,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#64748b"
           },
           "wheel": {
             "component": "rect",
@@ -66,7 +70,9 @@
             "radius": 2.5,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#334155"
           }
         }
       },
@@ -137,6 +143,34 @@
       "description": "A line colour of the wheel part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.cable.ownStroke",
+      "description": "The own line colour of the cable part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheel.ownFill",
+      "description": "The own fill of the wheel part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheel.ownStroke",
+      "description": "The own line colour of the wheel part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -157,7 +191,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:bd26662c121e6be3eec845ff8aabb3ee7670c0157b0b6aa3059b348bc8b3cff8"
+    "version": "1.2.0",
+    "hash": "sha256:579e6d7da553bd5fe1a7332094b8f461d7d63a9902ca6358792c2c2ba723d1a1"
   }
 }

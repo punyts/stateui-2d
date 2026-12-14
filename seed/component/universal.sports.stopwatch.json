@@ -46,7 +46,9 @@
                 "radius": 1,
                 "fill": "{diagram.fixture.fill2}",
                 "stroke": "{diagram.fixture.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#9ca3af",
+                "ownStroke": "#4b5563"
               },
               "button": {
                 "component": "rect",
@@ -57,7 +59,9 @@
                 "radius": 3,
                 "fill": "{diagram.fixture.fill2}",
                 "stroke": "{diagram.fixture.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#991b1b"
               },
               "side": {
                 "component": "drawGroup",
@@ -78,7 +82,9 @@
                     "radius": 1.5,
                     "fill": "{diagram.fixture.fill2}",
                     "stroke": "{diagram.fixture.stroke2}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#9ca3af",
+                    "ownStroke": "#4b5563"
                   }
                 }
               }
@@ -91,7 +97,9 @@
             "r": 28,
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f1f5f9",
+            "ownStroke": "#475569"
           },
           "ticks": {
             "component": "path",
@@ -100,7 +108,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#334155"
           },
           "hand": {
             "component": "drawGroup",
@@ -123,7 +132,8 @@
                 "stroke": "{diagram.fixture.stroke3}",
                 "strokeWidth": 2,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#dc2626"
               },
               "pin": {
                 "component": "circle",
@@ -132,7 +142,8 @@
                 "r": 2.5,
                 "fill": "{diagram.fixture.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#1f2937"
               }
             }
           }
@@ -225,6 +236,54 @@
       "description": "A fill of the hand part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.crown.children.stem.ownFill",
+      "description": "The own fill of the crown part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.crown.children.stem.ownStroke",
+      "description": "The own line colour of the crown part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.crown.children.button.ownFill",
+      "description": "The own fill of the crown part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.crown.children.button.ownStroke",
+      "description": "The own line colour of the crown part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.crown.children.side.children.lever.ownFill",
+      "description": "The own fill of the crown part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.crown.children.side.children.lever.ownStroke",
+      "description": "The own line colour of the crown part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ticks.ownStroke",
+      "description": "The own line colour of the ticks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hand.children.arm.ownStroke",
+      "description": "The own line colour of the hand part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hand.children.pin.ownFill",
+      "description": "The own fill of the hand part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -245,7 +304,7 @@
     "illustrate fitness, training or a game"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:ccad0031caaffa6f22ff5158e555e909279b3169279aeb86491367ca7d44e4ea"
+    "version": "1.2.0",
+    "hash": "sha256:1afb7bd423c674918450b3be17a0eb3f9b2b344cafbea125a494d9139af96635"
   }
 }

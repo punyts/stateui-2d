@@ -37,7 +37,9 @@
             "d": "M -38 -6 C -40 -22 -24 -32 -8 -28 C 4 -34 22 -34 32 -22 C 44 -12 42 4 34 14 C 26 28 6 30 -8 26 C -22 30 -40 22 -38 8 C -42 4 -41 -2 -38 -6 Z",
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#4ade80",
+            "ownStroke": "#15803d"
           },
           "lake": {
             "component": "ellipse",
@@ -47,7 +49,9 @@
             "ry": 3.5,
             "fill": "{diagram.event.fill2}",
             "stroke": "{diagram.event.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#60a5fa",
+            "ownStroke": "#1d4ed8"
           },
           "waves": {
             "component": "path",
@@ -56,7 +60,8 @@
             "stroke": "{diagram.event.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#3b82f6"
           },
           "texts": {
             "component": "drawGroup",
@@ -146,6 +151,30 @@
       "description": "A line colour of the waves part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lake.ownFill",
+      "description": "The own fill of the lake part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lake.ownStroke",
+      "description": "The own line colour of the lake part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.waves.ownStroke",
+      "description": "The own line colour of the waves part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -174,7 +203,7 @@
     "draw maps, globes and location markers"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:80d025dfa1beb32c46cfa86c90f2909a8c0cd457d394e4423ec6cc645d1407d0"
+    "version": "1.2.0",
+    "hash": "sha256:f8a28198deea159dbeacc30234da537f20ecdd40b3192644cbabf3a048f35349"
   }
 }

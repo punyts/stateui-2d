@@ -37,7 +37,9 @@
             "d": "M -50 -14 Q -45 -17.5 -40 -14 Q -35 -10.5 -30 -14 Q -25 -17.5 -20 -14 L -15 -14 L -18 32 L -50 32 Z",
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1d4ed8"
           },
           "outline": {
             "component": "polygon",
@@ -61,7 +63,9 @@
             ],
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#a8a29e",
+            "ownStroke": "#57534e"
           },
           "gate": {
             "component": "rect",
@@ -72,14 +76,18 @@
             "radius": 1,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#57534e",
+            "ownStroke": "#44403c"
           },
           "river": {
             "component": "path",
             "d": "M 30 32 L 32 25 Q 41 21.5 50 25 L 50 32 Z",
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#60a5fa",
+            "ownStroke": "#1d4ed8"
           }
         }
       },
@@ -158,6 +166,42 @@
       "description": "A line colour of the river part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.water.ownFill",
+      "description": "The own fill of the water part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.water.ownStroke",
+      "description": "The own line colour of the water part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.gate.ownFill",
+      "description": "The own fill of the gate part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.gate.ownStroke",
+      "description": "The own line colour of the gate part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.river.ownFill",
+      "description": "The own fill of the river part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.river.ownStroke",
+      "description": "The own line colour of the river part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -178,7 +222,7 @@
     "illustrate renewable energy and recycling"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:63709df13dae4b5a6ccf8871bace238ae7074d755ae79e44bf397059eb2a80f0"
+    "version": "1.2.0",
+    "hash": "sha256:c81be476edc922364a0039e57bc2dec96ac9ce06514899c598e161fc63882385"
   }
 }

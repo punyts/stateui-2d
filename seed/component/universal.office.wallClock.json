@@ -39,7 +39,9 @@
             "r": 34,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "face": {
             "component": "circle",
@@ -48,7 +50,9 @@
             "r": 28,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#991b1b"
           },
           "ticks": {
             "component": "path",
@@ -57,7 +61,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#334155"
           },
           "hands": {
             "component": "drawGroup",
@@ -71,7 +76,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 3.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#1e293b"
               },
               "minute": {
                 "component": "path",
@@ -80,7 +86,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 2.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#1e293b"
               },
               "hub": {
                 "component": "circle",
@@ -89,7 +96,8 @@
                 "r": 3,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#dc2626"
               }
             }
           }
@@ -170,6 +178,42 @@
       "description": "A fill of the hands part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.ownFill",
+      "description": "The own fill of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.ownStroke",
+      "description": "The own line colour of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ticks.ownStroke",
+      "description": "The own line colour of the ticks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.hour.ownStroke",
+      "description": "The own line colour of the hands part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.minute.ownStroke",
+      "description": "The own line colour of the hands part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.hub.ownFill",
+      "description": "The own fill of the hands part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -190,7 +234,7 @@
     "draw office clip art for a guide or slide"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:559e15261b59e9c4f86d78b1e1c43ee620565f8312811a23ca972fbdae2ccb50"
+    "version": "1.2.0",
+    "hash": "sha256:eb0a2c3620cc42fae60588f092b55bffc7d0da79b71cc8efa1b8b79efc2b7b32"
   }
 }

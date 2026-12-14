@@ -37,7 +37,9 @@
             "d": "M -5 -24 L 5 -24 L 5 20 L 1.5 32 L -1.5 32 L -5 20 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e0f2fe",
+            "ownStroke": "#0369a1"
           },
           "bulb": {
             "component": "drawGroup",
@@ -49,7 +51,9 @@
                 "d": "M -8 -24 L -8 -38 A 8 8 0 0 1 8 -38 L 8 -24 Z",
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               },
               "collar": {
                 "component": "rect",
@@ -60,7 +64,9 @@
                 "radius": 1.5,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#dc2626",
+                "ownStroke": "#991b1b"
               }
             }
           },
@@ -69,7 +75,9 @@
             "d": "M -5 4 L 5 4 L 5 20 L 1.5 32 L -1.5 32 L -5 20 Z M 0 36 C 3 40 4.5 42 4.5 43.5 A 4.5 4.5 0 0 1 -4.5 43.5 C -4.5 42 -3 40 0 36 Z",
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1d4ed8"
           }
         }
       },
@@ -148,6 +156,42 @@
       "description": "A line colour of the liquid part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bulb.children.top.ownFill",
+      "description": "The own fill of the bulb part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bulb.children.top.ownStroke",
+      "description": "The own line colour of the bulb part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bulb.children.collar.ownFill",
+      "description": "The own fill of the bulb part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bulb.children.collar.ownStroke",
+      "description": "The own line colour of the bulb part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.liquid.ownFill",
+      "description": "The own fill of the liquid part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.liquid.ownStroke",
+      "description": "The own line colour of the liquid part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -168,7 +212,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:946f41e4799dfe2a973d0eb4e847649444eeec472e4d59fcc8961a89293e68da"
+    "version": "1.2.0",
+    "hash": "sha256:0267e74ee48f01e97e94837db7a7846fd978f4508e1d6f10ab03f5702e348db7"
   }
 }

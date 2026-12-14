@@ -41,7 +41,9 @@
             "radius": 1.5,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ea580c",
+            "ownStroke": "#9a3412"
           },
           "ribs": {
             "component": "path",
@@ -50,7 +52,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#c2410c"
           },
           "rods": {
             "component": "path",
@@ -59,7 +62,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#9a3412"
           },
           "plate": {
             "component": "rect",
@@ -70,7 +74,9 @@
             "radius": 1,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fed7aa",
+            "ownStroke": "#9a3412"
           },
           "corners": {
             "component": "drawGroup",
@@ -85,7 +91,8 @@
                 "height": 5,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#7c2d12"
               },
               "b": {
                 "component": "rect",
@@ -95,7 +102,8 @@
                 "height": 5,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#7c2d12"
               },
               "c": {
                 "component": "rect",
@@ -105,7 +113,8 @@
                 "height": 5,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#7c2d12"
               },
               "d": {
                 "component": "rect",
@@ -115,7 +124,8 @@
                 "height": 5,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#7c2d12"
               }
             }
           },
@@ -227,6 +237,50 @@
       "description": "A fill of the corners part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ribs.ownStroke",
+      "description": "The own line colour of the ribs part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rods.ownStroke",
+      "description": "The own line colour of the rods part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.plate.ownFill",
+      "description": "The own fill of the plate part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.plate.ownStroke",
+      "description": "The own line colour of the plate part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.corners.children.a.ownFill",
+      "description": "The own fill of the corners part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.corners.children.b.ownFill",
+      "description": "The own fill of the corners part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.corners.children.c.ownFill",
+      "description": "The own fill of the corners part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.corners.children.d.ownFill",
+      "description": "The own fill of the corners part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -255,7 +309,7 @@
     "draw cars, trucks, trains, planes and boats"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:04b229499baec0a54cf2481a655456e2599bbec1260c9a6f976f5910a76d2a01"
+    "version": "1.2.0",
+    "hash": "sha256:67d7507d631fb055138f7e2e61d0402b733e742cbddd5e86c8f00080a2572254"
   }
 }

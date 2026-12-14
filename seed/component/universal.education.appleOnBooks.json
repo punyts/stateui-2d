@@ -46,7 +46,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#2563eb",
+                "ownStroke": "#1e3a8a"
               },
               "middle": {
                 "component": "rect",
@@ -57,7 +59,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#16a34a",
+                "ownStroke": "#14532d"
               },
               "top": {
                 "component": "rect",
@@ -68,7 +72,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f59e0b",
+                "ownStroke": "#b45309"
               }
             }
           },
@@ -79,14 +85,17 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#ffffff"
           },
           "apple": {
             "component": "path",
             "d": "M 0 -26 C -8 -32 -22 -28 -20 -14 C -18 -4 -8 4 0 1 C 8 4 18 -4 20 -14 C 22 -28 8 -32 0 -26 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "leaf": {
             "component": "drawGroup",
@@ -100,14 +109,17 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 2,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#78350f"
               },
               "blade": {
                 "component": "path",
                 "d": "M 3 -32 C 6 -42 16 -42 18 -38 C 14 -32 8 -30 3 -32 Z",
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#22c55e",
+                "ownStroke": "#15803d"
               }
             }
           }
@@ -212,6 +224,58 @@
       "description": "A line colour of the leaf part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.bottom.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.bottom.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.middle.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.middle.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.top.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.top.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pages.ownStroke",
+      "description": "The own line colour of the pages part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.apple.ownFill",
+      "description": "The own fill of the apple part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.apple.ownStroke",
+      "description": "The own line colour of the apple part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.leaf.children.stem.ownStroke",
+      "description": "The own line colour of the leaf part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.leaf.children.blade.ownFill",
+      "description": "The own fill of the leaf part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.leaf.children.blade.ownStroke",
+      "description": "The own line colour of the leaf part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -232,7 +296,7 @@
     "draw classroom clip art for a lesson or course"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:fcd8b8170821e84d9e897e92015e1d6c0949b7ddf57ee0e04a397cd54da88d03"
+    "version": "1.2.0",
+    "hash": "sha256:a25ef48b076a8ddd1adc965ce9d5e4c77819d5db4bd8ecc65829efa0c7d0e0fd"
   }
 }

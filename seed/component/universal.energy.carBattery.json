@@ -37,7 +37,9 @@
             "d": "M -32 -26 L -32 -32 L -20 -32 L -20 -26 M 20 -26 L 20 -32 L 32 -32 L 32 -26",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
           },
           "outline": {
             "component": "rect",
@@ -48,7 +50,9 @@
             "radius": 4,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
           },
           "signs": {
             "component": "path",
@@ -57,7 +61,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#f8fafc"
           },
           "charge": {
             "component": "polygon",
@@ -89,7 +94,9 @@
             ],
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#facc15",
+            "ownStroke": "#a16207"
           }
         }
       },
@@ -164,6 +171,38 @@
       "description": "A line colour of the charge part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.terminals.ownFill",
+      "description": "The own fill of the terminals part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.terminals.ownStroke",
+      "description": "The own line colour of the terminals part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.signs.ownStroke",
+      "description": "The own line colour of the signs part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.charge.ownFill",
+      "description": "The own fill of the charge part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.charge.ownStroke",
+      "description": "The own line colour of the charge part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -184,7 +223,7 @@
     "illustrate renewable energy and recycling"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:0a575a96cacdfbe5eb7eac7325fdafa472f5a6737a273e86d28cdf44dbe252fd"
+    "version": "1.2.0",
+    "hash": "sha256:08ae8eee3b8c55f81b3f5a57a29217fa2dd74988e699728b87114e38a0c63931"
   }
 }

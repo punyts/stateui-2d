@@ -41,7 +41,9 @@
             "radius": 3,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f8fafc",
+            "ownStroke": "#64748b"
           },
           "fold": {
             "component": "path",
@@ -50,7 +52,8 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#94a3b8"
           },
           "flap": {
             "component": "polygon",
@@ -70,7 +73,9 @@
             ],
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#64748b"
           },
           "seal": {
             "component": "circle",
@@ -79,7 +84,9 @@
             "r": 5,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           }
         }
       },
@@ -154,6 +161,38 @@
       "description": "A line colour of the seal part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fold.ownStroke",
+      "description": "The own line colour of the fold part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flap.ownFill",
+      "description": "The own fill of the flap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flap.ownStroke",
+      "description": "The own line colour of the flap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.seal.ownFill",
+      "description": "The own fill of the seal part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.seal.ownStroke",
+      "description": "The own line colour of the seal part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -174,7 +213,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:3929a320ab8fc2214a431be7b1d8cbd4fa13aed4ead4f0c9a1336b43953e4534"
+    "version": "1.2.0",
+    "hash": "sha256:8ccb9d4b7a0f7fdb30749bc23bc05348cdb20afc700c1de4084622a895f3553a"
   }
 }

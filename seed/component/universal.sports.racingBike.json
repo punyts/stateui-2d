@@ -44,7 +44,9 @@
                 "r": 17,
                 "fill": "{diagram.fixture.fill}",
                 "stroke": "{diagram.fixture.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f3f4f6",
+                "ownStroke": "#1f2937"
               },
               "front": {
                 "component": "circle",
@@ -53,7 +55,9 @@
                 "r": 17,
                 "fill": "{diagram.fixture.fill}",
                 "stroke": "{diagram.fixture.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f3f4f6",
+                "ownStroke": "#1f2937"
               }
             }
           },
@@ -64,7 +68,8 @@
             "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 2.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#dc2626"
           },
           "parts": {
             "component": "drawGroup",
@@ -80,7 +85,9 @@
                 "radius": 2,
                 "fill": "{diagram.fixture.fill3}",
                 "stroke": "{diagram.fixture.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#1f2937",
+                "ownStroke": "#111827"
               },
               "hubs": {
                 "component": "path",
@@ -89,7 +96,8 @@
                 "stroke": "{diagram.fixture.stroke3}",
                 "strokeWidth": 5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#6b7280"
               },
               "crank": {
                 "component": "circle",
@@ -98,7 +106,9 @@
                 "r": 4,
                 "fill": "{diagram.fixture.fill3}",
                 "stroke": "{diagram.fixture.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#9ca3af",
+                "ownStroke": "#4b5563"
               }
             }
           }
@@ -195,6 +205,50 @@
       "description": "A line colour of the parts part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.back.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.back.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.front.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.front.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.frame.ownStroke",
+      "description": "The own line colour of the frame part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.parts.children.seat.ownFill",
+      "description": "The own fill of the parts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.parts.children.seat.ownStroke",
+      "description": "The own line colour of the parts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.parts.children.hubs.ownStroke",
+      "description": "The own line colour of the parts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.parts.children.crank.ownFill",
+      "description": "The own fill of the parts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.parts.children.crank.ownStroke",
+      "description": "The own line colour of the parts part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -215,7 +269,7 @@
     "illustrate fitness, training or a game"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:24bacb6c6fc941f424fc50f8fb2f996dc5dc66e46e9f0decf30a52ec8319c7d9"
+    "version": "1.2.0",
+    "hash": "sha256:43c370a28f39393f5c951f77cdfb58bd3702a78b941e0f5d0e15c62fb9125c7a"
   }
 }

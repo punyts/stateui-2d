@@ -222,6 +222,36 @@ describe('createSvgRenderer in Chromium', () => {
         expect(target.querySelectorAll('[data-shape-overlay]')).toHaveLength(0);
     });
 
+    it('should paint own colours unless the drawing or a group says theme, and lay a pattern overlay between a shape and its depth overlay', () => {
+        // Arrange
+        const children = {
+            box: { component: 'rect', x: 0, y: 0, width: 20, height: 20, fill: '#dbeafe', stroke: '#2563eb', ownFill: '#1d4ed8', ownStroke: '#1e3a8a', pattern: 'dots', patternColor: '#2563eb', ownPatternColor: '#ffffff' }
+        };
+        const own = make();
+        const theme = make({ colors: 'theme' });
+
+        // Act
+        own.renderer.update(treeOf({ g: { component: 'drawGroup', shading: 'depth', children } }));
+        theme.renderer.update(treeOf({ g: { component: 'drawGroup', shading: 'depth', children } }));
+        const box = own.renderer.elementOf(`${ROOT}.g.children.box`)!;
+        const boxColours = [box.getAttribute('fill'), box.getAttribute('stroke')];
+        const pattern = box.nextElementSibling!;
+        const depth = pattern.nextElementSibling!;
+        const tile = own.target.querySelector(`${pattern.getAttribute('fill')!.slice(4, -1)} > path`);
+        const themeBox = theme.renderer.elementOf(`${ROOT}.g.children.box`)!;
+        const themeTile = theme.target.querySelector('svg > defs > pattern > path');
+        own.renderer.update(treeOf({ g: { component: 'drawGroup', colors: 'theme', children: { box: { ...children.box, pattern: 'none' } } } }));
+
+        // Assert
+        expect(boxColours).toEqual(['#1d4ed8', '#1e3a8a']);
+        expect([pattern.getAttribute('data-shape-pattern'), pattern.getAttribute('stroke'), pattern.getAttribute('pointer-events')]).toEqual([`${ROOT}.g.children.box`, 'none', 'none']);
+        expect(depth.getAttribute('data-shape-overlay')).toBe(`${ROOT}.g.children.box`);
+        expect(tile?.getAttribute('fill')).toBe('#ffffff');
+        expect([themeBox.getAttribute('fill'), themeBox.getAttribute('stroke'), themeTile?.getAttribute('fill')]).toEqual(['#dbeafe', '#2563eb', '#2563eb']);
+        expect(own.renderer.elementOf(`${ROOT}.g.children.box`)?.getAttribute('fill')).toBe('#dbeafe');
+        expect(own.target.querySelectorAll('[data-shape-pattern], svg > defs > pattern')).toHaveLength(0);
+    });
+
     it('should use the viewBox the caller passes and resolve once drawn', async () => {
         // Arrange
         const target = document.body.appendChild(document.createElement('div'));

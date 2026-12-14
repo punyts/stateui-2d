@@ -42,14 +42,18 @@
                 "d": "M -36 20 L -36 -34 L 18 20 Z",
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#38bdf8",
+                "ownStroke": "#0369a1"
               },
               "inner": {
                 "component": "path",
                 "d": "M -28 12 L -28 -14 L -2 12 Z",
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#0369a1"
               }
             }
           },
@@ -62,7 +66,9 @@
             "radius": 1.5,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fcd34d",
+            "ownStroke": "#b45309"
           },
           "ticks": {
             "component": "path",
@@ -71,7 +77,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#92400e"
           }
         }
       },
@@ -154,6 +161,38 @@
       "description": "A line colour of the ticks part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.outer.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.outer.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.inner.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.inner.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ruler.ownFill",
+      "description": "The own fill of the ruler part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ruler.ownStroke",
+      "description": "The own line colour of the ruler part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ticks.ownStroke",
+      "description": "The own line colour of the ticks part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -174,7 +213,7 @@
     "draw classroom clip art for a lesson or course"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:55da916e24b5f495d64f6b733c0eb85ccd79047d8f2ee91792f4bca56ecc02ba"
+    "version": "1.2.0",
+    "hash": "sha256:019c4dc17c175be8287673b195b187ab9a0a180bb08407287d4b598556e5fc35"
   }
 }

@@ -50,7 +50,9 @@
             ],
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f97316",
+            "ownStroke": "#c2410c"
           },
           "door": {
             "component": "polygon",
@@ -70,7 +72,9 @@
             ],
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#9a3412",
+            "ownStroke": "#7c2d12"
           },
           "flap": {
             "component": "polygon",
@@ -90,7 +94,9 @@
             ],
             "fill": "{diagram.fixture.fill3}",
             "stroke": "{diagram.fixture.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fb923c",
+            "ownStroke": "#c2410c"
           },
           "pole": {
             "component": "path",
@@ -99,7 +105,8 @@
             "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#78350f"
           }
         }
       },
@@ -174,6 +181,38 @@
       "description": "A line colour of the pole part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.door.ownFill",
+      "description": "The own fill of the door part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.door.ownStroke",
+      "description": "The own line colour of the door part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flap.ownFill",
+      "description": "The own fill of the flap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flap.ownStroke",
+      "description": "The own line colour of the flap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pole.ownStroke",
+      "description": "The own line colour of the pole part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -194,7 +233,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:bf995f442be9df6f937a26616c97470c0ea748dc6f28626a094364e6d775e9b7"
+    "version": "1.2.0",
+    "hash": "sha256:a834820b9feea7251af8b79bb848eb2081761157e2d48cec0932378594acc8de"
   }
 }

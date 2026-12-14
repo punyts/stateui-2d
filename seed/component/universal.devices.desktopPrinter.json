@@ -37,7 +37,9 @@
             "d": "M -24 -16 L -24 -38 L 24 -38 L 24 -16 M -16 -30 L 16 -30 M -16 -24 L 8 -24",
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#94a3b8"
           },
           "outline": {
             "component": "rect",
@@ -48,14 +50,18 @@
             "radius": 5,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
           },
           "tray": {
             "component": "path",
             "d": "M -30 17 L 30 17 L 36 36 Q 36.5 38 34.5 38 L -34.5 38 Q -36.5 38 -36 36 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#64748b",
+            "ownStroke": "#334155"
           },
           "controls": {
             "component": "path",
@@ -64,7 +70,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 2.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#2563eb"
           }
         }
       },
@@ -139,6 +146,38 @@
       "description": "A line colour of the controls part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.paper.ownFill",
+      "description": "The own fill of the paper part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.paper.ownStroke",
+      "description": "The own line colour of the paper part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tray.ownFill",
+      "description": "The own fill of the tray part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tray.ownStroke",
+      "description": "The own line colour of the tray part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.controls.ownStroke",
+      "description": "The own line colour of the controls part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -159,7 +198,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:cf10b9f137768c6779da04a1698521ef31ae8b92c48c76202c9fcbb37e1ede59"
+    "version": "1.2.0",
+    "hash": "sha256:b7b38c3279b4b9f75e05ba01d1577b2952bad67114f7b143938d77ea3345bf12"
   }
 }

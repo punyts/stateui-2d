@@ -41,7 +41,9 @@
             "radius": 4,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#b45309",
+            "ownStroke": "#78350f"
           },
           "paper": {
             "component": "rect",
@@ -52,14 +54,18 @@
             "radius": 1,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#cbd5e1"
           },
           "clip": {
             "component": "path",
             "d": "M -14 -32 L -14 -36 Q -14 -38 -12 -38 L -6 -38 A 6 6 0 0 1 6 -38 L 12 -38 Q 14 -38 14 -36 L 14 -30 Q 14 -28 12 -28 L -12 -28 Q -14 -28 -14 -30 Z",
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
           },
           "checks": {
             "component": "drawGroup",
@@ -73,7 +79,8 @@
                 "stroke": "{diagram.system.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#64748b"
               },
               "ticks": {
                 "component": "path",
@@ -82,7 +89,8 @@
                 "stroke": "{diagram.system.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#16a34a"
               },
               "rows": {
                 "component": "path",
@@ -91,7 +99,8 @@
                 "stroke": "{diagram.system.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#cbd5e1"
               }
             }
           },
@@ -199,6 +208,46 @@
       "description": "A line colour of the checks part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.paper.ownFill",
+      "description": "The own fill of the paper part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.paper.ownStroke",
+      "description": "The own line colour of the paper part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.clip.ownFill",
+      "description": "The own fill of the clip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.clip.ownStroke",
+      "description": "The own line colour of the clip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.checks.children.boxes.ownStroke",
+      "description": "The own line colour of the checks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.checks.children.ticks.ownStroke",
+      "description": "The own line colour of the checks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.checks.children.rows.ownStroke",
+      "description": "The own line colour of the checks part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -227,7 +276,7 @@
     "draw office clip art for a guide or slide"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:5eb94aa2dc8d1157a0f1a11b927666a1c831048d13f25003af97055d3b216bde"
+    "version": "1.2.0",
+    "hash": "sha256:7d28ced790d283dfb3c2888e96dea615a929141c8bfba9ec7bc526755ba15b9b"
   }
 }

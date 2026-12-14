@@ -39,14 +39,18 @@
             "r": 5,
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#991b1b"
           },
           "outline": {
             "component": "path",
             "d": "M 32 -14 L -6 -14 A 16 16 0 1 0 8.83 -4 L 32 -4 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#cbd5e1",
+            "ownStroke": "#475569"
           },
           "details": {
             "component": "drawGroup",
@@ -62,7 +66,9 @@
                 "radius": 1,
                 "fill": "{diagram.fixture.fill3}",
                 "stroke": "{diagram.fixture.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "pea": {
                 "component": "circle",
@@ -71,7 +77,9 @@
                 "r": 4.5,
                 "fill": "{diagram.fixture.fill3}",
                 "stroke": "{diagram.fixture.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f8fafc",
+                "ownStroke": "#475569"
               }
             }
           },
@@ -82,7 +90,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#f59e0b"
           }
         }
       },
@@ -165,6 +174,46 @@
       "description": "A line colour of the sound part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.ring.ownFill",
+      "description": "The own fill of the ring part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ring.ownStroke",
+      "description": "The own line colour of the ring part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.slot.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.slot.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.pea.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.pea.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sound.ownStroke",
+      "description": "The own line colour of the sound part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -185,7 +234,7 @@
     "illustrate fitness, training or a game"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b706c5ffe520358d4b885cba22f244727786748dd29b35c9c9ddc1a13fe60bc3"
+    "version": "1.2.0",
+    "hash": "sha256:5315855465cbf7dd1780a6329623198e5eb99845f5628450b1445969c7b9c69d"
   }
 }

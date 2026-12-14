@@ -47,7 +47,8 @@
                 "stroke": "{diagram.system.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#3b82f6"
               },
               "up": {
                 "component": "drawGroup",
@@ -69,7 +70,8 @@
                     "stroke": "{diagram.system.stroke2}",
                     "strokeWidth": 1.5,
                     "cap": "round",
-                    "join": "round"
+                    "join": "round",
+                    "ownStroke": "#3b82f6"
                   }
                 }
               },
@@ -93,7 +95,8 @@
                     "stroke": "{diagram.system.stroke2}",
                     "strokeWidth": 1.5,
                     "cap": "round",
-                    "join": "round"
+                    "join": "round",
+                    "ownStroke": "#3b82f6"
                   }
                 }
               }
@@ -106,7 +109,9 @@
             "r": 8,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#b91c1c"
           },
           "electrons": {
             "component": "drawGroup",
@@ -120,7 +125,8 @@
                 "r": 4.5,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#2563eb"
               },
               "two": {
                 "component": "circle",
@@ -129,7 +135,8 @@
                 "r": 4.5,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#2563eb"
               },
               "three": {
                 "component": "circle",
@@ -138,7 +145,8 @@
                 "r": 4.5,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#2563eb"
               }
             }
           }
@@ -219,6 +227,42 @@
       "description": "A fill of the electrons part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.orbits.children.flat.ownStroke",
+      "description": "The own line colour of the orbits part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.orbits.children.up.children.o.ownStroke",
+      "description": "The own line colour of the orbits part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.orbits.children.down.children.o.ownStroke",
+      "description": "The own line colour of the orbits part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.electrons.children.one.ownFill",
+      "description": "The own fill of the electrons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.electrons.children.two.ownFill",
+      "description": "The own fill of the electrons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.electrons.children.three.ownFill",
+      "description": "The own fill of the electrons part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -239,7 +283,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:ef675cbf171e27953eb820e6f4dd84e79ac330f840ff923f1c8668098adfbd94"
+    "version": "1.3.0",
+    "hash": "sha256:db0dee1304483023608c4280b8f33b8a3a7f7f01eb488248d514fdc46c4240eb"
   }
 }

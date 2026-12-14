@@ -2,8 +2,8 @@ import { createAnimations } from './animate.js';
 import { DEFAULT_TEXT_SIZE, FITS, IDENTITY, PLACES, boundsAt, placeOnBox, hitTest, preserveAspectRatioOf, readFit, readViewBox, transformOf } from './geometry.js';
 import type { Bounds, Matrix, ViewBox } from './geometry.js';
 import { createShapeDrag, dragAxes } from './drag.js';
-import { DEPTH_PAINT, isShadedKind, readEffect, readShading } from './effects.js';
-import type { ShapeEffect } from './effects.js';
+import { DEPTH_PAINT, isShadedKind, ownPainted, readColors, rootOwn, readEffect, readPattern, readShading } from './effects.js';
+import type { ShapeEffect, ShapePattern } from './effects.js';
 import { RasterSources, createImageLoader, imageSourceOf, loadImageUrl } from './images.js';
 import { createPaintResolver } from './paint.js';
 import type { Gradient, Paint, PaintResolver } from './paint.js';
@@ -55,14 +55,15 @@ interface Drawn {
     text: string;
 }
 
-/** What a shape takes from the groups above it: whether it is under the `depth` shading, and whether its fill paints */
+/** What a shape takes from the groups above it: whether it is under the `depth` shading, whether its fill paints and whether it paints in its own colours */
 interface Inherited {
     readonly shaded: boolean;
     readonly fills: boolean;
+    readonly own: boolean;
 }
 
-/** At the top a shape is not shaded, and one with no fill paints in the text colour */
-const ROOT_INHERITED: Inherited = { shaded: false, fills: true };
+/** At the top a shape is not shaded, one with no fill paints in the text colour, and shapes paint in their theme colours */
+const ROOT_INHERITED: Inherited = { shaded: false, fills: true, own: false };
 
 /** The attributes of a shape its `depth` overlay copies: its geometry, transform and opacity */
 const OVERLAY_ATTRS = ['x', 'y', 'width', 'height', 'rx', 'cx', 'cy', 'r', 'ry', 'points', 'd', 'transform', 'opacity'] as const;
@@ -145,6 +146,12 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
     const drawn = new Map<string, Drawn>();
     /** The `depth` overlay of each shaded shape, by the shape's path: a sibling right after its element */
     const overlays = new Map<string, Drawn>();
+    /** The pattern overlay of each shape with a `pattern`, by the shape's path: a sibling between its element and its `depth` overlay */
+    const patternOverlays = new Map<string, Drawn>();
+    /** The `pattern` elements of the patterns, by pattern, size and colour, and those the shapes of the last sync used */
+    const patterns = new Map<string, DrawnFilter>();
+    let usedPatterns = new Set<string>();
+    let patternCount = 0;
     const paths = new WeakMap<Element, string>();
     const gradients = new Map<string, DrawnGradient>();
     const clips = new Map<string, { element: SVGElement; id: string }>();
@@ -249,6 +256,30 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
         element.append(shadow);
         defs.append(element);
         filters.set(key, { element, id });
+        return id;
+    };
+
+    /** What the top shapes inherit: the drawing's `colors` (own unless it says theme) */
+    const rootInherited = (): Inherited => ({ ...ROOT_INHERITED, own: rootOwn(options.readProperty('colors')) });
+
+    /** The id of the `pattern` element in `defs` that tiles a shape's pattern, made the first time one asks for it */
+    const patternFor = (pattern: ShapePattern): string => {
+        const key = `${pattern.pattern}\u0000${pattern.size}\u0000${pattern.color.css}`;
+        usedPatterns.add(key);
+        const known = patterns.get(key);
+        if (known !== undefined) return known.id;
+        const id = `pattern-${++patternCount}`;
+        const element = document.createElementNS(SVG_NS, 'pattern');
+        element.setAttribute('id', id);
+        element.setAttribute('patternUnits', 'userSpaceOnUse');
+        element.setAttribute('width', num(pattern.size));
+        element.setAttribute('height', num(pattern.size));
+        const tile = document.createElementNS(SVG_NS, 'path');
+        tile.setAttribute('d', pattern.tile);
+        tile.setAttribute('fill', pattern.color.css);
+        element.append(tile);
+        defs.append(element);
+        patterns.set(key, { element, id });
         return id;
     };
 
@@ -374,6 +405,8 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
         drawn.delete(path);
         overlays.get(path)?.element.remove();
         overlays.delete(path);
+        patternOverlays.get(path)?.element.remove();
+        patternOverlays.delete(path);
     };
 
     /**
@@ -422,11 +455,17 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
         let text = '';
         let picture: string | false | undefined;
         let shaded = false;
+        let own = false;
+        let pattern: ShapePattern | undefined;
         try {
             geometryAttrs(shape, read, attrs);
             if (shape.kind === 'drawText') text = read.text('_text');
             if (shape.kind === 'drawImage') picture = pictureOf(shape);
-            paintAttrs(shape, read, attrs);
+            // Under `colors: own` a shape paints with its own colours where it gives them
+            own = readColors(read, inherited.own);
+            const painted = own ? ownPainted(shape) : shape;
+            paintAttrs(painted, read, attrs);
+            pattern = readPattern(painted, read, resolver);
             const effect = readEffect(shape, read, resolver);
             if (effect !== undefined) attrs.filter = `url(#${filterFor(effect)})`;
             shaded = readShading(shape, read, inherited.shaded);
@@ -464,7 +503,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
         seen.add(shape.path);
         // A shape's own fill decides whether it paints; with none it paints as its group does
         const fills = attrs.fill === undefined ? inherited.fills : fillPaints(attrs.fill);
-        const inner: Inherited = { shaded, fills };
+        const inner: Inherited = { shaded, fills, own };
         if (shape.kind === 'drawGroup') {
             const clip = shape.clip === undefined ? undefined : drawClip(shape, shape.clip);
             if (clip !== undefined) attrs['clip-path'] = `url(#${clip})`;
@@ -476,6 +515,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
         writeAttrs(entry.element, entry.attrs, attrs);
         entry.attrs = attrs;
         syncOverlay(shape, entry, shaded && fills && isShadedKind(shape.kind));
+        syncPatternOverlay(shape, entry, fills ? pattern : undefined);
         if (shape.kind === 'drawText' && entry.text !== text) {
             entry.text = text;
             entry.element.textContent = text;
@@ -510,20 +550,49 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
         if (parent !== null && entry.element.nextSibling !== overlay.element) parent.insertBefore(overlay.element, entry.element.nextSibling);
     };
 
+    /**
+     * The pattern overlay of a shape: an element of the same kind right after the shape's (before its `depth` overlay),
+     * with its geometry, transform and opacity, filled with the pattern's tile, no stroke and no pointer events. Removed
+     * when the shape draws no pattern or its fill paints nothing
+     */
+    const syncPatternOverlay = (shape: ShapeTree, entry: Drawn, pattern: ShapePattern | undefined): void => {
+        let overlay = patternOverlays.get(shape.path);
+        if (pattern === undefined) {
+            overlay?.element.remove();
+            patternOverlays.delete(shape.path);
+            return;
+        }
+        const next: Record<string, string> = {};
+        for (const name of OVERLAY_ATTRS) if (entry.attrs[name] !== undefined) next[name] = entry.attrs[name]!;
+        Object.assign(next, { fill: `url(#${patternFor(pattern)})`, stroke: 'none', 'pointer-events': 'none', 'aria-hidden': 'true', 'data-shape-pattern': shape.path });
+        if (overlay === undefined || overlay.tag !== entry.tag) {
+            overlay?.element.remove();
+            overlay = { element: document.createElementNS(SVG_NS, entry.tag), tag: entry.tag, attrs: {}, text: '' };
+            patternOverlays.set(shape.path, overlay);
+        }
+        writeAttrs(overlay.element, overlay.attrs, next);
+        overlay.attrs = next;
+        const parent = entry.element.parentNode;
+        if (parent !== null && entry.element.nextSibling !== overlay.element) parent.insertBefore(overlay.element, entry.element.nextSibling);
+    };
+
     /** Draws a shape again on its own (a tween's frame, a drag, a loaded picture), with what it inherits from `chain`, its groups */
     const redraw = (chain: readonly ShapeTree[] | undefined): void => {
         const shape = chain?.[chain.length - 1];
         if (chain === undefined || shape === undefined) return;
-        let inherited = ROOT_INHERITED;
+        let inherited = rootInherited();
         for (const group of chain.slice(0, -1)) {
             const fill = drawn.get(group.path)?.attrs.fill;
             let shaded = inherited.shaded;
+            let own = inherited.own;
             try {
-                shaded = readShading(group, new ShapeReader(group), inherited.shaded);
+                const read = new ShapeReader(group);
+                shaded = readShading(group, read, inherited.shaded);
+                own = readColors(read, inherited.own);
             } catch (error) {
                 if (!(error instanceof Unusable)) throw error;
             }
-            inherited = { shaded, fills: fill === undefined ? inherited.fills : fillPaints(fill) };
+            inherited = { shaded, own, fills: fill === undefined ? inherited.fills : fillPaints(fill) };
         }
         drawShape(shape, inherited);
     };
@@ -539,7 +608,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             clip = { element, id };
             clips.set(group.path, clip);
         }
-        place(clip.element, [shape], { shaded: false, fills: true });
+        place(clip.element, [shape], { shaded: false, fills: true, own: false });
         return seen.has(shape.path) ? clip.id : undefined;
     };
 
@@ -557,10 +626,10 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             while (cursor !== null && cursor !== element && !wanted.has(paths.get(cursor as Element) ?? '')) cursor = cursor.nextSibling;
             if (element !== cursor) parent.insertBefore(element, cursor);
             previous = element;
-            // A shaded shape's overlay follows right after it
-            const overlay = overlays.get(shape.path)?.element;
-            if (overlay !== undefined) {
-                if (element.nextSibling !== overlay) parent.insertBefore(overlay, element.nextSibling);
+            // A shape's pattern overlay follows right after it, and its `depth` overlay after that
+            for (const overlay of [patternOverlays.get(shape.path)?.element, overlays.get(shape.path)?.element]) {
+                if (overlay === undefined) continue;
+                if (previous.nextSibling !== overlay) parent.insertBefore(overlay, previous.nextSibling);
                 previous = overlay;
             }
         }
@@ -660,10 +729,11 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             loading = new Set();
             interactive = new Map();
             usedFilters = new Set();
+            usedPatterns = new Set();
             resolver.update({ paints: options.readProperty('paints'), paintsPath });
             syncGradients();
             syncViewBox();
-            place(svg, tree);
+            place(svg, tree, rootInherited());
             // A built-in paint (DIAGRAM_PAINTS) joins the gradients when a shape first names it
             syncGradients();
             if (hovered !== undefined && !interactive.has(hovered)) hovered = undefined;
@@ -681,6 +751,11 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
                 if (usedFilters.has(key)) continue;
                 filter.element.remove();
                 filters.delete(key);
+            }
+            for (const [key, pattern] of patterns) {
+                if (usedPatterns.has(key)) continue;
+                pattern.element.remove();
+                patterns.delete(key);
             }
             frame = undefined;
     };
@@ -810,6 +885,8 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             clips.clear();
             filters.clear();
             overlays.clear();
+            patterns.clear();
+            patternOverlays.clear();
             tree = [];
         }
     };

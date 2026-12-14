@@ -37,7 +37,9 @@
             "d": "M -42 30 L -42 -32 Q -42 -36 -38 -36 L -12 -36 Q -9 -36 -7 -33 L -3 -26 L 38 -26 Q 42 -26 42 -22 L 42 30 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f59e0b",
+            "ownStroke": "#b45309"
           },
           "sheet": {
             "component": "rect",
@@ -48,14 +50,18 @@
             "radius": 1,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#cbd5e1"
           },
           "front": {
             "component": "path",
             "d": "M -42 30 L -38 -10 Q -37.5 -14 -34 -14 L 42 -14 Q 46 -14 45.5 -10 L 42 30 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fbbf24",
+            "ownStroke": "#b45309"
           },
           "texts": {
             "component": "drawGroup",
@@ -167,6 +173,34 @@
       "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sheet.ownFill",
+      "description": "The own fill of the sheet part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sheet.ownStroke",
+      "description": "The own line colour of the sheet part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.front.ownFill",
+      "description": "The own fill of the front part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.front.ownStroke",
+      "description": "The own line colour of the front part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -203,7 +237,7 @@
     "draw office clip art for a guide or slide"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:496bd6a9d0979b0be7b0fcf728235c4547faaa3e9a5347d12d040be475dfc58a"
+    "version": "1.2.0",
+    "hash": "sha256:ec2597a16a834e1434d40631c32cd0dd28b5da909cd7ce7cd5deeb1d63c7e77c"
   }
 }

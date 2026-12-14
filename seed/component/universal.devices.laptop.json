@@ -41,7 +41,9 @@
             "radius": 3,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#64748b",
+            "ownStroke": "#334155"
           },
           "screen": {
             "component": "rect",
@@ -52,14 +54,18 @@
             "radius": 1,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#1e3a8a",
+            "ownStroke": "#3b82f6"
           },
           "base": {
             "component": "path",
             "d": "M -44 15 L 44 15 L 50 25.5 Q 50 27 48.5 27 L -48.5 27 Q -50 27 -50 25.5 Z M -9 15 L -7 18.5 L 7 18.5 L 9 15",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
           }
         }
       },
@@ -130,6 +136,34 @@
       "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.screen.ownFill",
+      "description": "The own fill of the screen part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.screen.ownStroke",
+      "description": "The own line colour of the screen part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownFill",
+      "description": "The own fill of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownStroke",
+      "description": "The own line colour of the base part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -150,7 +184,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:641b1a1e27d0a13edc57a16c78d2efe2cc19a4e1ca7e101190de43eea9acaf36"
+    "version": "1.2.0",
+    "hash": "sha256:d6a9e18896d1733f0faf24731f52a9ac0aebe07c4341dbbeac90eb3782293723"
   }
 }

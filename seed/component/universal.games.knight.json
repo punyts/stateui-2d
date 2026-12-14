@@ -37,14 +37,18 @@
             "d": "M -16 26 C -14 12 -6 4 -2 -2 C -8 -2 -15 -2 -20 -5 C -26 -8 -26 -15 -22 -19 L -5 -34 L 0 -42 L 6 -34 C 18 -30 22 -10 18 6 C 16 14 16 20 16 26 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fde68a",
+            "ownStroke": "#b45309"
           },
           "base": {
             "component": "path",
             "d": "M -18 26 L 18 26 Q 22 26 22 30 L 22 40 L -22 40 L -22 30 Q -22 26 -18 26 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f59e0b",
+            "ownStroke": "#b45309"
           },
           "details": {
             "component": "drawGroup",
@@ -58,7 +62,8 @@
                 "stroke": "{diagram.fixture.stroke3}",
                 "strokeWidth": 2,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#b45309"
               },
               "eye": {
                 "component": "circle",
@@ -67,7 +72,8 @@
                 "r": 2.5,
                 "fill": "{diagram.fixture.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#78350f"
               }
             }
           }
@@ -140,6 +146,34 @@
       "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownFill",
+      "description": "The own fill of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownStroke",
+      "description": "The own line colour of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.mane.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.eye.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -160,7 +194,7 @@
     "draw dice, cards, chess pieces and balls"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b634a54379d75ece9111b92b61be07000794f4680a4e5816e1021ef263b600fb"
+    "version": "1.2.0",
+    "hash": "sha256:f13b5d7d472c1a867f162ca230a80e9b46b80cbb1524fc0530d08cb299fcc862"
   }
 }

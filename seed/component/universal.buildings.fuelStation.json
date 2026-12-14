@@ -41,21 +41,27 @@
             "radius": 2,
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "pillars": {
             "component": "path",
             "d": "M -43 -28 L -37 -28 L -37 34 L -43 34 Z M 37 -28 L 43 -28 L 43 34 L 37 34 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#64748b"
           },
           "outline": {
             "component": "path",
             "d": "M -14 34 L -14 -14 Q -14 -18 -10 -18 L 10 -18 Q 14 -18 14 -14 L 14 34 Z M -18 34 L 18 34 L 18 38 L -18 38 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "display": {
             "component": "rect",
@@ -66,7 +72,9 @@
             "radius": 1.5,
             "fill": "{diagram.fixture.fill3}",
             "stroke": "{diagram.fixture.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ecfccb",
+            "ownStroke": "#15803d"
           },
           "hose": {
             "component": "path",
@@ -75,7 +83,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#1e293b"
           }
         }
       },
@@ -158,6 +167,46 @@
       "description": "A line colour of the hose part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.canopy.ownFill",
+      "description": "The own fill of the canopy part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.canopy.ownStroke",
+      "description": "The own line colour of the canopy part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pillars.ownFill",
+      "description": "The own fill of the pillars part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pillars.ownStroke",
+      "description": "The own line colour of the pillars part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.display.ownFill",
+      "description": "The own fill of the display part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.display.ownStroke",
+      "description": "The own line colour of the display part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hose.ownStroke",
+      "description": "The own line colour of the hose part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -178,7 +227,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:5413c423bf6acb73406af92cd1521131f818d8f8ea3d3fcaa2556ec177f692d6"
+    "version": "1.2.0",
+    "hash": "sha256:7ec0e8699a7bb8863d835a18d11e2bd9b12b32611e343cacf7ce1536a1a3e468"
   }
 }

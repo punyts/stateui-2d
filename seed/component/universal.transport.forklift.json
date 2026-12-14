@@ -39,28 +39,35 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 3,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#334155"
           },
           "outline": {
             "component": "path",
             "d": "M -46 18 L -46 -2 Q -46 -8 -40 -8 L 10 -8 L 10 18 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#facc15",
+            "ownStroke": "#a16207"
           },
           "mast": {
             "component": "path",
             "d": "M 14 -38 L 20 -38 L 20 20 L 14 20 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
           },
           "forks": {
             "component": "path",
             "d": "M 20 -6 L 25 -6 L 25 16 L 48 16 L 48 20 L 20 20 Z",
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#64748b",
+            "ownStroke": "#334155"
           },
           "wheels": {
             "component": "drawGroup",
@@ -74,7 +81,9 @@
                 "r": 9,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "hubA": {
                 "component": "circle",
@@ -83,7 +92,9 @@
                 "r": 3.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#cbd5e1",
+                "ownStroke": "#64748b"
               },
               "tyreB": {
                 "component": "circle",
@@ -92,7 +103,9 @@
                 "r": 10,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "hubB": {
                 "component": "circle",
@@ -101,7 +114,9 @@
                 "r": 4,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#cbd5e1",
+                "ownStroke": "#64748b"
               }
             }
           }
@@ -210,6 +225,70 @@
       "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.guard.ownStroke",
+      "description": "The own line colour of the guard part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mast.ownFill",
+      "description": "The own fill of the mast part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mast.ownStroke",
+      "description": "The own line colour of the mast part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.forks.ownFill",
+      "description": "The own fill of the forks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.forks.ownStroke",
+      "description": "The own line colour of the forks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.tyreA.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.tyreA.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.hubA.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.hubA.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.tyreB.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.tyreB.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.hubB.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.hubB.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -230,7 +309,7 @@
     "draw cars, trucks, trains, planes and boats"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:72f99b17b7e0454a647156e8cb0bab62a85ce44812a75b38eb98e0ab13198f1b"
+    "version": "1.2.0",
+    "hash": "sha256:39e428331f980b99fada0e208321ed1382e66f5a0829b9d60823feb012db73d7"
   }
 }

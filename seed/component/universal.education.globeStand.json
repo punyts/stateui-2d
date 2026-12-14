@@ -39,7 +39,9 @@
             "r": 25,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1e40af"
           },
           "grid": {
             "component": "drawGroup",
@@ -61,7 +63,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#bfdbfe"
               },
               "axis": {
                 "component": "path",
@@ -70,7 +73,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#bfdbfe"
               },
               "parallels": {
                 "component": "path",
@@ -79,7 +83,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#bfdbfe"
               }
             }
           },
@@ -95,7 +100,8 @@
                 "stroke": "{diagram.system.stroke2}",
                 "strokeWidth": 3,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#a16207"
               },
               "stem": {
                 "component": "rect",
@@ -105,14 +111,18 @@
                 "height": 16,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#a16207",
+                "ownStroke": "#713f12"
               },
               "base": {
                 "component": "path",
                 "d": "M -20 42 L -14 34 L 14 34 L 20 42 Z",
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#854d0e",
+                "ownStroke": "#713f12"
               }
             }
           }
@@ -201,6 +211,50 @@
       "description": "A line colour of the mount part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grid.children.meridian.ownStroke",
+      "description": "The own line colour of the grid part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grid.children.axis.ownStroke",
+      "description": "The own line colour of the grid part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grid.children.parallels.ownStroke",
+      "description": "The own line colour of the grid part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mount.children.arc.ownStroke",
+      "description": "The own line colour of the mount part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mount.children.stem.ownFill",
+      "description": "The own fill of the mount part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mount.children.stem.ownStroke",
+      "description": "The own line colour of the mount part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mount.children.base.ownFill",
+      "description": "The own fill of the mount part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mount.children.base.ownStroke",
+      "description": "The own line colour of the mount part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -221,7 +275,7 @@
     "draw classroom clip art for a lesson or course"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:e65ac070a4b678bc758c098b696acc3a550241431e78a6d8bbfc25b18c1d256e"
+    "version": "1.2.0",
+    "hash": "sha256:70b7c07d2611f45b93164a85700778a37e347562605280e5a6e5e94f82955bc9"
   }
 }

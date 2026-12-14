@@ -51,7 +51,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#9ca3af",
+                "ownStroke": "#4b5563"
               },
               "ring": {
                 "component": "circle",
@@ -60,14 +62,18 @@
                 "r": 11,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#9ca3af",
+                "ownStroke": "#4b5563"
               },
               "jaw": {
                 "component": "path",
                 "d": "M 48 -5 L 38 -5 L 38 5 L 48 5 A 13 13 0 1 1 48 -5 Z",
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#9ca3af",
+                "ownStroke": "#4b5563"
               }
             }
           },
@@ -111,7 +117,9 @@
                 ],
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#4b5563",
+                "ownStroke": "#374151"
               }
             }
           },
@@ -132,7 +140,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#6b7280"
               }
             }
           }
@@ -225,6 +234,46 @@
       "description": "A line colour of the groove part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.handle.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.handle.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.ring.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.ring.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.jaw.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.jaw.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hole.children.hex.ownFill",
+      "description": "The own fill of the hole part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hole.children.hex.ownStroke",
+      "description": "The own line colour of the hole part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.groove.children.line.ownStroke",
+      "description": "The own line colour of the groove part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -245,7 +294,7 @@
     "draw hand tools, power tools and site equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:d8a8c983e307473ed438b1c1995863a3ee6a4beea61c246db173a73ec0cba50f"
+    "version": "1.2.0",
+    "hash": "sha256:75734db3ef8c4270e157436e0bdf312b5fbf0070ac22b6450a1d2ad06477fe77"
   }
 }

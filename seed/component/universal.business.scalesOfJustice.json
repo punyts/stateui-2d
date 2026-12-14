@@ -45,7 +45,9 @@
                 "height": 54,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f59e0b",
+                "ownStroke": "#b45309"
               },
               "base": {
                 "component": "polygon",
@@ -69,7 +71,9 @@
                 ],
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f59e0b",
+                "ownStroke": "#b45309"
               },
               "beam": {
                 "component": "rect",
@@ -80,7 +84,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f59e0b",
+                "ownStroke": "#b45309"
               }
             }
           },
@@ -91,14 +97,17 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#b45309"
           },
           "pans": {
             "component": "path",
             "d": "M -48 6 L -20 6 A 14 7 0 0 1 -48 6 Z M 20 6 L 48 6 A 14 7 0 0 1 20 6 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fbbf24",
+            "ownStroke": "#b45309"
           },
           "pivot": {
             "component": "circle",
@@ -107,7 +116,9 @@
             "r": 4,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fcd34d",
+            "ownStroke": "#b45309"
           }
         }
       },
@@ -206,6 +217,54 @@
       "description": "A line colour of the pivot part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.post.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.post.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.base.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.base.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.beam.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.beam.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hangers.ownStroke",
+      "description": "The own line colour of the hangers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pans.ownFill",
+      "description": "The own fill of the pans part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pans.ownStroke",
+      "description": "The own line colour of the pans part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pivot.ownFill",
+      "description": "The own fill of the pivot part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pivot.ownStroke",
+      "description": "The own line colour of the pivot part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -226,7 +285,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:d421d33b78a4bee3e68865e4a92e7a7a7f24e666ab1021d8046527c37b8a2cbc"
+    "version": "1.2.0",
+    "hash": "sha256:cdfe2d271aa6f10095f2e373bd1f6589e1998fda8f1e87c16265de955cc370fe"
   }
 }

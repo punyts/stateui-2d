@@ -37,7 +37,9 @@
             "d": "M -50 18 L -50 -22 Q -50 -26 -46 -26 L 28 -26 Q 34 -26 34 -20 L 34 -6 L 46 -3 Q 52 -1.5 52 4 L 52 18 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#facc15",
+            "ownStroke": "#a16207"
           },
           "windows": {
             "component": "drawGroup",
@@ -53,7 +55,9 @@
                 "radius": 1.5,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#bae6fd",
+                "ownStroke": "#0369a1"
               },
               "wb": {
                 "component": "rect",
@@ -64,7 +68,9 @@
                 "radius": 1.5,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#bae6fd",
+                "ownStroke": "#0369a1"
               },
               "wc": {
                 "component": "rect",
@@ -75,7 +81,9 @@
                 "radius": 1.5,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#bae6fd",
+                "ownStroke": "#0369a1"
               },
               "wd": {
                 "component": "rect",
@@ -86,7 +94,9 @@
                 "radius": 1.5,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#bae6fd",
+                "ownStroke": "#0369a1"
               },
               "door": {
                 "component": "rect",
@@ -97,7 +107,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#bae6fd",
+                "ownStroke": "#0369a1"
               }
             }
           },
@@ -108,7 +120,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#1e293b"
           },
           "wheels": {
             "component": "drawGroup",
@@ -122,7 +135,9 @@
                 "r": 9,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#0f172a"
               },
               "front": {
                 "component": "circle",
@@ -131,7 +146,9 @@
                 "r": 9,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#0f172a"
               },
               "rearHub": {
                 "component": "circle",
@@ -140,7 +157,8 @@
                 "r": 3,
                 "fill": "{diagram.system.stroke}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#cbd5e1"
               },
               "frontHub": {
                 "component": "circle",
@@ -149,7 +167,8 @@
                 "r": 3,
                 "fill": "{diagram.system.stroke}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#cbd5e1"
               }
             }
           }
@@ -274,6 +293,86 @@
       "description": "A fill of the wheels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wa.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wa.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wb.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wb.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wc.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wc.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wd.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wd.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.door.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.door.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stripes.ownStroke",
+      "description": "The own line colour of the stripes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rear.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rear.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.front.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.front.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rearHub.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.frontHub.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -294,7 +393,7 @@
     "draw classroom clip art for a lesson or course"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:5656929fad32fd918007e9451368e7c239212a359b85f9c3b78b31583cd9b76f"
+    "version": "1.2.0",
+    "hash": "sha256:7322070e54bce5e961d79e8f2053ed7261227f3d04e2786a166be780c9ab5623"
   }
 }

@@ -41,7 +41,9 @@
             "radius": 4,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#64748b"
           },
           "header": {
             "component": "drawGroup",
@@ -53,7 +55,9 @@
                 "d": "M -30 -12 L -30 -22 Q -30 -26 -26 -26 L 26 -26 Q 30 -26 30 -22 L 30 -12 Z",
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               },
               "rings": {
                 "component": "path",
@@ -62,7 +66,8 @@
                 "stroke": "{diagram.system.stroke2}",
                 "strokeWidth": 4,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#475569"
               }
             }
           },
@@ -80,7 +85,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               },
               "dab": {
                 "component": "rect",
@@ -91,7 +98,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               },
               "dac": {
                 "component": "rect",
@@ -102,7 +111,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               },
               "dad": {
                 "component": "rect",
@@ -113,7 +124,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               },
               "dba": {
                 "component": "rect",
@@ -124,7 +137,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               },
               "dbb": {
                 "component": "rect",
@@ -135,7 +150,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               },
               "dbc": {
                 "component": "rect",
@@ -146,7 +163,8 @@
                 "radius": 1,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#ef4444"
               },
               "dbd": {
                 "component": "rect",
@@ -157,7 +175,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               },
               "dca": {
                 "component": "rect",
@@ -168,7 +188,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               },
               "dcb": {
                 "component": "rect",
@@ -179,7 +201,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               },
               "dcc": {
                 "component": "rect",
@@ -190,7 +214,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               },
               "dcd": {
                 "component": "rect",
@@ -201,7 +227,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
               }
             }
           }
@@ -362,6 +390,122 @@
       "description": "A line colour of the days part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.header.children.band.ownFill",
+      "description": "The own fill of the header part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.header.children.band.ownStroke",
+      "description": "The own line colour of the header part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.header.children.rings.ownStroke",
+      "description": "The own line colour of the header part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.daa.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.daa.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dab.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dab.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dac.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dac.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dad.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dad.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dba.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dba.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dbb.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dbb.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dbc.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dbd.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dbd.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dca.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dca.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dcb.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dcb.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dcc.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dcc.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dcd.ownFill",
+      "description": "The own fill of the days part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.days.children.dcd.ownStroke",
+      "description": "The own line colour of the days part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -382,7 +526,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:1f5f3d82b1b1a4cc9b1059179b9a8fc83c4b751c664b8856616dd14dd63835af"
+    "version": "1.2.0",
+    "hash": "sha256:c09ac8a80c8d9ff3f6861bf27afc85aeacdee4dc53227ec5935c913bb6f3b5f4"
   }
 }

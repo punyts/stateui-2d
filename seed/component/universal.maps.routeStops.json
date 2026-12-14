@@ -43,7 +43,8 @@
             "dash": [
               4,
               3
-            ]
+            ],
+            "ownStroke": "#2563eb"
           },
           "outline": {
             "component": "drawGroup",
@@ -57,7 +58,9 @@
                 "r": 6,
                 "fill": "{diagram.event.fill}",
                 "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#dc2626"
               },
               "b": {
                 "component": "circle",
@@ -66,7 +69,9 @@
                 "r": 6,
                 "fill": "{diagram.event.fill}",
                 "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#dc2626"
               },
               "c": {
                 "component": "circle",
@@ -75,7 +80,9 @@
                 "r": 6,
                 "fill": "{diagram.event.fill}",
                 "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#dc2626"
               }
             }
           },
@@ -91,7 +98,8 @@
                 "r": 2.5,
                 "fill": "{diagram.event.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#dc2626"
               },
               "b": {
                 "component": "circle",
@@ -100,7 +108,8 @@
                 "r": 2.5,
                 "fill": "{diagram.event.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#dc2626"
               },
               "c": {
                 "component": "circle",
@@ -109,7 +118,8 @@
                 "r": 2.5,
                 "fill": "{diagram.event.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#dc2626"
               }
             }
           },
@@ -265,6 +275,50 @@
       "description": "A fill of the centres part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.route.ownStroke",
+      "description": "The own line colour of the route part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.a.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.a.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.b.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.b.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.c.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.c.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.centres.children.a.ownFill",
+      "description": "The own fill of the centres part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.centres.children.b.ownFill",
+      "description": "The own fill of the centres part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.centres.children.c.ownFill",
+      "description": "The own fill of the centres part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -309,7 +363,7 @@
     "draw maps, globes and location markers"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:7cdf160165ec324220a088c12b439cb540c05f556a9e6e131785ce76363ed7cf"
+    "version": "1.2.0",
+    "hash": "sha256:2bf76795cbfc421a9e31da87324e23bd84c064ad018aaaf160c4c51a337410f2"
   }
 }

@@ -41,7 +41,9 @@
             "radius": 4,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
           },
           "keys": {
             "component": "drawGroup",
@@ -57,7 +59,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r0kb": {
                 "component": "rect",
@@ -68,7 +72,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r0kc": {
                 "component": "rect",
@@ -79,7 +85,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r0kd": {
                 "component": "rect",
@@ -90,7 +98,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r0ke": {
                 "component": "rect",
@@ -101,7 +111,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r0kf": {
                 "component": "rect",
@@ -112,7 +124,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r0kg": {
                 "component": "rect",
@@ -123,7 +137,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r0kh": {
                 "component": "rect",
@@ -134,7 +150,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r0ki": {
                 "component": "rect",
@@ -145,7 +163,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r0kj": {
                 "component": "rect",
@@ -156,7 +176,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r1ka": {
                 "component": "rect",
@@ -167,7 +189,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r1kb": {
                 "component": "rect",
@@ -178,7 +202,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r1kc": {
                 "component": "rect",
@@ -189,7 +215,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r1kd": {
                 "component": "rect",
@@ -200,7 +228,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r1ke": {
                 "component": "rect",
@@ -211,7 +241,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r1kf": {
                 "component": "rect",
@@ -222,7 +254,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r1kg": {
                 "component": "rect",
@@ -233,7 +267,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r1kh": {
                 "component": "rect",
@@ -244,7 +280,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r1ki": {
                 "component": "rect",
@@ -255,7 +293,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r2ka": {
                 "component": "rect",
@@ -266,7 +306,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r2kb": {
                 "component": "rect",
@@ -277,7 +319,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r2kc": {
                 "component": "rect",
@@ -288,7 +332,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r2kd": {
                 "component": "rect",
@@ -299,7 +345,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r2ke": {
                 "component": "rect",
@@ -310,7 +358,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r2kf": {
                 "component": "rect",
@@ -321,7 +371,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r2kg": {
                 "component": "rect",
@@ -332,7 +384,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "r2kh": {
                 "component": "rect",
@@ -343,7 +397,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               }
             }
           },
@@ -356,7 +412,9 @@
             "radius": 1,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f1f5f9",
+            "ownStroke": "#64748b"
           }
         }
       },
@@ -635,6 +693,26 @@
       "description": "A line colour of the spacebar part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.spacebar.ownFill",
+      "description": "The own fill of the spacebar part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.spacebar.ownStroke",
+      "description": "The own line colour of the spacebar part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -655,7 +733,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:7cf51204bee4ea2d39a6b70578beff7c3b17c5feac7f58cc20d30d018133f9d4"
+    "version": "1.2.0",
+    "hash": "sha256:2acc57549a9ab63430ca75c1322986ab85820b6a75bf7d08843ac7f8c9b4d9f4"
   }
 }

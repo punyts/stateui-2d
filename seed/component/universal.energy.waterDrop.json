@@ -37,14 +37,18 @@
             "d": "M 0 -42 C 9 -27 27 -8 27 14 A 27 27 0 0 1 -27 14 C -27 -8 -9 -27 0 -42 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1d4ed8"
           },
           "wave": {
             "component": "path",
             "d": "M -26.5 19 Q -13 11 0 19 Q 13 27 26.5 19 A 27 27 0 0 1 -26.5 19 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#2563eb",
+            "ownStroke": "#1d4ed8"
           },
           "shine": {
             "component": "path",
@@ -53,7 +57,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 2.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#dbeafe"
           }
         }
       },
@@ -120,6 +125,30 @@
       "description": "A line colour of the shine part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wave.ownFill",
+      "description": "The own fill of the wave part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wave.ownStroke",
+      "description": "The own line colour of the wave part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.ownStroke",
+      "description": "The own line colour of the shine part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -140,7 +169,7 @@
     "illustrate renewable energy and recycling"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:27e5c004080d086d30eb664e82110f43a5fdf3ea59a91fd0d37d5b6613932b3b"
+    "version": "1.2.0",
+    "hash": "sha256:72c22a1845b7cefa6d679b93310b0353a634e7ffca70bbec20e874d2c31d0f64"
   }
 }

@@ -37,7 +37,9 @@
             "d": "M -10 -16 L 10 -16 L 18 46 L -18 46 Z M -12 -16 L 0 -28 L 12 -16 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#d6d3d1",
+            "ownStroke": "#57534e"
           },
           "sails": {
             "component": "drawGroup",
@@ -62,7 +64,9 @@
                     "height": 30,
                     "fill": "{diagram.fixture.fill2}",
                     "stroke": "{diagram.fixture.stroke2}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#f8fafc",
+                    "ownStroke": "#78350f"
                   },
                   "arm": {
                     "component": "path",
@@ -71,7 +75,8 @@
                     "stroke": "{diagram.fixture.stroke2}",
                     "strokeWidth": 1.2,
                     "cap": "round",
-                    "join": "round"
+                    "join": "round",
+                    "ownStroke": "#78350f"
                   }
                 }
               },
@@ -93,7 +98,9 @@
                     "height": 30,
                     "fill": "{diagram.fixture.fill2}",
                     "stroke": "{diagram.fixture.stroke2}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#f8fafc",
+                    "ownStroke": "#78350f"
                   },
                   "arm": {
                     "component": "path",
@@ -102,7 +109,8 @@
                     "stroke": "{diagram.fixture.stroke2}",
                     "strokeWidth": 1.2,
                     "cap": "round",
-                    "join": "round"
+                    "join": "round",
+                    "ownStroke": "#78350f"
                   }
                 }
               },
@@ -124,7 +132,9 @@
                     "height": 30,
                     "fill": "{diagram.fixture.fill2}",
                     "stroke": "{diagram.fixture.stroke2}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#f8fafc",
+                    "ownStroke": "#78350f"
                   },
                   "arm": {
                     "component": "path",
@@ -133,7 +143,8 @@
                     "stroke": "{diagram.fixture.stroke2}",
                     "strokeWidth": 1.2,
                     "cap": "round",
-                    "join": "round"
+                    "join": "round",
+                    "ownStroke": "#78350f"
                   }
                 }
               },
@@ -155,7 +166,9 @@
                     "height": 30,
                     "fill": "{diagram.fixture.fill2}",
                     "stroke": "{diagram.fixture.stroke2}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#f8fafc",
+                    "ownStroke": "#78350f"
                   },
                   "arm": {
                     "component": "path",
@@ -164,7 +177,8 @@
                     "stroke": "{diagram.fixture.stroke2}",
                     "strokeWidth": 1.2,
                     "cap": "round",
-                    "join": "round"
+                    "join": "round",
+                    "ownStroke": "#78350f"
                   }
                 }
               }
@@ -177,14 +191,18 @@
             "r": 3.5,
             "fill": "{diagram.fixture.fill3}",
             "stroke": "{diagram.fixture.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#78350f",
+            "ownStroke": "#451a03"
           },
           "door": {
             "component": "path",
             "d": "M -6 46 L -6 36 A 6 6 0 0 1 6 36 L 6 46 Z",
             "fill": "{diagram.fixture.fill3}",
             "stroke": "{diagram.fixture.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#92400e",
+            "ownStroke": "#78350f"
           }
         }
       },
@@ -303,6 +321,82 @@
       "description": "A line colour of the door part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sa.children.sail.ownFill",
+      "description": "The own fill of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sa.children.sail.ownStroke",
+      "description": "The own line colour of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sa.children.arm.ownStroke",
+      "description": "The own line colour of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sb.children.sail.ownFill",
+      "description": "The own fill of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sb.children.sail.ownStroke",
+      "description": "The own line colour of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sb.children.arm.ownStroke",
+      "description": "The own line colour of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sc.children.sail.ownFill",
+      "description": "The own fill of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sc.children.sail.ownStroke",
+      "description": "The own line colour of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sc.children.arm.ownStroke",
+      "description": "The own line colour of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sd.children.sail.ownFill",
+      "description": "The own fill of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sd.children.sail.ownStroke",
+      "description": "The own line colour of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.children.sd.children.arm.ownStroke",
+      "description": "The own line colour of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hub.ownFill",
+      "description": "The own fill of the hub part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hub.ownStroke",
+      "description": "The own line colour of the hub part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.door.ownFill",
+      "description": "The own fill of the door part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.door.ownStroke",
+      "description": "The own line colour of the door part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -323,7 +417,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:e408e7150d8cbffe66262524620a082b6bab33293e28ac8d71bbeeeaa7b399cd"
+    "version": "1.2.0",
+    "hash": "sha256:44d0a06cc5b8b7b5bc1f485f096e7773f9dbd3d9ad1e7703d2557129326e7ba9"
   }
 }

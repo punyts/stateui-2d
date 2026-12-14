@@ -40,7 +40,9 @@
             "height": 52,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fef3c7",
+            "ownStroke": "#d97706"
           },
           "rolls": {
             "component": "drawGroup",
@@ -56,7 +58,9 @@
                 "radius": 4.5,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fde68a",
+                "ownStroke": "#d97706"
               },
               "right": {
                 "component": "rect",
@@ -67,7 +71,9 @@
                 "radius": 4.5,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fde68a",
+                "ownStroke": "#d97706"
               }
             }
           },
@@ -78,7 +84,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#d6b67a"
           },
           "seal": {
             "component": "drawGroup",
@@ -90,7 +97,9 @@
                 "d": "M -4 2 L -8 14 L -3 11 L 0 15 L 0 4 Z M 4 2 L 8 14 L 3 11 L 0 15 L 0 4 Z",
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#dc2626",
+                "ownStroke": "#991b1b"
               },
               "disc": {
                 "component": "circle",
@@ -99,7 +108,9 @@
                 "r": 7,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f59e0b",
+                "ownStroke": "#b45309"
               }
             }
           },
@@ -215,6 +226,54 @@
       "description": "A line colour of the seal part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rolls.children.left.ownFill",
+      "description": "The own fill of the rolls part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rolls.children.left.ownStroke",
+      "description": "The own line colour of the rolls part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rolls.children.right.ownFill",
+      "description": "The own fill of the rolls part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rolls.children.right.ownStroke",
+      "description": "The own line colour of the rolls part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lines.ownStroke",
+      "description": "The own line colour of the lines part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.seal.children.ribbons.ownFill",
+      "description": "The own fill of the seal part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.seal.children.ribbons.ownStroke",
+      "description": "The own line colour of the seal part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.seal.children.disc.ownFill",
+      "description": "The own fill of the seal part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.seal.children.disc.ownStroke",
+      "description": "The own line colour of the seal part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -243,7 +302,7 @@
     "draw classroom clip art for a lesson or course"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:000fd56e27cb8ea7e205c93506c5e21098c75dd64cdd65313d6620e43feae527"
+    "version": "1.2.0",
+    "hash": "sha256:ea49d59900698e30ff602b13caa6fe00972bdb2e8682a934f105b90c0435abb7"
   }
 }

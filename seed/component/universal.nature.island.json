@@ -37,14 +37,18 @@
             "d": "M -48 22 C -40 16 -32 16 -24 22 C -16 16 -8 16 0 22 C 8 16 16 16 24 22 C 32 16 40 16 48 22 L 48 34 Q 48 36 46 36 L -46 36 Q -48 36 -48 34 Z",
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#38bdf8",
+            "ownStroke": "#0369a1"
           },
           "sand": {
             "component": "path",
             "d": "M -34 24 C -26 8 26 8 34 24 Z",
             "fill": "{diagram.event.fill2}",
             "stroke": "{diagram.event.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fcd34d",
+            "ownStroke": "#d97706"
           },
           "palm": {
             "component": "drawGroup",
@@ -56,14 +60,18 @@
                 "d": "M 0 14 C 2 0 2 -12 -2 -22 L 2 -22 C 6 -12 6 0 4 14 Z",
                 "fill": "{diagram.event.fill3}",
                 "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#b45309",
+                "ownStroke": "#78350f"
               },
               "fronds": {
                 "component": "path",
                 "d": "M 0 -22 Q -13 -33 -26 -14 Q -13 -24 0 -22 Z M 0 -22 Q 13 -33 26 -14 Q 13 -24 0 -22 Z M 0 -22 Q -9 -18 -18 -4 Q -9 -9 0 -22 Z M 0 -22 Q 9 -18 18 -4 Q 9 -9 0 -22 Z M 0 -22 Q 1 -34 2 -36 Q 1 -25 0 -22 Z",
                 "fill": "{diagram.event.fill3}",
                 "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#22c55e",
+                "ownStroke": "#15803d"
               }
             }
           }
@@ -144,6 +152,42 @@
       "description": "A line colour of the palm part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sand.ownFill",
+      "description": "The own fill of the sand part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sand.ownStroke",
+      "description": "The own line colour of the sand part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.palm.children.stem.ownFill",
+      "description": "The own fill of the palm part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.palm.children.stem.ownStroke",
+      "description": "The own line colour of the palm part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.palm.children.fronds.ownFill",
+      "description": "The own fill of the palm part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.palm.children.fronds.ownStroke",
+      "description": "The own line colour of the palm part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -164,7 +208,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:60ba0fc96a903ed52c44d5e9d10229284654fc9d31634725870c9a2c64d6795e"
+    "version": "1.2.0",
+    "hash": "sha256:085795210aca4aa0d66a04e7c5a2eef913003d55d0580938fe0840e442a10c02"
   }
 }

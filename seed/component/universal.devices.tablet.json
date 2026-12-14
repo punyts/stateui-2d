@@ -41,7 +41,9 @@
             "radius": 6,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
           },
           "screen": {
             "component": "rect",
@@ -52,7 +54,9 @@
             "radius": 2,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#1e3a8a",
+            "ownStroke": "#3b82f6"
           },
           "camera": {
             "component": "circle",
@@ -61,7 +65,8 @@
             "r": 1.8,
             "fill": "{diagram.system.stroke3}",
             "stroke": "transparent",
-            "strokeWidth": 0
+            "strokeWidth": 0,
+            "ownFill": "#94a3b8"
           }
         }
       },
@@ -128,6 +133,30 @@
       "description": "A fill of the camera part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.screen.ownFill",
+      "description": "The own fill of the screen part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.screen.ownStroke",
+      "description": "The own line colour of the screen part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.camera.ownFill",
+      "description": "The own fill of the camera part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -148,7 +177,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:52bf96d8cfccf2f30640454d595ff04b8ad238dd8e36e850af05d22636dc419d"
+    "version": "1.2.0",
+    "hash": "sha256:1cb497ab01f2fd79fe75093010413d43b45e2e3e450e9637097d731283b03af0"
   }
 }

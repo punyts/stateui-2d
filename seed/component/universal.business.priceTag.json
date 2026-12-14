@@ -37,7 +37,9 @@
             "d": "M -42 4 L -24 -16 L 38 -16 Q 42 -16 42 -12 L 42 20 Q 42 24 38 24 L -24 24 L -42 4 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fb923c",
+            "ownStroke": "#c2410c"
           },
           "hole": {
             "component": "circle",
@@ -46,7 +48,9 @@
             "r": 3.5,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#c2410c"
           },
           "string": {
             "component": "path",
@@ -55,7 +59,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#78716c"
           },
           "texts": {
             "component": "drawGroup",
@@ -145,6 +150,30 @@
       "description": "A line colour of the string part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hole.ownFill",
+      "description": "The own fill of the hole part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hole.ownStroke",
+      "description": "The own line colour of the hole part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.string.ownStroke",
+      "description": "The own line colour of the string part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -173,7 +202,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:e195e884a0d3190d9c30468258a697b9d1b0c74b2c7b8f513897b2e935092c4f"
+    "version": "1.2.0",
+    "hash": "sha256:9c2bbe95fb7c9580d9e373c6535d710ffd7f590a6ec3678285f9b42f9c91146a"
   }
 }

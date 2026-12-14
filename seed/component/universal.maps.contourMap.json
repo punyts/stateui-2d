@@ -41,7 +41,12 @@
             "radius": 4,
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dcfce7",
+            "ownStroke": "#15803d",
+            "pattern": "grid",
+            "patternColor": "{diagram.event.stroke}",
+            "ownPatternColor": "#bbf7d0"
           },
           "contours": {
             "component": "drawGroup",
@@ -248,7 +253,8 @@
                 "stroke": "{diagram.event.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#a16207"
               },
               "middle": {
                 "component": "polygon",
@@ -450,7 +456,8 @@
                 "stroke": "{diagram.event.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#a16207"
               },
               "inner": {
                 "component": "polygon",
@@ -652,7 +659,8 @@
                 "stroke": "{diagram.event.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#a16207"
               }
             }
           },
@@ -674,7 +682,8 @@
             ],
             "fill": "{diagram.event.stroke3}",
             "stroke": "transparent",
-            "strokeWidth": 0
+            "strokeWidth": 0,
+            "ownFill": "#92400e"
           }
         }
       },
@@ -745,6 +754,38 @@
       "description": "A fill of the peak part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownPatternColor",
+      "description": "The own pattern colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.contours.children.outer.ownStroke",
+      "description": "The own line colour of the contours part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.contours.children.middle.ownStroke",
+      "description": "The own line colour of the contours part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.contours.children.inner.ownStroke",
+      "description": "The own line colour of the contours part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.peak.ownFill",
+      "description": "The own fill of the peak part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -765,7 +806,7 @@
     "draw maps, globes and location markers"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b2180321f87e2beded3f2b1808861430516619d992ed4a52ff954436345d8d39"
+    "version": "1.2.0",
+    "hash": "sha256:05eebce53370e20e58d213f819dbbdb20a53e5feb5574605df86ba7a8f2c2b77"
   }
 }

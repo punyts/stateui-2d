@@ -37,14 +37,18 @@
             "d": "M -32 -42 L 20 -42 L 32 -30 L 32 42 L -32 42 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#64748b"
           },
           "fold": {
             "component": "path",
             "d": "M 20 -42 L 20 -30 L 32 -30 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#64748b"
           },
           "rows": {
             "component": "path",
@@ -53,7 +57,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#cbd5e1"
           },
           "totalBar": {
             "component": "path",
@@ -62,7 +67,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 2.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#2563eb"
           },
           "texts": {
             "component": "drawGroup",
@@ -174,6 +180,34 @@
       "description": "A line colour of the totalBar part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fold.ownFill",
+      "description": "The own fill of the fold part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fold.ownStroke",
+      "description": "The own line colour of the fold part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rows.ownStroke",
+      "description": "The own line colour of the rows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.totalBar.ownStroke",
+      "description": "The own line colour of the totalBar part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -210,7 +244,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:fd9aece4e717dc3d53997aed10dfeacfe83a5b9a43258a6ff0260f7570ce5dee"
+    "version": "1.2.0",
+    "hash": "sha256:da6a22f7be5baa492de1cf3d2c34344d49c73f12e0d2fc505bb2bfe95df4d3db"
   }
 }

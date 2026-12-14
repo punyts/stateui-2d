@@ -37,7 +37,9 @@
             "d": "M -24 -2 C -40 -2 -40 -22 -24 -20 C -22 -36 -2 -40 4 -28 C 10 -38 30 -34 27 -18 C 40 -18 40 -2 26 -2 Z",
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#64748b"
           },
           "flakes": {
             "component": "path",
@@ -46,7 +48,8 @@
             "stroke": "{diagram.event.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#0ea5e9"
           }
         }
       },
@@ -105,6 +108,22 @@
       "description": "A line colour of the flakes part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flakes.ownStroke",
+      "description": "The own line colour of the flakes part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -125,7 +144,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:cd826a1746c9997203a4a9fc0611529e95cb7c72dadfe86a0103fccf1d041b96"
+    "version": "1.2.0",
+    "hash": "sha256:3c3aff8f188d6fa36460d147a396f4345975d00ac201a80e0945491680f0638b"
   }
 }

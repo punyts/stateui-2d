@@ -37,14 +37,18 @@
             "d": "M -46 36 L -46 5 L -18 5 L -18 -10 L 0 -24 L 18 -10 L 18 5 L 46 5 L 46 36 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "windows": {
             "component": "path",
             "d": "M -39.5 13 L -32.5 13 L -32.5 23 L -39.5 23 Z M -29.5 13 L -22.5 13 L -22.5 23 L -29.5 23 Z M 22.5 13 L 29.5 13 L 29.5 23 L 22.5 23 Z M 32.5 13 L 39.5 13 L 39.5 23 L 32.5 23 Z M -8 14 L 8 14 L 8 36 L -8 36 Z M 0 14 L 0 36",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#bae6fd",
+            "ownStroke": "#0369a1"
           },
           "bell": {
             "component": "circle",
@@ -53,7 +57,9 @@
             "r": 5,
             "fill": "{diagram.fixture.fill3}",
             "stroke": "{diagram.fixture.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#facc15",
+            "ownStroke": "#a16207"
           },
           "flag": {
             "component": "drawGroup",
@@ -67,7 +73,8 @@
                 "stroke": "{diagram.fixture.stroke3}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#475569"
               },
               "pennant": {
                 "component": "polygon",
@@ -87,7 +94,9 @@
                 ],
                 "fill": "{diagram.fixture.fill3}",
                 "stroke": "{diagram.fixture.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#2563eb",
+                "ownStroke": "#1e40af"
               }
             }
           }
@@ -172,6 +181,46 @@
       "description": "A line colour of the flag part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bell.ownFill",
+      "description": "The own fill of the bell part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bell.ownStroke",
+      "description": "The own line colour of the bell part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pole.ownStroke",
+      "description": "The own line colour of the flag part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pennant.ownFill",
+      "description": "The own fill of the flag part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pennant.ownStroke",
+      "description": "The own line colour of the flag part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -192,7 +241,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:3f6948a3b3c8cb9711139a9e293114b2fa0a1a6a2bcf2a36f484d230165eaa51"
+    "version": "1.2.0",
+    "hash": "sha256:c4513f7d340517e3ec40c00a21b72ea892994d6132c449840c67cea8b59e02a2"
   }
 }

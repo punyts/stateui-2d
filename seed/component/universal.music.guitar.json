@@ -51,7 +51,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#92400e",
+                "ownStroke": "#451a03"
               },
               "head": {
                 "component": "rect",
@@ -62,7 +64,9 @@
                 "radius": 3,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#78350f",
+                "ownStroke": "#451a03"
               }
             }
           },
@@ -81,7 +85,9 @@
                 "d": "M 0 -16 C 11 -16 15 -9 13 -1 C 12 4 19 6 19 18 C 19 29 10 36 0 36 C -10 36 -19 29 -19 18 C -19 6 -12 4 -13 -1 C -15 -9 -11 -16 0 -16 Z",
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#d97706",
+                "ownStroke": "#92400e"
               }
             }
           },
@@ -102,7 +108,9 @@
                 "r": 5.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#3f2a14",
+                "ownStroke": "#78350f"
               },
               "bridge": {
                 "component": "rect",
@@ -113,7 +121,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#78350f",
+                "ownStroke": "#451a03"
               }
             }
           },
@@ -134,7 +144,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 0.6,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#e5e7eb"
               }
             }
           }
@@ -235,6 +246,54 @@
       "description": "A line colour of the strings part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.neck.children.neck.ownFill",
+      "description": "The own fill of the neck part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.neck.children.neck.ownStroke",
+      "description": "The own line colour of the neck part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.neck.children.head.ownFill",
+      "description": "The own fill of the neck part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.neck.children.head.ownStroke",
+      "description": "The own line colour of the neck part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.body.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.body.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.hole.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.hole.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.bridge.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.bridge.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.strings.children.strings.ownStroke",
+      "description": "The own line colour of the strings part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -255,7 +314,7 @@
     "illustrate a concert, a playlist or a film night"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:84d65cc0f07b846ad29538a103eea5a9c258d2c4f7908eabbe17b0da3f47db31"
+    "version": "1.2.0",
+    "hash": "sha256:097a24434730eb31018d7e57cb57d871de5ba8c3b76870ebea8ca6fc7a112090"
   }
 }

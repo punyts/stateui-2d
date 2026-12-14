@@ -39,7 +39,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 3,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#64748b"
           },
           "outline": {
             "component": "circle",
@@ -48,7 +49,9 @@
             "r": 14,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#b91c1c"
           },
           "atoms": {
             "component": "drawGroup",
@@ -62,7 +65,9 @@
                 "r": 10,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#3b82f6",
+                "ownStroke": "#1d4ed8"
               },
               "right": {
                 "component": "circle",
@@ -71,7 +76,9 @@
                 "r": 9,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#3b82f6",
+                "ownStroke": "#1d4ed8"
               }
             }
           },
@@ -87,7 +94,9 @@
                 "r": 7,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               },
               "right": {
                 "component": "circle",
@@ -96,7 +105,9 @@
                 "r": 7,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
               }
             }
           }
@@ -189,6 +200,54 @@
       "description": "A line colour of the small part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.bonds.ownStroke",
+      "description": "The own line colour of the bonds part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.atoms.children.left.ownFill",
+      "description": "The own fill of the atoms part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.atoms.children.left.ownStroke",
+      "description": "The own line colour of the atoms part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.atoms.children.right.ownFill",
+      "description": "The own fill of the atoms part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.atoms.children.right.ownStroke",
+      "description": "The own line colour of the atoms part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.small.children.left.ownFill",
+      "description": "The own fill of the small part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.small.children.left.ownStroke",
+      "description": "The own line colour of the small part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.small.children.right.ownFill",
+      "description": "The own fill of the small part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.small.children.right.ownStroke",
+      "description": "The own line colour of the small part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -209,7 +268,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:5ad48841f5209bf895c4de57169300a0e9c58b8d21413b2e13d56fd090e087a3"
+    "version": "1.2.0",
+    "hash": "sha256:ea03d66de2fedc3f563e0d24e660ab0573187890f7a2473fde6516a7cfe4d179"
   }
 }

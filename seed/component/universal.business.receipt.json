@@ -37,7 +37,9 @@
             "d": "M -26 -40 L 26 -40 L 26 40 L 21.67 35 L 17.33 40 L 13 35 L 8.67 40 L 4.33 35 L 0 40 L -4.33 35 L -8.67 40 L -13 35 L -17.33 40 L -21.67 35 L -26 40 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#94a3b8"
           },
           "items": {
             "component": "path",
@@ -46,7 +48,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#94a3b8"
           },
           "rule": {
             "component": "path",
@@ -59,7 +62,8 @@
             "dash": [
               3,
               2
-            ]
+            ],
+            "ownStroke": "#64748b"
           },
           "texts": {
             "component": "drawGroup",
@@ -145,6 +149,26 @@
       "description": "A line colour of the rule part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.items.ownStroke",
+      "description": "The own line colour of the items part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rule.ownStroke",
+      "description": "The own line colour of the rule part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -173,7 +197,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:31227de656d642a2e1bb91af978799ac28371a12f4147fc7ed965a11a5dd1052"
+    "version": "1.2.0",
+    "hash": "sha256:2ce842878c1d5341ebc5de05c8bd305f42c8587679c674058f1f08bbf6b07394"
   }
 }

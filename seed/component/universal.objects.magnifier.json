@@ -51,7 +51,9 @@
                 "radius": 3,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#92400e",
+                "ownStroke": "#78350f"
               }
             }
           },
@@ -62,7 +64,9 @@
             "r": 20,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#bae6fd",
+            "ownStroke": "#475569"
           },
           "glare": {
             "component": "path",
@@ -71,7 +75,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#ffffff"
           }
         }
       },
@@ -138,6 +143,30 @@
       "description": "A line colour of the glare part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.handle.children.grip.ownFill",
+      "description": "The own fill of the handle part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handle.children.grip.ownStroke",
+      "description": "The own line colour of the handle part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.glare.ownStroke",
+      "description": "The own line colour of the glare part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -158,7 +187,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:25c86be897251c27e85e0d2220de398fb470be82a9207d626a5c02e51deb56d5"
+    "version": "1.3.0",
+    "hash": "sha256:1968720db765edd7a13339beccffaaafe746e73e712ff8fd54b79929040964df"
   }
 }

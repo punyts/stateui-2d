@@ -59,7 +59,9 @@
                 ],
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#475569",
+                "ownStroke": "#1e293b"
               },
               "drawer": {
                 "component": "rect",
@@ -70,7 +72,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#64748b",
+                "ownStroke": "#1e293b"
               }
             }
           },
@@ -87,7 +91,9 @@
                 "height": 8,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#475569",
+                "ownStroke": "#1e293b"
               },
               "screen": {
                 "component": "rect",
@@ -98,7 +104,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#4ade80",
+                "ownStroke": "#166534"
               }
             }
           },
@@ -116,7 +124,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k0b": {
                 "component": "rect",
@@ -127,7 +137,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k0c": {
                 "component": "rect",
@@ -138,7 +150,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k0d": {
                 "component": "rect",
@@ -149,7 +163,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k0e": {
                 "component": "rect",
@@ -160,7 +176,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k1a": {
                 "component": "rect",
@@ -171,7 +189,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k1b": {
                 "component": "rect",
@@ -182,7 +202,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k1c": {
                 "component": "rect",
@@ -193,7 +215,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k1d": {
                 "component": "rect",
@@ -204,7 +228,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k1e": {
                 "component": "rect",
@@ -215,7 +241,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k2a": {
                 "component": "rect",
@@ -226,7 +254,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k2b": {
                 "component": "rect",
@@ -237,7 +267,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k2c": {
                 "component": "rect",
@@ -248,7 +280,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k2d": {
                 "component": "rect",
@@ -259,7 +293,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "k2e": {
                 "component": "rect",
@@ -270,7 +306,9 @@
                 "radius": 1,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               }
             }
           },
@@ -281,7 +319,8 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 3,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#f59e0b"
           },
           "texts": {
             "component": "drawGroup",
@@ -515,6 +554,166 @@
       "description": "A line colour of the handle part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.body.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.body.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.drawer.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.drawer.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.display.children.post.ownFill",
+      "description": "The own fill of the display part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.display.children.post.ownStroke",
+      "description": "The own line colour of the display part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.display.children.screen.ownFill",
+      "description": "The own fill of the display part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.display.children.screen.ownStroke",
+      "description": "The own line colour of the display part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0a.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0a.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0b.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0b.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0c.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0c.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0d.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0d.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0e.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0e.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1a.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1a.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1b.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1b.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1c.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1c.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1d.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1d.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1e.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1e.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2a.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2a.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2b.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2b.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2c.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2c.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2d.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2d.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2e.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2e.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handle.ownStroke",
+      "description": "The own line colour of the handle part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -543,7 +742,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:7f01bdf9e28842b618de37ae9f5cd4372595849db6872da4c141ea2ea5f435be"
+    "version": "1.2.0",
+    "hash": "sha256:25c80aa0acf68d075d73ed7337d78dcb8fa763c34c61dac64f0d20a151d939fd"
   }
 }

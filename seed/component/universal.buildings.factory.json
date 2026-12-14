@@ -37,21 +37,27 @@
             "d": "M 20 -24 L 30 -24 L 30 4 L 20 4 Z M 35.5 -18 L 44.5 -18 L 44.5 4 L 35.5 4 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#b91c1c",
+            "ownStroke": "#7f1d1d"
           },
           "outline": {
             "component": "path",
             "d": "M -50 38 L -50 4 L -30 -8 L -30 4 L -10 -8 L -10 4 L 10 -8 L 10 4 L 50 4 L 50 38 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
           },
           "windows": {
             "component": "path",
             "d": "M -43 12 L -33 12 L -33 20 L -43 20 Z M -27 12 L -17 12 L -17 20 L -27 20 Z M -11 12 L -1 12 L -1 20 L -11 20 Z M 5 12 L 15 12 L 15 20 L 5 20 Z M 27 16 L 41 16 L 41 38 L 27 38 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#bae6fd",
+            "ownStroke": "#0369a1"
           },
           "smoke": {
             "component": "path",
@@ -60,7 +66,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#94a3b8"
           }
         }
       },
@@ -135,6 +142,38 @@
       "description": "A line colour of the smoke part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.chimneys.ownFill",
+      "description": "The own fill of the chimneys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.chimneys.ownStroke",
+      "description": "The own line colour of the chimneys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.smoke.ownStroke",
+      "description": "The own line colour of the smoke part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -155,7 +194,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:a31f2039c3172860652c84f2e8502c70bd1e2f196f16d19c97209193ffcf98a7"
+    "version": "1.2.0",
+    "hash": "sha256:3653a28b4a29671a0e92bfbadb23dc7e4f48c2ff9f3332683b91888f4316d7f9"
   }
 }

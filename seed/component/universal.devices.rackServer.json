@@ -41,14 +41,18 @@
             "radius": 3,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
           },
           "ears": {
             "component": "path",
             "d": "M -44 -20 L -51 -20 L -51 20 L -44 20 Z M 44 -20 L 51 -20 L 51 20 L 44 20 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
           },
           "bays": {
             "component": "drawGroup",
@@ -64,7 +68,9 @@
                 "radius": 1.5,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "bayB": {
                 "component": "rect",
@@ -75,7 +81,9 @@
                 "radius": 1.5,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "bayC": {
                 "component": "rect",
@@ -86,7 +94,9 @@
                 "radius": 1.5,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "bayD": {
                 "component": "rect",
@@ -97,7 +107,9 @@
                 "radius": 1.5,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               }
             }
           },
@@ -108,7 +120,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#1e293b"
           },
           "lights": {
             "component": "drawGroup",
@@ -122,7 +135,8 @@
                 "r": 2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#22c55e"
               },
               "b": {
                 "component": "circle",
@@ -131,7 +145,8 @@
                 "r": 2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#3b82f6"
               },
               "screws": {
                 "component": "path",
@@ -140,7 +155,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 2.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#334155"
               }
             }
           }
@@ -253,6 +269,74 @@
       "description": "A line colour of the lights part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ears.ownFill",
+      "description": "The own fill of the ears part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ears.ownStroke",
+      "description": "The own line colour of the ears part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bays.children.bayA.ownFill",
+      "description": "The own fill of the bays part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bays.children.bayA.ownStroke",
+      "description": "The own line colour of the bays part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bays.children.bayB.ownFill",
+      "description": "The own fill of the bays part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bays.children.bayB.ownStroke",
+      "description": "The own line colour of the bays part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bays.children.bayC.ownFill",
+      "description": "The own fill of the bays part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bays.children.bayC.ownStroke",
+      "description": "The own line colour of the bays part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bays.children.bayD.ownFill",
+      "description": "The own fill of the bays part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bays.children.bayD.ownStroke",
+      "description": "The own line colour of the bays part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.vents.ownStroke",
+      "description": "The own line colour of the vents part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lights.children.a.ownFill",
+      "description": "The own fill of the lights part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lights.children.b.ownFill",
+      "description": "The own fill of the lights part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lights.children.screws.ownStroke",
+      "description": "The own line colour of the lights part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -273,7 +357,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:44ff21a2c0b9566453d485b89ce26e3fc7e16e434c92482df24d40107fc83a44"
+    "version": "1.2.0",
+    "hash": "sha256:f562b1e73d9d30642857f3f7f8259be40c5ad94660e9d114d2fc58c049059429"
   }
 }

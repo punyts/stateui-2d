@@ -37,21 +37,27 @@
             "d": "M -2 -2 L 2 -2 L 2 34 C 8 34 16 35 16 38 C 16 41 -16 41 -16 38 C -16 35 -8 34 -2 34 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e0f2fe",
+            "ownStroke": "#64748b"
           },
           "outline": {
             "component": "path",
             "d": "M -20 -40 L 20 -40 C 22 -20 16 -4 0 -2 C -16 -4 -22 -20 -20 -40 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e0f2fe",
+            "ownStroke": "#64748b"
           },
           "wine": {
             "component": "path",
             "d": "M -19.5 -24 L 19.5 -24 C 18.5 -12 13 -3.5 0 -2.5 C -13 -3.5 -18.5 -12 -19.5 -24 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#be123c",
+            "ownStroke": "#881337"
           },
           "shine": {
             "component": "path",
@@ -60,7 +66,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#ffffff"
           }
         }
       },
@@ -135,6 +142,38 @@
       "description": "A line colour of the shine part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.stem.ownFill",
+      "description": "The own fill of the stem part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stem.ownStroke",
+      "description": "The own line colour of the stem part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wine.ownFill",
+      "description": "The own fill of the wine part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wine.ownStroke",
+      "description": "The own line colour of the wine part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.ownStroke",
+      "description": "The own line colour of the shine part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -155,7 +194,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:51a863114201f5c85004194954ffa06d874930ea69d130223cae031d48b1cdc3"
+    "version": "1.2.0",
+    "hash": "sha256:ede7b8cd6e6ce6c48d5b696ea361de7c230b7006b055eb4dfd06ca1a9d80836c"
   }
 }

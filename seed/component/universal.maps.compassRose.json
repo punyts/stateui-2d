@@ -39,7 +39,9 @@
             "r": 28,
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fef3c7",
+            "ownStroke": "#b45309"
           },
           "minor": {
             "component": "polygon",
@@ -79,7 +81,9 @@
             ],
             "fill": "{diagram.event.fill2}",
             "stroke": "{diagram.event.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fbbf24",
+            "ownStroke": "#b45309"
           },
           "star": {
             "component": "polygon",
@@ -119,7 +123,9 @@
             ],
             "fill": "{diagram.event.fill2}",
             "stroke": "{diagram.event.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f59e0b",
+            "ownStroke": "#92400e"
           },
           "north": {
             "component": "drawGroup",
@@ -148,7 +154,8 @@
                 ],
                 "fill": "{diagram.event.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#dc2626"
               },
               "letters": {
                 "component": "drawGroup",
@@ -165,7 +172,8 @@
                     "font": "{font.family.sans}",
                     "fontSize": 10,
                     "weight": 600,
-                    "fill": "{diagram.event.text}"
+                    "fill": "{diagram.event.text}",
+                    "ownFill": "#92400e"
                   },
                   "e": {
                     "component": "drawText",
@@ -177,7 +185,8 @@
                     "font": "{font.family.sans}",
                     "fontSize": 10,
                     "weight": 600,
-                    "fill": "{diagram.event.text}"
+                    "fill": "{diagram.event.text}",
+                    "ownFill": "#92400e"
                   },
                   "s": {
                     "component": "drawText",
@@ -189,7 +198,8 @@
                     "font": "{font.family.sans}",
                     "fontSize": 10,
                     "weight": 600,
-                    "fill": "{diagram.event.text}"
+                    "fill": "{diagram.event.text}",
+                    "ownFill": "#92400e"
                   },
                   "w": {
                     "component": "drawText",
@@ -201,7 +211,8 @@
                     "font": "{font.family.sans}",
                     "fontSize": 10,
                     "weight": 600,
-                    "fill": "{diagram.event.text}"
+                    "fill": "{diagram.event.text}",
+                    "ownFill": "#92400e"
                   }
                 }
               }
@@ -296,6 +307,54 @@
       "description": "A fill of the north part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.minor.ownFill",
+      "description": "The own fill of the minor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.minor.ownStroke",
+      "description": "The own line colour of the minor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.star.ownFill",
+      "description": "The own fill of the star part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.star.ownStroke",
+      "description": "The own line colour of the star part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.point.ownFill",
+      "description": "The own fill of the north part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.n.ownFill",
+      "description": "The own fill of the north part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.e.ownFill",
+      "description": "The own fill of the north part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.s.ownFill",
+      "description": "The own fill of the north part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.w.ownFill",
+      "description": "The own fill of the north part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -316,7 +375,7 @@
     "draw maps, globes and location markers"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:d3f6e9cea22bd6c9e83a52d7ae6ef504fad60edca487a2ead95db61cb937a492"
+    "version": "1.2.0",
+    "hash": "sha256:2f7da76f2061edbaa0984c51121f3f175240f7326e1db24c6dacbf9ca800c65b"
   }
 }

@@ -39,21 +39,26 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 3,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#334155"
           },
           "outline": {
             "component": "path",
             "d": "M -36 -16 Q -40 -16 -40 -12 L -40 16 Q -40 22 -34 22 L -13 22 Q -9 22 -7 17 Q 0 8 7 17 Q 9 22 13 22 L 34 22 Q 40 22 40 16 L 40 -12 Q 40 -16 36 -16 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#64748b"
           },
           "visor": {
             "component": "path",
             "d": "M -32 -10 L 32 -10 Q 34 -10 34 -8 L 34 10 Q 34 12 32 12 L 12 12 Q 7 4 0 4 Q -7 4 -12 12 L -32 12 Q -34 12 -34 10 L -34 -8 Q -34 -10 -32 -10 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#1e3a8a",
+            "ownStroke": "#1e293b"
           },
           "sensors": {
             "component": "drawGroup",
@@ -67,7 +72,8 @@
                 "r": 2.2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#60a5fa"
               },
               "right": {
                 "component": "circle",
@@ -76,7 +82,8 @@
                 "r": 2.2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#60a5fa"
               }
             }
           }
@@ -153,6 +160,38 @@
       "description": "A fill of the sensors part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.strap.ownStroke",
+      "description": "The own line colour of the strap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.visor.ownFill",
+      "description": "The own fill of the visor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.visor.ownStroke",
+      "description": "The own line colour of the visor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sensors.children.left.ownFill",
+      "description": "The own fill of the sensors part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sensors.children.right.ownFill",
+      "description": "The own fill of the sensors part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -173,7 +212,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b2241050a468fbdd78bd803c8ca2da677866e5805ca63544d5d7ec90dc173945"
+    "version": "1.2.0",
+    "hash": "sha256:95600365319fbaa4085856c806fbb2b44ce4c33f6c8ebfb25cc2959704d4a3e5"
   }
 }

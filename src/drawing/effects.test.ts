@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { EFFECT_LOOKS, isShadedKind, readEffect, readShading } from './effects.js';
+import { EFFECT_LOOKS, PATTERN_SIZE, isShadedKind, ownPainted, patternTile, readColors, readEffect, readPattern, readShading, rootOwn } from './effects.js';
 import { createPaintResolver } from './paint.js';
 import type { PaintIssue } from './paint.js';
 import { ShapeReader, Unusable } from './shapeReader.js';
@@ -96,5 +96,70 @@ describe('readShading', () => {
         // Assert
         expect(read).toThrow(Unusable);
         expect(kinds).toEqual(['rect', 'circle', 'ellipse', 'polygon', 'path']);
+    });
+});
+
+describe('readColors', () => {
+    it("should take a shape's own colors, else the one it inherits, and give a drawing own colours unless it says theme", () => {
+        // Arrange
+        const colorsOf = (properties: ShapeTree['properties'], inherited: boolean): boolean => readColors(new ShapeReader(rect(properties)), inherited);
+
+        // Act
+        const results = [colorsOf({ colors: 'own' }, false), colorsOf({ colors: 'theme' }, true), colorsOf({}, true), colorsOf({}, false)];
+        const roots = [rootOwn(undefined), rootOwn('own'), rootOwn('theme')];
+
+        // Assert
+        expect(results).toEqual([true, false, true, false]);
+        expect(roots).toEqual([true, true, false]);
+        expect(() => colorsOf({ colors: 'mine' }, false)).toThrow(Unusable);
+    });
+
+    it('should paint ownFill, ownStroke and ownPatternColor in place of fill, stroke and patternColor where the shape gives them', () => {
+        // Arrange
+        const plain = rect({ fill: '{diagram.process.fill}', stroke: '{diagram.process.stroke}' });
+        const own = rect({ fill: '{diagram.process.fill}', stroke: '{diagram.process.stroke}', ownFill: '#2563eb', ownPatternColor: '#ffffff', patternColor: '{diagram.process.stroke}' });
+
+        // Act
+        const painted = ownPainted(own);
+
+        // Assert
+        expect(ownPainted(plain)).toBe(plain);
+        expect([painted.properties.fill, painted.properties.stroke, painted.properties.patternColor]).toEqual(['#2563eb', '{diagram.process.stroke}', '#ffffff']);
+    });
+});
+
+describe('readPattern', () => {
+    const patternOf = (properties: ShapeTree['properties'], kind: ShapeTree['kind'] = 'rect') => {
+        const shape: ShapeTree = { ...rect(properties), kind };
+        return readPattern(shape, new ShapeReader(shape), createPaintResolver({}));
+    };
+
+    it('should give a closed shape its pattern in its patternColor, else its stroke, at its size or the default', () => {
+        // Act
+        const dots = patternOf({ pattern: 'dots', patternColor: '#ffffff', stroke: '#000000' });
+        const stripes = patternOf({ pattern: 'stripes', stroke: '#dc2626', patternSize: 10 });
+
+        // Assert
+        expect([dots?.pattern, dots?.size, dots?.color.css, dots?.tile]).toEqual(['dots', PATTERN_SIZE, '#ffffff', patternTile('dots', PATTERN_SIZE)]);
+        expect([stripes?.size, stripes?.color.css]).toEqual([10, '#dc2626']);
+    });
+
+    it('should draw no pattern for none, a line, no colour or a transparent one, and refuse one not in the list', () => {
+        // Act
+        const none = [patternOf({ pattern: 'none', stroke: '#000000' }), patternOf({ pattern: 'dots', stroke: '#000000' }, 'line'), patternOf({ pattern: 'dots' }), patternOf({ pattern: 'grid', patternColor: 'transparent' })];
+
+        // Assert
+        expect(none).toEqual([undefined, undefined, undefined, undefined]);
+        expect(() => patternOf({ pattern: 'zigzag', stroke: '#000000' })).toThrow(Unusable);
+    });
+
+    it('should give each pattern a closed tile path within its tile', () => {
+        // Act
+        const tiles = (['dots', 'stripes', 'checks', 'grid'] as const).map((pattern) => patternTile(pattern, 8));
+        const numbers = tiles.flatMap((tile) => [...tile.matchAll(/-?\d+(?:\.\d+)?/g)].map((match) => Number(match[0])));
+
+        // Assert
+        expect(tiles.every((tile) => tile.startsWith('M ') && tile.endsWith('Z'))).toBe(true);
+        expect(numbers.every((value) => value >= 0 && value <= 8)).toBe(true);
     });
 });

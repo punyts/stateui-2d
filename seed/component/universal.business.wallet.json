@@ -46,7 +46,9 @@
                 "radius": 3,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#3b82f6",
+                "ownStroke": "#1d4ed8"
               },
               "front": {
                 "component": "rect",
@@ -57,7 +59,9 @@
                 "radius": 3,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               }
             }
           },
@@ -70,7 +74,9 @@
             "radius": 6,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#a16207",
+            "ownStroke": "#713f12"
           },
           "flap": {
             "component": "drawGroup",
@@ -82,7 +88,9 @@
                 "d": "M 40 -6 L 20 -6 Q 14 -6 14 0 L 14 12 Q 14 18 20 18 L 40 18",
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#854d0e",
+                "ownStroke": "#713f12"
               },
               "snap": {
                 "component": "circle",
@@ -91,7 +99,8 @@
                 "r": 3,
                 "fill": "{diagram.system.stroke2}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#fbbf24"
               }
             }
           },
@@ -106,7 +115,8 @@
             "dash": [
               2,
               2
-            ]
+            ],
+            "ownStroke": "#fde68a"
           }
         }
       },
@@ -193,6 +203,50 @@
       "description": "A line colour of the seam part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.cards.children.back.ownFill",
+      "description": "The own fill of the cards part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cards.children.back.ownStroke",
+      "description": "The own line colour of the cards part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cards.children.front.ownFill",
+      "description": "The own fill of the cards part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cards.children.front.ownStroke",
+      "description": "The own line colour of the cards part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flap.children.tab.ownFill",
+      "description": "The own fill of the flap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flap.children.tab.ownStroke",
+      "description": "The own line colour of the flap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flap.children.snap.ownFill",
+      "description": "The own fill of the flap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.seam.ownStroke",
+      "description": "The own line colour of the seam part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -213,7 +267,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:fb5630d0e775bd263253b4387c11d7d90cfae56a84703ad7642e87d3c977cf7b"
+    "version": "1.2.0",
+    "hash": "sha256:c2d8f57beaa38162f453d3d153257b203be203dd19a4ce94727bfab6f71f4637"
   }
 }

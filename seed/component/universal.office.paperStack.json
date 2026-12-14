@@ -45,7 +45,9 @@
                 "height": 22,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               },
               "top": {
                 "component": "polygon",
@@ -69,7 +71,9 @@
                 ],
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
               }
             }
           },
@@ -80,7 +84,8 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#cbd5e1"
           },
           "sheet": {
             "component": "drawGroup",
@@ -109,7 +114,9 @@
                 ],
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#94a3b8"
               },
               "text": {
                 "component": "path",
@@ -118,7 +125,8 @@
                 "stroke": "{diagram.system.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#cbd5e1"
               }
             }
           }
@@ -207,6 +215,42 @@
       "description": "A line colour of the sheet part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.front.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.front.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.top.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.top.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.edges.ownStroke",
+      "description": "The own line colour of the edges part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sheet.children.page.ownFill",
+      "description": "The own fill of the sheet part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sheet.children.page.ownStroke",
+      "description": "The own line colour of the sheet part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sheet.children.text.ownStroke",
+      "description": "The own line colour of the sheet part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -227,7 +271,7 @@
     "draw office clip art for a guide or slide"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:39d20ceef6497344f726b41cd3f5390bd6b8ac7902c4c4e4271bb4781ebb08a8"
+    "version": "1.2.0",
+    "hash": "sha256:0297098cb7fb415ead592379c1c2fb3beac20feec3b1d6e3c6c8140c966e939d"
   }
 }

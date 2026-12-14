@@ -37,14 +37,18 @@
             "d": "M -28 -24 L 28 -24 C 42 -24 48 -14 49 0 L 50 12 C 51 26 38 31 30 22 L 23 14 L -23 14 L -30 22 C -38 31 -51 26 -50 12 L -49 0 C -48 -14 -42 -24 -28 -24 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
           },
           "dpad": {
             "component": "path",
             "d": "M -32 -14 L -26 -14 L -26 -8 L -20 -8 L -20 -2 L -26 -2 L -26 4 L -32 4 L -32 -2 L -38 -2 L -38 -8 L -32 -8 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#1e293b",
+            "ownStroke": "#0f172a"
           },
           "buttons": {
             "component": "drawGroup",
@@ -58,7 +62,9 @@
                 "r": 3.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#facc15",
+                "ownStroke": "#a16207"
               },
               "right": {
                 "component": "circle",
@@ -67,7 +73,9 @@
                 "r": 3.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               },
               "bottom": {
                 "component": "circle",
@@ -76,7 +84,9 @@
                 "r": 3.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#22c55e",
+                "ownStroke": "#15803d"
               },
               "left": {
                 "component": "circle",
@@ -85,7 +95,9 @@
                 "r": 3.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#3b82f6",
+                "ownStroke": "#1d4ed8"
               }
             }
           },
@@ -96,7 +108,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#94a3b8"
           }
         }
       },
@@ -195,6 +208,62 @@
       "description": "A line colour of the sticks part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.dpad.ownFill",
+      "description": "The own fill of the dpad part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.dpad.ownStroke",
+      "description": "The own line colour of the dpad part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.top.ownFill",
+      "description": "The own fill of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.top.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.right.ownFill",
+      "description": "The own fill of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.right.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.bottom.ownFill",
+      "description": "The own fill of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.bottom.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.left.ownFill",
+      "description": "The own fill of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.left.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sticks.ownStroke",
+      "description": "The own line colour of the sticks part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -215,7 +284,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:35d01a708f55276090ff37e59bf2c5c90cabef8a512566383be6166ce0b0e136"
+    "version": "1.2.0",
+    "hash": "sha256:1a5c04684e675782e9c9eb697af38279dd85e15c5be73f903cdce532488311b8"
   }
 }

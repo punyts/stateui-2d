@@ -37,14 +37,18 @@
             "d": "M -6 42 L -5 12 L -14 2 L -10 0 L -3 7 L -3 -6 L 3 -6 L 3 4 L 10 -4 L 13 -1 L 5 10 L 6 42 Z",
             "fill": "{diagram.event.fill2}",
             "stroke": "{diagram.event.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#92400e",
+            "ownStroke": "#78350f"
           },
           "outline": {
             "component": "path",
             "d": "M 9 -38.5 A 5.5 5.5 0 0 1 22.5 -27 A 5.5 5.5 0 0 1 25.5 -9.5 A 5.5 5.5 0 0 1 16.5 6 A 5.5 5.5 0 0 1 0 12 A 5.5 5.5 0 0 1 -16.5 6 A 5.5 5.5 0 0 1 -25.5 -9.5 A 5.5 5.5 0 0 1 -22.5 -27 A 5.5 5.5 0 0 1 -9 -38.5 A 5.5 5.5 0 0 1 9 -38.5 Z",
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "fruit": {
             "component": "drawGroup",
@@ -58,7 +62,9 @@
                 "r": 3.5,
                 "fill": "{diagram.event.fill3}",
                 "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               },
               "fb": {
                 "component": "circle",
@@ -67,7 +73,9 @@
                 "r": 3.5,
                 "fill": "{diagram.event.fill3}",
                 "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               },
               "fc": {
                 "component": "circle",
@@ -76,7 +84,9 @@
                 "r": 3.5,
                 "fill": "{diagram.event.fill3}",
                 "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               },
               "fd": {
                 "component": "circle",
@@ -85,7 +95,9 @@
                 "r": 3.5,
                 "fill": "{diagram.event.fill3}",
                 "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
               }
             }
           }
@@ -182,6 +194,58 @@
       "description": "A line colour of the fruit part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.trunk.ownFill",
+      "description": "The own fill of the trunk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.trunk.ownStroke",
+      "description": "The own line colour of the trunk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fruit.children.fa.ownFill",
+      "description": "The own fill of the fruit part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fruit.children.fa.ownStroke",
+      "description": "The own line colour of the fruit part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fruit.children.fb.ownFill",
+      "description": "The own fill of the fruit part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fruit.children.fb.ownStroke",
+      "description": "The own line colour of the fruit part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fruit.children.fc.ownFill",
+      "description": "The own fill of the fruit part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fruit.children.fc.ownStroke",
+      "description": "The own line colour of the fruit part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fruit.children.fd.ownFill",
+      "description": "The own fill of the fruit part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fruit.children.fd.ownStroke",
+      "description": "The own line colour of the fruit part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -202,7 +266,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:aed6bbafa1a703a3f42b4fe37547bb7052ab0ecd39ed541891f2f5db9749b59c"
+    "version": "1.2.0",
+    "hash": "sha256:d6b7dd21b278290257529e432efe1186ae779df79338b1893787b14e3c138889"
   }
 }

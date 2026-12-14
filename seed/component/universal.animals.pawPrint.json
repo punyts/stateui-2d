@@ -37,7 +37,9 @@
             "d": "M 0 6 C 12 6 22 18 20 24 C 18 31 8 30 0 28 C -8 30 -18 31 -20 24 C -22 18 -12 6 0 6 Z",
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#b7793f",
+            "ownStroke": "#7c4a1e"
           },
           "toes": {
             "component": "drawGroup",
@@ -62,7 +64,9 @@
                     "ry": 7.5,
                     "fill": "{diagram.event.fill2}",
                     "stroke": "{diagram.event.stroke2}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#b7793f",
+                    "ownStroke": "#7c4a1e"
                   }
                 }
               },
@@ -84,7 +88,9 @@
                     "ry": 8,
                     "fill": "{diagram.event.fill2}",
                     "stroke": "{diagram.event.stroke2}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#b7793f",
+                    "ownStroke": "#7c4a1e"
                   }
                 }
               },
@@ -106,7 +112,9 @@
                     "ry": 8,
                     "fill": "{diagram.event.fill2}",
                     "stroke": "{diagram.event.stroke2}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#b7793f",
+                    "ownStroke": "#7c4a1e"
                   }
                 }
               },
@@ -128,7 +136,9 @@
                     "ry": 7.5,
                     "fill": "{diagram.event.fill2}",
                     "stroke": "{diagram.event.stroke2}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#b7793f",
+                    "ownStroke": "#7c4a1e"
                   }
                 }
               }
@@ -219,6 +229,50 @@
       "description": "A line colour of the toes part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.toes.children.a.children.toe.ownFill",
+      "description": "The own fill of the toes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.toes.children.a.children.toe.ownStroke",
+      "description": "The own line colour of the toes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.toes.children.b.children.toe.ownFill",
+      "description": "The own fill of the toes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.toes.children.b.children.toe.ownStroke",
+      "description": "The own line colour of the toes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.toes.children.c.children.toe.ownFill",
+      "description": "The own fill of the toes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.toes.children.c.children.toe.ownStroke",
+      "description": "The own line colour of the toes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.toes.children.d.children.toe.ownFill",
+      "description": "The own fill of the toes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.toes.children.d.children.toe.ownStroke",
+      "description": "The own line colour of the toes part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -239,7 +293,7 @@
     "add a friendly animal picture to a page"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:2cf168542f1b1c50164ce3e504b6b05e846ba5d909f24adf26cd5628c5cf45ad"
+    "version": "1.2.0",
+    "hash": "sha256:2586f0a2f5b84814e11ad6944952ac482f06364720f81386686590e6c410ec0c"
   }
 }

@@ -41,14 +41,18 @@
             "radius": 1.5,
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#2563eb",
+            "ownStroke": "#1e40af"
           },
           "outline": {
             "component": "path",
             "d": "M -40 -4 L 40 -4 C 40 18 22 28 0 28 C -22 28 -40 18 -40 -4 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1d4ed8"
           },
           "soup": {
             "component": "ellipse",
@@ -58,7 +62,9 @@
             "ry": 5,
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f97316",
+            "ownStroke": "#c2410c"
           },
           "steam": {
             "component": "path",
@@ -67,7 +73,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#94a3b8"
           }
         }
       },
@@ -142,6 +149,38 @@
       "description": "A line colour of the steam part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.base.ownFill",
+      "description": "The own fill of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownStroke",
+      "description": "The own line colour of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.soup.ownFill",
+      "description": "The own fill of the soup part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.soup.ownStroke",
+      "description": "The own line colour of the soup part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.steam.ownStroke",
+      "description": "The own line colour of the steam part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -162,7 +201,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:4d78f826dcb67c7e09b11df86949b30e01c54a4dbb71b395fffda7cd0173105c"
+    "version": "1.2.0",
+    "hash": "sha256:4574a7c3266479bc7bf2dbf6e8efb6bd72616df783249da17a8bb113e2ea1dfa"
   }
 }

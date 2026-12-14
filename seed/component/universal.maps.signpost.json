@@ -40,7 +40,9 @@
             "height": 88,
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#a16207",
+            "ownStroke": "#713f12"
           },
           "boards": {
             "component": "drawGroup",
@@ -73,7 +75,9 @@
                 ],
                 "fill": "{diagram.event.fill2}",
                 "stroke": "{diagram.event.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f59e0b",
+                "ownStroke": "#b45309"
               },
               "left": {
                 "component": "polygon",
@@ -101,7 +105,9 @@
                 ],
                 "fill": "{diagram.event.fill2}",
                 "stroke": "{diagram.event.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fbbf24",
+                "ownStroke": "#b45309"
               }
             }
           },
@@ -110,7 +116,9 @@
             "d": "M -20 46 C -10 40 10 40 20 46 Z",
             "fill": "{diagram.event.fill3}",
             "stroke": "{diagram.event.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "texts": {
             "component": "drawGroup",
@@ -230,6 +238,42 @@
       "description": "A line colour of the ground part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.boards.children.right.ownFill",
+      "description": "The own fill of the boards part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.boards.children.right.ownStroke",
+      "description": "The own line colour of the boards part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.boards.children.left.ownFill",
+      "description": "The own fill of the boards part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.boards.children.left.ownStroke",
+      "description": "The own line colour of the boards part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ground.ownFill",
+      "description": "The own fill of the ground part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ground.ownStroke",
+      "description": "The own line colour of the ground part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -266,7 +310,7 @@
     "draw maps, globes and location markers"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:5e7cc268f2e740402772b04ed52a019b2a1a1742502e83c0ba72a496d9f8adc2"
+    "version": "1.2.0",
+    "hash": "sha256:7d5aabd4258c8eb6281a05f7bf3556d133247b6d68057a6615cb6762dcf312c9"
   }
 }

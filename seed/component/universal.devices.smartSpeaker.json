@@ -37,7 +37,9 @@
             "d": "M -24 -32 A 24 7 0 0 1 24 -32 L 24 34 A 24 7 0 0 1 -24 34 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
           },
           "top": {
             "component": "ellipse",
@@ -47,7 +49,9 @@
             "ry": 7,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#334155",
+            "ownStroke": "#1e293b"
           },
           "ring": {
             "component": "ellipse",
@@ -59,7 +63,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 2.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#38bdf8"
           },
           "fabric": {
             "component": "drawGroup",
@@ -73,7 +78,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dab": {
                 "component": "circle",
@@ -82,7 +88,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dac": {
                 "component": "circle",
@@ -91,7 +98,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dad": {
                 "component": "circle",
@@ -100,7 +108,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dae": {
                 "component": "circle",
@@ -109,7 +118,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "daf": {
                 "component": "circle",
@@ -118,7 +128,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dba": {
                 "component": "circle",
@@ -127,7 +138,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dbb": {
                 "component": "circle",
@@ -136,7 +148,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dbc": {
                 "component": "circle",
@@ -145,7 +158,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dbd": {
                 "component": "circle",
@@ -154,7 +168,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dbe": {
                 "component": "circle",
@@ -163,7 +178,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dbf": {
                 "component": "circle",
@@ -172,7 +188,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dca": {
                 "component": "circle",
@@ -181,7 +198,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dcb": {
                 "component": "circle",
@@ -190,7 +208,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dcc": {
                 "component": "circle",
@@ -199,7 +218,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dcd": {
                 "component": "circle",
@@ -208,7 +228,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dce": {
                 "component": "circle",
@@ -217,7 +238,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dcf": {
                 "component": "circle",
@@ -226,7 +248,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dda": {
                 "component": "circle",
@@ -235,7 +258,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "ddb": {
                 "component": "circle",
@@ -244,7 +268,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "ddc": {
                 "component": "circle",
@@ -253,7 +278,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "ddd": {
                 "component": "circle",
@@ -262,7 +288,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dde": {
                 "component": "circle",
@@ -271,7 +298,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "ddf": {
                 "component": "circle",
@@ -280,7 +308,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dea": {
                 "component": "circle",
@@ -289,7 +318,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "deb": {
                 "component": "circle",
@@ -298,7 +328,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dec": {
                 "component": "circle",
@@ -307,7 +338,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "ded": {
                 "component": "circle",
@@ -316,7 +348,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dee": {
                 "component": "circle",
@@ -325,7 +358,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "def": {
                 "component": "circle",
@@ -334,7 +368,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dfa": {
                 "component": "circle",
@@ -343,7 +378,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dfb": {
                 "component": "circle",
@@ -352,7 +388,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dfc": {
                 "component": "circle",
@@ -361,7 +398,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dfd": {
                 "component": "circle",
@@ -370,7 +408,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dfe": {
                 "component": "circle",
@@ -379,7 +418,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "dff": {
                 "component": "circle",
@@ -388,7 +428,8 @@
                 "r": 1.4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               }
             }
           }
@@ -601,6 +642,174 @@
       "description": "A fill of the fabric part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.top.ownFill",
+      "description": "The own fill of the top part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.top.ownStroke",
+      "description": "The own line colour of the top part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ring.ownStroke",
+      "description": "The own line colour of the ring part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.daa.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dab.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dac.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dad.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dae.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.daf.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dba.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dbb.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dbc.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dbd.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dbe.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dbf.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dca.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dcb.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dcc.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dcd.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dce.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dcf.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dda.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.ddb.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.ddc.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.ddd.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dde.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.ddf.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dea.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.deb.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dec.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.ded.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dee.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.def.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dfa.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dfb.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dfc.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dfd.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dfe.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fabric.children.dff.ownFill",
+      "description": "The own fill of the fabric part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -621,7 +830,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:2005439d77c2a39bdeb1fc500266d3c734623a4eef6b23d230e0dfb73567f036"
+    "version": "1.2.0",
+    "hash": "sha256:ad291b697d7fbdc152707b1c64c9c0c043607190dafc931a1859d905c95ddeac"
   }
 }

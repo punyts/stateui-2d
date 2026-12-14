@@ -39,7 +39,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 3,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#d97706"
           },
           "outline": {
             "component": "drawGroup",
@@ -54,7 +55,9 @@
                 "height": 12,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fbbf24",
+                "ownStroke": "#b45309"
               },
               "plinth": {
                 "component": "rect",
@@ -65,14 +68,18 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#92400e",
+                "ownStroke": "#78350f"
               },
               "cup": {
                 "component": "path",
                 "d": "M -20 -32 L 20 -32 L 20 -16 C 20 0 10 8 0 8 C -10 8 -20 0 -20 -16 Z",
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fbbf24",
+                "ownStroke": "#b45309"
               }
             }
           },
@@ -122,7 +129,9 @@
             ],
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fef3c7",
+            "ownStroke": "#b45309"
           }
         }
       },
@@ -213,6 +222,46 @@
       "description": "A line colour of the star part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.handles.ownStroke",
+      "description": "The own line colour of the handles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.stem.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.stem.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.plinth.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.plinth.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.cup.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.cup.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.star.ownFill",
+      "description": "The own fill of the star part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.star.ownStroke",
+      "description": "The own line colour of the star part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -233,7 +282,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:76287d41996e4a75dd57cb69be2eafe58fdfb6de3b7d027e4dbc5fa723622dd3"
+    "version": "1.2.0",
+    "hash": "sha256:00ece08b40869b86ec73e7187212ed72a7aa6724a8e68031110fa312fdd4fd5c"
   }
 }

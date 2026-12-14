@@ -37,14 +37,18 @@
             "d": "M -44 14 L 40 14 Q 46 14 46 19 Q 46 24 40 24 L -40 24 Q -44 24 -44 20 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
           },
           "outline": {
             "component": "path",
             "d": "M 44 8 L 44 -8 Q 44 -16 36 -16 L -34 -14 Q -44 -13.5 -44 -6 L -44 2 Q -44 6 -40 6 L 34 8 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "hinge": {
             "component": "circle",
@@ -53,7 +57,9 @@
             "r": 4.5,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#334155"
           },
           "details": {
             "component": "drawGroup",
@@ -68,7 +74,8 @@
                 "height": 3,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#cbd5e1"
               },
               "grip": {
                 "component": "path",
@@ -77,7 +84,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 2,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#991b1b"
               }
             }
           }
@@ -158,6 +166,42 @@
       "description": "A line colour of the details part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.base.ownFill",
+      "description": "The own fill of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownStroke",
+      "description": "The own line colour of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hinge.ownFill",
+      "description": "The own fill of the hinge part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hinge.ownStroke",
+      "description": "The own line colour of the hinge part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.anvil.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.grip.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -178,7 +222,7 @@
     "draw office clip art for a guide or slide"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:6164e892e73841b425e12bdcbc9faae5f1e6772ed573941760ba3cae3b3b21f7"
+    "version": "1.2.0",
+    "hash": "sha256:f989a8743cefca9b69c4df317a1f787fdd243dc8f112cb97450e96424232ce49"
   }
 }

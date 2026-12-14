@@ -44,7 +44,8 @@
                 "stroke": "{diagram.system.stroke}",
                 "strokeWidth": 3,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#2563eb"
               }
             }
           },
@@ -60,7 +61,9 @@
                 "r": 10,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#cbd5e1",
+                "ownStroke": "#64748b"
               },
               "inner": {
                 "component": "circle",
@@ -69,7 +72,9 @@
                 "r": 5,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#94a3b8",
+                "ownStroke": "#475569"
               }
             }
           },
@@ -85,7 +90,8 @@
                 "r": 4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               },
               "right": {
                 "component": "circle",
@@ -94,7 +100,8 @@
                 "r": 4,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#334155"
               }
             }
           }
@@ -179,6 +186,38 @@
       "description": "A fill of the earTips part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.tubes.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.chestPiece.children.bell.ownFill",
+      "description": "The own fill of the chestPiece part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.chestPiece.children.bell.ownStroke",
+      "description": "The own line colour of the chestPiece part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.chestPiece.children.inner.ownFill",
+      "description": "The own fill of the chestPiece part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.chestPiece.children.inner.ownStroke",
+      "description": "The own line colour of the chestPiece part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.earTips.children.left.ownFill",
+      "description": "The own fill of the earTips part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.earTips.children.right.ownFill",
+      "description": "The own fill of the earTips part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -199,7 +238,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:200b7f162b5849c22e9ba4d424827f5e8f9b0a7683f739477226a64fa56ac106"
+    "version": "1.2.0",
+    "hash": "sha256:86e7620f160f19022bed62b40e6789fa836097b5dbbb420c08b27c62a9932279"
   }
 }

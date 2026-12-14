@@ -37,7 +37,9 @@
             "d": "M -40 -4 A 40 15 0 0 1 40 -4 L 40 4 A 40 15 0 0 1 -40 4 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e0f2fe",
+            "ownStroke": "#0369a1"
           },
           "rim": {
             "component": "path",
@@ -46,7 +48,8 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#0369a1"
           },
           "agar": {
             "component": "ellipse",
@@ -56,7 +59,9 @@
             "ry": 11,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fde68a",
+            "ownStroke": "#d97706"
           },
           "colonies": {
             "component": "drawGroup",
@@ -70,7 +75,9 @@
                 "r": 4,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ec4899",
+                "ownStroke": "#be185d"
               },
               "two": {
                 "component": "circle",
@@ -79,7 +86,9 @@
                 "r": 3,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#8b5cf6",
+                "ownStroke": "#6d28d9"
               },
               "three": {
                 "component": "circle",
@@ -88,7 +97,9 @@
                 "r": 5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#22c55e",
+                "ownStroke": "#15803d"
               },
               "four": {
                 "component": "circle",
@@ -97,7 +108,9 @@
                 "r": 2.5,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#ec4899",
+                "ownStroke": "#be185d"
               }
             }
           }
@@ -198,6 +211,62 @@
       "description": "A line colour of the colonies part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rim.ownStroke",
+      "description": "The own line colour of the rim part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.agar.ownFill",
+      "description": "The own fill of the agar part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.agar.ownStroke",
+      "description": "The own line colour of the agar part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.one.ownFill",
+      "description": "The own fill of the colonies part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.one.ownStroke",
+      "description": "The own line colour of the colonies part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.two.ownFill",
+      "description": "The own fill of the colonies part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.two.ownStroke",
+      "description": "The own line colour of the colonies part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.three.ownFill",
+      "description": "The own fill of the colonies part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.three.ownStroke",
+      "description": "The own line colour of the colonies part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.four.ownFill",
+      "description": "The own fill of the colonies part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.four.ownStroke",
+      "description": "The own line colour of the colonies part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -218,7 +287,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:d94ae773cdaaf1dae0b7b62295a52799efb6bb00e5c3d22c132d49d480aed53d"
+    "version": "1.2.0",
+    "hash": "sha256:1b55d807d80740460b2709ad6ff98a2fb62614db177724680658ec0a50aafb7e"
   }
 }

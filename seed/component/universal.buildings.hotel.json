@@ -40,21 +40,27 @@
             "height": 80,
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#14b8a6",
+            "ownStroke": "#0f766e"
           },
           "windows": {
             "component": "path",
             "d": "M -18 -26 L -10 -26 L -10 -18 L -18 -18 Z M -4 -26 L 4 -26 L 4 -18 L -4 -18 Z M 10 -26 L 18 -26 L 18 -18 L 10 -18 Z M -18 -12 L -10 -12 L -10 -4 L -18 -4 Z M -4 -12 L 4 -12 L 4 -4 L -4 -4 Z M 10 -12 L 18 -12 L 18 -4 L 10 -4 Z M -18 2 L -10 2 L -10 10 L -18 10 Z M -4 2 L 4 2 L 4 10 L -4 10 Z M 10 2 L 18 2 L 18 10 L 10 10 Z M -18 16 L -10 16 L -10 24 L -18 24 Z M -4 16 L 4 16 L 4 24 L -4 24 Z M 10 16 L 18 16 L 18 24 L 10 24 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e0f2fe",
+            "ownStroke": "#0f766e"
           },
           "canopy": {
             "component": "path",
             "d": "M -18 34 L 18 34 L 22 40 L -22 40 Z M -8 40 L -8 48 L 8 48 L 8 40",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#b91c1c",
+            "ownStroke": "#7f1d1d"
           },
           "sign": {
             "component": "drawGroup",
@@ -70,7 +76,9 @@
                 "radius": 3,
                 "fill": "{diagram.fixture.fill3}",
                 "stroke": "{diagram.fixture.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fbbf24",
+                "ownStroke": "#b45309"
               },
               "letter": {
                 "component": "drawText",
@@ -82,7 +90,8 @@
                 "font": "{font.family.sans}",
                 "fontSize": 12,
                 "weight": 700,
-                "fill": "{diagram.fixture.text}"
+                "fill": "{diagram.fixture.text}",
+                "ownFill": "#78350f"
               }
             }
           }
@@ -167,6 +176,46 @@
       "description": "A fill of the sign part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.canopy.ownFill",
+      "description": "The own fill of the canopy part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.canopy.ownStroke",
+      "description": "The own line colour of the canopy part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sign.children.board.ownFill",
+      "description": "The own fill of the sign part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sign.children.board.ownStroke",
+      "description": "The own line colour of the sign part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sign.children.letter.ownFill",
+      "description": "The own fill of the sign part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -187,7 +236,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b6b93f6417f43164ec9e1abfb0f7d37548c62d0e29c281dc11f9da98604841ca"
+    "version": "1.2.0",
+    "hash": "sha256:a0d9f890577e7146383dd5498d5aa43faf3c2a405a3afdba5ac3083204bed7d9"
   }
 }

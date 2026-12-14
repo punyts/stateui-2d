@@ -37,7 +37,9 @@
             "d": "M -36 18 L 36 18 L 26 30 L -28 30 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#b45309",
+            "ownStroke": "#78350f"
           },
           "mast": {
             "component": "path",
@@ -46,14 +48,17 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#78350f"
           },
           "sails": {
             "component": "path",
             "d": "M 6 -34 L 6 14 L 34 14 Z M -2 -30 L -2 14 L -28 14 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f8fafc",
+            "ownStroke": "#64748b"
           },
           "waves": {
             "component": "path",
@@ -62,7 +67,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#0ea5e9"
           }
         }
       },
@@ -133,6 +139,34 @@
       "description": "A line colour of the waves part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mast.ownStroke",
+      "description": "The own line colour of the mast part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.ownFill",
+      "description": "The own fill of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.ownStroke",
+      "description": "The own line colour of the sails part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.waves.ownStroke",
+      "description": "The own line colour of the waves part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -153,7 +187,7 @@
     "draw cars, trucks, trains, planes and boats"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:12f908b3c28187d421893bcb408fec34a7740dd4e45f57c5c6ab537a5ff1546c"
+    "version": "1.2.0",
+    "hash": "sha256:1f2d370f52d6f05eac39264e03224b4781c06132818fc345e94cde77d7e355a7"
   }
 }

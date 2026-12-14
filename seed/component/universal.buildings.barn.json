@@ -37,14 +37,18 @@
             "d": "M -36 42 L -36 -4 L -25 -25 L 0 -37 L 25 -25 L 36 -4 L 36 42 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "roof": {
             "component": "path",
             "d": "M -42 -2 L -28 -29 L 0 -43 L 28 -29 L 42 -2 L 36 -2 L 24 -24 L 0 -36 L -24 -24 L -36 -2 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#57534e",
+            "ownStroke": "#292524"
           },
           "door": {
             "component": "drawGroup",
@@ -59,7 +63,9 @@
                 "height": 34,
                 "fill": "{diagram.fixture.fill2}",
                 "stroke": "{diagram.fixture.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#b91c1c",
+                "ownStroke": "#7f1d1d"
               },
               "braces": {
                 "component": "path",
@@ -68,7 +74,8 @@
                 "stroke": "{diagram.fixture.stroke2}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#f8fafc"
               }
             }
           },
@@ -77,7 +84,9 @@
             "d": "M -7 -22 L 7 -22 L 7 -10 L -7 -10 Z M 0 -22 L 0 -10",
             "fill": "{diagram.fixture.fill3}",
             "stroke": "{diagram.fixture.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fef3c7",
+            "ownStroke": "#7f1d1d"
           }
         }
       },
@@ -160,6 +169,46 @@
       "description": "A line colour of the loft part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.ownFill",
+      "description": "The own fill of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.ownStroke",
+      "description": "The own line colour of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.door.children.frame.ownFill",
+      "description": "The own fill of the door part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.door.children.frame.ownStroke",
+      "description": "The own line colour of the door part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.door.children.braces.ownStroke",
+      "description": "The own line colour of the door part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.loft.ownFill",
+      "description": "The own fill of the loft part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.loft.ownStroke",
+      "description": "The own line colour of the loft part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -180,7 +229,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:0a44318f612ffc706fddffb7a35d31f4f15f6142d33ed9453a527aae5f6319d6"
+    "version": "1.2.0",
+    "hash": "sha256:20b12615a99bda3e4aec808a87f1e0f22ec265f2c529caa7c56f903ccc150558"
   }
 }

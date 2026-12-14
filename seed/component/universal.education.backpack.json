@@ -39,7 +39,8 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 3,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#991b1b"
           },
           "outline": {
             "component": "rect",
@@ -50,14 +51,18 @@
             "radius": 14,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#991b1b"
           },
           "flap": {
             "component": "path",
             "d": "M -26 -8 Q -26 -28 -12 -28 L 12 -28 Q 26 -28 26 -8 Q 0 0 -26 -8 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "pocket": {
             "component": "drawGroup",
@@ -73,7 +78,9 @@
                 "radius": 6,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#3b82f6",
+                "ownStroke": "#1e40af"
               },
               "zip": {
                 "component": "path",
@@ -82,7 +89,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#1e40af"
               },
               "pull": {
                 "component": "rect",
@@ -93,7 +101,8 @@
                 "radius": 1,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#fbbf24"
               }
             }
           }
@@ -178,6 +187,46 @@
       "description": "A fill of the pocket part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.handle.ownStroke",
+      "description": "The own line colour of the handle part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flap.ownFill",
+      "description": "The own fill of the flap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flap.ownStroke",
+      "description": "The own line colour of the flap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pocket.children.pouch.ownFill",
+      "description": "The own fill of the pocket part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pocket.children.pouch.ownStroke",
+      "description": "The own line colour of the pocket part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pocket.children.zip.ownStroke",
+      "description": "The own line colour of the pocket part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pocket.children.pull.ownFill",
+      "description": "The own fill of the pocket part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -198,7 +247,7 @@
     "draw classroom clip art for a lesson or course"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:c309713a94b9b3f1c4b0f10b8724b581244fdb3acc0ef6bbbd31a38bd0e7eead"
+    "version": "1.2.0",
+    "hash": "sha256:e64a92c57d3754e4bd5479470365d9d9a7d83be92b6463d343be29a328de8f93"
   }
 }

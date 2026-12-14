@@ -40,7 +40,9 @@
             "height": 14,
             "fill": "{diagram.event.fill2}",
             "stroke": "{diagram.event.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#92400e",
+            "ownStroke": "#78350f"
           },
           "outline": {
             "component": "drawGroup",
@@ -65,7 +67,9 @@
                 ],
                 "fill": "{diagram.event.fill}",
                 "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#15803d",
+                "ownStroke": "#14532d"
               },
               "mid": {
                 "component": "polygon",
@@ -85,7 +89,9 @@
                 ],
                 "fill": "{diagram.event.fill}",
                 "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#16a34a",
+                "ownStroke": "#14532d"
               },
               "top": {
                 "component": "polygon",
@@ -105,7 +111,9 @@
                 ],
                 "fill": "{diagram.event.fill}",
                 "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#22c55e",
+                "ownStroke": "#14532d"
               }
             }
           }
@@ -194,6 +202,42 @@
       "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.trunk.ownFill",
+      "description": "The own fill of the trunk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.trunk.ownStroke",
+      "description": "The own line colour of the trunk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.low.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.low.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.mid.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.mid.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.top.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.top.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -214,7 +258,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:dda322c888ff2fe50cc8f1788c6b02056d50ed66fb3e4708f1931a956a346399"
+    "version": "1.2.0",
+    "hash": "sha256:597e7cbd2e6ce44d00b5bc3bff9f98a9e593f788cbcfcdc51e7ff667dc8cd2c1"
   }
 }

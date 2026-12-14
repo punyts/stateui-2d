@@ -41,7 +41,9 @@
             "radius": 2,
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fef3c7",
+            "ownStroke": "#b45309"
           },
           "outline": {
             "component": "rect",
@@ -51,14 +53,18 @@
             "height": 46,
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#fde68a",
+            "ownStroke": "#b45309"
           },
           "awning": {
             "component": "path",
             "d": "M -44 -27 L 44 -27 L 48 -10 A 8 6 0 0 1 32 -10 A 8 6 0 0 1 16 -10 A 8 6 0 0 1 0 -10 A 8 6 0 0 1 -16 -10 A 8 6 0 0 1 -32 -10 A 8 6 0 0 1 -48 -10 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#b91c1c"
           },
           "stripes": {
             "component": "path",
@@ -67,14 +73,17 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#ffffff"
           },
           "windows": {
             "component": "path",
             "d": "M -32 4 L 4 4 L 4 24 L -32 24 Z M 15 8 L 31 8 L 31 34 L 15 34 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#bae6fd",
+            "ownStroke": "#0369a1"
           }
         }
       },
@@ -157,6 +166,46 @@
       "description": "A line colour of the windows part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.sign.ownFill",
+      "description": "The own fill of the sign part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sign.ownStroke",
+      "description": "The own line colour of the sign part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.awning.ownFill",
+      "description": "The own fill of the awning part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.awning.ownStroke",
+      "description": "The own line colour of the awning part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stripes.ownStroke",
+      "description": "The own line colour of the stripes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -177,7 +226,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:e520b6f2b7ae7b679849cd209b0a2f0ab79b17ffe0f93218072892aa2c055179"
+    "version": "1.2.0",
+    "hash": "sha256:e486d62878c41eeca1e38429c5a3d6b6ce7784168b294dc036c77184d6dc93d1"
   }
 }

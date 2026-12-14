@@ -39,7 +39,9 @@
             "r": 30,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#b91c1c"
           },
           "ring": {
             "component": "circle",
@@ -50,7 +52,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#fca5a5"
           },
           "triangle": {
             "component": "path",
@@ -58,7 +61,9 @@
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
-            "join": "round"
+            "join": "round",
+            "ownFill": "#ffffff",
+            "ownStroke": "#fee2e2"
           }
         }
       },
@@ -125,6 +130,30 @@
       "description": "A line colour of the triangle part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ring.ownStroke",
+      "description": "The own line colour of the ring part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.triangle.ownFill",
+      "description": "The own fill of the triangle part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.triangle.ownStroke",
+      "description": "The own line colour of the triangle part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -145,7 +174,7 @@
     "illustrate a concert, a playlist or a film night"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b1630a581256626151fd35e6ce78d1a97731f5313d5be72c7b45c1290317ee20"
+    "version": "1.2.0",
+    "hash": "sha256:6701be6778b1e8d7f56d0364aefa3a8543d626a40a30f17e2a3751945f0f8ae2"
   }
 }

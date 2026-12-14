@@ -37,7 +37,9 @@
             "d": "M -24 0 C -40 0 -40 -20 -24 -18 C -22 -34 -2 -38 4 -26 C 10 -36 30 -32 27 -16 C 40 -16 40 0 26 0 Z",
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#64748b"
           },
           "fog": {
             "component": "path",
@@ -46,7 +48,8 @@
             "stroke": "{diagram.event.stroke2}",
             "strokeWidth": 4,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#94a3b8"
           }
         }
       },
@@ -105,6 +108,22 @@
       "description": "A line colour of the fog part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fog.ownStroke",
+      "description": "The own line colour of the fog part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -125,7 +144,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:35136fa191294d8e7218af687bb3d5065d0594dda78d0821b2ffd772b57bf587"
+    "version": "1.2.0",
+    "hash": "sha256:9284722b434223b963db3110893eac31b4bdf6b7509e738c9215d819cf8796a1"
   }
 }

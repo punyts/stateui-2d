@@ -37,7 +37,9 @@
             "d": "M -30 -24 L -30 6 A 30 30 0 0 0 30 6 L 30 -24 L 14 -24 L 14 6 A 14 14 0 0 1 -14 6 L -14 -24 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
           },
           "poles": {
             "component": "drawGroup",
@@ -52,7 +54,9 @@
                 "height": 12,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#64748b"
               },
               "south": {
                 "component": "rect",
@@ -62,7 +66,9 @@
                 "height": 12,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#64748b"
               }
             }
           },
@@ -73,7 +79,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#f59e0b"
           }
         }
       },
@@ -148,6 +155,38 @@
       "description": "A line colour of the field part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.poles.children.north.ownFill",
+      "description": "The own fill of the poles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.poles.children.north.ownStroke",
+      "description": "The own line colour of the poles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.poles.children.south.ownFill",
+      "description": "The own fill of the poles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.poles.children.south.ownStroke",
+      "description": "The own line colour of the poles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.field.ownStroke",
+      "description": "The own line colour of the field part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -168,7 +207,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:70dfdce0c5f5dc6ad0a4aab672ed8865e8b4cf36bd69f2b62355bb3ce6d1050b"
+    "version": "1.2.0",
+    "hash": "sha256:4f5f45e6e491ca71fceeb1e2664f89976c2eb00140173328db3b41f46f42bdaf"
   }
 }

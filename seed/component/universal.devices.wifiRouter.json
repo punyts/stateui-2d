@@ -39,7 +39,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 3,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#334155"
           },
           "outline": {
             "component": "rect",
@@ -50,7 +51,9 @@
             "radius": 6,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#64748b"
           },
           "waves": {
             "component": "path",
@@ -59,7 +62,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#3b82f6"
           },
           "lights": {
             "component": "drawGroup",
@@ -73,7 +77,8 @@
                 "r": 2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#22c55e"
               },
               "b": {
                 "component": "circle",
@@ -82,7 +87,8 @@
                 "r": 2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#22c55e"
               },
               "c": {
                 "component": "circle",
@@ -91,7 +97,8 @@
                 "r": 2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#22c55e"
               },
               "d": {
                 "component": "circle",
@@ -100,7 +107,8 @@
                 "r": 2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#22c55e"
               }
             }
           }
@@ -181,6 +189,42 @@
       "description": "A fill of the lights part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.antennas.ownStroke",
+      "description": "The own line colour of the antennas part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.waves.ownStroke",
+      "description": "The own line colour of the waves part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lights.children.a.ownFill",
+      "description": "The own fill of the lights part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lights.children.b.ownFill",
+      "description": "The own fill of the lights part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lights.children.c.ownFill",
+      "description": "The own fill of the lights part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lights.children.d.ownFill",
+      "description": "The own fill of the lights part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -201,7 +245,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:7ba667a6817333dda21a318201f05a68eee776641ac41e41f21eafb0b620ed6e"
+    "version": "1.2.0",
+    "hash": "sha256:e57fd48c8ff19faca87b7776c2719d5fc74a3b825bd91f7728dd9a0483c90c20"
   }
 }

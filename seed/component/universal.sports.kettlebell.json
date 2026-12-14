@@ -37,14 +37,18 @@
             "d": "M -18 -8 L -18 -18 Q -18 -32 0 -32 Q 18 -32 18 -18 L 18 -8 L 11 -8 L 11 -17 Q 11 -25 0 -25 Q -11 -25 -11 -17 L -11 -8 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#6b7280",
+            "ownStroke": "#374151"
           },
           "outline": {
             "component": "path",
             "d": "M -16 30 C -34 18 -30 -12 0 -12 C 30 -12 34 18 16 30 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f97316",
+            "ownStroke": "#c2410c"
           },
           "shine": {
             "component": "path",
@@ -53,7 +57,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#fed7aa"
           }
         }
       },
@@ -120,6 +125,30 @@
       "description": "A line colour of the shine part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.handle.ownFill",
+      "description": "The own fill of the handle part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handle.ownStroke",
+      "description": "The own line colour of the handle part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.ownStroke",
+      "description": "The own line colour of the shine part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -140,7 +169,7 @@
     "illustrate fitness, training or a game"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:d5a8fe8495da520f0f42774b667b5f570972203b3e81b036d7e52df91eec3222"
+    "version": "1.2.0",
+    "hash": "sha256:74b30a613ad2ef85dfea3ebb057039af61f1e128d38dc26b4bedc45675f88f37"
   }
 }

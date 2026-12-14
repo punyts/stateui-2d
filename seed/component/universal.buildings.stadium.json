@@ -40,7 +40,9 @@
             "ry": 30,
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
           },
           "tiers": {
             "component": "ellipse",
@@ -52,7 +54,8 @@
             "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#cbd5e1"
           },
           "field": {
             "component": "rect",
@@ -63,7 +66,9 @@
             "radius": 12,
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "markings": {
             "component": "path",
@@ -72,7 +77,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#ffffff"
           }
         }
       },
@@ -143,6 +149,34 @@
       "description": "A line colour of the markings part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tiers.ownStroke",
+      "description": "The own line colour of the tiers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.field.ownFill",
+      "description": "The own fill of the field part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.field.ownStroke",
+      "description": "The own line colour of the field part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.markings.ownStroke",
+      "description": "The own line colour of the markings part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -163,7 +197,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b4cb56b86dc020afbc5636a618f7dca4d2399f0202e9e6b399a8d448b0bd8f22"
+    "version": "1.2.0",
+    "hash": "sha256:d28a2fb112a3edfe522e4c18483ea5d149609db5f39a5b3762653b3744f73fa6"
   }
 }

@@ -46,7 +46,9 @@
                 "radius": 2,
                 "fill": "{diagram.actor.fill2}",
                 "stroke": "{diagram.actor.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#2563eb",
+                "ownStroke": "#1e3a8a"
               },
               "right": {
                 "component": "rect",
@@ -57,7 +59,9 @@
                 "radius": 2,
                 "fill": "{diagram.actor.fill2}",
                 "stroke": "{diagram.actor.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#475569",
+                "ownStroke": "#1e293b"
               }
             }
           },
@@ -75,7 +79,9 @@
                 "radius": 9,
                 "fill": "{diagram.actor.fill2}",
                 "stroke": "{diagram.actor.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#a0663a",
+                "ownStroke": "#6b4024"
               },
               "thumb": {
                 "component": "rect",
@@ -86,7 +92,9 @@
                 "radius": 4,
                 "fill": "{diagram.actor.fill2}",
                 "stroke": "{diagram.actor.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#a0663a",
+                "ownStroke": "#6b4024"
               }
             }
           },
@@ -99,7 +107,9 @@
             "radius": 10,
             "fill": "{diagram.actor.fill}",
             "stroke": "{diagram.actor.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e0a774",
+            "ownStroke": "#9c6338"
           },
           "fingers": {
             "component": "path",
@@ -108,7 +118,8 @@
             "stroke": "{diagram.actor.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#9c6338"
           }
         }
       },
@@ -199,6 +210,54 @@
       "description": "A line colour of the fingers part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.sleeves.children.left.ownFill",
+      "description": "The own fill of the sleeves part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sleeves.children.left.ownStroke",
+      "description": "The own line colour of the sleeves part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sleeves.children.right.ownFill",
+      "description": "The own fill of the sleeves part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sleeves.children.right.ownStroke",
+      "description": "The own line colour of the sleeves part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.under.children.palm.ownFill",
+      "description": "The own fill of the under part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.under.children.palm.ownStroke",
+      "description": "The own line colour of the under part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.under.children.thumb.ownFill",
+      "description": "The own fill of the under part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.under.children.thumb.ownStroke",
+      "description": "The own line colour of the under part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.fingers.ownStroke",
+      "description": "The own line colour of the fingers part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -219,7 +278,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:8c484f91d4bae36ea98dee9ecb860ec79da0af4205c342398bac57f878f2bf57"
+    "version": "1.2.0",
+    "hash": "sha256:06451cf9d9dd18ff1851b7589383579595cae1e48f4db8c36a3a2c918beca457"
   }
 }

@@ -39,7 +39,8 @@
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 3,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#be185d"
           },
           "outline": {
             "component": "polygon",
@@ -63,7 +64,9 @@
             ],
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ec4899",
+            "ownStroke": "#be185d"
           },
           "band": {
             "component": "polygon",
@@ -87,7 +90,9 @@
             ],
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f9a8d4",
+            "ownStroke": "#be185d"
           },
           "holes": {
             "component": "drawGroup",
@@ -101,7 +106,8 @@
                 "r": 2.2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#831843"
               },
               "right": {
                 "component": "circle",
@@ -110,7 +116,8 @@
                 "r": 2.2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#831843"
               }
             }
           }
@@ -187,6 +194,38 @@
       "description": "A fill of the holes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.handle.ownStroke",
+      "description": "The own line colour of the handle part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.band.ownFill",
+      "description": "The own fill of the band part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.band.ownStroke",
+      "description": "The own line colour of the band part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.left.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.right.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -207,7 +246,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:e2f3ad1f6ceb62355d6d4a4f40495bc2e93486d654051cb4c23b2fb3ccc96a51"
+    "version": "1.2.0",
+    "hash": "sha256:df3066f8455ed5d00f78b2b524be5fe73d1001e5334049f8894f669467ee3958"
   }
 }

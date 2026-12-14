@@ -37,7 +37,9 @@
             "d": "M -40 -26 L -32 -18 L 32 -18 L 40 -26 L 40 28 L -40 28 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
-            "strokeWidth": 1
+            "strokeWidth": 1,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#94a3b8"
           },
           "mesh": {
             "component": "path",
@@ -46,14 +48,17 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 0.75,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#94a3b8"
           },
           "outline": {
             "component": "path",
             "d": "M -44 30 L -44 -30 L 44 -30 L 44 30 L 38 30 L 38 -24 L -38 -24 L -38 30 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f8fafc",
+            "ownStroke": "#64748b"
           },
           "ground": {
             "component": "line",
@@ -71,7 +76,8 @@
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#16a34a"
           }
         }
       },
@@ -142,6 +148,34 @@
       "description": "A line colour of the ground part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.net.ownFill",
+      "description": "The own fill of the net part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.net.ownStroke",
+      "description": "The own line colour of the net part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mesh.ownStroke",
+      "description": "The own line colour of the mesh part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ground.ownStroke",
+      "description": "The own line colour of the ground part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -162,7 +196,7 @@
     "illustrate fitness, training or a game"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:1255b81bcbc6867f504aaad46cbb9f05ffb979b0bb5e40c8e40034f2816e0cd0"
+    "version": "1.2.0",
+    "hash": "sha256:2bdfe6a47b4830bdfe75389b2748a004128102c08b1c94072b881e3af0a30f7e"
   }
 }

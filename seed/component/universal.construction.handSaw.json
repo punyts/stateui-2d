@@ -37,14 +37,18 @@
             "d": "M -20 -16 L 46 -4 L 46 6 L 43 10.4 L 40 6.7 L 37 10.7 L 34 7.4 L 31 11.1 L 28 8.2 L 25 11.4 L 22 8.9 L 19 11.8 L 16 9.6 L 13 12.2 L 10 10.3 L 7 12.5 L 4 11 L 1 12.9 L -2 11.8 L -5 13.2 L -8 12.5 L -11 13.6 L -14 13.2 L -17 14 L -20 13.9 L -20 14 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#d1d5db",
+            "ownStroke": "#6b7280"
           },
           "handle": {
             "component": "path",
             "d": "M -18 -20 L -42 -20 C -50 -20 -51 -14 -49 -8 L -43 16 C -41 21 -37 21 -32 21 L -18 21 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#b45309",
+            "ownStroke": "#78350f"
           },
           "details": {
             "component": "drawGroup",
@@ -56,7 +60,9 @@
                 "d": "M -38 -10 L -28 -10 C -25 -10 -24 -8 -24 -5 L -24 7 C -24 10 -26 12 -29 12 L -33 12 C -36 12 -37 10 -38 7 Z",
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#78350f",
+                "ownStroke": "#451a03"
               },
               "rivets": {
                 "component": "path",
@@ -65,7 +71,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 4,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#9ca3af"
               }
             }
           }
@@ -142,6 +149,38 @@
       "description": "A line colour of the details part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handle.ownFill",
+      "description": "The own fill of the handle part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handle.ownStroke",
+      "description": "The own line colour of the handle part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.hole.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.hole.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.rivets.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -162,7 +201,7 @@
     "draw hand tools, power tools and site equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:23aa35f6dd34aca26bdae3c523be0abddab5f0d676744db386179579c3f2c74b"
+    "version": "1.2.0",
+    "hash": "sha256:f216eb2c515cdb5c11813fc1241aba9531227c4c8ad46ee33c38146b045652e5"
   }
 }

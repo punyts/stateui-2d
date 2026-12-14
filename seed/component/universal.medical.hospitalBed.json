@@ -37,7 +37,9 @@
             "d": "M -50 22 L -50 -26 Q -50 -29 -47 -29 L -43 -29 Q -40 -29 -40 -26 L -40 6 L 40 6 L 40 -10 Q 40 -13 43 -13 L 47 -13 Q 50 -13 50 -10 L 50 22 L 46 22 L 46 14 L -46 14 L -46 22 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
           },
           "mattress": {
             "component": "rect",
@@ -48,7 +50,9 @@
             "radius": 2,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#60a5fa",
+            "ownStroke": "#1d4ed8"
           },
           "pillow": {
             "component": "rect",
@@ -59,7 +63,9 @@
             "radius": 4.5,
             "fill": "{diagram.system.fill3}",
             "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#94a3b8"
           },
           "wheels": {
             "component": "drawGroup",
@@ -73,7 +79,9 @@
                 "r": 4,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               },
               "foot": {
                 "component": "circle",
@@ -82,7 +90,9 @@
                 "r": 4,
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
               }
             }
           }
@@ -171,6 +181,50 @@
       "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mattress.ownFill",
+      "description": "The own fill of the mattress part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.mattress.ownStroke",
+      "description": "The own line colour of the mattress part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pillow.ownFill",
+      "description": "The own fill of the pillow part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pillow.ownStroke",
+      "description": "The own line colour of the pillow part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.head.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.head.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.foot.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.foot.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -191,7 +245,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:2e322c76cc70121ee1e30a84aad432cd2ecb362defecfdced9f06e28bf9c710f"
+    "version": "1.2.0",
+    "hash": "sha256:4ef1e35ccf2b038e02006a64c1bd091414a90a8dd10b1685fd2f160e1677ae64"
   }
 }

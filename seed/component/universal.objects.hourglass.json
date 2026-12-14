@@ -37,7 +37,9 @@
             "d": "M -16 -32 L 16 -32 C 16 -14 4 -6 4 0 C 4 6 16 14 16 32 L -16 32 C -16 14 -4 6 -4 0 C -4 -6 -16 -14 -16 -32 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#e0f2fe",
+            "ownStroke": "#0369a1"
           },
           "sand": {
             "component": "drawGroup",
@@ -49,14 +51,18 @@
                 "d": "M -10 -16 L 10 -16 C 7 -10 2 -6 0 -4 C -2 -6 -7 -10 -10 -16 Z",
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fbbf24",
+                "ownStroke": "#d97706"
               },
               "pile": {
                 "component": "path",
                 "d": "M -14.5 32 C -12 24 -4 20 0 18 C 4 20 12 24 14.5 32 Z",
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#fbbf24",
+                "ownStroke": "#d97706"
               },
               "stream": {
                 "component": "line",
@@ -74,7 +80,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#d97706"
               }
             }
           },
@@ -90,7 +97,8 @@
                 "stroke": "{diagram.system.stroke}",
                 "strokeWidth": 2.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#78350f"
               },
               "top": {
                 "component": "rect",
@@ -101,7 +109,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#92400e",
+                "ownStroke": "#78350f"
               },
               "bottom": {
                 "component": "rect",
@@ -112,7 +122,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill}",
                 "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#92400e",
+                "ownStroke": "#78350f"
               }
             }
           }
@@ -217,6 +229,58 @@
       "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.glass.ownFill",
+      "description": "The own fill of the glass part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.glass.ownStroke",
+      "description": "The own line colour of the glass part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sand.children.top.ownFill",
+      "description": "The own fill of the sand part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sand.children.top.ownStroke",
+      "description": "The own line colour of the sand part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sand.children.pile.ownFill",
+      "description": "The own fill of the sand part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sand.children.pile.ownStroke",
+      "description": "The own line colour of the sand part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sand.children.stream.ownStroke",
+      "description": "The own line colour of the sand part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.posts.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.top.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.top.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.bottom.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.bottom.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -237,7 +301,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:8e6ac7da4251be0ebbdc2b7e8a123845f212b6f0444a157eb0101bbb03667d00"
+    "version": "1.2.0",
+    "hash": "sha256:f1c58afbfde2dabdb7ccb3b8bea39671efee34173fa95a7719ca363b9ee3565f"
   }
 }

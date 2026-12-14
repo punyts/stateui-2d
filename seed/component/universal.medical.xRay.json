@@ -41,7 +41,9 @@
             "radius": 4,
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#64748b",
+            "ownStroke": "#334155"
           },
           "film": {
             "component": "rect",
@@ -52,7 +54,9 @@
             "radius": 2,
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#1e293b",
+            "ownStroke": "#0f172a"
           },
           "spine": {
             "component": "path",
@@ -61,7 +65,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 3,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#e2e8f0"
           },
           "ribs": {
             "component": "path",
@@ -70,7 +75,8 @@
             "stroke": "{diagram.system.stroke3}",
             "strokeWidth": 2,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#cbd5e1"
           }
         }
       },
@@ -141,6 +147,34 @@
       "description": "A line colour of the ribs part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.film.ownFill",
+      "description": "The own fill of the film part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.film.ownStroke",
+      "description": "The own line colour of the film part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.spine.ownStroke",
+      "description": "The own line colour of the spine part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ribs.ownStroke",
+      "description": "The own line colour of the ribs part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -161,7 +195,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:069f3d39e712d1e04e3057cd0e5b6d75bc0df93389420128c60c6850db848e4b"
+    "version": "1.2.0",
+    "hash": "sha256:ea57e1550b5b1e6e960a9add05a8baae93838c776182b6f7c931de5121c432b6"
   }
 }

@@ -46,7 +46,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f472b6",
+                "ownStroke": "#be185d"
               },
               "front": {
                 "component": "rect",
@@ -57,7 +59,9 @@
                 "radius": 2,
                 "fill": "{diagram.system.fill2}",
                 "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5
+                "strokeWidth": 1.5,
+                "ownFill": "#f472b6",
+                "ownStroke": "#be185d"
               }
             }
           },
@@ -79,21 +83,27 @@
             ],
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f472b6",
+            "ownStroke": "#be185d"
           },
           "outline": {
             "component": "path",
             "d": "M -32 0 C -32 -16 -16 -24 0 -24 C 18 -24 32 -14 32 0 C 32 14 18 24 0 24 C -16 24 -32 16 -32 0 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f9a8d4",
+            "ownStroke": "#db2777"
           },
           "snout": {
             "component": "path",
             "d": "M 30 -8 L 38 -8 Q 40 -8 40 -6 L 40 6 Q 40 8 38 8 L 30 8 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#f472b6",
+            "ownStroke": "#be185d"
           },
           "details": {
             "component": "drawGroup",
@@ -109,7 +119,8 @@
                 "radius": 1.5,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#831843"
               },
               "eye": {
                 "component": "circle",
@@ -118,7 +129,8 @@
                 "r": 2.2,
                 "fill": "{diagram.system.stroke3}",
                 "stroke": "transparent",
-                "strokeWidth": 0
+                "strokeWidth": 0,
+                "ownFill": "#831843"
               },
               "tail": {
                 "component": "path",
@@ -127,7 +139,8 @@
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
                 "cap": "round",
-                "join": "round"
+                "join": "round",
+                "ownStroke": "#be185d"
               }
             }
           }
@@ -228,6 +241,62 @@
       "description": "A line colour of the details part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.legs.children.back.ownFill",
+      "description": "The own fill of the legs part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.legs.children.back.ownStroke",
+      "description": "The own line colour of the legs part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.legs.children.front.ownFill",
+      "description": "The own fill of the legs part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.legs.children.front.ownStroke",
+      "description": "The own line colour of the legs part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ear.ownFill",
+      "description": "The own fill of the ear part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ear.ownStroke",
+      "description": "The own line colour of the ear part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.snout.ownFill",
+      "description": "The own fill of the snout part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.snout.ownStroke",
+      "description": "The own line colour of the snout part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.slot.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.eye.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.tail.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -248,7 +317,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:742832871d0356db0703a5774ccfa6cf875fd3e775e39f10b56c66404462d7be"
+    "version": "1.2.0",
+    "hash": "sha256:3a1efe12104a1cad62dddff524aaf08e13094f1018a0c6c46eb88aeaededae20"
   }
 }

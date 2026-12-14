@@ -3,8 +3,8 @@ import { DEFAULT_TEXT_SIZE, FITS, IDENTITY, PLACES, boundsAt, placeOnBox, fitVie
 import type { Bounds, Fit, Matrix, ViewBox, Viewport } from './geometry.js';
 import { buildPath } from './canvasPath.js';
 import { createShapeDrag, dragAxes } from './drag.js';
-import { DEPTH_PAINT, isShadedKind, readEffect, readShading } from './effects.js';
-import type { ShapeEffect } from './effects.js';
+import { DEPTH_PAINT, isShadedKind, ownPainted, readColors, rootOwn, readEffect, readPattern, readShading } from './effects.js';
+import type { ShapeEffect, ShapePattern } from './effects.js';
 import { RasterSources, createImageLoader, imageSourceOf, loadImageBitmap, placeImage } from './images.js';
 import { createPaintResolver, placeGradient } from './paint.js';
 import type { Paint, PaintResolver } from './paint.js';
@@ -37,9 +37,13 @@ interface Style {
     readonly opacity: number;
     /** True under the `depth` shading, the shape's own or its groups' */
     readonly shading: boolean;
+    /** True under `colors: own`, the shape's own or its groups' */
+    readonly own: boolean;
+    /** The shape's own pattern over its fill; not inherited */
+    readonly pattern?: ShapePattern;
 }
 
-const ROOT_STYLE: Style = { fill: 'current', stroke: { kind: 'none' }, strokeWidth: 1, dash: [], cap: 'butt', join: 'miter', opacity: 1, shading: false };
+const ROOT_STYLE: Style = { fill: 'current', stroke: { kind: 'none' }, strokeWidth: 1, dash: [], cap: 'butt', join: 'miter', opacity: 1, shading: false, own: false };
 
 /** What one draw reads from the canvas's computed style, once */
 interface DrawContext {
@@ -271,7 +275,10 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
     };
 
     /** The style of a shape: its own paint values over the inherited ones; throws `Unusable` for a value it cannot draw */
-    const styleOf = (shape: ShapeTree, read: ShapeReader, inherited: Style): Style => {
+    const styleOf = (base: ShapeTree, read: ShapeReader, inherited: Style): Style => {
+        // Under `colors: own` a shape paints with its own colours where it gives them
+        const own = readColors(read, inherited.own);
+        const shape = own ? ownPainted(base) : base;
         let { fill, stroke } = inherited;
         const ownFill = shape.properties.fill;
         if (ownFill !== undefined && ownFill !== null && ownFill !== '') fill = resolver.resolve(ownFill, shape.path, 'fill');
@@ -282,8 +289,9 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
         const dash = read.numbers('dash') ?? (shape.properties.dash === undefined || shape.properties.dash === null ? inherited.dash : []);
         const cap = read.word('cap', CAPS) ?? inherited.cap;
         const join = read.word('join', JOINS) ?? inherited.join;
-        const shading = readShading(shape, read, inherited.shading);
-        return { fill, stroke, strokeWidth, dash, cap, join, opacity, shading };
+        const shading = readShading(base, read, inherited.shading);
+        const pattern = readPattern(shape, read, resolver);
+        return { fill, stroke, strokeWidth, dash, cap, join, opacity, shading, own, ...(pattern !== undefined && { pattern }) };
     };
 
     /**
@@ -444,6 +452,24 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
         const fill = usePaint(draw, style.fill, bounds, 'fillStyle');
         if (fill === true) ctx.fill(path);
         else if (fill === 'radial' && bounds !== undefined && style.fill !== 'current') fillRadial(draw, style.fill, path, bounds);
+        // A pattern: its tiles over the shape's box, clipped to the path, in the pattern's colour, before the outline
+        const transparentFill = style.fill !== 'current' && style.fill.kind === 'color' && style.fill.css === 'transparent';
+        if (style.pattern !== undefined && (fill === true || fill === 'radial') && !transparentFill && bounds !== undefined && style.pattern.color.computed !== undefined) {
+            const { size, tile, color } = style.pattern;
+            const one = new Path2D(tile);
+            const tiles = new Path2D();
+            const across = Math.ceil((bounds.x + bounds.width) / size);
+            const down = Math.ceil((bounds.y + bounds.height) / size);
+            for (let i = Math.floor(bounds.x / size); i < across; i++) {
+                for (let j = Math.floor(bounds.y / size); j < down; j++) tiles.addPath(one, new DOMMatrix([1, 0, 0, 1, i * size, j * size]));
+            }
+            ctx.save();
+            ctx.shadowColor = 'rgba(0, 0, 0, 0)';
+            ctx.clip(path);
+            ctx.fillStyle = color.computed!;
+            ctx.fill(tiles);
+            ctx.restore();
+        }
         if (stroking && usePaint(draw, style.stroke, bounds, 'strokeStyle') === true) ctx.stroke(path);
         // The `depth` shading: the same path filled again with the built-in gradient on the shape's box, with no shadow
         const transparent = style.fill !== 'current' && style.fill.kind === 'color' && style.fill.css === 'transparent';
@@ -579,7 +605,7 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
                     read
                 },
                 tree,
-                ROOT_STYLE
+                { ...ROOT_STYLE, own: rootOwn(options.readProperty('colors')) }
             );
             // The pictures no shape drew from are let go
             images.sweep();

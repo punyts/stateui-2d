@@ -55,7 +55,9 @@
                     "ry": 5.5,
                     "fill": "{diagram.system.fill}",
                     "stroke": "{diagram.system.stroke}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#7c3aed",
+                    "ownStroke": "#4c1d95"
                   }
                 }
               },
@@ -77,7 +79,9 @@
                     "ry": 5.5,
                     "fill": "{diagram.system.fill}",
                     "stroke": "{diagram.system.stroke}",
-                    "strokeWidth": 1.5
+                    "strokeWidth": 1.5,
+                    "ownFill": "#7c3aed",
+                    "ownStroke": "#4c1d95"
                   }
                 }
               }
@@ -90,7 +94,8 @@
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 2.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#6d28d9"
           },
           "beam": {
             "component": "polygon",
@@ -114,7 +119,9 @@
             ],
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#7c3aed",
+            "ownStroke": "#4c1d95"
           }
         }
       },
@@ -197,6 +204,38 @@
       "description": "A line colour of the beam part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.left.children.head.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.left.children.head.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.right.children.head.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.right.children.head.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stems.ownStroke",
+      "description": "The own line colour of the stems part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.beam.ownFill",
+      "description": "The own fill of the beam part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.beam.ownStroke",
+      "description": "The own line colour of the beam part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -217,7 +256,7 @@
     "illustrate a concert, a playlist or a film night"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:d720df92944350b8ff00f81c665d17ab28d8ab1eb5b7ad5a96561d1f4073a496"
+    "version": "1.2.0",
+    "hash": "sha256:71fc0a7edb2083d2d8b8dd09615edc81da79bfebb765781a4a3be44b4c68c096"
   }
 }

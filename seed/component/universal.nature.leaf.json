@@ -37,7 +37,9 @@
             "d": "M -24 30 C -34 0 -18 -30 30 -34 C 32 10 6 34 -24 30 Z",
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
-            "strokeWidth": 1.5
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
           },
           "veins": {
             "component": "path",
@@ -46,7 +48,8 @@
             "stroke": "{diagram.event.stroke2}",
             "strokeWidth": 1.5,
             "cap": "round",
-            "join": "round"
+            "join": "round",
+            "ownStroke": "#15803d"
           }
         }
       },
@@ -105,6 +108,22 @@
       "description": "A line colour of the veins part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.veins.ownStroke",
+      "description": "The own line colour of the veins part, drawn under colors: own: a literal colour"
+    },
+    {
       "path": "children.body.shading",
       "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
     },
@@ -125,7 +144,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:a84fbc859e32ae6377ca206a654df3a4642580f2f2d47603ae5800419ea66bec"
+    "version": "1.2.0",
+    "hash": "sha256:9fce39e063112ac2636524d4c5fc7681ee06e27ea89ad60e138cb1434e59bb0a"
   }
 }
