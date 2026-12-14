@@ -42,13 +42,29 @@
             "ownStroke": "#b91c1c"
           },
           "aorta": {
-            "component": "path",
-            "d": "M -8 -14 L -8 -28 C -8 -46 24 -46 24 -28 L 24 -18 L 14 -18 L 14 -28 C 14 -35 2 -35 2 -28 L 2 -14 Z",
-            "fill": "{diagram.system.fill2}",
-            "stroke": "{diagram.system.stroke2}",
-            "strokeWidth": 1.5,
-            "ownFill": "#dc2626",
-            "ownStroke": "#991b1b"
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "branches": {
+                "component": "path",
+                "d": "M 0 -36 L 0 -44 A 2.2 2.2 0 0 1 4.4 -44 L 4.4 -37 Z M 8 -38 L 8 -47 A 2.2 2.2 0 0 1 12.4 -47 L 12.4 -38 Z M 16 -37 L 16 -44 A 2.2 2.2 0 0 1 20.4 -44 L 20.4 -35 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#dc2626",
+                "ownStroke": "#991b1b"
+              },
+              "arch": {
+                "component": "path",
+                "d": "M -8 -14 L -8 -28 C -8 -44 26 -44 26 -28 L 26 -20 L 17 -20 L 17 -28 C 17 -35 1 -35 1 -28 L 1 -14 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#dc2626",
+                "ownStroke": "#991b1b"
+              }
+            }
           },
           "vessels": {
             "component": "drawGroup",
@@ -129,11 +145,19 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.aorta.fill",
+      "path": "children.body.children.aorta.children.branches.fill",
       "description": "A fill of the aorta part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
-      "path": "children.body.children.aorta.stroke",
+      "path": "children.body.children.aorta.children.branches.stroke",
+      "description": "A line colour of the aorta part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.aorta.children.arch.fill",
+      "description": "A fill of the aorta part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.aorta.children.arch.stroke",
       "description": "A line colour of the aorta part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
@@ -161,11 +185,19 @@
       "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.aorta.ownFill",
+      "path": "children.body.children.aorta.children.branches.ownFill",
       "description": "The own fill of the aorta part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.aorta.ownStroke",
+      "path": "children.body.children.aorta.children.branches.ownStroke",
+      "description": "The own line colour of the aorta part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.aorta.children.arch.ownFill",
+      "description": "The own fill of the aorta part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.aorta.children.arch.ownStroke",
       "description": "The own line colour of the aorta part, drawn under colors: own: a literal colour"
     },
     {
@@ -201,7 +233,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:28a86cb07268a02f00bae067f8c7d25c501681cc0c19def0861c9ef3f2b6398a"
+    "version": "2.0.0",
+    "hash": "sha256:369e2677868b6cb21387a19acc4769ec8ae86e00f6992269dba2d82a0821eb3b"
   }
 }

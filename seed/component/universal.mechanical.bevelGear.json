@@ -36,20 +36,20 @@
             "component": "polygon",
             "points": [
               [
-                -24,
-                -10
+                -12,
+                -28
               ],
               [
                 0,
-                -24
+                -16
               ],
               [
                 0,
-                24
+                4
               ],
               [
-                -24,
-                10
+                -12,
+                16
               ]
             ],
             "fill": "{diagram.fixture.fill}",
@@ -60,20 +60,20 @@
             "component": "polygon",
             "points": [
               [
-                -10,
-                2
+                0,
+                4
               ],
               [
-                10,
-                2
+                20,
+                4
               ],
               [
-                24,
-                26
+                32,
+                16
               ],
               [
-                -24,
-                26
+                -12,
+                16
               ]
             ],
             "fill": "{diagram.fixture.fill2}",
@@ -82,7 +82,7 @@
           },
           "shafts": {
             "component": "path",
-            "d": "M -28 0 L -40 0 M 0 26 L 0 34",
+            "d": "M -12 -6 L -32 -6 M 10 16 L 10 30",
             "fill": "transparent",
             "stroke": "{diagram.fixture.stroke3}",
             "strokeWidth": 1.5,
@@ -174,7 +174,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:27b15404a935d14323b9ae15d33f33ba04b42925397490263b31adfae29586ac"
+    "version": "1.3.0",
+    "hash": "sha256:133c34045d2ce666532f3ed674bdac29f3d2c0c75865a876454fdc9f3fadcd3d"
   }
 }
