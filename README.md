@@ -80,7 +80,8 @@ component a `drawing` places by name (`universal.flowchart.process`), one free b
 board (`shape-showcase-board`), every shape on one pannable, zoomable drawing, with a screen of the drawing controls. It ships in the package (`seed/` and `./package.json` are exported for finding it);
 `@punyts/statenet` installs it for owner 6 (`seedDirOf`). It is built, never edited: `npm run shapes:build -w
 @punyts/stateui-mcp` makes it through the tools from stateui-mcp's `scripts/shapes/`, and its test there fails when it
-is stale.
+is stale. The four hands in the people notation are traced from Twemoji under CC-BY 4.0, which asks for credit wherever
+they are shown; `NOTICE` gives it.
 
 ## Tests
 `npm test` runs the Node tests (happy-dom); `npm run test:browser` runs `src/**/*.browser.test.ts` in Chromium.

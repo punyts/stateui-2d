@@ -35745,7 +35745,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw an open waving hand for a greeting.\n\nColour slot **actor**, drawn 72 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw an open waving hand for a greeting.\n\nColour slot **actor**, drawn 72 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -35778,7 +35778,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a hand pointing the way or at a detail.\n\nColour slot **actor**, drawn 84 × 44 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a hand pointing the way or at a detail.\n\nColour slot **actor**, drawn 72 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -35811,7 +35811,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a thumbs up for approval or a good job.\n\nColour slot **actor**, drawn 64 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a thumbs up for approval or a good job.\n\nColour slot **actor**, drawn 72 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -35844,7 +35844,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a handshake for a deal or a partnership.\n\nColour slot **actor**, drawn 84 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a handshake for a deal or a partnership.\n\nColour slot **actor**, drawn 72 × 50 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },

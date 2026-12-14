@@ -1,0 +1,8 @@
+stateui-2d
+Copyright the punyts authors. Licensed under the Apache License, Version 2.0 (LICENSE).
+
+The shapes seed's waving hand, pointing hand, thumbs up and handshake (seed/component/universal.people.handWave.json,
+handPoint.json, thumbsUp.json and handshake.json) are traced from Twemoji (https://github.com/jdecked/twemoji), its
+graphics copyright 2019 Twitter, Inc and other contributors, licensed under CC-BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Changed: recoloured, outlined and fitted to the shape's units. Anyone
+showing these shapes must credit Twemoji under CC-BY 4.0.

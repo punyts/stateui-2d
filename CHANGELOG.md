@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- **The shapes seed's hands are traced from Twemoji.** The four people hands are Twemoji's emoji under CC-BY 4.0; `NOTICE` credits them.
 - **The shapes seed's hands, bevel gear and heart are redrawn.** Rebuilt from stateui-mcp's shapes.
 - **The shapes seed's board names the active scheme in its select.** Rebuilt from stateui-mcp's showcase.
 - **`readShapeTree` reads only the aliases through the store when given them.** With the option `aliases` and the map as the store holds it, a shape's own values are taken as they are and only its aliased properties, children maps and slots go through `read` (a read map or slot with everything below it). Fix: a drawing read every property of every shape through the store on every change, about a second for the shapes showcase board's 8,000 nodes; it now takes about 40 ms. Test: `src/drawing/tree.test.ts`, "should read only the aliases through the store when given them, a linked map with everything below it, as a full read does".
