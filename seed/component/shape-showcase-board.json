@@ -35844,7 +35844,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a handshake for a deal or a partnership.\n\nColour slot **actor**, drawn 84 × 40 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a handshake for a deal or a partnership.\n\nColour slot **actor**, drawn 84 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
