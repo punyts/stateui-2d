@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -15,
@@ -91,6 +92,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Electrical crossing: show wires that cross without joining",
@@ -101,7 +114,7 @@
     "draw a single-line diagram of a power system"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:0cd11ec5981e5e3494d4a241c5594943a7e65bb537aeccde2524fd4bcf7c9dcc"
+    "version": "1.2.0",
+    "hash": "sha256:bab2daf98e4e4abd70f5eee769beb7c7696e603a9228722f2205fa262bfb7f73"
   }
 }

@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -126,6 +127,46 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.sign.fill",
+      "description": "A fill of the sign part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.sign.stroke",
+      "description": "A line colour of the sign part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.awning.fill",
+      "description": "A fill of the awning part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.awning.stroke",
+      "description": "A line colour of the awning part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.stripes.stroke",
+      "description": "A line colour of the stripes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.fill",
+      "description": "A fill of the windows part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.windows.stroke",
+      "description": "A line colour of the windows part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Building shop: draw a shop for retail or a store front",
@@ -136,7 +177,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:0c68ebe9f1ec2f2ad4c538cf5b81e8eaf9bb42c5940534c45ee61903ba19edae"
+    "version": "1.1.0",
+    "hash": "sha256:e520b6f2b7ae7b679849cd209b0a2f0ab79b17ffe0f93218072892aa2c055179"
   }
 }

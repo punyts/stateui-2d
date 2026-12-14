@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -109,6 +110,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.rungs.stroke",
+      "description": "A line colour of the rungs part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.other.stroke",
+      "description": "A line colour of the other part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Science dna double helix: show the DNA double helix of genetics",
@@ -119,7 +140,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:e89a2438c93320940927b0b01d210a0bc88224903c50fc42912d910301003cfa"
+    "version": "1.1.0",
+    "hash": "sha256:cca69dd4969f4b5955e51a884b02681abc89ca9c4448ba5fb845ce766a64709e"
   }
 }

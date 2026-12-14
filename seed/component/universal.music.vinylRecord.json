@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -143,6 +144,34 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
+      "path": "children.body.children.grooves.stroke",
+      "description": "A line colour of the grooves part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.label.fill",
+      "description": "A fill of the label part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.label.stroke",
+      "description": "A line colour of the label part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hole.fill",
+      "description": "A fill of the hole part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
       "path": "children.body.children.texts.children.label._text",
       "description": "The text on the label; empty shows none"
     },
@@ -159,7 +188,7 @@
     "illustrate a concert, a playlist or a film night"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:2e565807a3be85db257ccea4df008f69a4f5093bc27d16070fff1b3b91000162"
+    "version": "1.1.0",
+    "hash": "sha256:24cd6d2eccea8b80cc86a1f974ec5afab98c4ec4438691c3168ddfcc0c7cb8ae"
   }
 }

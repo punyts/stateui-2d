@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -100,6 +101,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.face.stroke",
+      "description": "A line colour of the face part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Planning neutral: mark a neutral moment in a customer journey",
@@ -110,7 +127,7 @@
     "plan a strategy, journey or roadmap"
   ],
   "@version": {
-    "version": "1.0.1",
-    "hash": "sha256:75a5bdaf14fba3ab4cb4c2252771318a714f91759d35657cef3a713075006880"
+    "version": "1.1.0",
+    "hash": "sha256:ab2f1e734f0b193dfb6cacd0aba47af5ee01d4b10f5c0dba0effcb47aaa22c82"
   }
 }

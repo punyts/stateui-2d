@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -111,6 +112,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.level.stroke",
+      "description": "A line colour of the level part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "P&ID tank: show an open storage tank",
@@ -121,7 +138,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:ffd5e5cbc650b68587cf17921ec3ae7c891667805c963508468c2e1ee51dc321"
+    "version": "1.3.0",
+    "hash": "sha256:a7b8fbae535f02c978929b955c25f6dc73172ba48791e096247a6b4ca8cf79ed"
   }
 }

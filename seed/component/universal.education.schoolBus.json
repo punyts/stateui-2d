@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -203,6 +204,86 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.windows.children.wa.fill",
+      "description": "A fill of the windows part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.windows.children.wa.stroke",
+      "description": "A line colour of the windows part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wb.fill",
+      "description": "A fill of the windows part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.windows.children.wb.stroke",
+      "description": "A line colour of the windows part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wc.fill",
+      "description": "A fill of the windows part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.windows.children.wc.stroke",
+      "description": "A line colour of the windows part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.wd.fill",
+      "description": "A fill of the windows part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.windows.children.wd.stroke",
+      "description": "A line colour of the windows part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.children.door.fill",
+      "description": "A fill of the windows part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.windows.children.door.stroke",
+      "description": "A line colour of the windows part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.stripes.stroke",
+      "description": "A line colour of the stripes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rear.fill",
+      "description": "A fill of the wheels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.wheels.children.rear.stroke",
+      "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.front.fill",
+      "description": "A fill of the wheels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.wheels.children.front.stroke",
+      "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rearHub.fill",
+      "description": "A fill of the wheels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.wheels.children.frontHub.fill",
+      "description": "A fill of the wheels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Education school bus: show a school bus, a school trip or transport",
@@ -213,7 +294,7 @@
     "draw classroom clip art for a lesson or course"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:7434872a71e21032b43da08244cfdf7f226e77e86991a2d5b90407d269cb52d7"
+    "version": "1.1.0",
+    "hash": "sha256:5656929fad32fd918007e9451368e7c239212a359b85f9c3b78b31583cd9b76f"
   }
 }

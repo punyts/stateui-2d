@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -102,6 +103,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Lean signal kanban: show a signal to start a batch",
@@ -112,7 +125,7 @@
     "find waste in a production or service flow"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:298fb88cb080e4ca959182b979fcc768e9a26429a3c13693e11034148785024b"
+    "version": "1.2.0",
+    "hash": "sha256:ccecd68ef4dce28e3303d3343b3c01e8fecb715b4f147cab7139f9a395eaec08"
   }
 }

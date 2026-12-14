@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -30,
@@ -106,6 +107,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.leads.stroke",
+      "description": "A line colour of the leads part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.wiper.stroke",
+      "description": "A line colour of the wiper part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Electronics potentiometer: show a potentiometer with a wiper",
@@ -116,7 +137,7 @@
     "show transistors, amplifiers and chips in a circuit"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:ff3c78b48464174876ab854f2b1b008c17f7d842beb737ef85e752e44ca4490a"
+    "version": "1.2.0",
+    "hash": "sha256:b1a7172b74d047514483ee12e2920485c491167b5c8068ccaf6a0a0b891fdbd6"
   }
 }

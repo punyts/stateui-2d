@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -150,6 +151,66 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.liquid.fill",
+      "description": "A fill of the liquid part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.liquid.stroke",
+      "description": "A line colour of the liquid part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.big.fill",
+      "description": "A fill of the bubbles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bubbles.children.big.stroke",
+      "description": "A line colour of the bubbles part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.mid.fill",
+      "description": "A fill of the bubbles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bubbles.children.mid.stroke",
+      "description": "A line colour of the bubbles part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.small.fill",
+      "description": "A fill of the bubbles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bubbles.children.small.stroke",
+      "description": "A line colour of the bubbles part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.tiny.fill",
+      "description": "A fill of the bubbles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bubbles.children.tiny.stroke",
+      "description": "A line colour of the bubbles part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.rim.fill",
+      "description": "A fill of the rim part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.rim.stroke",
+      "description": "A line colour of the rim part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Science conical flask: show a conical flask bubbling in the lab",
@@ -160,7 +221,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:02d3bfe33db9a8a033c3c64bfa53b19d8eadd7400cd47964313554268aa669c2"
+    "version": "1.1.0",
+    "hash": "sha256:66d3ad636dc6e40f1c6b38e23ccf3d7c57664f89fe365c4087f8304ecbb2d022"
   }
 }

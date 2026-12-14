@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -154,6 +155,54 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.top.fill",
+      "description": "A fill of the top part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.top.stroke",
+      "description": "A line colour of the top part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.frosting.fill",
+      "description": "A fill of the frosting part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.frosting.stroke",
+      "description": "A line colour of the frosting part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.filling.fill",
+      "description": "A fill of the filling part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.filling.stroke",
+      "description": "A line colour of the filling part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.cherry.children.fruit.fill",
+      "description": "A fill of the cherry part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.cherry.children.fruit.stroke",
+      "description": "A line colour of the cherry part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.cherry.children.stem.stroke",
+      "description": "A line colour of the cherry part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Food cake slice: draw a slice of cake for a birthday or dessert",
@@ -164,7 +213,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:31f24bfba9f2c70b7f6964e8546748a05a980474322970d1992ea109270cda87"
+    "version": "1.1.0",
+    "hash": "sha256:c30723514e7741ee771bcfe66166d184b62c6e01c67860ce9e854bbcd321b2d3"
   }
 }

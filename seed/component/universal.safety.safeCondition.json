@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -102,6 +103,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.check.stroke",
+      "description": "A line colour of the check part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Safety safe condition: mark safety equipment or a safe place",
@@ -112,7 +129,7 @@
     "mark hazards and safety equipment on a plan"
   ],
   "@version": {
-    "version": "1.0.1",
-    "hash": "sha256:04f777993241dfeb45d8cf40fcbd3f0c7f30222e69b92887802f561edc43a553"
+    "version": "1.1.0",
+    "hash": "sha256:93d0749bc055bf821e6add0def8487ce73c5c4ed1b5259b60f107250059b5660"
   }
 }

@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "inm": [
             -36,
@@ -134,6 +135,34 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.pins.stroke",
+      "description": "A line colour of the pins part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.minus.stroke",
+      "description": "A line colour of the minus part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.plus.stroke",
+      "description": "A line colour of the plus part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.step.stroke",
+      "description": "A line colour of the step part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Electronics comparator: show a comparator that switches at a threshold",
@@ -144,7 +173,7 @@
     "show transistors, amplifiers and chips in a circuit"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:e800c862d5d918623c42d62887e7dfa4280d3d10f005ec7fe6baa1b458869299"
+    "version": "1.2.0",
+    "hash": "sha256:cbf710fcb33f209c5358b566d6bd581c88d6b4158beec52ff94a3a1543b0886e"
   }
 }

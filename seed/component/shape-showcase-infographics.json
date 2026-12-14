@@ -11,7 +11,8 @@
       "shape-showcase-outline",
       "shape-showcase-duotone",
       "shape-showcase-tritone",
-      "shape-showcase-spectrum"
+      "shape-showcase-spectrum",
+      "shape-showcase-vivid"
     ]
   },
   "start": "home",
@@ -61,6 +62,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -73,6 +77,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -122,11 +147,6 @@
                 "_label": "Energy and environment",
                 "screen": "energy"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -319,6 +339,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -331,6 +354,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -380,11 +424,6 @@
                 "_label": "Energy and environment",
                 "screen": "energy"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -469,6 +508,7 @@
                             "component": "universal.infographic.pyramid3",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -547,6 +587,7 @@
                             "component": "universal.infographic.pyramid4",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -628,6 +669,7 @@
                             "component": "universal.infographic.pyramid5",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -712,6 +754,7 @@
                             "component": "universal.infographic.funnel",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -790,6 +833,7 @@
                             "component": "universal.infographic.bullseye",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -871,6 +915,7 @@
                             "component": "universal.infographic.layerStack",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -949,6 +994,7 @@
                             "component": "universal.infographic.onion",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1027,6 +1073,7 @@
                             "component": "universal.infographic.staircase",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1105,6 +1152,7 @@
                             "component": "universal.infographic.gauge",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1183,6 +1231,7 @@
                             "component": "universal.infographic.batteryLevel",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1255,6 +1304,7 @@
                             "component": "universal.infographic.thermometer",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1316,6 +1366,7 @@
                             "component": "universal.infographic.progressRing",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1388,6 +1439,7 @@
                             "component": "universal.infographic.donutSegments",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1469,6 +1521,7 @@
                             "component": "universal.infographic.radialBars",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1547,6 +1600,7 @@
                             "component": "universal.infographic.stepProgress",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1631,6 +1685,7 @@
                             "component": "universal.infographic.numberedPin",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1703,6 +1758,7 @@
                             "component": "universal.infographic.medal",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1764,6 +1820,7 @@
                             "component": "universal.infographic.rosette",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1825,6 +1882,7 @@
                             "component": "universal.infographic.seal",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1886,6 +1944,7 @@
                             "component": "universal.infographic.laurel",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1947,6 +2006,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -1959,6 +2021,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -2008,11 +2091,6 @@
                 "_label": "Energy and environment",
                 "screen": "energy"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -2097,6 +2175,7 @@
                             "component": "universal.pictogram.barTrio",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2175,6 +2254,7 @@
                             "component": "universal.pictogram.coinStack",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2236,6 +2316,7 @@
                             "component": "universal.pictogram.banknote",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2297,6 +2378,7 @@
                             "component": "universal.pictogram.chartBoard",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2358,6 +2440,7 @@
                             "component": "universal.pictogram.mapPin",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2419,6 +2502,7 @@
                             "component": "universal.pictogram.speechPair",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2494,6 +2578,7 @@
                             "component": "universal.pictogram.stepMarker",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2555,6 +2640,7 @@
                             "component": "universal.pictogram.milestoneFlag",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2616,6 +2702,7 @@
                             "component": "universal.pictogram.cardFan",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2694,6 +2781,7 @@
                             "component": "universal.pictogram.puzzlePieces",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2769,6 +2857,7 @@
                             "component": "universal.pictogram.pieSlices",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2847,6 +2936,7 @@
                             "component": "universal.pictogram.lineChartBadge",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2919,6 +3009,7 @@
                             "component": "universal.pictogram.personRow",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2991,6 +3082,7 @@
                             "component": "universal.pictogram.percentageRing",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3063,6 +3155,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -3075,6 +3170,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -3124,11 +3240,6 @@
                 "_label": "Energy and environment",
                 "screen": "energy"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -3213,6 +3324,7 @@
                             "component": "universal.decorative.ornateFrame",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3274,6 +3386,7 @@
                             "component": "universal.decorative.cornerFlourish",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3335,6 +3448,7 @@
                             "component": "universal.decorative.divider",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3396,6 +3510,7 @@
                             "component": "universal.decorative.foldedRibbon",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3457,6 +3572,7 @@
                             "component": "universal.decorative.scroll",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3518,6 +3634,7 @@
                             "component": "universal.decorative.sparkles",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3579,6 +3696,7 @@
                             "component": "universal.decorative.confetti",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3640,6 +3758,7 @@
                             "component": "universal.decorative.heartPair",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3701,6 +3820,7 @@
                             "component": "universal.decorative.crown",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3762,6 +3882,7 @@
                             "component": "universal.decorative.shield",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3823,6 +3944,7 @@
                             "component": "universal.decorative.badgeStar",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3884,6 +4006,7 @@
                             "component": "universal.decorative.wreathFrame",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3945,6 +4068,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -3957,6 +4083,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -4006,11 +4153,6 @@
                 "_label": "Energy and environment",
                 "screen": "energy"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -4095,6 +4237,7 @@
                             "component": "universal.science.beaker",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4156,6 +4299,7 @@
                             "component": "universal.science.flask",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4217,6 +4361,7 @@
                             "component": "universal.science.testTubes",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4278,6 +4423,7 @@
                             "component": "universal.science.microscope",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4339,6 +4485,7 @@
                             "component": "universal.science.atom",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4400,6 +4547,7 @@
                             "component": "universal.science.dnaHelix",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4461,6 +4609,7 @@
                             "component": "universal.science.molecule",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4522,6 +4671,7 @@
                             "component": "universal.science.magnet",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4583,6 +4733,7 @@
                             "component": "universal.science.telescope",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4644,6 +4795,7 @@
                             "component": "universal.science.petriDish",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4705,6 +4857,7 @@
                             "component": "universal.science.burner",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4766,6 +4919,7 @@
                             "component": "universal.science.pipette",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4827,6 +4981,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -4839,6 +4996,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -4888,11 +5066,6 @@
                 "_label": "Energy and environment",
                 "screen": "energy"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -4977,6 +5150,7 @@
                             "component": "universal.medical.capsule",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5038,6 +5212,7 @@
                             "component": "universal.medical.tablet",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5099,6 +5274,7 @@
                             "component": "universal.medical.syringe",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5160,6 +5336,7 @@
                             "component": "universal.medical.stethoscope",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5221,6 +5398,7 @@
                             "component": "universal.medical.heartOrgan",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5282,6 +5460,7 @@
                             "component": "universal.medical.tooth",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5343,6 +5522,7 @@
                             "component": "universal.medical.bandage",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5404,6 +5584,7 @@
                             "component": "universal.medical.firstAidKit",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5465,6 +5646,7 @@
                             "component": "universal.medical.ambulance",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5526,6 +5708,7 @@
                             "component": "universal.medical.medicalThermometer",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5587,6 +5770,7 @@
                             "component": "universal.medical.ivBag",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5648,6 +5832,7 @@
                             "component": "universal.medical.wheelchair",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5709,6 +5894,7 @@
                             "component": "universal.medical.pillBottle",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5781,6 +5967,7 @@
                             "component": "universal.medical.xRay",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5842,6 +6029,7 @@
                             "component": "universal.medical.crutches",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5903,6 +6091,7 @@
                             "component": "universal.medical.hospitalBed",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5964,6 +6153,7 @@
                             "component": "universal.medical.bloodDrop",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6025,6 +6215,7 @@
                             "component": "universal.medical.virus",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6086,6 +6277,7 @@
                             "component": "universal.medical.faceMask",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6147,6 +6339,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -6159,6 +6354,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -6208,11 +6424,6 @@
                 "_label": "Energy and environment",
                 "screen": "energy"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -6297,6 +6508,7 @@
                             "component": "universal.devices.laptop",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6358,6 +6570,7 @@
                             "component": "universal.devices.phone",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6419,6 +6632,7 @@
                             "component": "universal.devices.tablet",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6480,6 +6694,7 @@
                             "component": "universal.devices.monitor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6541,6 +6756,7 @@
                             "component": "universal.devices.smartwatch",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6602,6 +6818,7 @@
                             "component": "universal.devices.gameController",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6663,6 +6880,7 @@
                             "component": "universal.devices.desktopPrinter",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6724,6 +6942,7 @@
                             "component": "universal.devices.speaker",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6785,6 +7004,7 @@
                             "component": "universal.devices.wifiRouter",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6846,6 +7066,7 @@
                             "component": "universal.devices.drone",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6907,6 +7128,7 @@
                             "component": "universal.devices.desktopTower",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6968,6 +7190,7 @@
                             "component": "universal.devices.keyboard",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7029,6 +7252,7 @@
                             "component": "universal.devices.computerMouse",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7090,6 +7314,7 @@
                             "component": "universal.devices.rackServer",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7151,6 +7376,7 @@
                             "component": "universal.devices.vrHeadset",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7212,6 +7438,7 @@
                             "component": "universal.devices.smartSpeaker",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7273,6 +7500,7 @@
                             "component": "universal.devices.television",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7345,6 +7573,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -7357,6 +7588,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -7406,11 +7658,6 @@
                 "_label": "Energy and environment",
                 "screen": "energy"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "104 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -7495,6 +7742,7 @@
                             "component": "universal.energy.solarPanel",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7556,6 +7804,7 @@
                             "component": "universal.energy.windTurbine",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7617,6 +7866,7 @@
                             "component": "universal.energy.carBattery",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7678,6 +7928,7 @@
                             "component": "universal.energy.plugSocket",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7739,6 +7990,7 @@
                             "component": "universal.energy.evCharger",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7800,6 +8052,7 @@
                             "component": "universal.energy.pylon",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7861,6 +8114,7 @@
                             "component": "universal.energy.dam",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7922,6 +8176,7 @@
                             "component": "universal.energy.recyclingBins",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7983,6 +8238,7 @@
                             "component": "universal.energy.waterDrop",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8044,6 +8300,7 @@
                             "component": "universal.energy.ecoLeaf",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""

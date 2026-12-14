@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -191,6 +192,58 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.handle.children.throat.stroke",
+      "description": "A line colour of the handle part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.handle.children.grip.fill",
+      "description": "A fill of the handle part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.handle.children.grip.stroke",
+      "description": "A line colour of the handle part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.head.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.head.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.strings.children.across.stroke",
+      "description": "A line colour of the strings part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.strings.children.down.stroke",
+      "description": "A line colour of the strings part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.ball.children.body.fill",
+      "description": "A fill of the ball part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.ball.children.body.stroke",
+      "description": "A line colour of the ball part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.ball.children.seam.stroke",
+      "description": "A line colour of the ball part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Sports racket and ball: draw a racket and ball for tennis or a match",
@@ -201,7 +254,7 @@
     "illustrate fitness, training or a game"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:ecd0fec96146e5a684880a1ddc373945733d4d3be2c8a654744752ca7e841559"
+    "version": "1.1.0",
+    "hash": "sha256:6a535f7ce7fee88278195ae5239eb829a7aec6dcd9692effc93fde48eebba24a"
   }
 }

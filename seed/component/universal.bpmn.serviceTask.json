@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -192,6 +193,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.marker.children.marker.children.cog.stroke",
+      "description": "A line colour of the marker part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.marker.children.marker.children.hub.stroke",
+      "description": "A line colour of the marker part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "BPMN service task: show work a system or service does",
@@ -202,7 +223,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:65151bd745f1e22e2a6b9e4c83f22423c20a15624540c3c0cfde68b72dcb36f0"
+    "version": "1.3.0",
+    "hash": "sha256:95d601077205888a5b8764102cb50b9fff185e908d67f4533087d081fe22554f"
   }
 }

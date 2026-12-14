@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -116,6 +117,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.rollers.fill",
+      "description": "A fill of the rollers part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.rollers.stroke",
+      "description": "A line colour of the rollers part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.shaft.stroke",
+      "description": "A line colour of the shaft part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Mechanical roller bearing: show a roller bearing on a shaft",
@@ -126,7 +151,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b963416c3dae080a926f784003e5b3e4a97801aaaef59d2df59aab455fe24aaf"
+    "version": "1.2.0",
+    "hash": "sha256:0e8e5a9869f8a26e02d2782e06abe33d1a1614e795ef27f4fa5b121ff3e3a603"
   }
 }

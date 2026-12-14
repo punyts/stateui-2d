@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -137,6 +138,46 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.outline.children.crescent.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.crescent.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.stars.fill",
+      "description": "A fill of the stars part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.stars.stroke",
+      "description": "A line colour of the stars part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.twinkles.children.ta.fill",
+      "description": "A fill of the twinkles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.twinkles.children.tb.fill",
+      "description": "A fill of the twinkles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.twinkles.children.tc.fill",
+      "description": "A fill of the twinkles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Nature moon and stars: draw a crescent moon and stars for night",
@@ -147,7 +188,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:ec63be9463eb228c35874ad7ab76484cf2c24d78ae9d0869f0da28665178b163"
+    "version": "1.1.0",
+    "hash": "sha256:dac60a94f30665ee63a0d71af22b8ddb6ff979ef9f246946524050f1f5a96409"
   }
 }

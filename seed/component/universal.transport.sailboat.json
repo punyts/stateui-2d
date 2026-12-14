@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -114,6 +115,34 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.mast.stroke",
+      "description": "A line colour of the mast part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.sails.fill",
+      "description": "A fill of the sails part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.sails.stroke",
+      "description": "A line colour of the sails part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.waves.stroke",
+      "description": "A line colour of the waves part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Transport sailboat: draw a sailboat for sailing or a holiday",
@@ -124,7 +153,7 @@
     "draw cars, trucks, trains, planes and boats"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:bbe0f0ab16bc17fa60d8e44608149d858346f045d8ccb1420c295dc6a8f11ab9"
+    "version": "1.1.0",
+    "hash": "sha256:12f908b3c28187d421893bcb408fec34a7740dd4e45f57c5c6ab537a5ff1546c"
   }
 }

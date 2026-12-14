@@ -1,4 +1,4 @@
-import { colorForm, cssName } from '@punyts/stateui-app/core';
+import { colorForm, cssName, DIAGRAM_PAINTS } from '@punyts/stateui-app/core';
 import type { JsonObject, JsonValue } from '@punyts/stateui-app/core';
 import type { Bounds } from './geometry.js';
 
@@ -269,7 +269,9 @@ export function createPaintResolver(options: PaintResolverOptions = {}): PaintRe
     let paints = options.paints;
     let paintsPath = options.paintsPath ?? 'paints';
     let read = options.read;
-    let gradients: ReadonlyMap<string, Gradient> = new Map();
+    let gradients = new Map<string, Gradient>();
+    // The built-in paints (`DIAGRAM_PAINTS`) a shape has named, built beside the drawing's own from then on
+    const builtIns = new Set<string>();
     const reported = new Set<string>();
     const report = (issue: PaintIssue): void => {
         const key = `${issue.code}\u0000${issue.path}\u0000${issue.property}\u0000${issue.value}`;
@@ -281,10 +283,17 @@ export function createPaintResolver(options: PaintResolverOptions = {}): PaintRe
             // A failing reporter must not stop a drawing
         }
     };
+    const builtIn = (name: string): Gradient | undefined =>
+        readGradient(name, (DIAGRAM_PAINTS as unknown as JsonObject)[name] as JsonValue, `${paintsPath}.${name}`, read, report);
     const rebuild = (): void => {
         const result = buildGradients(paints, paintsPath, read);
-        gradients = result.gradients;
+        gradients = new Map(result.gradients);
         for (const issue of result.issues) report(issue);
+        for (const name of builtIns) {
+            if (gradients.has(name)) continue;
+            const gradient = builtIn(name);
+            if (gradient !== undefined) gradients.set(name, gradient);
+        }
     };
     rebuild();
     return {
@@ -297,7 +306,12 @@ export function createPaintResolver(options: PaintResolverOptions = {}): PaintRe
             const color = resolveColor(value, read);
             if (color.kind === 'color') return color;
             if (color.kind === 'paint') {
-                const gradient = gradients.get(color.name);
+                let gradient = gradients.get(color.name);
+                if (gradient === undefined && Object.hasOwn(DIAGRAM_PAINTS, color.name)) {
+                    builtIns.add(color.name);
+                    gradient = builtIn(color.name);
+                    if (gradient !== undefined) gradients.set(color.name, gradient);
+                }
                 if (gradient !== undefined) return { kind: 'gradient', gradient };
             }
             const issue = issueOf(color, path, property);

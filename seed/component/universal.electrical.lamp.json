@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -30,
@@ -103,6 +104,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.leads.stroke",
+      "description": "A line colour of the leads part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.cross.stroke",
+      "description": "A line colour of the cross part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Electrical lamp: show a lamp or light in a circuit",
@@ -113,7 +134,7 @@
     "draw a single-line diagram of a power system"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:07fd04a93d5316e47e2b7b17ac91bc976315e4a234199497e2a706465a712214"
+    "version": "1.3.0",
+    "hash": "sha256:06c4bb9af18f55f0f284f3d7d087c07f6555038e02fde77b1cb0c93beee8c33e"
   }
 }

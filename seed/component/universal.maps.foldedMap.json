@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -184,6 +185,38 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.panel.fill",
+      "description": "A fill of the panel part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.panel.stroke",
+      "description": "A line colour of the panel part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.route.stroke",
+      "description": "A line colour of the route part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.start.fill",
+      "description": "A fill of the marks part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.marks.children.cross.stroke",
+      "description": "A line colour of the marks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Maps folded map: show a paper map for planning a trip",
@@ -194,7 +227,7 @@
     "draw maps, globes and location markers"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:becd5cc86e8c0c7dd998fd1147ca4815a433d985ed01fab4c277b5684fed9366"
+    "version": "1.1.0",
+    "hash": "sha256:aebfd8137e131fcd309c81ca8c92bf9babfa7f14082963d90ff4cf670c260755"
   }
 }

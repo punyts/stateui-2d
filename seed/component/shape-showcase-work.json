@@ -11,7 +11,8 @@
       "shape-showcase-outline",
       "shape-showcase-duotone",
       "shape-showcase-tritone",
-      "shape-showcase-spectrum"
+      "shape-showcase-spectrum",
+      "shape-showcase-vivid"
     ]
   },
   "start": "home",
@@ -61,6 +62,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -73,6 +77,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -112,11 +137,6 @@
                 "_label": "Education and school",
                 "screen": "education"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "60 shapes in 5 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -275,6 +295,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -287,6 +310,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -326,11 +370,6 @@
                 "_label": "Education and school",
                 "screen": "education"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "60 shapes in 5 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -415,6 +454,7 @@
                             "component": "universal.layouts.venn2",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -493,6 +533,7 @@
                             "component": "universal.layouts.venn3",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -574,6 +615,7 @@
                             "component": "universal.layouts.cycle3",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -652,6 +694,7 @@
                             "component": "universal.layouts.cycle4",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -733,6 +776,7 @@
                             "component": "universal.layouts.cycle5",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -817,6 +861,7 @@
                             "component": "universal.layouts.cycle6",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -904,6 +949,7 @@
                             "component": "universal.layouts.hubSpokes",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -991,6 +1037,7 @@
                             "component": "universal.layouts.timelineRibbon",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1072,6 +1119,7 @@
                             "component": "universal.layouts.stepArrows",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1153,6 +1201,7 @@
                             "component": "universal.layouts.matrix2x2",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1234,6 +1283,7 @@
                             "component": "universal.layouts.swotGrid",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1315,6 +1365,7 @@
                             "component": "universal.layouts.comparisonScale",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1390,6 +1441,7 @@
                             "component": "universal.layouts.roadmapRoad",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1471,6 +1523,7 @@
                             "component": "universal.layouts.mindMapNode",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1555,6 +1608,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -1567,6 +1623,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -1606,11 +1683,6 @@
                 "_label": "Education and school",
                 "screen": "education"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "60 shapes in 5 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -1695,6 +1767,7 @@
                             "component": "universal.people.personStanding",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1756,6 +1829,7 @@
                             "component": "universal.people.personSitting",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1817,6 +1891,7 @@
                             "component": "universal.people.personWalking",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1878,6 +1953,7 @@
                             "component": "universal.people.personPresenting",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1950,6 +2026,7 @@
                             "component": "universal.people.personWaving",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2011,6 +2088,7 @@
                             "component": "universal.people.teamOfThree",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2072,6 +2150,7 @@
                             "component": "universal.people.familyGroup",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2133,6 +2212,7 @@
                             "component": "universal.people.handWave",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2194,6 +2274,7 @@
                             "component": "universal.people.handPoint",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2255,6 +2336,7 @@
                             "component": "universal.people.thumbsUp",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2316,6 +2398,7 @@
                             "component": "universal.people.handshake",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2377,6 +2460,7 @@
                             "component": "universal.people.personSpeaking",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2449,6 +2533,7 @@
                             "component": "universal.people.personAtDesk",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2510,6 +2595,7 @@
                             "component": "universal.people.personWithIdea",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2571,6 +2657,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -2583,6 +2672,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -2622,11 +2732,6 @@
                 "_label": "Education and school",
                 "screen": "education"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "60 shapes in 5 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -2711,6 +2816,7 @@
                             "component": "universal.business.moneyBag",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2772,6 +2878,7 @@
                             "component": "universal.business.safe",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2833,6 +2940,7 @@
                             "component": "universal.business.receipt",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2905,6 +3013,7 @@
                             "component": "universal.business.invoice",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2980,6 +3089,7 @@
                             "component": "universal.business.paymentCard",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3052,6 +3162,7 @@
                             "component": "universal.business.wallet",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3113,6 +3224,7 @@
                             "component": "universal.business.cashRegister",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3185,6 +3297,7 @@
                             "component": "universal.business.growthArrow",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3246,6 +3359,7 @@
                             "component": "universal.business.scalesOfJustice",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3307,6 +3421,7 @@
                             "component": "universal.business.signedContract",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3379,6 +3494,7 @@
                             "component": "universal.business.coinPile",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3440,6 +3556,7 @@
                             "component": "universal.business.priceTag",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3512,6 +3629,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -3524,6 +3644,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -3563,11 +3704,6 @@
                 "_label": "Education and school",
                 "screen": "education"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "60 shapes in 5 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -3652,6 +3788,7 @@
                             "component": "universal.office.clipboard",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3724,6 +3861,7 @@
                             "component": "universal.office.folder",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3799,6 +3937,7 @@
                             "component": "universal.office.filingCabinet",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3877,6 +4016,7 @@
                             "component": "universal.office.paperStack",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3938,6 +4078,7 @@
                             "component": "universal.office.stapler",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3999,6 +4140,7 @@
                             "component": "universal.office.officeDesk",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4060,6 +4202,7 @@
                             "component": "universal.office.deskChair",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4121,6 +4264,7 @@
                             "component": "universal.office.inboxTray",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4196,6 +4340,7 @@
                             "component": "universal.office.deskBell",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4257,6 +4402,7 @@
                             "component": "universal.office.wallClock",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4318,6 +4464,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -4330,6 +4479,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -4369,11 +4539,6 @@
                 "_label": "Education and school",
                 "screen": "education"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "60 shapes in 5 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -4458,6 +4623,7 @@
                             "component": "universal.education.graduationCap",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4519,6 +4685,7 @@
                             "component": "universal.education.diploma",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4591,6 +4758,7 @@
                             "component": "universal.education.chalkboard",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4663,6 +4831,7 @@
                             "component": "universal.education.openBook",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4738,6 +4907,7 @@
                             "component": "universal.education.backpack",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4799,6 +4969,7 @@
                             "component": "universal.education.rulerSetSquare",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4860,6 +5031,7 @@
                             "component": "universal.education.globeStand",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4921,6 +5093,7 @@
                             "component": "universal.education.schoolBus",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4982,6 +5155,7 @@
                             "component": "universal.education.appleOnBooks",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5043,6 +5217,7 @@
                             "component": "universal.education.pencilCup",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""

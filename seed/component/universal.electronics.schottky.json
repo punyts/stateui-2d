@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -30,
@@ -112,6 +113,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.leads.stroke",
+      "description": "A line colour of the leads part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bar.stroke",
+      "description": "A line colour of the bar part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Electronics schottky diode: show a fast Schottky diode",
@@ -122,7 +143,7 @@
     "show transistors, amplifiers and chips in a circuit"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:faf3ec1de312ade8430477897a617dd6f422a4e80b1756e8416669bb1052f317"
+    "version": "1.2.0",
+    "hash": "sha256:1a33639990c3e863b7c011f09c64a8ebc5aac64bc2a7cabdc3e99a5f24bba0af"
   }
 }

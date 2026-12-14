@@ -11,7 +11,8 @@
       "shape-showcase-outline",
       "shape-showcase-duotone",
       "shape-showcase-tritone",
-      "shape-showcase-spectrum"
+      "shape-showcase-spectrum",
+      "shape-showcase-vivid"
     ]
   },
   "start": "home",
@@ -61,6 +62,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -73,6 +77,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -122,11 +147,6 @@
                 "_label": "Safety and wayfinding",
                 "screen": "safety"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -319,6 +339,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -331,6 +354,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -380,11 +424,6 @@
                 "_label": "Safety and wayfinding",
                 "screen": "safety"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -469,6 +508,7 @@
                             "component": "universal.floorplan.wall",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -530,6 +570,7 @@
                             "component": "universal.floorplan.partition",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -591,6 +632,7 @@
                             "component": "universal.floorplan.door",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -652,6 +694,7 @@
                             "component": "universal.floorplan.doubleDoor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -713,6 +756,7 @@
                             "component": "universal.floorplan.slidingDoor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -774,6 +818,7 @@
                             "component": "universal.floorplan.window",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -835,6 +880,7 @@
                             "component": "universal.floorplan.opening",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -896,6 +942,7 @@
                             "component": "universal.floorplan.stairs",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -957,6 +1004,7 @@
                             "component": "universal.floorplan.column",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1018,6 +1066,7 @@
                             "component": "universal.floorplan.desk",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1079,6 +1128,7 @@
                             "component": "universal.floorplan.chair",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1140,6 +1190,7 @@
                             "component": "universal.floorplan.officeChair",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1201,6 +1252,7 @@
                             "component": "universal.floorplan.table",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1262,6 +1314,7 @@
                             "component": "universal.floorplan.roundTable",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1323,6 +1376,7 @@
                             "component": "universal.floorplan.sofa",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1384,6 +1438,7 @@
                             "component": "universal.floorplan.armchair",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1445,6 +1500,7 @@
                             "component": "universal.floorplan.bed",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1506,6 +1562,7 @@
                             "component": "universal.floorplan.singleBed",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1567,6 +1624,7 @@
                             "component": "universal.floorplan.sink",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1628,6 +1686,7 @@
                             "component": "universal.floorplan.toilet",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1689,6 +1748,7 @@
                             "component": "universal.floorplan.bath",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1750,6 +1810,7 @@
                             "component": "universal.floorplan.shower",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1811,6 +1872,7 @@
                             "component": "universal.floorplan.counter",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1872,6 +1934,7 @@
                             "component": "universal.floorplan.stove",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1933,6 +1996,7 @@
                             "component": "universal.floorplan.fridge",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1994,6 +2058,7 @@
                             "component": "universal.floorplan.plant",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2055,6 +2120,7 @@
                             "component": "universal.floorplan.room",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2116,6 +2182,7 @@
                             "component": "universal.floorplan.northArrow",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2177,6 +2244,7 @@
                             "component": "universal.floorplan.scaleBar",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2238,6 +2306,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -2250,6 +2321,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -2299,11 +2391,6 @@
                 "_label": "Safety and wayfinding",
                 "screen": "safety"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -2388,6 +2475,7 @@
                             "component": "universal.seating.seat",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2449,6 +2537,7 @@
                             "component": "universal.seating.seatTaken",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2510,6 +2599,7 @@
                             "component": "universal.seating.seatAccessible",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2571,6 +2661,7 @@
                             "component": "universal.seating.row",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2632,6 +2723,7 @@
                             "component": "universal.seating.roundTable8",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2693,6 +2785,7 @@
                             "component": "universal.seating.roundTable10",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2754,6 +2847,7 @@
                             "component": "universal.seating.cocktailTable",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2815,6 +2909,7 @@
                             "component": "universal.seating.banquetTable",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2876,6 +2971,7 @@
                             "component": "universal.seating.headTable",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2937,6 +3033,7 @@
                             "component": "universal.seating.stage",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2998,6 +3095,7 @@
                             "component": "universal.seating.podium",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3059,6 +3157,7 @@
                             "component": "universal.seating.screen",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3120,6 +3219,7 @@
                             "component": "universal.seating.booth",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3181,6 +3281,7 @@
                             "component": "universal.seating.danceFloor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3242,6 +3343,7 @@
                             "component": "universal.seating.bar",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3303,6 +3405,7 @@
                             "component": "universal.seating.entrance",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3364,6 +3467,7 @@
                             "component": "universal.seating.exit",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3425,6 +3529,7 @@
                             "component": "universal.seating.aisle",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3486,6 +3591,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -3498,6 +3606,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -3547,11 +3676,6 @@
                 "_label": "Safety and wayfinding",
                 "screen": "safety"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -3636,6 +3760,7 @@
                             "component": "universal.org.personCard",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3697,6 +3822,7 @@
                             "component": "universal.org.position",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3758,6 +3884,7 @@
                             "component": "universal.org.vacancy",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3819,6 +3946,7 @@
                             "component": "universal.org.executive",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3880,6 +4008,7 @@
                             "component": "universal.org.assistant",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3941,6 +4070,7 @@
                             "component": "universal.org.team",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4002,6 +4132,7 @@
                             "component": "universal.org.externalPartner",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4063,6 +4194,7 @@
                             "component": "universal.org.advisor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4124,6 +4256,7 @@
                             "component": "universal.org.headcount",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4185,6 +4318,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -4197,6 +4333,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -4246,11 +4403,6 @@
                 "_label": "Safety and wayfinding",
                 "screen": "safety"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -4335,6 +4487,7 @@
                             "component": "universal.genogram.male",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4396,6 +4549,7 @@
                             "component": "universal.genogram.maleAffected",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4457,6 +4611,7 @@
                             "component": "universal.genogram.maleCarrier",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4518,6 +4673,7 @@
                             "component": "universal.genogram.maleDeceased",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4579,6 +4735,7 @@
                             "component": "universal.genogram.maleProband",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4640,6 +4797,7 @@
                             "component": "universal.genogram.female",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4701,6 +4859,7 @@
                             "component": "universal.genogram.femaleAffected",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4762,6 +4921,7 @@
                             "component": "universal.genogram.femaleCarrier",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4823,6 +4983,7 @@
                             "component": "universal.genogram.femaleDeceased",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4884,6 +5045,7 @@
                             "component": "universal.genogram.femaleProband",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4945,6 +5107,7 @@
                             "component": "universal.genogram.unknown",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5006,6 +5169,7 @@
                             "component": "universal.genogram.unknownAffected",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5067,6 +5231,7 @@
                             "component": "universal.genogram.unknownCarrier",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5128,6 +5293,7 @@
                             "component": "universal.genogram.unknownDeceased",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5189,6 +5355,7 @@
                             "component": "universal.genogram.unknownProband",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5250,6 +5417,7 @@
                             "component": "universal.genogram.pregnancy",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5311,6 +5479,7 @@
                             "component": "universal.genogram.loss",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5372,6 +5541,7 @@
                             "component": "universal.genogram.union",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5433,6 +5603,7 @@
                             "component": "universal.genogram.separation",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5494,6 +5665,7 @@
                             "component": "universal.genogram.divorce",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5555,6 +5727,7 @@
                             "component": "universal.genogram.consanguinity",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5616,6 +5789,7 @@
                             "component": "universal.genogram.sibship",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5677,6 +5851,7 @@
                             "component": "universal.genogram.twins",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5738,6 +5913,7 @@
                             "component": "universal.genogram.identicalTwins",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5799,6 +5975,7 @@
                             "component": "universal.genogram.adopted",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5860,6 +6037,7 @@
                             "component": "universal.genogram.noChildren",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5921,6 +6099,7 @@
                             "component": "universal.genogram.closeRelation",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5982,6 +6161,7 @@
                             "component": "universal.genogram.conflict",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6043,6 +6223,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -6055,6 +6238,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -6104,11 +6308,6 @@
                 "_label": "Safety and wayfinding",
                 "screen": "safety"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -6193,6 +6392,7 @@
                             "component": "universal.lean.process",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6254,6 +6454,7 @@
                             "component": "universal.lean.dataBox",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6315,6 +6516,7 @@
                             "component": "universal.lean.supplier",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6376,6 +6578,7 @@
                             "component": "universal.lean.inventory",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6437,6 +6640,7 @@
                             "component": "universal.lean.supermarket",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6498,6 +6702,7 @@
                             "component": "universal.lean.fifo",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6559,6 +6764,7 @@
                             "component": "universal.lean.pushArrow",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6620,6 +6826,7 @@
                             "component": "universal.lean.pullArrow",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6681,6 +6888,7 @@
                             "component": "universal.lean.shipment",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6742,6 +6950,7 @@
                             "component": "universal.lean.truck",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6803,6 +7012,7 @@
                             "component": "universal.lean.operator",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6864,6 +7074,7 @@
                             "component": "universal.lean.kanbanPost",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6925,6 +7136,7 @@
                             "component": "universal.lean.productionKanban",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6986,6 +7198,7 @@
                             "component": "universal.lean.withdrawalKanban",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7047,6 +7260,7 @@
                             "component": "universal.lean.signalKanban",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7108,6 +7322,7 @@
                             "component": "universal.lean.kanbanBatch",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7169,6 +7384,7 @@
                             "component": "universal.lean.loadLeveling",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7230,6 +7446,7 @@
                             "component": "universal.lean.goSee",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7291,6 +7508,7 @@
                             "component": "universal.lean.kaizenBurst",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7352,6 +7570,7 @@
                             "component": "universal.lean.timeline",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7413,6 +7632,7 @@
                             "component": "universal.lean.electronicInfo",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7474,6 +7694,7 @@
                             "component": "universal.lean.manualInfo",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7535,6 +7756,7 @@
                             "component": "universal.lean.buffer",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7596,6 +7818,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -7608,6 +7833,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -7657,11 +7903,6 @@
                 "_label": "Safety and wayfinding",
                 "screen": "safety"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -7746,6 +7987,7 @@
                             "component": "universal.thinking.stickyNote",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7807,6 +8049,7 @@
                             "component": "universal.thinking.stickyNoteBlue",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7868,6 +8111,7 @@
                             "component": "universal.thinking.stickyNoteGreen",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7929,6 +8173,7 @@
                             "component": "universal.thinking.stickyNotePink",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7990,6 +8235,7 @@
                             "component": "universal.thinking.card",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8051,6 +8297,7 @@
                             "component": "universal.thinking.centralTopic",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8112,6 +8359,7 @@
                             "component": "universal.thinking.topic",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8173,6 +8421,7 @@
                             "component": "universal.thinking.subtopic",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8234,6 +8483,7 @@
                             "component": "universal.thinking.fishboneHead",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8295,6 +8545,7 @@
                             "component": "universal.thinking.fishboneSpine",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8356,6 +8607,7 @@
                             "component": "universal.thinking.causeCategory",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8417,6 +8669,7 @@
                             "component": "universal.thinking.swotStrengths",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8478,6 +8731,7 @@
                             "component": "universal.thinking.swotWeaknesses",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8539,6 +8793,7 @@
                             "component": "universal.thinking.swotOpportunities",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8600,6 +8855,7 @@
                             "component": "universal.thinking.swotThreats",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8661,6 +8917,7 @@
                             "component": "universal.thinking.journeyStage",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8722,6 +8979,7 @@
                             "component": "universal.thinking.emotionGood",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8783,6 +9041,7 @@
                             "component": "universal.thinking.emotionNeutral",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8844,6 +9103,7 @@
                             "component": "universal.thinking.emotionBad",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8905,6 +9165,7 @@
                             "component": "universal.thinking.milestone",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8966,6 +9227,7 @@
                             "component": "universal.thinking.timelineBar",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9027,6 +9289,7 @@
                             "component": "universal.thinking.swimlane",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9088,6 +9351,7 @@
                             "component": "universal.thinking.column",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9149,6 +9413,7 @@
                             "component": "universal.thinking.callout",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9210,6 +9475,7 @@
                             "component": "universal.thinking.quadrant",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9271,6 +9537,7 @@
                             "component": "universal.thinking.vote",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9332,6 +9599,7 @@
                             "component": "universal.thinking.star",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9393,6 +9661,7 @@
                             "component": "universal.thinking.frame",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9454,6 +9723,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -9466,6 +9738,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -9515,11 +9808,6 @@
                 "_label": "Safety and wayfinding",
                 "screen": "safety"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "163 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -9604,6 +9892,7 @@
                             "component": "universal.safety.warning",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9665,6 +9954,7 @@
                             "component": "universal.safety.electricalHazard",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9726,6 +10016,7 @@
                             "component": "universal.safety.trippingHazard",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9787,6 +10078,7 @@
                             "component": "universal.safety.prohibition",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9848,6 +10140,7 @@
                             "component": "universal.safety.noEntry",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9909,6 +10202,7 @@
                             "component": "universal.safety.noSmoking",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9970,6 +10264,7 @@
                             "component": "universal.safety.mandatory",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10031,6 +10326,7 @@
                             "component": "universal.safety.wearHelmet",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10092,6 +10388,7 @@
                             "component": "universal.safety.safeCondition",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10153,6 +10450,7 @@
                             "component": "universal.safety.firstAid",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10214,6 +10512,7 @@
                             "component": "universal.safety.emergencyExit",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10275,6 +10574,7 @@
                             "component": "universal.safety.exitArrow",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10336,6 +10636,7 @@
                             "component": "universal.safety.assemblyPoint",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10397,6 +10698,7 @@
                             "component": "universal.safety.extinguisher",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10458,6 +10760,7 @@
                             "component": "universal.safety.fireAlarm",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10519,6 +10822,7 @@
                             "component": "universal.safety.fireHose",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10580,6 +10884,7 @@
                             "component": "universal.safety.youAreHere",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10641,6 +10946,7 @@
                             "component": "universal.safety.escapeRoute",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10702,6 +11008,7 @@
                             "component": "universal.safety.wetFloor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10763,6 +11070,7 @@
                             "component": "universal.safety.hotSurface",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10824,6 +11132,7 @@
                             "component": "universal.safety.magneticField",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10885,6 +11194,7 @@
                             "component": "universal.safety.wearGloves",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10946,6 +11256,7 @@
                             "component": "universal.safety.wearEyeProtection",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -11007,6 +11318,7 @@
                             "component": "universal.safety.wearHearingProtection",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -11068,6 +11380,7 @@
                             "component": "universal.safety.noOpenFlame",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -11129,6 +11442,7 @@
                             "component": "universal.safety.noMobilePhones",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -11190,6 +11504,7 @@
                             "component": "universal.safety.eyeWashStation",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -11251,6 +11566,7 @@
                             "component": "universal.safety.emergencyPhone",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""

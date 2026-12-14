@@ -1,0 +1,107 @@
+{
+  "@part": {
+    "id": "8948f305-29f5-524f-9e68-069bcc09ec24",
+    "kind": "themes",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tokens": {
+    "diagram": {
+      "step": {
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.base}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.base}",
+        "stroke3": "{color.tertiary.base}"
+      },
+      "decision": {
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.base}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.base}",
+        "stroke3": "{color.tertiary.base}"
+      },
+      "event": {
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.base}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.base}",
+        "stroke3": "{color.tertiary.base}"
+      },
+      "data": {
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.base}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.base}",
+        "stroke3": "{color.tertiary.base}"
+      },
+      "actor": {
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.base}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.base}",
+        "stroke3": "{color.tertiary.base}"
+      },
+      "system": {
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.base}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.base}",
+        "stroke3": "{color.tertiary.base}"
+      },
+      "group": {
+        "fill": "{color.surface.sunken}",
+        "stroke": "{color.border.strong}",
+        "text": "{color.text.base}",
+        "fill2": "{color.surface.sunken}",
+        "stroke2": "{color.border.strong}",
+        "fill3": "{color.surface.sunken}",
+        "stroke3": "{color.border.strong}"
+      },
+      "note": {
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.base}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.base}",
+        "stroke3": "{color.tertiary.base}"
+      },
+      "fixture": {
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.base}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.base}",
+        "stroke3": "{color.tertiary.base}"
+      },
+      "line": {
+        "fill": "{color.accent.soft}",
+        "stroke": "{color.accent.base}",
+        "text": "{color.text.base}",
+        "fill2": "{color.secondary.base}",
+        "stroke2": "{color.secondary.base}",
+        "fill3": "{color.tertiary.base}",
+        "stroke3": "{color.tertiary.base}"
+      },
+      "depth": {
+        "gloss": "rgba(255, 255, 255, 0.6)",
+        "shade": "rgba(0, 0, 0, 0.22)",
+        "shadow": "rgba(9, 9, 11, 0.35)",
+        "glow": "{color.accent.base}"
+      }
+    }
+  }
+}

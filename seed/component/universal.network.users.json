@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -121,6 +122,42 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.back.children.head.fill",
+      "description": "A fill of the back part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.back.children.head.stroke",
+      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.back.children.body.fill",
+      "description": "A fill of the back part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.back.children.body.stroke",
+      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.head.stroke",
+      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Network users: show a group of people using a system",
@@ -131,7 +168,7 @@
     "map servers, cloud services and devices"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:e16600d1123f28f3264a91bc0a082cb3510dec43892698c23a70b42d02a78607"
+    "version": "1.3.0",
+    "hash": "sha256:caf9fe2dc5839fbfaa4cf4db91aa8276ce8dd222e394b30247c0b4f789055463"
   }
 }

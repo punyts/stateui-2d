@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -173,6 +174,62 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.stripes.fill",
+      "description": "A fill of the stripes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.stripes.stroke",
+      "description": "A line colour of the stripes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.lantern.fill",
+      "description": "A fill of the lantern part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.lantern.stroke",
+      "description": "A line colour of the lantern part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.fill",
+      "description": "A fill of the roof part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.roof.stroke",
+      "description": "A line colour of the roof part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.gallery.fill",
+      "description": "A fill of the gallery part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.gallery.stroke",
+      "description": "A line colour of the gallery part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.beams.stroke",
+      "description": "A line colour of the beams part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.base.fill",
+      "description": "A fill of the base part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.base.stroke",
+      "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Building lighthouse: draw a lighthouse for a coast or guidance",
@@ -183,7 +240,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:28d28c78021c2c9dcb5a8539de2bb182aa9965c2654d4303aaaca2e1cd2e5d04"
+    "version": "1.1.0",
+    "hash": "sha256:bb9f145753b688e24e620fe91af86e411d688cf24d86563a96616ee544bc10c5"
   }
 }

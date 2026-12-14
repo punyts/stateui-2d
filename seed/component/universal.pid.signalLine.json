@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -40,
@@ -96,6 +97,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "P&ID signal line: draw an instrument signal line",
@@ -106,7 +119,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:a8273196eda8706a71ad8e943b6ca71048bcad171c4e5770898c23199cdddf8a"
+    "version": "1.2.0",
+    "hash": "sha256:e85ad720f25d77f9035a5103a5ab0d776a466b7ecd91e833564f898555c91b2d"
   }
 }

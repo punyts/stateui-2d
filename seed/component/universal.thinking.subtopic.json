@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -60,
@@ -92,6 +93,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Planning subtopic: add a detail under a mind map topic",
@@ -102,7 +115,7 @@
     "plan a strategy, journey or roadmap"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:0a9acd65c82b5aea58a2404fe4b7e71d07cdf5fdbff744d955d7fae75c959c6d"
+    "version": "1.2.0",
+    "hash": "sha256:98bd979e61109a6604d23940648b6101c6b5b3bdf07feef30d6aebe84a74fb83"
   }
 }

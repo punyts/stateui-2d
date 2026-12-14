@@ -11,7 +11,8 @@
       "shape-showcase-outline",
       "shape-showcase-duotone",
       "shape-showcase-tritone",
-      "shape-showcase-spectrum"
+      "shape-showcase-spectrum",
+      "shape-showcase-vivid"
     ]
   },
   "start": "home",
@@ -61,6 +62,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -73,6 +77,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -128,11 +153,6 @@
                 "_label": "Statechart and Petri net",
                 "screen": "statechart"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -337,6 +357,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -349,6 +372,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -404,11 +448,6 @@
                 "_label": "Statechart and Petri net",
                 "screen": "statechart"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -1642,6 +1681,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -1654,6 +1696,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -1709,11 +1772,6 @@
                 "_label": "Statechart and Petri net",
                 "screen": "statechart"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -1798,6 +1856,7 @@
                             "component": "universal.flowchart.process",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1859,6 +1918,7 @@
                             "component": "universal.flowchart.decision",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1920,6 +1980,7 @@
                             "component": "universal.flowchart.terminator",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1981,6 +2042,7 @@
                             "component": "universal.flowchart.data",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2042,6 +2104,7 @@
                             "component": "universal.flowchart.document",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2103,6 +2166,7 @@
                             "component": "universal.flowchart.multipleDocuments",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2164,6 +2228,7 @@
                             "component": "universal.flowchart.predefinedProcess",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2225,6 +2290,7 @@
                             "component": "universal.flowchart.manualInput",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2286,6 +2352,7 @@
                             "component": "universal.flowchart.manualOperation",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2347,6 +2414,7 @@
                             "component": "universal.flowchart.preparation",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2408,6 +2476,7 @@
                             "component": "universal.flowchart.delay",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2469,6 +2538,7 @@
                             "component": "universal.flowchart.display",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2530,6 +2600,7 @@
                             "component": "universal.flowchart.storedData",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2591,6 +2662,7 @@
                             "component": "universal.flowchart.database",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2652,6 +2724,7 @@
                             "component": "universal.flowchart.merge",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2713,6 +2786,7 @@
                             "component": "universal.flowchart.extract",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2774,6 +2848,7 @@
                             "component": "universal.flowchart.connector",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2835,6 +2910,7 @@
                             "component": "universal.flowchart.offPage",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2896,6 +2972,7 @@
                             "component": "universal.flowchart.annotation",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2957,6 +3034,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -2969,6 +3049,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -3024,11 +3125,6 @@
                 "_label": "Statechart and Petri net",
                 "screen": "statechart"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -3113,6 +3209,7 @@
                             "component": "universal.bpmn.startEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3174,6 +3271,7 @@
                             "component": "universal.bpmn.startMessageEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3235,6 +3333,7 @@
                             "component": "universal.bpmn.startTimerEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3296,6 +3395,7 @@
                             "component": "universal.bpmn.startSignalEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3357,6 +3457,7 @@
                             "component": "universal.bpmn.intermediateEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3418,6 +3519,7 @@
                             "component": "universal.bpmn.intermediateMessageEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3479,6 +3581,7 @@
                             "component": "universal.bpmn.intermediateTimerEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3540,6 +3643,7 @@
                             "component": "universal.bpmn.intermediateSignalEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3601,6 +3705,7 @@
                             "component": "universal.bpmn.intermediateEscalationEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3662,6 +3767,7 @@
                             "component": "universal.bpmn.endEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3723,6 +3829,7 @@
                             "component": "universal.bpmn.endMessageEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3784,6 +3891,7 @@
                             "component": "universal.bpmn.endErrorEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3845,6 +3953,7 @@
                             "component": "universal.bpmn.endSignalEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3906,6 +4015,7 @@
                             "component": "universal.bpmn.endEscalationEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3967,6 +4077,7 @@
                             "component": "universal.bpmn.endTerminateEvent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4028,6 +4139,7 @@
                             "component": "universal.bpmn.task",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4089,6 +4201,7 @@
                             "component": "universal.bpmn.userTask",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4150,6 +4263,7 @@
                             "component": "universal.bpmn.serviceTask",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4211,6 +4325,7 @@
                             "component": "universal.bpmn.scriptTask",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4272,6 +4387,7 @@
                             "component": "universal.bpmn.manualTask",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4333,6 +4449,7 @@
                             "component": "universal.bpmn.sendTask",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4394,6 +4511,7 @@
                             "component": "universal.bpmn.receiveTask",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4455,6 +4573,7 @@
                             "component": "universal.bpmn.businessRuleTask",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4516,6 +4635,7 @@
                             "component": "universal.bpmn.subProcess",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4577,6 +4697,7 @@
                             "component": "universal.bpmn.callActivity",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4638,6 +4759,7 @@
                             "component": "universal.bpmn.exclusiveGateway",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4699,6 +4821,7 @@
                             "component": "universal.bpmn.parallelGateway",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4760,6 +4883,7 @@
                             "component": "universal.bpmn.inclusiveGateway",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4821,6 +4945,7 @@
                             "component": "universal.bpmn.eventGateway",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4882,6 +5007,7 @@
                             "component": "universal.bpmn.complexGateway",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4943,6 +5069,7 @@
                             "component": "universal.bpmn.gateway",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5004,6 +5131,7 @@
                             "component": "universal.bpmn.dataObject",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5065,6 +5193,7 @@
                             "component": "universal.bpmn.dataStore",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5126,6 +5255,7 @@
                             "component": "universal.bpmn.pool",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5187,6 +5317,7 @@
                             "component": "universal.bpmn.lane",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5248,6 +5379,7 @@
                             "component": "universal.bpmn.group",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5309,6 +5441,7 @@
                             "component": "universal.bpmn.annotation",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5370,6 +5503,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -5382,6 +5518,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -5437,11 +5594,6 @@
                 "_label": "Statechart and Petri net",
                 "screen": "statechart"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -5526,6 +5678,7 @@
                             "component": "universal.uml.class",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5587,6 +5740,7 @@
                             "component": "universal.uml.interface",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5648,6 +5802,7 @@
                             "component": "universal.uml.enumeration",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5709,6 +5864,7 @@
                             "component": "universal.uml.abstractClass",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5770,6 +5926,7 @@
                             "component": "universal.uml.actor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5831,6 +5988,7 @@
                             "component": "universal.uml.useCase",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5892,6 +6050,7 @@
                             "component": "universal.uml.systemBoundary",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5953,6 +6112,7 @@
                             "component": "universal.uml.package",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6014,6 +6174,7 @@
                             "component": "universal.uml.component",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6075,6 +6236,7 @@
                             "component": "universal.uml.node",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6136,6 +6298,7 @@
                             "component": "universal.uml.artifact",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6197,6 +6360,7 @@
                             "component": "universal.uml.note",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6258,6 +6422,7 @@
                             "component": "universal.uml.state",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6319,6 +6484,7 @@
                             "component": "universal.uml.initial",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6380,6 +6546,7 @@
                             "component": "universal.uml.final",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6441,6 +6608,7 @@
                             "component": "universal.uml.flowFinal",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6502,6 +6670,7 @@
                             "component": "universal.uml.choice",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6563,6 +6732,7 @@
                             "component": "universal.uml.forkJoin",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6624,6 +6794,7 @@
                             "component": "universal.uml.activity",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6685,6 +6856,7 @@
                             "component": "universal.uml.lifeline",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6746,6 +6918,7 @@
                             "component": "universal.uml.activation",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6807,6 +6980,7 @@
                             "component": "universal.uml.signalSend",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6868,6 +7042,7 @@
                             "component": "universal.uml.signalReceive",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6929,6 +7104,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -6941,6 +7119,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -6996,11 +7195,6 @@
                 "_label": "Statechart and Petri net",
                 "screen": "statechart"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -7085,6 +7279,7 @@
                             "component": "universal.c4.person",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7146,6 +7341,7 @@
                             "component": "universal.c4.externalPerson",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7207,6 +7403,7 @@
                             "component": "universal.c4.softwareSystem",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7268,6 +7465,7 @@
                             "component": "universal.c4.externalSystem",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7329,6 +7527,7 @@
                             "component": "universal.c4.container",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7390,6 +7589,7 @@
                             "component": "universal.c4.component",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7451,6 +7651,7 @@
                             "component": "universal.c4.database",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7512,6 +7713,7 @@
                             "component": "universal.c4.queue",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7573,6 +7775,7 @@
                             "component": "universal.c4.webApp",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7634,6 +7837,7 @@
                             "component": "universal.c4.mobileApp",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7695,6 +7899,7 @@
                             "component": "universal.c4.boundary",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7756,6 +7961,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -7768,6 +7976,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -7823,11 +8052,6 @@
                 "_label": "Statechart and Petri net",
                 "screen": "statechart"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -7912,6 +8136,7 @@
                             "component": "universal.er.entity",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7973,6 +8198,7 @@
                             "component": "universal.er.weakEntity",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8034,6 +8260,7 @@
                             "component": "universal.er.associativeEntity",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8095,6 +8322,7 @@
                             "component": "universal.er.attribute",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8156,6 +8384,7 @@
                             "component": "universal.er.keyAttribute",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8217,6 +8446,7 @@
                             "component": "universal.er.multivaluedAttribute",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8278,6 +8508,7 @@
                             "component": "universal.er.derivedAttribute",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8339,6 +8570,7 @@
                             "component": "universal.er.relationship",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8400,6 +8632,7 @@
                             "component": "universal.er.identifyingRelationship",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8461,6 +8694,7 @@
                             "component": "universal.er.table",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8522,6 +8756,7 @@
                             "component": "universal.er.view",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8583,6 +8818,7 @@
                             "component": "universal.er.primaryKey",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8644,6 +8880,7 @@
                             "component": "universal.er.foreignKey",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8705,6 +8942,7 @@
                             "component": "universal.er.cardinality",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8766,6 +9004,7 @@
                             "component": "universal.er.subtype",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8827,6 +9066,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -8839,6 +9081,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -8894,11 +9157,6 @@
                 "_label": "Statechart and Petri net",
                 "screen": "statechart"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -8983,6 +9241,7 @@
                             "component": "universal.dataflow.process",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9044,6 +9303,7 @@
                             "component": "universal.dataflow.processCircle",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9105,6 +9365,7 @@
                             "component": "universal.dataflow.externalEntity",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9166,6 +9427,7 @@
                             "component": "universal.dataflow.externalEntityShadow",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9227,6 +9489,7 @@
                             "component": "universal.dataflow.dataStore",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9288,6 +9551,7 @@
                             "component": "universal.dataflow.dataStoreOpen",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9349,6 +9613,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -9361,6 +9628,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -9416,11 +9704,6 @@
                 "_label": "Statechart and Petri net",
                 "screen": "statechart"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "122 shapes in 7 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -9505,6 +9788,7 @@
                             "component": "universal.statechart.state",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9566,6 +9850,7 @@
                             "component": "universal.statechart.compositeState",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9627,6 +9912,7 @@
                             "component": "universal.statechart.parallelRegion",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9688,6 +9974,7 @@
                             "component": "universal.statechart.initial",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9749,6 +10036,7 @@
                             "component": "universal.statechart.final",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9810,6 +10098,7 @@
                             "component": "universal.statechart.history",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9871,6 +10160,7 @@
                             "component": "universal.statechart.deepHistory",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9932,6 +10222,7 @@
                             "component": "universal.statechart.place",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -9993,6 +10284,7 @@
                             "component": "universal.statechart.transition",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10054,6 +10346,7 @@
                             "component": "universal.statechart.token",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -10115,6 +10408,7 @@
                             "component": "universal.statechart.tokens",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""

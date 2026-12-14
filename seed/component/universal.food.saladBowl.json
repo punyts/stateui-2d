@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -141,6 +142,54 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.greens.fill",
+      "description": "A fill of the greens part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.greens.stroke",
+      "description": "A line colour of the greens part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.tomatoes.children.left.fill",
+      "description": "A fill of the tomatoes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.tomatoes.children.left.stroke",
+      "description": "A line colour of the tomatoes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.tomatoes.children.right.fill",
+      "description": "A fill of the tomatoes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.tomatoes.children.right.stroke",
+      "description": "A line colour of the tomatoes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.tomatoes.children.leaf.stroke",
+      "description": "A line colour of the tomatoes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.base.fill",
+      "description": "A fill of the base part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.base.stroke",
+      "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Food salad bowl: draw a bowl of salad for a healthy meal",
@@ -151,7 +200,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:5f81056ad0c01f19af273ce6861f8e7d4b41e8b4402b481d09d8df3779833a79"
+    "version": "1.1.0",
+    "hash": "sha256:e2a0c988e5f4b15ca47064ade6551a500cda03aacbff2c7d919a1792cace62dd"
   }
 }

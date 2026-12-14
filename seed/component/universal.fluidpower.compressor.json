@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -127,6 +128,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.ports.stroke",
+      "description": "A line colour of the ports part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.triangle.stroke",
+      "description": "A line colour of the triangle part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.shaft.stroke",
+      "description": "A line colour of the shaft part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Fluid power compressor: show an air compressor in a pneumatic circuit",
@@ -137,7 +162,7 @@
     "show the pumps, cylinders and valves of a machine"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:0b63ace8aad4ab3bb360ab574014f6e65828b9a9476e43fed94de7ab15de7412"
+    "version": "1.2.0",
+    "hash": "sha256:32cbca096f9ae1f6c8528a30f3a3b5ae9760292cb90c7e82883a4e1864757d35"
   }
 }

@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -361,6 +362,70 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.back.children.leg.children.edge.stroke",
+      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.back.children.leg.children.core.stroke",
+      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.back.children.arm.children.edge.stroke",
+      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.back.children.arm.children.core.stroke",
+      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.edge.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.core.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.front.children.leg.children.edge.stroke",
+      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.front.children.leg.children.core.stroke",
+      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.front.children.arm.children.edge.stroke",
+      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.front.children.arm.children.core.stroke",
+      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.head.stroke",
+      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.ground.stroke",
+      "description": "A line colour of the ground part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "People person walking: draw a walking person for a journey or progress",
@@ -371,7 +436,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:6c482d75803f5ff6b0e34e1e1ca937adc97b987ab4006e24aa83eb014fec998d"
+    "version": "1.1.0",
+    "hash": "sha256:9634096af9bd349064a37fbc4ff3f0b193062ecaf64f687d3349299343d5cc93"
   }
 }

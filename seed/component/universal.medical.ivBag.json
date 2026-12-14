@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -141,6 +142,46 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.tab.stroke",
+      "description": "A line colour of the tab part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.liquid.fill",
+      "description": "A fill of the liquid part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.liquid.stroke",
+      "description": "A line colour of the liquid part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.tube.children.port.fill",
+      "description": "A fill of the tube part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.tube.children.port.stroke",
+      "description": "A line colour of the tube part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.tube.children.drip.stroke",
+      "description": "A line colour of the tube part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.stroke",
+      "description": "A line colour of the marks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Medical iv bag: show an IV drip bag of fluid",
@@ -151,7 +192,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:e523ee2f51e9af5edbd65767c77656fe3e956eae70d6d83719509c7ffd83b30f"
+    "version": "1.1.0",
+    "hash": "sha256:0be3318a6b0d5e993891270b41488b28e50f5d3ac2ffdd27e619120128b2d0e1"
   }
 }

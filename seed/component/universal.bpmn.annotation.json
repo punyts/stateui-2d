@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -60,
@@ -96,6 +97,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "BPMN annotation: add a text note to a BPMN diagram",
@@ -106,7 +119,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:a6068a16e414e7aaf9fb1837ee3e492a9bfb4eac4639d353f04683918c8504fb"
+    "version": "1.2.0",
+    "hash": "sha256:a11428d81a62ba3b4e23f8ab02f8077404e2e6f90bdcb4025314951ea3ee2903"
   }
 }

@@ -11,7 +11,8 @@
       "shape-showcase-outline",
       "shape-showcase-duotone",
       "shape-showcase-tritone",
-      "shape-showcase-spectrum"
+      "shape-showcase-spectrum",
+      "shape-showcase-vivid"
     ]
   },
   "start": "home",
@@ -61,6 +62,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -73,6 +77,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -107,11 +132,6 @@
                 "_label": "Complex shapes",
                 "screen": "geometry"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "128 shapes in 4 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -253,6 +273,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -265,6 +288,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -299,11 +343,6 @@
                 "_label": "Complex shapes",
                 "screen": "geometry"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "128 shapes in 4 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -388,6 +427,7 @@
                             "component": "universal.mechanical.spurGear",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -449,6 +489,7 @@
                             "component": "universal.mechanical.gearPair",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -510,6 +551,7 @@
                             "component": "universal.mechanical.rack",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -571,6 +613,7 @@
                             "component": "universal.mechanical.bevelGear",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -632,6 +675,7 @@
                             "component": "universal.mechanical.wormGear",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -693,6 +737,7 @@
                             "component": "universal.mechanical.compressionSpring",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -754,6 +799,7 @@
                             "component": "universal.mechanical.tensionSpring",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -815,6 +861,7 @@
                             "component": "universal.mechanical.torsionSpring",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -876,6 +923,7 @@
                             "component": "universal.mechanical.ballBearing",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -937,6 +985,7 @@
                             "component": "universal.mechanical.rollerBearing",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -998,6 +1047,7 @@
                             "component": "universal.mechanical.shaft",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1059,6 +1109,7 @@
                             "component": "universal.mechanical.pulley",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1120,6 +1171,7 @@
                             "component": "universal.mechanical.beltDrive",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1181,6 +1233,7 @@
                             "component": "universal.mechanical.sprocket",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1242,6 +1295,7 @@
                             "component": "universal.mechanical.cam",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1303,6 +1357,7 @@
                             "component": "universal.mechanical.pistonCrank",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1364,6 +1419,7 @@
                             "component": "universal.mechanical.coupling",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1425,6 +1481,7 @@
                             "component": "universal.mechanical.clutch",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1486,6 +1543,7 @@
                             "component": "universal.mechanical.brake",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1547,6 +1605,7 @@
                             "component": "universal.mechanical.hexBolt",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1608,6 +1667,7 @@
                             "component": "universal.mechanical.hexNut",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1669,6 +1729,7 @@
                             "component": "universal.mechanical.washer",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1730,6 +1791,7 @@
                             "component": "universal.mechanical.screw",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1791,6 +1853,7 @@
                             "component": "universal.mechanical.rivet",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1852,6 +1915,7 @@
                             "component": "universal.mechanical.lever",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1913,6 +1977,7 @@
                             "component": "universal.mechanical.fixedSupport",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -1974,6 +2039,7 @@
                             "component": "universal.mechanical.pinJoint",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2035,6 +2101,7 @@
                             "component": "universal.mechanical.weldSymbol",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2096,6 +2163,7 @@
                             "component": "universal.mechanical.surfaceFinish",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2157,6 +2225,7 @@
                             "component": "universal.mechanical.datumFeature",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2218,6 +2287,7 @@
                             "component": "universal.mechanical.centreMark",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2279,6 +2349,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -2291,6 +2364,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -2325,11 +2419,6 @@
                 "_label": "Complex shapes",
                 "screen": "geometry"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "128 shapes in 4 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -2414,6 +2503,7 @@
                             "component": "universal.fluidpower.hydraulicPump",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2475,6 +2565,7 @@
                             "component": "universal.fluidpower.variablePump",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2536,6 +2627,7 @@
                             "component": "universal.fluidpower.hydraulicMotor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2597,6 +2689,7 @@
                             "component": "universal.fluidpower.variableMotor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2658,6 +2751,7 @@
                             "component": "universal.fluidpower.compressor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2719,6 +2813,7 @@
                             "component": "universal.fluidpower.airMotor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2780,6 +2875,7 @@
                             "component": "universal.fluidpower.singleCylinder",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2841,6 +2937,7 @@
                             "component": "universal.fluidpower.doubleCylinder",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2902,6 +2999,7 @@
                             "component": "universal.fluidpower.valve22",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -2963,6 +3061,7 @@
                             "component": "universal.fluidpower.valve32",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3024,6 +3123,7 @@
                             "component": "universal.fluidpower.valve42",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3085,6 +3185,7 @@
                             "component": "universal.fluidpower.valve43",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3146,6 +3247,7 @@
                             "component": "universal.fluidpower.checkValve",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3207,6 +3309,7 @@
                             "component": "universal.fluidpower.reliefValve",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3268,6 +3371,7 @@
                             "component": "universal.fluidpower.flowControl",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3329,6 +3433,7 @@
                             "component": "universal.fluidpower.filter",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3390,6 +3495,7 @@
                             "component": "universal.fluidpower.accumulator",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3451,6 +3557,7 @@
                             "component": "universal.fluidpower.reservoir",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3512,6 +3619,7 @@
                             "component": "universal.fluidpower.pressureGauge",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3573,6 +3681,7 @@
                             "component": "universal.fluidpower.cooler",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3634,6 +3743,7 @@
                             "component": "universal.fluidpower.heater",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3695,6 +3805,7 @@
                             "component": "universal.fluidpower.quickCoupling",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3756,6 +3867,7 @@
                             "component": "universal.fluidpower.workingLine",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3817,6 +3929,7 @@
                             "component": "universal.fluidpower.pilotLine",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3878,6 +3991,7 @@
                             "component": "universal.fluidpower.drainLine",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -3939,6 +4053,7 @@
                             "component": "universal.fluidpower.lineJunction",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4000,6 +4115,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -4012,6 +4130,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -4046,11 +4185,6 @@
                 "_label": "Complex shapes",
                 "screen": "geometry"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "128 shapes in 4 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -4135,6 +4269,7 @@
                             "component": "universal.pid.pump",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4196,6 +4331,7 @@
                             "component": "universal.pid.positivePump",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4257,6 +4393,7 @@
                             "component": "universal.pid.compressor",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4318,6 +4455,7 @@
                             "component": "universal.pid.fan",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4379,6 +4517,7 @@
                             "component": "universal.pid.gateValve",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4440,6 +4579,7 @@
                             "component": "universal.pid.globeValve",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4501,6 +4641,7 @@
                             "component": "universal.pid.ballValve",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4562,6 +4703,7 @@
                             "component": "universal.pid.butterflyValve",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4623,6 +4765,7 @@
                             "component": "universal.pid.checkValve",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4684,6 +4827,7 @@
                             "component": "universal.pid.controlValve",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4745,6 +4889,7 @@
                             "component": "universal.pid.reliefValve",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4806,6 +4951,7 @@
                             "component": "universal.pid.threeWayValve",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4867,6 +5013,7 @@
                             "component": "universal.pid.tank",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4928,6 +5075,7 @@
                             "component": "universal.pid.closedTank",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -4989,6 +5137,7 @@
                             "component": "universal.pid.vessel",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5050,6 +5199,7 @@
                             "component": "universal.pid.horizontalVessel",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5111,6 +5261,7 @@
                             "component": "universal.pid.column",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5172,6 +5323,7 @@
                             "component": "universal.pid.heatExchanger",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5233,6 +5385,7 @@
                             "component": "universal.pid.plateExchanger",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5294,6 +5447,7 @@
                             "component": "universal.pid.cooler",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5355,6 +5509,7 @@
                             "component": "universal.pid.filter",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5416,6 +5571,7 @@
                             "component": "universal.pid.mixer",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5477,6 +5633,7 @@
                             "component": "universal.pid.furnace",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5538,6 +5695,7 @@
                             "component": "universal.pid.reducer",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5599,6 +5757,7 @@
                             "component": "universal.pid.flange",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5660,6 +5819,7 @@
                             "component": "universal.pid.pipe",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5721,6 +5881,7 @@
                             "component": "universal.pid.signalLine",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5782,6 +5943,7 @@
                             "component": "universal.pid.fieldInstrument",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5843,6 +6005,7 @@
                             "component": "universal.pid.panelInstrument",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5904,6 +6067,7 @@
                             "component": "universal.pid.hiddenInstrument",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -5965,6 +6129,7 @@
                             "component": "universal.pid.sharedDisplay",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6026,6 +6191,7 @@
                             "component": "universal.pid.flowArrow",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6087,6 +6253,7 @@
                             "component": "universal.pid.offPage",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6148,6 +6315,7 @@
                             "component": "universal.pid.steamTrap",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6209,6 +6377,9 @@
                   },
                   "shape-showcase-spectrum": {
                     "_label": "Spectrum"
+                  },
+                  "shape-showcase-vivid": {
+                    "_label": "Vivid"
                   }
                 },
                 "value": "{{ $.theme.active.theme }}",
@@ -6221,6 +6392,27 @@
                     }
                   ]
                 }
+              },
+              "effect": {
+                "component": "segmented",
+                "@id": "effects",
+                "size": "sm",
+                "_label": "Shape effect",
+                "options": {
+                  "none": {
+                    "_label": "Flat"
+                  },
+                  "shadow": {
+                    "_label": "Shadow"
+                  },
+                  "lift": {
+                    "_label": "Lift"
+                  },
+                  "glow": {
+                    "_label": "Glow"
+                  }
+                },
+                "value": "none"
               }
             }
           },
@@ -6255,11 +6447,6 @@
                 "_label": "Complex shapes",
                 "screen": "geometry"
               }
-            },
-            "footer": {
-              "component": "text",
-              "textRole": "caption",
-              "_text": "128 shapes in 4 notations of @punyts/stateui-2d"
             },
             "placement": {
               "region": "w"
@@ -6344,6 +6531,7 @@
                             "component": "universal.geometry.star5",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6405,6 +6593,7 @@
                             "component": "universal.geometry.star6",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6466,6 +6655,7 @@
                             "component": "universal.geometry.burst",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6527,6 +6717,7 @@
                             "component": "universal.geometry.triangle",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6588,6 +6779,7 @@
                             "component": "universal.geometry.pentagon",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6649,6 +6841,7 @@
                             "component": "universal.geometry.hexagon",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6710,6 +6903,7 @@
                             "component": "universal.geometry.octagon",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6771,6 +6965,7 @@
                             "component": "universal.geometry.trapezoid",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6832,6 +7027,7 @@
                             "component": "universal.geometry.arrowRight",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6893,6 +7089,7 @@
                             "component": "universal.geometry.arrowBoth",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -6954,6 +7151,7 @@
                             "component": "universal.geometry.arrowUp",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7015,6 +7213,7 @@
                             "component": "universal.geometry.chevron",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7076,6 +7275,7 @@
                             "component": "universal.geometry.callout",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7148,6 +7348,7 @@
                             "component": "universal.geometry.roundCallout",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7220,6 +7421,7 @@
                             "component": "universal.geometry.thoughtBubble",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7292,6 +7494,7 @@
                             "component": "universal.geometry.banner",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7364,6 +7567,7 @@
                             "component": "universal.geometry.gear",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7425,6 +7629,7 @@
                             "component": "universal.geometry.cloud",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7486,6 +7691,7 @@
                             "component": "universal.geometry.heart",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7547,6 +7753,7 @@
                             "component": "universal.geometry.cross",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7608,6 +7815,7 @@
                             "component": "universal.geometry.crescent",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7669,6 +7877,7 @@
                             "component": "universal.geometry.lightning",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7730,6 +7939,7 @@
                             "component": "universal.geometry.ring",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7791,6 +8001,7 @@
                             "component": "universal.geometry.plaque",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7863,6 +8074,7 @@
                             "component": "universal.geometry.cube",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7924,6 +8136,7 @@
                             "component": "universal.geometry.teardrop",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -7985,6 +8198,7 @@
                             "component": "universal.geometry.arrowCurved",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8046,6 +8260,7 @@
                             "component": "universal.geometry.arrowUturn",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8107,6 +8322,7 @@
                             "component": "universal.geometry.arrowCircular",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8168,6 +8384,7 @@
                             "component": "universal.geometry.arrowSplit",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8229,6 +8446,7 @@
                             "component": "universal.geometry.bracketPair",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8290,6 +8508,7 @@
                             "component": "universal.geometry.braceLeft",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8362,6 +8581,7 @@
                             "component": "universal.geometry.calloutRounded",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8434,6 +8654,7 @@
                             "component": "universal.geometry.calloutShout",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8506,6 +8727,7 @@
                             "component": "universal.geometry.calloutLine",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8578,6 +8800,7 @@
                             "component": "universal.geometry.calloutCloud",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""
@@ -8650,6 +8873,7 @@
                             "component": "universal.geometry.cornerFrame",
                             "x": 0,
                             "y": 0,
+                            "<-effect": "#effects.value",
                             "children": {
                               "label": {
                                 "_text": ""

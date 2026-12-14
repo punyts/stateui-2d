@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -24,
@@ -149,6 +150,34 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.leads.stroke",
+      "description": "A line colour of the leads part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.third.fill",
+      "description": "A fill of the third part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.third.stroke",
+      "description": "A line colour of the third part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.lead.stroke",
+      "description": "A line colour of the lead part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "P&ID three-way valve: show a valve that switches between lines",
@@ -159,7 +188,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:ad7dad97a4b9fc8a955391462dc648f129ae5a93742cf83fd96b5c935b0bb0bb"
+    "version": "1.3.0",
+    "hash": "sha256:718819eb5fb559f89d15428364d021fdefbd1119d168ccee80d65a7d11fd396a"
   }
 }

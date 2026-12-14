@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -326,6 +327,54 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
+      "path": "children.body.children.slabC.children.face.fill",
+      "description": "A fill of the slabC part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.slabC.children.face.stroke",
+      "description": "A line colour of the slabC part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.slabC.children.edge.stroke",
+      "description": "A line colour of the slabC part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.slabB.children.face.fill",
+      "description": "A fill of the slabB part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.slabB.children.face.stroke",
+      "description": "A line colour of the slabB part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.slabB.children.edge.stroke",
+      "description": "A line colour of the slabB part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.face.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.face.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.edge.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
       "path": "children.body.children.texts.children.top._text",
       "description": "The text on the top layer; empty shows none"
     },
@@ -358,7 +407,7 @@
     "show levels, stages, scores or awards as a picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:ef99e8d5af8da213ec9e808a7d40c263d429055294b69cb0bc962c1b4cbabb27"
+    "version": "1.2.0",
+    "hash": "sha256:d2ab19e22a47af51af6f1abf66615480fecf92679d08ccbb95fe12155d7bbbcd"
   }
 }

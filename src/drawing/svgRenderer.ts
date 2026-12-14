@@ -2,6 +2,8 @@ import { createAnimations } from './animate.js';
 import { DEFAULT_TEXT_SIZE, FITS, IDENTITY, PLACES, boundsAt, placeOnBox, hitTest, preserveAspectRatioOf, readFit, readViewBox, transformOf } from './geometry.js';
 import type { Bounds, Matrix, ViewBox } from './geometry.js';
 import { createShapeDrag, dragAxes } from './drag.js';
+import { DEPTH_PAINT, isShadedKind, readEffect, readShading } from './effects.js';
+import type { ShapeEffect } from './effects.js';
 import { RasterSources, createImageLoader, imageSourceOf, loadImageUrl } from './images.js';
 import { createPaintResolver } from './paint.js';
 import type { Gradient, Paint, PaintResolver } from './paint.js';
@@ -53,6 +55,27 @@ interface Drawn {
     text: string;
 }
 
+/** What a shape takes from the groups above it: whether it is under the `depth` shading, and whether its fill paints */
+interface Inherited {
+    readonly shaded: boolean;
+    readonly fills: boolean;
+}
+
+/** At the top a shape is not shaded, and one with no fill paints in the text colour */
+const ROOT_INHERITED: Inherited = { shaded: false, fills: true };
+
+/** The attributes of a shape its `depth` overlay copies: its geometry, transform and opacity */
+const OVERLAY_ATTRS = ['x', 'y', 'width', 'height', 'rx', 'cx', 'cy', 'r', 'ry', 'points', 'd', 'transform', 'opacity'] as const;
+
+/** True when a fill attribute paints something */
+const fillPaints = (fill: string): boolean => fill !== 'none' && fill !== 'transparent';
+
+/** What it wrote for the filter of one effect and colour */
+interface DrawnFilter {
+    readonly element: SVGElement;
+    readonly id: string;
+}
+
 /** What it wrote for one gradient of `paints` */
 interface DrawnGradient {
     readonly element: SVGElement;
@@ -102,6 +125,12 @@ interface DrawnGradient {
  * `options.readFile` gives. Each is decoded before it is set, and `drawn()` waits for that; a picture that cannot be
  * read or decoded is not drawn and is reported once as `SUI-RUN-FILE` (its reason the file code), and a `src` that is
  * not a png, jpeg, gif or webp picture is `SUI-RUN-DRAW`
+ *
+ * Effects (`effects.ts`): a shape with `effect` carries `filter="url(#…)"` to one `filter` in `defs` per effect and
+ * colour (an `feDropShadow` in the shape's units, its `flood-color` a presentation attribute as fill is), removed when
+ * no shape uses it any more. On a group the filter draws the group as a whole. Under the `depth` shading (inherited
+ * from groups) a closed shape whose fill paints gets an overlay right after its element: the same kind, geometry,
+ * transform and opacity, filled with the built-in `diagramDepth` gradient, no stroke, no pointer events
  */
 export function createSvgRenderer(target: Element, options: DrawingRendererOptions): DrawingRenderer {
     const document = target.ownerDocument;
@@ -114,11 +143,17 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
     target.append(svg);
 
     const drawn = new Map<string, Drawn>();
+    /** The `depth` overlay of each shaded shape, by the shape's path: a sibling right after its element */
+    const overlays = new Map<string, Drawn>();
     const paths = new WeakMap<Element, string>();
     const gradients = new Map<string, DrawnGradient>();
     const clips = new Map<string, { element: SVGElement; id: string }>();
+    /** The filters of the effects, by effect and colour, and those the shapes of the last sync used */
+    const filters = new Map<string, DrawnFilter>();
+    let usedFilters = new Set<string>();
     const reported = new Set<string>();
     let clipCount = 0;
+    let filterCount = 0;
     let tree: readonly ShapeTree[] = [];
     let wanted = new Set<string>();
     let seen = new Set<string>();
@@ -186,6 +221,35 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             else known.element.replaceWith(element);
             gradients.set(name, { element, signature });
         }
+    };
+
+    /**
+     * The id of the `filter` in `defs` that draws an effect in a colour, made the first time a shape asks for it: one
+     * `feDropShadow` whose offset and blur are in the shape's own units, so it scales with the drawing, in a region
+     * twice the shape's box so the blur is not cut
+     */
+    const filterFor = (effect: ShapeEffect): string => {
+        const key = `${effect.effect}\u0000${effect.color.css}`;
+        usedFilters.add(key);
+        const known = filters.get(key);
+        if (known !== undefined) return known.id;
+        const id = `effect-${++filterCount}`;
+        const element = document.createElementNS(SVG_NS, 'filter');
+        element.setAttribute('id', id);
+        element.setAttribute('x', '-50%');
+        element.setAttribute('y', '-50%');
+        element.setAttribute('width', '200%');
+        element.setAttribute('height', '200%');
+        const shadow = document.createElementNS(SVG_NS, 'feDropShadow');
+        shadow.setAttribute('dx', '0');
+        shadow.setAttribute('dy', num(effect.look.dy));
+        shadow.setAttribute('stdDeviation', num(effect.look.blur));
+        // A presentation attribute, as fill is: a token colour is `var(--ui-…)`
+        shadow.setAttribute('flood-color', effect.color.css);
+        element.append(shadow);
+        defs.append(element);
+        filters.set(key, { element, id });
+        return id;
     };
 
     /** The `viewBox` and `preserveAspectRatio` of the svg: the caller's, the `viewBox` property, or the tree's bounds */
@@ -308,6 +372,8 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
         if (entry === undefined) return;
         entry.element.remove();
         drawn.delete(path);
+        overlays.get(path)?.element.remove();
+        overlays.delete(path);
     };
 
     /**
@@ -325,9 +391,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             const paths = [...loading];
             loading = new Set();
             for (const path of paths) {
-                const chain = locateShape(tree, path);
-                const shape = chain?.[chain.length - 1];
-                if (shape !== undefined) drawShape(shape);
+                redraw(locateShape(tree, path));
             }
         }
     });
@@ -350,18 +414,22 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
     };
 
     /** Draws one shape and gives its element, or undefined when it is not drawn */
-    const drawShape = (shape: ShapeTree): SVGElement | undefined => {
+    const drawShape = (shape: ShapeTree, inherited: Inherited = ROOT_INHERITED): SVGElement | undefined => {
         // A hidden shape (the shared `hidden`) is left out like a removed one
         if (shape.properties.hidden === true) return undefined;
         const read = new ShapeReader(shape);
         const attrs: Record<string, string> = {};
         let text = '';
         let picture: string | false | undefined;
+        let shaded = false;
         try {
             geometryAttrs(shape, read, attrs);
             if (shape.kind === 'drawText') text = read.text('_text');
             if (shape.kind === 'drawImage') picture = pictureOf(shape);
             paintAttrs(shape, read, attrs);
+            const effect = readEffect(shape, read, resolver);
+            if (effect !== undefined) attrs.filter = `url(#${filterFor(effect)})`;
+            shaded = readShading(shape, read, inherited.shaded);
         } catch (error) {
             if (!(error instanceof Unusable)) throw error;
             issue({ code: 'SUI-RUN-DRAW', path: shape.path, reason: `${error.message}, so the shape is not drawn` });
@@ -394,21 +462,70 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
 
         const entry = elementFor(shape, TAGS[shape.kind]);
         seen.add(shape.path);
+        // A shape's own fill decides whether it paints; with none it paints as its group does
+        const fills = attrs.fill === undefined ? inherited.fills : fillPaints(attrs.fill);
+        const inner: Inherited = { shaded, fills };
         if (shape.kind === 'drawGroup') {
             const clip = shape.clip === undefined ? undefined : drawClip(shape, shape.clip);
             if (clip !== undefined) attrs['clip-path'] = `url(#${clip})`;
-            place(entry.element, shape.children);
+            place(entry.element, shape.children, inner);
         } else if (shape.kind === 'drawRepeat') {
             // One element per copy the feeder bound (`expandRepeats`), keyed by its path `<repeat>.rows.<recordKey>`
-            place(entry.element, shape.children);
+            place(entry.element, shape.children, inner);
         }
         writeAttrs(entry.element, entry.attrs, attrs);
         entry.attrs = attrs;
+        syncOverlay(shape, entry, shaded && fills && isShadedKind(shape.kind));
         if (shape.kind === 'drawText' && entry.text !== text) {
             entry.text = text;
             entry.element.textContent = text;
         }
         return entry.element;
+    };
+
+    /**
+     * The `depth` overlay of a shape: an element of the same kind right after the shape's, with its geometry, transform
+     * and opacity, filled with the built-in `diagramDepth` gradient on its own box, no stroke and no pointer events.
+     * Removed when the shape is no longer shaded or its fill paints nothing
+     */
+    const syncOverlay = (shape: ShapeTree, entry: Drawn, shade: boolean): void => {
+        let overlay = overlays.get(shape.path);
+        const depth = shade ? paintValue(resolver.resolve(DEPTH_PAINT, shape.path, 'shading')) : 'none';
+        if (depth === 'none') {
+            overlay?.element.remove();
+            overlays.delete(shape.path);
+            return;
+        }
+        const next: Record<string, string> = {};
+        for (const name of OVERLAY_ATTRS) if (entry.attrs[name] !== undefined) next[name] = entry.attrs[name]!;
+        Object.assign(next, { fill: depth, stroke: 'none', 'pointer-events': 'none', 'aria-hidden': 'true', 'data-shape-overlay': shape.path });
+        if (overlay === undefined || overlay.tag !== entry.tag) {
+            overlay?.element.remove();
+            overlay = { element: document.createElementNS(SVG_NS, entry.tag), tag: entry.tag, attrs: {}, text: '' };
+            overlays.set(shape.path, overlay);
+        }
+        writeAttrs(overlay.element, overlay.attrs, next);
+        overlay.attrs = next;
+        const parent = entry.element.parentNode;
+        if (parent !== null && entry.element.nextSibling !== overlay.element) parent.insertBefore(overlay.element, entry.element.nextSibling);
+    };
+
+    /** Draws a shape again on its own (a tween's frame, a drag, a loaded picture), with what it inherits from `chain`, its groups */
+    const redraw = (chain: readonly ShapeTree[] | undefined): void => {
+        const shape = chain?.[chain.length - 1];
+        if (chain === undefined || shape === undefined) return;
+        let inherited = ROOT_INHERITED;
+        for (const group of chain.slice(0, -1)) {
+            const fill = drawn.get(group.path)?.attrs.fill;
+            let shaded = inherited.shaded;
+            try {
+                shaded = readShading(group, new ShapeReader(group), inherited.shaded);
+            } catch (error) {
+                if (!(error instanceof Unusable)) throw error;
+            }
+            inherited = { shaded, fills: fill === undefined ? inherited.fills : fillPaints(fill) };
+        }
+        drawShape(shape, inherited);
     };
 
     /** The `clipPath` of a group in `defs`, holding its clip shape; gives its id, or undefined when the clip is not drawn */
@@ -422,7 +539,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             clip = { element, id };
             clips.set(group.path, clip);
         }
-        place(clip.element, [shape]);
+        place(clip.element, [shape], { shaded: false, fills: true });
         return seen.has(shape.path) ? clip.id : undefined;
     };
 
@@ -430,16 +547,22 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
      * Puts the elements of `shapes` into `parent` in their order. An element already in place stays where it is, one
      * out of place is moved (never recreated), and elements of shapes that are gone are skipped for the sweep
      */
-    const place = (parent: Element, shapes: readonly ShapeTree[]): void => {
+    const place = (parent: Element, shapes: readonly ShapeTree[], inherited: Inherited = ROOT_INHERITED): void => {
         // The position is kept as the element placed last, since drawing a shape may remove the element after it
         let previous: ChildNode | null = parent === svg ? defs : null;
         for (const shape of shapes) {
-            const element = drawShape(shape);
+            const element = drawShape(shape, inherited);
             if (element === undefined) continue;
             let cursor: ChildNode | null = previous === null ? parent.firstChild : previous.nextSibling;
             while (cursor !== null && cursor !== element && !wanted.has(paths.get(cursor as Element) ?? '')) cursor = cursor.nextSibling;
             if (element !== cursor) parent.insertBefore(element, cursor);
             previous = element;
+            // A shaded shape's overlay follows right after it
+            const overlay = overlays.get(shape.path)?.element;
+            if (overlay !== undefined) {
+                if (element.nextSibling !== overlay) parent.insertBefore(overlay, element.nextSibling);
+                previous = overlay;
+            }
         }
     };
 
@@ -505,9 +628,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
                 return;
             }
             for (const path of new Set([...[...changed].map(keyPath), ...animations.paths()])) {
-                const chain = locateShape(tree, path);
-                const shape = chain?.[chain.length - 1];
-                if (shape !== undefined) drawShape(shape);
+                redraw(locateShape(tree, path));
             }
         }
     });
@@ -538,10 +659,13 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             seen = new Set();
             loading = new Set();
             interactive = new Map();
+            usedFilters = new Set();
             resolver.update({ paints: options.readProperty('paints'), paintsPath });
             syncGradients();
             syncViewBox();
             place(svg, tree);
+            // A built-in paint (DIAGRAM_PAINTS) joins the gradients when a shape first names it
+            syncGradients();
             if (hovered !== undefined && !interactive.has(hovered)) hovered = undefined;
             for (const path of [...drawn.keys()]) if (!seen.has(path)) drop(path);
             // The pictures no shape uses any more are let go
@@ -551,6 +675,12 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
                 if (seen.has(path) && drawn.get(path)?.attrs['clip-path'] !== undefined) continue;
                 clip.element.remove();
                 clips.delete(path);
+            }
+            // The filters no shape uses any more are removed, as the gradients are
+            for (const [key, filter] of filters) {
+                if (usedFilters.has(key)) continue;
+                filter.element.remove();
+                filters.delete(key);
             }
             frame = undefined;
     };
@@ -578,9 +708,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
                 sync();
                 return;
             }
-            const chain = locateShape(tree, path);
-            const shape = chain?.[chain.length - 1];
-            if (shape !== undefined) drawShape(shape);
+            redraw(locateShape(tree, path));
         }
     });
 
@@ -680,6 +808,8 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             drawn.clear();
             gradients.clear();
             clips.clear();
+            filters.clear();
+            overlays.clear();
             tree = [];
         }
     };

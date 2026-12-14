@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -170,6 +171,46 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.bells.children.left.children.dome.fill",
+      "description": "A fill of the bells part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bells.children.left.children.dome.stroke",
+      "description": "A line colour of the bells part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bells.children.right.children.dome.fill",
+      "description": "A fill of the bells part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bells.children.right.children.dome.stroke",
+      "description": "A line colour of the bells part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bells.children.legs.stroke",
+      "description": "A line colour of the bells part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.arms.stroke",
+      "description": "A line colour of the hands part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.pin.fill",
+      "description": "A fill of the hands part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Object alarm clock: draw an alarm clock for time or a deadline",
@@ -180,7 +221,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:4a74a63e2df3f1d35ced7de543686d1d60cba95683f3e0502dd79b43c0d93a0f"
+    "version": "1.2.0",
+    "hash": "sha256:cd5f87f04e3e8efb4d3e4a0579cd2cfd989c83c89213a654fd8b194a3ac12b12"
   }
 }

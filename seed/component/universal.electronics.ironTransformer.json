@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "a": [
             -30,
@@ -109,6 +110,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.core.stroke",
+      "description": "A line colour of the core part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.leads.stroke",
+      "description": "A line colour of the leads part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Electronics iron-core transformer: show a transformer with an iron core",
@@ -119,7 +140,7 @@
     "show transistors, amplifiers and chips in a circuit"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:f0e1e4dac75404338e07ddfac0c4cd69acb5006010386f28f64ce44f394aeb50"
+    "version": "1.2.0",
+    "hash": "sha256:545dd3237b18d19c1ca681d43fa0dd7a139969f1ff5d9cf5981a327d63dbab39"
   }
 }

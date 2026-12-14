@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -91,6 +92,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Genogram female, affected: a affected female",
@@ -101,7 +114,7 @@
     "record a family medical history"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:449223bb4fe11763ba8eaaf1837bdd1a3b7764f4f43839399011531d9c98b1a0"
+    "version": "1.2.0",
+    "hash": "sha256:7671faca0e5837ab85d15d4053e739923cf7803a471a89dbf8dc64f132b76fd2"
   }
 }

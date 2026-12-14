@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -91,6 +92,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Statechart place: show a place that holds tokens in a Petri net",
@@ -101,7 +114,7 @@
     "model concurrent behaviour with a Petri net"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:0ff6d60976abca8361a32004ace8f45f915954e9ae591be24db1c1eb7f558937"
+    "version": "1.2.0",
+    "hash": "sha256:41c1bfbdb5ff21bde47a6cb1c6ea9cbf5c0dc5e8015d4c19d2bf47d1a0308af9"
   }
 }

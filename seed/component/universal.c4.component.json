@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -93,6 +94,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "C4 component: show a component inside a container",
@@ -103,7 +116,7 @@
     "show systems, containers and their users"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:a3c7b6bbb48795046c10960c346b58f26dfa19258ebe9b3abac78eb5fef308ad"
+    "version": "1.2.0",
+    "hash": "sha256:1ccecf225c24eaa86c71558e962039a2581be25ab41020a3048f9bf2aaa0f678"
   }
 }

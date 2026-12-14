@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -102,6 +103,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Flowchart merge: show where flowchart branches come together",
@@ -112,7 +125,7 @@
     "map the steps and decisions of a workflow"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:b679a809410d41c2e8cedb0f6ad02ae53e2831e475fae80dac2ec9a206f03365"
+    "version": "1.2.0",
+    "hash": "sha256:463b3d4788e244db85a19ce5988ca02f4f9146af2df91f9f580c2bc097ba2e91"
   }
 }

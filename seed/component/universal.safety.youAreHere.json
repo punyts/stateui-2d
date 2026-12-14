@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "tip": [
             0,
@@ -86,6 +87,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.hole.fill",
+      "description": "A fill of the hole part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Safety you are here: mark where the reader stands on a plan",
@@ -96,7 +113,7 @@
     "mark hazards and safety equipment on a plan"
   ],
   "@version": {
-    "version": "1.0.1",
-    "hash": "sha256:3e503679581f8a8c7993a4565aed137a68829a4fd9c1fbb3ee400a53d375d7ae"
+    "version": "1.1.0",
+    "hash": "sha256:330cd944d951e84a1560830b2f37e867496bb8593fd8989e024d41965525d5ec"
   }
 }

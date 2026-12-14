@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -102,6 +103,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Complex shape triangle: draw an equilateral triangle",
@@ -112,7 +125,7 @@
     "add stars, arrows, callouts and banners to a picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:9d39190a4112823ac9f9a4fd14c01432521adf51db0931dcd1b706f025563a76"
+    "version": "1.1.0",
+    "hash": "sha256:4c6cf232cb2a751efabac50d70dab7548951cb86f3ae62c63f4e58095f4ae215"
   }
 }

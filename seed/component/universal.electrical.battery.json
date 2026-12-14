@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -30,
@@ -101,6 +102,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.leads.stroke",
+      "description": "A line colour of the leads part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.short.stroke",
+      "description": "A line colour of the short part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Electrical battery: show a battery of cells in a circuit",
@@ -111,7 +132,7 @@
     "draw a single-line diagram of a power system"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:a6cbc89381ad03bbd68e9089253f0cc3bc5f35232b08fee0b82fa8500836cf5c"
+    "version": "1.3.0",
+    "hash": "sha256:0006ff749764c5b49f3b7edb1ec9d9cef5d5b1ed79e8ef363852410765cbf21c"
   }
 }

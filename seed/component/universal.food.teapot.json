@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -137,6 +138,50 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.spout.fill",
+      "description": "A fill of the spout part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.spout.stroke",
+      "description": "A line colour of the spout part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.handle.stroke",
+      "description": "A line colour of the handle part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.lid.children.cap.fill",
+      "description": "A fill of the lid part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.lid.children.cap.stroke",
+      "description": "A line colour of the lid part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.lid.children.knob.fill",
+      "description": "A fill of the lid part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.lid.children.knob.stroke",
+      "description": "A line colour of the lid part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.band.stroke",
+      "description": "A line colour of the band part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Food teapot: draw a teapot for tea time or a cafe",
@@ -147,7 +192,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:18d5b61b12ae20e2e02ffcfe6537a742f983b0383601328b3e5b8a30d3758361"
+    "version": "1.1.0",
+    "hash": "sha256:bb101fe585645dc97ee22a571abfb44c26d70f7d5677cad0de84f51b70cef276"
   }
 }

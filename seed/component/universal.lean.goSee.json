@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -100,6 +101,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.right.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Lean go see: show scheduling by going to see the floor",
@@ -110,7 +131,7 @@
     "find waste in a production or service flow"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:5e3d191ff1391240c857ed884e474d73ea7d6c7686b3391c9fec8587cba42370"
+    "version": "1.3.0",
+    "hash": "sha256:f47036b98deb6a923bed33a3197afdc289e1fe99ef3631b76743fb4a9375f825"
   }
 }

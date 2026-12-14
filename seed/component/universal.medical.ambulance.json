@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -177,6 +178,74 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.stripe.fill",
+      "description": "A fill of the stripe part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.stripe.stroke",
+      "description": "A line colour of the stripe part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.window.fill",
+      "description": "A fill of the window part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.window.stroke",
+      "description": "A line colour of the window part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.beacon.fill",
+      "description": "A fill of the beacon part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.beacon.stroke",
+      "description": "A line colour of the beacon part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rear.fill",
+      "description": "A fill of the wheels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.wheels.children.rear.stroke",
+      "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.front.fill",
+      "description": "A fill of the wheels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.wheels.children.front.stroke",
+      "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.rearHub.fill",
+      "description": "A fill of the wheels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.wheels.children.rearHub.stroke",
+      "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.children.frontHub.fill",
+      "description": "A fill of the wheels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.wheels.children.frontHub.stroke",
+      "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Medical ambulance: show an ambulance for emergency transport",
@@ -187,7 +256,7 @@
     "draw medicines, instruments and care equipment"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:e758dd93ff001bf6795b15fe8dd1d95f76bd71e288b86ff359fed31c5f346855"
+    "version": "1.1.0",
+    "hash": "sha256:6097f7da3009a09200b4c9fe952a144a9fb750892b0181d9222e228691fb6e7e"
   }
 }

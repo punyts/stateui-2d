@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -361,6 +362,70 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.back.children.leg.children.edge.stroke",
+      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.back.children.leg.children.core.stroke",
+      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.back.children.arm.children.edge.stroke",
+      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.back.children.arm.children.core.stroke",
+      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.edge.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.core.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.front.children.leg.children.edge.stroke",
+      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.front.children.leg.children.core.stroke",
+      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.front.children.arm.children.edge.stroke",
+      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.front.children.arm.children.core.stroke",
+      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.head.stroke",
+      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.speed.stroke",
+      "description": "A line colour of the speed part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Sports runner: draw a running person for speed or a race",
@@ -371,7 +436,7 @@
     "illustrate fitness, training or a game"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:4df344be8eefbd626c3eba5f0b059254e0325fb86960b85c71e012f45c757658"
+    "version": "1.1.0",
+    "hash": "sha256:2d644c239ed21868510ee5d8f30b8ca5d7c0f9368bdfa4c312f2b494af661d5b"
   }
 }

@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -92,6 +93,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "ER entity: show a thing a database keeps records of",
@@ -102,7 +115,7 @@
     "model the tables and keys of a database"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:759f9ed9468e813be5f3a8b244804763de2290badadbecc603a295519b8b0f1d"
+    "version": "1.2.0",
+    "hash": "sha256:6944ad72c066e541d22226bd11aae45e622d18650613d166b62a3c2de054fe4d"
   }
 }

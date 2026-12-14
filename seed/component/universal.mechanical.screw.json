@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -46,
@@ -132,6 +133,34 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.shank.fill",
+      "description": "A fill of the shank part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.shank.stroke",
+      "description": "A line colour of the shank part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.thread.stroke",
+      "description": "A line colour of the thread part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.slot.stroke",
+      "description": "A line colour of the slot part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Mechanical countersunk screw: show a countersunk screw seen from the side",
@@ -142,7 +171,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:70aee746633a7ea0a43ac7f63672cdad91a8884bc4cf955f2d3854cc59458c4b"
+    "version": "1.2.0",
+    "hash": "sha256:6446f431b59a6a55a24758fcd4c1effdea62a22531fdc4c97b19bdbb4158308e"
   }
 }

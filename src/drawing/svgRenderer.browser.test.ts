@@ -127,6 +127,101 @@ describe('createSvgRenderer in Chromium', () => {
         expect(renderer.elementOf(`${ROOT}.turned`)?.getAttribute('transform')).toBe('matrix(0 1 -1 0 10 0)');
     });
 
+    it("should draw a shape's effect through one filter in defs, and replace it when the colour changes", () => {
+        // Arrange
+        const { target, renderer } = make();
+        const filters = (): Element[] => [...target.querySelectorAll('svg > defs > filter')];
+
+        // Act
+        renderer.update(
+            treeOf({
+                a: { component: 'rect', width: 10, height: 10, effect: 'shadow' },
+                b: { component: 'circle', r: 5, effect: 'shadow' },
+                c: { component: 'rect', width: 10, height: 10, effect: 'none' }
+            })
+        );
+        const first = filters();
+        const element = renderer.elementOf(`${ROOT}.a`)!;
+        const filterOfA = element.getAttribute('filter');
+        const filterOfB = renderer.elementOf(`${ROOT}.b`)?.getAttribute('filter');
+        const cHasFilter = renderer.elementOf(`${ROOT}.c`)?.hasAttribute('filter');
+        renderer.update(treeOf({ a: { component: 'rect', width: 10, height: 10, effect: 'shadow', effectColor: 'rgb(255, 0, 0)' } }));
+        const second = filters();
+
+        // Assert
+        expect(first).toHaveLength(1);
+        expect(filterOfA).toBe(`url(#${first[0]!.id})`);
+        expect(filterOfB).toBe(filterOfA);
+        expect(cHasFilter).toBe(false);
+        const shadow = first[0]!.querySelector('feDropShadow')!;
+        expect([shadow.getAttribute('dy'), shadow.getAttribute('stdDeviation'), shadow.getAttribute('flood-color')]).toEqual(['2', '2', 'var(--ui-diagram-depth-shadow)']);
+        expect(second).toHaveLength(1);
+        expect(first[0]!.isConnected).toBe(false);
+        expect(element.getAttribute('filter')).toBe(`url(#${second[0]!.id})`);
+        expect(second[0]!.querySelector('feDropShadow')?.getAttribute('flood-color')).toBe('rgb(255, 0, 0)');
+    });
+
+    it('should draw a glow round a group as a whole and remove its filter when no shape has an effect', () => {
+        // Arrange
+        const { target, renderer } = make();
+
+        // Act
+        renderer.update(treeOf({ g: { component: 'drawGroup', effect: 'glow', children: { a: { component: 'rect', width: 5, height: 5 } } } }));
+        const shadow = target.querySelector('svg > defs > filter > feDropShadow');
+        const groupFilter = renderer.elementOf(`${ROOT}.g`)?.getAttribute('filter');
+        const childFilter = renderer.elementOf(`${ROOT}.g.children.a`)?.hasAttribute('filter');
+        renderer.update(treeOf({ g: { component: 'drawGroup', children: { a: { component: 'rect', width: 5, height: 5 } } } }));
+
+        // Assert
+        expect([shadow?.getAttribute('dy'), shadow?.getAttribute('stdDeviation'), shadow?.getAttribute('flood-color')]).toEqual(['0', '4', 'var(--ui-diagram-depth-glow)']);
+        expect(groupFilter).toMatch(/^url\(#effect-\d+\)$/);
+        expect(childFilter).toBe(false);
+        expect(target.querySelector('svg > defs > filter')).toBeNull();
+        expect(renderer.elementOf(`${ROOT}.g`)?.hasAttribute('filter')).toBe(false);
+    });
+
+    it('should add a built-in paint to defs as a gradient when a shape first names it', () => {
+        // Arrange
+        const { target, renderer } = make();
+
+        // Act
+        renderer.update(treeOf({ a: { component: 'rect', width: 10, height: 10, fill: 'diagramDepth' } }));
+
+        // Assert
+        const gradient = target.querySelector('svg > defs > linearGradient');
+        expect(gradient).not.toBeNull();
+        expect(renderer.elementOf(`${ROOT}.a`)?.getAttribute('fill')).toBe(`url(#${gradient!.id})`);
+    });
+
+    it('should lay a depth overlay after each filled closed shape of a shaded group, and none for a line or a shape that turns it off', () => {
+        // Arrange
+        const { target, renderer } = make();
+        const children = {
+            a: { component: 'rect', x: 0, y: 0, width: 10, height: 10, fill: '#ff0000', rotate: 45 },
+            b: { component: 'circle', cx: 30, cy: 5, r: 5 },
+            flat: { component: 'rect', x: 40, y: 0, width: 10, height: 10, shading: 'none' },
+            rule: { component: 'line', points: [[0, 20], [50, 20]], stroke: '#000000' }
+        };
+
+        // Act
+        renderer.update(treeOf({ g: { component: 'drawGroup', shading: 'depth', children } }));
+        const overlays = [...target.querySelectorAll('[data-shape-overlay]')];
+        const rect = renderer.elementOf(`${ROOT}.g.children.a`)!;
+        const afterRect = rect.nextElementSibling;
+        renderer.update(treeOf({ g: { component: 'drawGroup', children } }));
+
+        // Assert
+        expect(overlays.map((overlay) => overlay.getAttribute('data-shape-overlay'))).toEqual([`${ROOT}.g.children.a`, `${ROOT}.g.children.b`]);
+        expect(afterRect).toBe(overlays[0]);
+        expect(overlays[0]!.localName).toBe('rect');
+        expect(overlays[0]!.getAttribute('fill')).toBe('url(#paint-diagramDepth)');
+        expect(overlays[0]!.getAttribute('transform')).toBe(rect.getAttribute('transform'));
+        expect([overlays[0]!.getAttribute('stroke'), overlays[0]!.getAttribute('pointer-events')]).toEqual(['none', 'none']);
+        expect(overlays[1]!.localName).toBe('circle');
+        expect(target.querySelector('#paint-diagramDepth')?.localName).toBe('linearGradient');
+        expect(target.querySelectorAll('[data-shape-overlay]')).toHaveLength(0);
+    });
+
     it('should use the viewBox the caller passes and resolve once drawn', async () => {
         // Arrange
         const target = document.body.appendChild(document.createElement('div'));

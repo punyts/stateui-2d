@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -124,6 +125,50 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.middle.fill",
+      "description": "A fill of the middle part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.middle.stroke",
+      "description": "A line colour of the middle part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.inner.fill",
+      "description": "A fill of the inner part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.inner.stroke",
+      "description": "A line colour of the inner part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.clouds.children.left.fill",
+      "description": "A fill of the clouds part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.clouds.children.left.stroke",
+      "description": "A line colour of the clouds part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.clouds.children.right.fill",
+      "description": "A fill of the clouds part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.clouds.children.right.stroke",
+      "description": "A line colour of the clouds part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Nature rainbow: draw a rainbow for hope or variety",
@@ -134,7 +179,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:d8bf6507e41e5800e4f8df8e300c5f274f7736dc5d1d2919198d9e67df1756ee"
+    "version": "1.1.0",
+    "hash": "sha256:3d22cd2adfb9733088c08fec72a0027624b844843d19865d945c617accdbeebd"
   }
 }

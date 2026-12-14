@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -175,6 +176,66 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.outline.children.tail.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.tail.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.body.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.body.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.fins.children.top.fill",
+      "description": "A fill of the fins part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.fins.children.top.stroke",
+      "description": "A line colour of the fins part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.fins.children.bottom.fill",
+      "description": "A fill of the fins part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.fins.children.bottom.stroke",
+      "description": "A line colour of the fins part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.gill.stroke",
+      "description": "A line colour of the details part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.eye.fill",
+      "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.details.children.eye.stroke",
+      "description": "A line colour of the details part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.pupil.fill",
+      "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Animals fish: show a fish for the sea, fishing or a pet",
@@ -185,7 +246,7 @@
     "add a friendly animal picture to a page"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:a3cac3ceebe5976b0e3bc80092c3371495dbb71174c5e9e175e7ee4f8c26e4f4"
+    "version": "1.1.0",
+    "hash": "sha256:7aa96e570ab350aaae35273aee9ced56851c5bc80afc01a657b5ab0e3ba226cd"
   }
 }

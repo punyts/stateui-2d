@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -150,6 +151,46 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.grip.children.handle.fill",
+      "description": "A fill of the grip part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.grip.children.handle.stroke",
+      "description": "A line colour of the grip part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.grip.children.end.fill",
+      "description": "A fill of the grip part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.grip.children.end.stroke",
+      "description": "A line colour of the grip part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.mouth.fill",
+      "description": "A fill of the mouth part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.mouth.stroke",
+      "description": "A line colour of the mouth part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.sound.stroke",
+      "description": "A line colour of the sound part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Object megaphone: draw a megaphone for an announcement",
@@ -160,7 +201,7 @@
     "illustrate an idea with a simple object picture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:79ebc9fb33ac012193e66ef9a8db4655e895fd07f3b5ce9988b9052065a573e9"
+    "version": "1.1.0",
+    "hash": "sha256:7b10dbfbdf012c41e35dfae62a2d845c437397eae7505a9c8eef1653915b0ba9"
   }
 }

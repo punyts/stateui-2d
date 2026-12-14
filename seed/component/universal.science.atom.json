@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -192,6 +193,42 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.orbits.children.flat.stroke",
+      "description": "A line colour of the orbits part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.orbits.children.up.children.o.stroke",
+      "description": "A line colour of the orbits part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.orbits.children.down.children.o.stroke",
+      "description": "A line colour of the orbits part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.electrons.children.one.fill",
+      "description": "A fill of the electrons part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.electrons.children.two.fill",
+      "description": "A fill of the electrons part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.electrons.children.three.fill",
+      "description": "A fill of the electrons part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Science atom: show an atom with electrons orbiting its nucleus",
@@ -202,7 +239,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:c309953d8acd055698788eec538275b446a93c47a121e637e1489232c6f5bed0"
+    "version": "1.2.0",
+    "hash": "sha256:ef675cbf171e27953eb820e6f4dd84e79ac330f840ff923f1c8668098adfbd94"
   }
 }

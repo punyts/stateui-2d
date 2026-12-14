@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -107,6 +108,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.yolk.fill",
+      "description": "A fill of the yolk part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.yolk.stroke",
+      "description": "A line colour of the yolk part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.stroke",
+      "description": "A line colour of the shine part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Food fried egg: draw a fried egg for breakfast or a brunch",
@@ -117,7 +142,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:3c13438e09ba4eaabaac7c2fa5b01452beed49ac2e3b1b0fefa6e7ae6cef28c4"
+    "version": "1.1.0",
+    "hash": "sha256:a9c09b54c80fc84273382ffbcef8aa42aeee735ecd5e7519691b6f22fc83137f"
   }
 }

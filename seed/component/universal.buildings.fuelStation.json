@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -127,6 +128,46 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.canopy.fill",
+      "description": "A fill of the canopy part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.canopy.stroke",
+      "description": "A line colour of the canopy part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.pillars.fill",
+      "description": "A fill of the pillars part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.pillars.stroke",
+      "description": "A line colour of the pillars part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.display.fill",
+      "description": "A fill of the display part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.display.stroke",
+      "description": "A line colour of the display part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hose.stroke",
+      "description": "A line colour of the hose part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Building fuel station: draw a fuel station for driving or a stop",
@@ -137,7 +178,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:133ac0e484b92736617fab13586fa85bceaff4d850ae75736e9af7fef09b3e40"
+    "version": "1.1.0",
+    "hash": "sha256:5413c423bf6acb73406af92cd1521131f818d8f8ea3d3fcaa2556ec177f692d6"
   }
 }

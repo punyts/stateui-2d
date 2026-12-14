@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -339,6 +340,114 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.topa.children.chair.fill",
+      "description": "A fill of the topa part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.topa.children.chair.stroke",
+      "description": "A line colour of the topa part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bottoma.children.chair.fill",
+      "description": "A fill of the bottoma part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bottoma.children.chair.stroke",
+      "description": "A line colour of the bottoma part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.topb.children.chair.fill",
+      "description": "A fill of the topb part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.topb.children.chair.stroke",
+      "description": "A line colour of the topb part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bottomb.children.chair.fill",
+      "description": "A fill of the bottomb part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bottomb.children.chair.stroke",
+      "description": "A line colour of the bottomb part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.topc.children.chair.fill",
+      "description": "A fill of the topc part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.topc.children.chair.stroke",
+      "description": "A line colour of the topc part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bottomc.children.chair.fill",
+      "description": "A fill of the bottomc part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bottomc.children.chair.stroke",
+      "description": "A line colour of the bottomc part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.topd.children.chair.fill",
+      "description": "A fill of the topd part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.topd.children.chair.stroke",
+      "description": "A line colour of the topd part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bottomd.children.chair.fill",
+      "description": "A fill of the bottomd part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bottomd.children.chair.stroke",
+      "description": "A line colour of the bottomd part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.tope.children.chair.fill",
+      "description": "A fill of the tope part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.tope.children.chair.stroke",
+      "description": "A line colour of the tope part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bottome.children.chair.fill",
+      "description": "A fill of the bottome part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bottome.children.chair.stroke",
+      "description": "A line colour of the bottome part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.topf.children.chair.fill",
+      "description": "A fill of the topf part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.topf.children.chair.stroke",
+      "description": "A line colour of the topf part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bottomf.children.chair.fill",
+      "description": "A fill of the bottomf part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bottomf.children.chair.stroke",
+      "description": "A line colour of the bottomf part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Seating banquet table: show a long banquet table with chairs",
@@ -349,7 +458,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.3.0",
-    "hash": "sha256:b0fa74192c7cb5dabdd793567608c22bbdb05409c9ab67aa0081360900a78395"
+    "version": "1.4.0",
+    "hash": "sha256:2ce25f7b5ecf1c7fcbf7a904ded81c38f4c98ba8a0238fd2eb2d4b7f719e30ad"
   }
 }

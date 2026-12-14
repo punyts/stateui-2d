@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -190,6 +191,58 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.door.children.panel.fill",
+      "description": "A fill of the door part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.door.children.panel.stroke",
+      "description": "A line colour of the door part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.door.children.hinges.stroke",
+      "description": "A line colour of the door part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.door.children.handle.stroke",
+      "description": "A line colour of the door part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.dial.children.wheel.fill",
+      "description": "A fill of the dial part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.dial.children.wheel.stroke",
+      "description": "A line colour of the dial part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.dial.children.hub.fill",
+      "description": "A fill of the dial part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.dial.children.ticks.stroke",
+      "description": "A line colour of the dial part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.feet.children.left.fill",
+      "description": "A fill of the feet part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.feet.children.right.fill",
+      "description": "A fill of the feet part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Business safe: show a safe for secure savings or assets",
@@ -200,7 +253,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:53ad2572e0e0532f8338d9e91124752266c887b3c5c9603f76bf7b2cb37c3d5a"
+    "version": "1.1.0",
+    "hash": "sha256:b68c72ddc2ec13e28fc82689ccc9133f2af96ca73ba6de70f119a8774d0ff5d0"
   }
 }

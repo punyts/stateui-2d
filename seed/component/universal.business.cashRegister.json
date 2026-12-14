@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -358,6 +359,174 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
+      "path": "children.body.children.outline.children.body.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.body.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.drawer.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.drawer.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.display.children.post.fill",
+      "description": "A fill of the display part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.display.children.post.stroke",
+      "description": "A line colour of the display part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.display.children.screen.fill",
+      "description": "A fill of the display part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.display.children.screen.stroke",
+      "description": "A line colour of the display part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0a.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k0a.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0b.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k0b.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0c.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k0c.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0d.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k0d.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k0e.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k0e.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1a.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k1a.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1b.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k1b.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1c.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k1c.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1d.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k1d.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k1e.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k1e.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2a.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k2a.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2b.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k2b.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2c.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k2c.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2d.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k2d.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.k2e.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.k2e.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.handle.stroke",
+      "description": "A line colour of the handle part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
       "path": "children.body.children.texts.children.amount._text",
       "description": "The text on the amount; empty shows none"
     },
@@ -374,7 +543,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:6007bf139c023d244b22693863533d21ced57d528d8e53c9a57c2b287f3249f3"
+    "version": "1.1.0",
+    "hash": "sha256:7f01bdf9e28842b618de37ae9f5cd4372595849db6872da4c141ea2ea5f435be"
   }
 }

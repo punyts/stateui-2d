@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -137,6 +138,46 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.base.fill",
+      "description": "A fill of the base part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.base.stroke",
+      "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.plunger.children.stem.fill",
+      "description": "A fill of the plunger part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.plunger.children.stem.stroke",
+      "description": "A line colour of the plunger part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.plunger.children.knob.fill",
+      "description": "A fill of the plunger part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.plunger.children.knob.stroke",
+      "description": "A line colour of the plunger part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.stroke",
+      "description": "A line colour of the shine part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Office desk bell: show a service bell at a front desk or counter",
@@ -147,7 +188,7 @@
     "draw office clip art for a guide or slide"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:7f8ddbc4768b43611b6e03e4f4701872695fe745b2efd798f36a2f34a43ecaf5"
+    "version": "1.1.0",
+    "hash": "sha256:1b8f5a015cb9aff3134df2a282faf90be5b5a7e76beb85431a708cff4390a7e7"
   }
 }

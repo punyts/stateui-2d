@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -141,6 +142,50 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.stem.stroke",
+      "description": "A line colour of the stem part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.circuit.stroke",
+      "description": "A line colour of the circuit part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.nodes.children.a.fill",
+      "description": "A fill of the nodes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.nodes.children.a.stroke",
+      "description": "A line colour of the nodes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.nodes.children.b.fill",
+      "description": "A fill of the nodes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.nodes.children.b.stroke",
+      "description": "A line colour of the nodes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.nodes.children.c.fill",
+      "description": "A fill of the nodes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.nodes.children.c.stroke",
+      "description": "A line colour of the nodes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Energy eco leaf: show green technology or sustainable energy",
@@ -151,7 +196,7 @@
     "illustrate renewable energy and recycling"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:9d787efd0fe21242978a0ad7ac37fb93ac1bdd8cb997643c4de7b393dbd12f96"
+    "version": "1.1.0",
+    "hash": "sha256:4c72c6d82484ddfc084f40317051317d2223a3af2bc0e5192bb1a64bd7c68f87"
   }
 }

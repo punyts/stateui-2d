@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -26,
@@ -96,6 +97,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.links.stroke",
+      "description": "A line colour of the links part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Mechanical pin joint: show a pin joint that lets two links turn",
@@ -106,7 +123,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:8be9b8c0ba0f3d3a05f0a886780b39558bab8851a679c81010f66ca1e655d008"
+    "version": "1.2.0",
+    "hash": "sha256:14658f63e305046a0ddb6d43c94c1fbec9008cd19c0879ca220a0d45bdf0ce1b"
   }
 }

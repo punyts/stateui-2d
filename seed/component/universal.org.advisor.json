@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -97,6 +98,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Organization advisor: show an advisor or board member",
@@ -107,7 +120,7 @@
     "show who reports to whom in a team"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:8575ff0953671aa24c152ef492cc6094a04fb2a4cbb00bd3ebe32f315c9b2351"
+    "version": "1.2.0",
+    "hash": "sha256:c932e5f8b42f9da2735b26b2f304da044079c803fd74eb664200f8e01ace0cac"
   }
 }

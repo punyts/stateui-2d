@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -118,6 +119,38 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.bays.fill",
+      "description": "A fill of the bays part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bays.stroke",
+      "description": "A line colour of the bays part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.button.fill",
+      "description": "A fill of the button part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.button.stroke",
+      "description": "A line colour of the button part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.vents.stroke",
+      "description": "A line colour of the vents part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Device desktop tower: show a desktop computer tower",
@@ -128,7 +161,7 @@
     "illustrate electronic devices and equipment"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:d6d33e9cac92220c5639479eae5100923d2bb0670ecbbb3f97a492076462e1fb"
+    "version": "1.1.0",
+    "hash": "sha256:7c53b14a59b010c1c042a1bc05ac9dfa0177a3929d3ef1c5315d207f3e6b1364"
   }
 }

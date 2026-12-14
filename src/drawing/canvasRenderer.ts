@@ -3,6 +3,8 @@ import { DEFAULT_TEXT_SIZE, FITS, IDENTITY, PLACES, boundsAt, placeOnBox, fitVie
 import type { Bounds, Fit, Matrix, ViewBox, Viewport } from './geometry.js';
 import { buildPath } from './canvasPath.js';
 import { createShapeDrag, dragAxes } from './drag.js';
+import { DEPTH_PAINT, isShadedKind, readEffect, readShading } from './effects.js';
+import type { ShapeEffect } from './effects.js';
 import { RasterSources, createImageLoader, imageSourceOf, loadImageBitmap, placeImage } from './images.js';
 import { createPaintResolver, placeGradient } from './paint.js';
 import type { Paint, PaintResolver } from './paint.js';
@@ -33,9 +35,11 @@ interface Style {
     readonly join: CanvasLineJoin;
     /** The product of the `opacity` of the shape and its groups */
     readonly opacity: number;
+    /** True under the `depth` shading, the shape's own or its groups' */
+    readonly shading: boolean;
 }
 
-const ROOT_STYLE: Style = { fill: 'current', stroke: { kind: 'none' }, strokeWidth: 1, dash: [], cap: 'butt', join: 'miter', opacity: 1 };
+const ROOT_STYLE: Style = { fill: 'current', stroke: { kind: 'none' }, strokeWidth: 1, dash: [], cap: 'butt', join: 'miter', opacity: 1, shading: false };
 
 /** What one draw reads from the canvas's computed style, once */
 interface DrawContext {
@@ -164,6 +168,11 @@ type Geometry =
  * `options.readFile` and `createImageBitmap` on a `Blob`, a `data:` URL decoded through an `img`) into its box by
  * `fit` (`cover` cut to the box), as SVG does. `drawn()` waits for the pictures that load and the draw after them; a
  * picture that cannot be read or decoded is not drawn and is reported once as `SUI-RUN-FILE`
+ *
+ * Effects (`effects.ts`): a shape with `effect` is drawn with the canvas shadow set to its look, the offset and blur
+ * scaled by the current transform; a group sets it for the shapes inside it, each shadowed on its own. Under the
+ * `depth` shading (inherited from groups) a closed shape whose fill paints is filled again with the built-in
+ * `diagramDepth` gradient on its own box, with no shadow
  */
 export function createCanvasRenderer(target: Element, options: DrawingRendererOptions): CanvasDrawingRenderer {
     const document = target.ownerDocument;
@@ -273,7 +282,8 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
         const dash = read.numbers('dash') ?? (shape.properties.dash === undefined || shape.properties.dash === null ? inherited.dash : []);
         const cap = read.word('cap', CAPS) ?? inherited.cap;
         const join = read.word('join', JOINS) ?? inherited.join;
-        return { fill, stroke, strokeWidth, dash, cap, join, opacity };
+        const shading = readShading(shape, read, inherited.shading);
+        return { fill, stroke, strokeWidth, dash, cap, join, opacity, shading };
     };
 
     /**
@@ -435,6 +445,31 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
         if (fill === true) ctx.fill(path);
         else if (fill === 'radial' && bounds !== undefined && style.fill !== 'current') fillRadial(draw, style.fill, path, bounds);
         if (stroking && usePaint(draw, style.stroke, bounds, 'strokeStyle') === true) ctx.stroke(path);
+        // The `depth` shading: the same path filled again with the built-in gradient on the shape's box, with no shadow
+        const transparent = style.fill !== 'current' && style.fill.kind === 'color' && style.fill.css === 'transparent';
+        if (style.shading && isShadedKind(shape.kind) && (fill === true || fill === 'radial') && !transparent) {
+            const depth = resolver.resolve(DEPTH_PAINT, shape.path, 'shading');
+            ctx.shadowColor = 'rgba(0, 0, 0, 0)';
+            ctx.shadowBlur = 0;
+            ctx.shadowOffsetX = 0;
+            ctx.shadowOffsetY = 0;
+            if (usePaint(draw, depth, bounds, 'fillStyle') === true) ctx.fill(path);
+        }
+    };
+
+    /**
+     * Sets the canvas shadow of an effect, its transform already applied: a canvas shadow is in device pixels and not
+     * transformed, so the offset (down in the shape's own units) goes through the current transform and the blur is
+     * scaled by it. The canvas `shadowBlur` is twice the standard deviation. A token colour with no computed value draws none
+     */
+    const useEffect = (ctx: CanvasRenderingContext2D, effect: ShapeEffect): void => {
+        if (effect.color.computed === undefined) return;
+        const m = ctx.getTransform();
+        const scale = Math.sqrt(Math.abs(m.a * m.d - m.b * m.c));
+        ctx.shadowColor = effect.color.computed;
+        ctx.shadowBlur = 2 * effect.look.blur * scale;
+        ctx.shadowOffsetX = m.c * effect.look.dy;
+        ctx.shadowOffsetY = m.d * effect.look.dy;
     };
 
     /** Draws shapes in order, each through its transform; a group's or repeat's children inherit its paint */
@@ -446,10 +481,12 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
             const read = new ShapeReader(shape);
             let style: Style;
             let geometry: Geometry | undefined;
+            let effect: ShapeEffect | undefined;
             try {
                 if (shape.kind === 'drawGroup' || shape.kind === 'drawRepeat') read.transform();
                 else geometry = geometryOf(shape, read);
                 style = styleOf(shape, read, inherited);
+                effect = readEffect(shape, read, resolver);
             } catch (error) {
                 if (!(error instanceof Unusable)) throw error;
                 issue({ code: 'SUI-RUN-DRAW', path: shape.path, reason: `${error.message}, so the shape is not drawn` });
@@ -460,6 +497,8 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
             const moved = !isIdentity(matrix);
             ctx.save();
             if (moved) ctx.transform(matrix[0], matrix[1], matrix[2], matrix[3], matrix[4], matrix[5]);
+            // A group's effect is set for its shapes (the canvas has no layer to shadow the group as one); restored below
+            if (effect !== undefined) useEffect(ctx, effect);
             if (geometry !== undefined) drawLeaf(draw, shape, geometry, style);
             else {
                 if (shape.clip !== undefined) clipTo(draw, shape.clip);

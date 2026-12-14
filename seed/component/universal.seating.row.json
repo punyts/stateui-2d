@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -130,
@@ -184,6 +185,90 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.seatb.fill",
+      "description": "A fill of the seatb part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatb.stroke",
+      "description": "A line colour of the seatb part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatc.fill",
+      "description": "A fill of the seatc part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatc.stroke",
+      "description": "A line colour of the seatc part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatd.fill",
+      "description": "A fill of the seatd part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatd.stroke",
+      "description": "A line colour of the seatd part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seate.fill",
+      "description": "A fill of the seate part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seate.stroke",
+      "description": "A line colour of the seate part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatf.fill",
+      "description": "A fill of the seatf part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatf.stroke",
+      "description": "A line colour of the seatf part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatg.fill",
+      "description": "A fill of the seatg part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatg.stroke",
+      "description": "A line colour of the seatg part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seath.fill",
+      "description": "A fill of the seath part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seath.stroke",
+      "description": "A line colour of the seath part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seati.fill",
+      "description": "A fill of the seati part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seati.stroke",
+      "description": "A line colour of the seati part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatj.fill",
+      "description": "A fill of the seatj part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatj.stroke",
+      "description": "A line colour of the seatj part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Seating row: show a row of ten seats in a hall",
@@ -194,7 +279,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:268e07b464251bcf2ccfb431804a203cf84cfad88d6824036587f457318f8e41"
+    "version": "1.3.0",
+    "hash": "sha256:6d11dc12f95be4a68f6972fa58e0bd173417df828a8154cf8a2f255d0323c509"
   }
 }

@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -118,6 +119,34 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.gores.stroke",
+      "description": "A line colour of the gores part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.ropes.stroke",
+      "description": "A line colour of the ropes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.basket.fill",
+      "description": "A fill of the basket part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.basket.stroke",
+      "description": "A line colour of the basket part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Transport hot air balloon: draw a hot air balloon for a scenic flight",
@@ -128,7 +157,7 @@
     "draw cars, trucks, trains, planes and boats"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:62a1fa0e95f2b6b01e2e4afc6ba07c5536d97578be677cbf522161158b85212e"
+    "version": "1.1.0",
+    "hash": "sha256:3e9ed114d6294a70a0425dc6a99b6201c7999874779a70e3b2e99bb438f7f193"
   }
 }

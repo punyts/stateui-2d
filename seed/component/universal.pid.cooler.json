@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -101,6 +102,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.fan.stroke",
+      "description": "A line colour of the fan part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "P&ID cooler: show an air cooler or fin fan",
@@ -111,7 +128,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:66d63e143de90cf16b1bc1251e08896e31aafd43bd97e5bf5a13a5d109405df2"
+    "version": "1.3.0",
+    "hash": "sha256:49de0d25fb0bede4390c8f1bd7e0c4a3098a027c45d2ef39b39b3f700745796f"
   }
 }

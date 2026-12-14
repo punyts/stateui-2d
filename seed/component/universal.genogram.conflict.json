@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -60,
@@ -120,6 +121,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Genogram conflict: show a relationship in conflict in a genogram",
@@ -130,7 +143,7 @@
     "record a family medical history"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:641df5e1ad2fbb7b9270c512e21c6400a2f3a4ee3d83ab44f90e1881c089d28e"
+    "version": "1.3.0",
+    "hash": "sha256:b914dd1ea9e5b3de168e6af73cdfe59844eac15ea62c11087b31b1063e6b3778"
   }
 }

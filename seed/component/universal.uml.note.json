@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -132,6 +133,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.fold.stroke",
+      "description": "A line colour of the fold part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "UML note: add a comment to a UML diagram",
@@ -142,7 +159,7 @@
     "model classes, states or use cases in UML"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:2a8ec66ce0c32434ab459ac3ab8dc29256a4b00824c9639803f8be888d0a95a9"
+    "version": "1.2.0",
+    "hash": "sha256:b8c75f86cad47db9e2fd9c471e7a2833bcf2d3a1c2057fb25f89f6631232ecc7"
   }
 }

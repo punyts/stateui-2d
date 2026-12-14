@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -151,6 +152,38 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.door.fill",
+      "description": "A fill of the door part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.door.stroke",
+      "description": "A line colour of the door part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.flap.fill",
+      "description": "A fill of the flap part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.flap.stroke",
+      "description": "A line colour of the flap part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.pole.stroke",
+      "description": "A line colour of the pole part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Building tent: draw a tent for camping or an outdoor event",
@@ -161,7 +194,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:1cd69114893a1d2ade09df34428efe49c310379dc4d2569212b00407157b7ccd"
+    "version": "1.1.0",
+    "hash": "sha256:bf995f442be9df6f937a26616c97470c0ea748dc6f28626a094364e6d775e9b7"
   }
 }

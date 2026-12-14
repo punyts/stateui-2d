@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -110,6 +111,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Flowchart off-page: continue a flowchart on another page",
@@ -120,7 +133,7 @@
     "map the steps and decisions of a workflow"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:46ed94606fffd02ded195641ad3552b1e808573db5d9ff85f471b0c23e308e74"
+    "version": "1.2.0",
+    "hash": "sha256:095533d7ed288f96c5047e6b2d71004d194487f490b93c1dd58d82e369f2557a"
   }
 }

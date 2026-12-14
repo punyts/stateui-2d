@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -141,6 +142,46 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.windows.fill",
+      "description": "A fill of the windows part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.windows.stroke",
+      "description": "A line colour of the windows part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bell.fill",
+      "description": "A fill of the bell part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bell.stroke",
+      "description": "A line colour of the bell part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pole.stroke",
+      "description": "A line colour of the flag part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pennant.fill",
+      "description": "A fill of the flag part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.flag.children.pennant.stroke",
+      "description": "A line colour of the flag part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Building school: draw a school for education or a campus",
@@ -151,7 +192,7 @@
     "draw houses, offices, shops, schools and landmarks"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:7aa44ec58db19110b71dcb4512ff35416572def6707e40c931085b6ff69f07ff"
+    "version": "1.1.0",
+    "hash": "sha256:3f6948a3b3c8cb9711139a9e293114b2fa0a1a6a2bcf2a36f484d230165eaa51"
   }
 }

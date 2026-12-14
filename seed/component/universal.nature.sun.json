@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -100,6 +101,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.rays.stroke",
+      "description": "A line colour of the rays part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Nature sun: draw a shining sun for good weather",
@@ -110,7 +127,7 @@
     "illustrate the sky, plants or landscape simply"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:242351ded288c8c589af1daed39611f4cea42551a552f5001a38992c30b92f38"
+    "version": "1.1.0",
+    "hash": "sha256:9a754ee00602e9d73907c0ed3ca6e3496b1f2b2151a69266b2f0ec964a325847"
   }
 }

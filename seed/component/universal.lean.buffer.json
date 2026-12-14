@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -101,6 +102,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.stack.stroke",
+      "description": "A line colour of the stack part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Lean safety stock: show a buffer or safety stock",
@@ -111,7 +128,7 @@
     "find waste in a production or service flow"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:2910b1b43f3c3cb40c30e7a91a64601347da915cc979628d8826b3f218fb8d23"
+    "version": "1.3.0",
+    "hash": "sha256:1e0fa6b88e35eef24b0d5805dce2ea1ddec5bb37a74387fe1d53e2248d80bede"
   }
 }

@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -58,
@@ -118,6 +119,34 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.belt.stroke",
+      "description": "A line colour of the belt part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.driven.fill",
+      "description": "A fill of the driven part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.driven.stroke",
+      "description": "A line colour of the driven part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hubs.stroke",
+      "description": "A line colour of the hubs part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Mechanical belt drive: show two pulleys joined by a belt",
@@ -128,7 +157,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:9c3b523a17ad9799e3f25a12d8f113e4aaa7ee00f4083c4876b1ce7f48a4d5e3"
+    "version": "1.2.0",
+    "hash": "sha256:83111e0ea6b9612e0f9fc04872ee55d28a6ea19dd2e8c4a6d8add49179f8f274"
   }
 }

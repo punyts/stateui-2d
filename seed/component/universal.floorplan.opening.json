@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "w": [
             -45,
@@ -83,6 +84,18 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Floor plan opening: show a doorway with no door",
@@ -93,7 +106,7 @@
     "plan furniture and rooms from above"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:f38ff1bd43ee16d3bd90ff2286dad5d8cc7a6704c49b41fe2aa37475986e2d78"
+    "version": "1.2.0",
+    "hash": "sha256:bdcf4652d98640fb50b120afefbc0b5a7b16563dcdc1e2fa6b3fcfcfa607ea2d"
   }
 }

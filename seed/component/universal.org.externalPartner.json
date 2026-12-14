@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -105,6 +106,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.tag.fill",
+      "description": "A fill of the tag part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Organization partner: show an external partner or contractor",
@@ -115,7 +132,7 @@
     "show who reports to whom in a team"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:e9c6c798cdf2f2ca7747f2be7fe82703c1fa6bd1706a249fa85ff789d6e48559"
+    "version": "1.2.0",
+    "hash": "sha256:dc836561a97471a6693d9e8594e1b4170588c96e7bc6a8a528eaa56e9baa02e2"
   }
 }

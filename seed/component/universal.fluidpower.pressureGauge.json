@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "s": [
             0,
@@ -97,6 +98,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.needle.stroke",
+      "description": "A line colour of the needle part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.port.stroke",
+      "description": "A line colour of the port part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Fluid power pressure gauge: show a gauge that reads the pressure",
@@ -107,7 +128,7 @@
     "show the pumps, cylinders and valves of a machine"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:3a6dba5089ee829fe97b9f05f04f7d68040552c6aa311ec3829e9f95b0f473e9"
+    "version": "1.2.0",
+    "hash": "sha256:2e9e5069247d5138b08999255afdd1c8027f13e763b200586a665ef996725599"
   }
 }

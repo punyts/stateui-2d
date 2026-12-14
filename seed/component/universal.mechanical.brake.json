@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -109,6 +110,30 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.shoes.stroke",
+      "description": "A line colour of the shoes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hub.fill",
+      "description": "A fill of the hub part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.hub.stroke",
+      "description": "A line colour of the hub part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Mechanical brake: show a drum brake with its shoes",
@@ -119,7 +144,7 @@
     "sketch gears, springs, bearings and fasteners"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:4a40b36865f1aa4e805ade93e698f245005d0eba472a311aef5ede9c866de48e"
+    "version": "1.2.0",
+    "hash": "sha256:f62f34245d5ec4d90a44aabb42d460495f596444ce14b9809e73145a8b52ee33"
   }
 }

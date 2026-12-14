@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -166,6 +167,46 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.greens.children.left.children.blade.fill",
+      "description": "A fill of the greens part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.greens.children.left.children.blade.stroke",
+      "description": "A line colour of the greens part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.greens.children.middle.children.blade.fill",
+      "description": "A fill of the greens part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.greens.children.middle.children.blade.stroke",
+      "description": "A line colour of the greens part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.greens.children.right.children.blade.fill",
+      "description": "A fill of the greens part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.greens.children.right.children.blade.stroke",
+      "description": "A line colour of the greens part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.lines.stroke",
+      "description": "A line colour of the lines part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Food carrot: draw a carrot for vegetables or a harvest",
@@ -176,7 +217,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:f30aad4620284adbb1bb7d078c271489037d02890dbc90cb354a6ffb8f8aac0e"
+    "version": "1.2.0",
+    "hash": "sha256:06491c23b7b6ca5113db64896a433bed518ab4c88daa492f5c7b97946f670821"
   }
 }

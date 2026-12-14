@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -132,6 +133,46 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.head.stroke",
+      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bulb.children.glass.fill",
+      "description": "A fill of the bulb part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bulb.children.glass.stroke",
+      "description": "A line colour of the bulb part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bulb.children.cap.fill",
+      "description": "A fill of the bulb part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bulb.children.cap.stroke",
+      "description": "A line colour of the bulb part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.rays.stroke",
+      "description": "A line colour of the rays part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "People person with an idea: draw a person with a lightbulb idea",
@@ -142,7 +183,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:5336598efd585b2ab77d2774db9cc78d6461a668d7997ca3f08e6db08615fcd2"
+    "version": "1.1.0",
+    "hash": "sha256:9757f4532c7a84665d5bdb2073822a043cee8c6a496f9ba6826486a9b0844fc0"
   }
 }

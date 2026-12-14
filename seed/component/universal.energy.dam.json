@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -131,6 +132,42 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.water.fill",
+      "description": "A fill of the water part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.water.stroke",
+      "description": "A line colour of the water part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.gate.fill",
+      "description": "A fill of the gate part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.gate.stroke",
+      "description": "A line colour of the gate part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.river.fill",
+      "description": "A fill of the river part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.river.stroke",
+      "description": "A line colour of the river part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Energy dam: show a hydroelectric dam holding back water",
@@ -141,7 +178,7 @@
     "illustrate renewable energy and recycling"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:08a150f1c407c129e47c137fbafcdf757ab1d0dca900716a527ba3b0b28df638"
+    "version": "1.1.0",
+    "hash": "sha256:63709df13dae4b5a6ccf8871bace238ae7074d755ae79e44bf397059eb2a80f0"
   }
 }

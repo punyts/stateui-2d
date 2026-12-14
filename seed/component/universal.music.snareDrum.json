@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -190,6 +191,66 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.outline.children.shell.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.shell.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.rim.children.top.stroke",
+      "description": "A line colour of the rim part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.lacing.stroke",
+      "description": "A line colour of the lacing part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.sticks.children.left.children.stick.fill",
+      "description": "A fill of the sticks part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.sticks.children.left.children.stick.stroke",
+      "description": "A line colour of the sticks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.sticks.children.left.children.tip.fill",
+      "description": "A fill of the sticks part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.sticks.children.left.children.tip.stroke",
+      "description": "A line colour of the sticks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.sticks.children.right.children.stick.fill",
+      "description": "A fill of the sticks part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.sticks.children.right.children.stick.stroke",
+      "description": "A line colour of the sticks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.sticks.children.right.children.tip.fill",
+      "description": "A fill of the sticks part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.sticks.children.right.children.tip.stroke",
+      "description": "A line colour of the sticks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Music drum: draw a drum and sticks for rhythm or a beat",
@@ -200,7 +261,7 @@
     "illustrate a concert, a playlist or a film night"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:8a0c26682ec2ef5c8ea39a14a577acefc5be6c7cf73a1e4839a090f53edbe365"
+    "version": "1.1.0",
+    "hash": "sha256:b302b3e7ed22daeb6e00dc21d510838a24d598970f306bde459f4ee523522532"
   }
 }

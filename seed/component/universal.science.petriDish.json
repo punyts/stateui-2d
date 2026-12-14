@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -151,6 +152,62 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.rim.stroke",
+      "description": "A line colour of the rim part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.agar.fill",
+      "description": "A fill of the agar part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.agar.stroke",
+      "description": "A line colour of the agar part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.one.fill",
+      "description": "A fill of the colonies part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.colonies.children.one.stroke",
+      "description": "A line colour of the colonies part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.two.fill",
+      "description": "A fill of the colonies part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.colonies.children.two.stroke",
+      "description": "A line colour of the colonies part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.three.fill",
+      "description": "A fill of the colonies part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.colonies.children.three.stroke",
+      "description": "A line colour of the colonies part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.colonies.children.four.fill",
+      "description": "A fill of the colonies part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.colonies.children.four.stroke",
+      "description": "A line colour of the colonies part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Science petri dish: show a petri dish growing cultures",
@@ -161,7 +218,7 @@
     "draw lab glassware, instruments and models"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:ef8cc7cc7b61cffecb62b644c4c2bf227ca0b12eda1fc0320ee6015eb00223e5"
+    "version": "1.1.0",
+    "hash": "sha256:d94ae773cdaaf1dae0b7b62295a52799efb6bb00e5c3d22c132d49d480aed53d"
   }
 }

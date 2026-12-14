@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -103,6 +104,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.count.fill",
+      "description": "A fill of the count part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Statechart tokens: show a count of tokens in a place",
@@ -113,7 +130,7 @@
     "model concurrent behaviour with a Petri net"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:e97ee279b0238960f93b231fdee1761bb143f3c24918be1674a6c1fddeacc42e"
+    "version": "1.2.0",
+    "hash": "sha256:c7bada4ebb5a54c1e0c7ffd0ed776e7d6c9467ef4050d1a4f16e9635990324a4"
   }
 }

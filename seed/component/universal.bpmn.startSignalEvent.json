@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -113,6 +114,22 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.marker.stroke",
+      "description": "A line colour of the marker part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "BPMN start signal event: a broadcast signal is raised or heard",
@@ -123,7 +140,7 @@
     "document an approval or claims process"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:879f3c60538c2bc05dd34d533a1433f973ec1d2911c221e9ec091073bfaf25cf"
+    "version": "1.3.0",
+    "hash": "sha256:3f702985b8216b9d219862d4bb710e59d6f768a36209bdb985675e0199d67679"
   }
 }

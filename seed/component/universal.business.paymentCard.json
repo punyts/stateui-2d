@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -305,6 +306,98 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
+      "path": "children.body.children.chip.children.pad.fill",
+      "description": "A fill of the chip part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.chip.children.pad.stroke",
+      "description": "A line colour of the chip part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.chip.children.contacts.stroke",
+      "description": "A line colour of the chip part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.number.children.da.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.db.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.dc.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.dd.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.de.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.df.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.dg.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.dh.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.di.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.dj.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.dk.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.dl.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.dm.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.dn.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.do.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.number.children.dp.fill",
+      "description": "A fill of the number part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.waves.stroke",
+      "description": "A line colour of the waves part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
       "path": "children.body.children.texts.children.name._text",
       "description": "The text on the cardholder name; empty shows none"
     },
@@ -321,7 +414,7 @@
     "draw finance clip art for a slide or report"
   ],
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:bc84499a8aa3c6bed9e697b006aa2884700457ee737beebb4fe92094210f7a9c"
+    "version": "1.1.0",
+    "hash": "sha256:15f97edfc7ac00d7c63e3073197ff0d6910c463d7b1f212bdffbdfa72824bf85"
   }
 }

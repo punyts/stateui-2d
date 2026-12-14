@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -130,6 +131,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.fold.fill",
+      "description": "A fill of the fold part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.fold.stroke",
+      "description": "A line colour of the fold part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Planning idea: put an idea on a sticky note",
@@ -140,7 +161,7 @@
     "plan a strategy, journey or roadmap"
   ],
   "@version": {
-    "version": "1.0.1",
-    "hash": "sha256:d407834a626d9c02e5237f2c52b13c8dac9838435f0920e08eef8bf2e862e29d"
+    "version": "1.1.0",
+    "hash": "sha256:cd33f5bfe13d0e6a762456e2c1f275cbae8b41c89272a8d4f5a050349918e544"
   }
 }

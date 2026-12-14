@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -101,6 +102,26 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.lines.stroke",
+      "description": "A line colour of the lines part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.arrow.stroke",
+      "description": "A line colour of the arrow part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Fluid power flow control valve: show a throttle that limits flow",
@@ -111,7 +132,7 @@
     "show the pumps, cylinders and valves of a machine"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:c8baaa15a1880a59bcf06cacbd0f906ff953d39be2fc28ff65e262ae7b55d0f5"
+    "version": "1.2.0",
+    "hash": "sha256:1220a22ea9d956bd4b5c0dd4b8fca794e00ea1e3f3f9e92e9645132c3e27e5c4"
   }
 }

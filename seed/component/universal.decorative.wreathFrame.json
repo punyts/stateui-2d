@@ -12,6 +12,7 @@
       "body": {
         "component": "drawGroup",
         "scale": 1,
+        "shading": "depth",
         "anchors": {
           "n": [
             0,
@@ -639,6 +640,222 @@
     {
       "path": "children.body.children.outline.stroke",
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.left.children.stem.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.outerA.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.outerA.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.innerA.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.innerA.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.outerB.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.outerB.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.innerB.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.innerB.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.outerC.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.outerC.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.innerC.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.innerC.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.outerD.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.outerD.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.innerD.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.innerD.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.outerE.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.outerE.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.innerE.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.innerE.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.left.children.tip.children.leaf.fill",
+      "description": "A fill of the left part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.left.children.tip.children.leaf.stroke",
+      "description": "A line colour of the left part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.stem.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.outerA.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.outerA.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.innerA.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.innerA.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.outerB.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.outerB.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.innerB.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.innerB.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.outerC.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.outerC.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.innerC.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.innerC.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.outerD.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.outerD.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.innerD.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.innerD.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.outerE.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.outerE.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.innerE.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.innerE.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.right.children.tip.children.leaf.fill",
+      "description": "A fill of the right part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.right.children.tip.children.leaf.stroke",
+      "description": "A line colour of the right part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bow.children.loops.fill",
+      "description": "A fill of the bow part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bow.children.loops.stroke",
+      "description": "A line colour of the bow part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bow.children.tails.stroke",
+      "description": "A line colour of the bow part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bow.children.knot.fill",
+      "description": "A fill of the bow part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bow.children.knot.stroke",
+      "description": "A line colour of the bow part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
   "summary": "Decorative wreath: frame a name or an award in a wreath",
@@ -649,7 +866,7 @@
     "add frames, ribbons, crowns and ornaments"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:8878ed2e3231c16327b032f056da790ece7acc3248de2a9fd66cf3706b844edd"
+    "version": "1.2.0",
+    "hash": "sha256:5adbea68f1a0fe5e5d845b99ebdbc602b4c827d3804e09593d57e3d9419445da"
   }
 }
