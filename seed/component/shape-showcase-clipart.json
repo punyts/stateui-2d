@@ -97,7 +97,46 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -352,7 +391,46 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -1818,7 +1896,46 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -3470,7 +3587,46 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -4958,7 +5114,46 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -6424,7 +6619,46 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -7766,7 +8000,46 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.objects.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.nature.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.transport.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.buildings.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.food.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.games.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },

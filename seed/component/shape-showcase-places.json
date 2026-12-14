@@ -97,7 +97,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.floorplan.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.seating.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.org.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.genogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.lean.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.thinking.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.safety.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -374,7 +418,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.floorplan.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.seating.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.org.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.genogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.lean.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.thinking.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.safety.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -2341,7 +2429,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.floorplan.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.seating.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.org.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.genogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.lean.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.thinking.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.safety.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -3626,7 +3758,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.floorplan.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.seating.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.org.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.genogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.lean.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.thinking.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.safety.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -4353,7 +4529,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.floorplan.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.seating.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.org.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.genogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.lean.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.thinking.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.safety.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -6258,7 +6478,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.floorplan.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.seating.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.org.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.genogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.lean.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.thinking.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.safety.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -7853,7 +8117,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.floorplan.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.seating.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.org.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.genogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.lean.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.thinking.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.safety.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -9758,7 +10066,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.floorplan.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.seating.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.org.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.genogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.lean.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.thinking.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.safety.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },

@@ -97,7 +97,36 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.electrical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.electronics.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.logic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.network.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -308,7 +337,36 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.electrical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.electronics.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.logic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.network.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -2508,7 +2566,36 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.electrical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.electronics.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.logic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.network.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -3840,7 +3927,36 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.electrical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.electronics.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.logic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.network.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -4800,7 +4916,36 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.electrical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.electronics.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.logic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.network.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },

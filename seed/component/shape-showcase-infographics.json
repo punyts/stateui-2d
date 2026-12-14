@@ -97,7 +97,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.infographic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.pictogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.decorative.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.science.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.medical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.devices.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.energy.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -374,7 +418,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.infographic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.pictogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.decorative.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.science.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.medical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.devices.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.energy.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -2041,7 +2129,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.infographic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.pictogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.decorative.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.science.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.medical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.devices.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.energy.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -3190,7 +3322,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.infographic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.pictogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.decorative.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.science.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.medical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.devices.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.energy.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -4103,7 +4279,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.infographic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.pictogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.decorative.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.science.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.medical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.devices.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.energy.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -5016,7 +5236,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.infographic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.pictogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.decorative.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.science.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.medical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.devices.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.energy.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -6374,7 +6638,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.infographic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.pictogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.decorative.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.science.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.medical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.devices.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.energy.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -7608,7 +7916,51 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.infographic.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.pictogram.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.decorative.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.science.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.medical.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.devices.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.energy.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },

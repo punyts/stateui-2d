@@ -97,7 +97,41 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.layouts.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.people.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.business.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.office.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.education.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -330,7 +364,41 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.layouts.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.people.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.business.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.office.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.education.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -1643,7 +1711,41 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.layouts.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.people.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.business.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.office.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.education.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -2692,7 +2794,41 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.layouts.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.people.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.business.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.office.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.education.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -3664,7 +3800,41 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.layouts.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.people.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.business.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.office.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.education.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
@@ -4499,7 +4669,41 @@
                     "_label": "Glow"
                   }
                 },
-                "value": "none"
+                "value": "none",
+                "on": {
+                  "change": [
+                    {
+                      "command": "set",
+                      "target": "$.screens.home.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.layouts.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.people.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.business.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.office.children.header.children.effect.value",
+                      "from": ".value"
+                    },
+                    {
+                      "command": "set",
+                      "target": "$.screens.education.children.header.children.effect.value",
+                      "from": ".value"
+                    }
+                  ]
+                }
               }
             }
           },
