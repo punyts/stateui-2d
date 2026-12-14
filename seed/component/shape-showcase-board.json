@@ -40523,7 +40523,7 @@
                         "_label": "Vivid"
                       }
                     },
-                    "value": "{{ $.theme.active.theme ?? 'shape-showcase-mono' }}",
+                    "value": "{{ $.theme.active.theme }}",
                     "on": {
                       "change": [
                         {
@@ -40683,7 +40683,7 @@
                     "_label": "Vivid"
                   }
                 },
-                "value": "{{ $.theme.active.theme ?? 'shape-showcase-mono' }}",
+                "value": "{{ $.theme.active.theme }}",
                 "on": {
                   "change": [
                     {

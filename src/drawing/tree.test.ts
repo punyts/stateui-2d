@@ -1,3 +1,4 @@
+import { createStore } from '@punyts/state';
 import type { JsonObject, JsonValue } from '@punyts/stateui-app/core';
 import { describe, expect, it } from 'vitest';
 import { SHAPE_KINDS, SHAPE_PROPERTIES, isShapeAttr, isShapeKind, locateShape, readShapeTree, shapeAttrs, shapeProperties } from './tree.js';
@@ -159,6 +160,38 @@ describe('readShapeTree with the declared properties', () => {
         // Assert
         expect(shapes[0]?.properties).toEqual({ cy: 5, r: 3, cx: 40 });
         expect(without[0]?.properties).toEqual({ cy: 5, r: 3 });
+    });
+
+    it('should read only the aliases through the store when given them, a linked map with everything below it, as a full read does', () => {
+        // Arrange
+        const store = createStore<any>({
+            pick: { effect: 'glow', fill: 'red', inner: { lamp: { component: 'circle', r: 2 } } },
+            app: { children: { map: { children: {
+                lamp: { component: 'circle', cx: 1, r: 3 },
+                group: { component: 'drawGroup', x: 4, children: { dot: { component: 'rect', width: 2 } } },
+                linkedGroup: { component: 'drawGroup' }
+            } } } }
+        });
+        store.link(`${ROOT}.lamp.effect`, '$.pick.effect');
+        store.link(`${ROOT}.lamp.fill`, '$.pick.fill');
+        store.link(`${ROOT}.group.children.dot.effect`, '$.pick.effect');
+        store.link(`${ROOT}.linkedGroup.children`, '$.pick.inner');
+        const reads: string[] = [];
+        const read = (path: string): JsonValue | undefined => {
+            reads.push(path);
+            return store.get<JsonValue | undefined>(path) ?? undefined;
+        };
+
+        // Act
+        const fast = readShapeTree(store.peek(ROOT), ROOT, { read, properties: shapeProperties, aliases: store.aliases(ROOT) });
+        const fastReads = reads.splice(0);
+        const full = readShapeTree(store.get(ROOT), ROOT, { read, properties: shapeProperties });
+
+        // Assert
+        expect(JSON.parse(JSON.stringify(fast.shapes))).toEqual(JSON.parse(JSON.stringify(full.shapes)));
+        expect(fast.shapes[0]?.properties).toEqual({ cx: 1, r: 3, fill: 'red', effect: 'glow' });
+        expect(fast.shapes[2]?.children.map((shape) => shape.properties)).toEqual([{ r: 2 }]);
+        expect(fastReads.length).toBeLessThan(reads.length / 4);
     });
 
     it('should list the shared and own properties of each kind, never a node slot', () => {

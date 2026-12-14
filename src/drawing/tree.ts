@@ -69,6 +69,13 @@ export interface ReadShapeTreeOptions {
      * lacks is read through `read`, and kept when it has a value
      */
     properties?(kind: ShapeKind): readonly string[];
+    /**
+     * The aliases at or below the children map (the store's `aliases`). With it and `read`, `children` is the map as the
+     * store holds it (`peek`): a property, children map or slot that is an alias is read through `read` (everything
+     * below a read map or slot too), and every other value is taken from the node object as it is. Without it every
+     * property is read through `read`, which costs a store lookup per property of every shape
+     */
+    aliases?: readonly string[];
 }
 
 /** The properties of the shared partials (stateui-components' `src/shared/shape/`) every 2D shape merges in, and the shared `hidden` */
@@ -159,27 +166,43 @@ const isObject = (value: unknown): value is JsonObject => typeof value === 'obje
 
 class TreeReader {
     readonly unknown: UnknownShape[] = [];
+    /** The linked names of each node path, from `aliases`; undefined when every property is read through `read` */
+    private readonly linked: Map<string, Set<string>> | undefined;
 
-    constructor(private readonly options: ReadShapeTreeOptions) {}
+    constructor(private readonly options: ReadShapeTreeOptions) {
+        if (options.aliases === undefined || options.read === undefined) return;
+        this.linked = new Map();
+        for (const alias of options.aliases) {
+            const dot = alias.lastIndexOf('.');
+            const owner = alias.slice(0, dot);
+            let names = this.linked.get(owner);
+            if (names === undefined) this.linked.set(owner, (names = new Set()));
+            names.add(alias.slice(dot + 1));
+        }
+    }
 
-    /** The shapes of a `children` map at `path` (the map's own path), in the map's order */
-    readChildren(map: JsonValue | undefined, path: string): ShapeTree[] {
+    /**
+     * The shapes of a `children` map at `path` (the map's own path), in the map's order; `stored` when the map is the
+     * store's own object (`peek`), whose links `aliases` lists, rather than one read through `read`
+     */
+    readChildren(map: JsonValue | undefined, path: string, stored = true): ShapeTree[] {
         if (!isObject(map)) return [];
         const shapes: ShapeTree[] = [];
         for (const [key, value] of Object.entries(map)) {
-            const shape = this.readShape(value, key, `${path}.${key}`);
+            const shape = this.readShape(value, key, `${path}.${key}`, stored);
             if (shape !== undefined) shapes.push(shape);
         }
         return shapes;
     }
 
-    readShape(value: JsonValue | undefined, key: string, path: string): ShapeTree | undefined {
+    readShape(value: JsonValue | undefined, key: string, path: string, stored = true): ShapeTree | undefined {
         if (value === undefined || value === null) return undefined;
         const component = isObject(value) && typeof value.component === 'string' ? value.component : '';
         if (!isObject(value) || !isShapeKind(component)) {
             this.unknown.push({ path, component });
             return undefined;
         }
+        if (this.linked !== undefined && stored) return this.readStored(value, component, key, path);
         const slots = NODE_SLOTS[component] ?? [];
         const properties: Record<string, JsonValue> = {};
         for (const [name, raw] of Object.entries(value)) {
@@ -208,10 +231,54 @@ class TreeReader {
             key,
             path,
             properties,
-            children: component === 'drawGroup' ? this.readChildren(value.children, `${path}.children`) : []
+            children: component === 'drawGroup' ? this.readChildren(value.children, `${path}.children`, false) : []
         };
         for (const slot of slots) {
-            const node = this.readShape(value[slot], slot, `${path}.${slot}`);
+            const node = this.readShape(value[slot], slot, `${path}.${slot}`, false);
+            if (node === undefined) continue;
+            if (slot === 'row') shape.row = node;
+            else shape.clip = node;
+        }
+        return shape;
+    }
+
+    /**
+     * A shape whose node object is the store's own: its values are taken as they are, and only the names `aliases`
+     * lists for its path are read through `read` (a linked children map or slot with everything below it)
+     */
+    private readStored(value: JsonObject, component: ShapeKind, key: string, path: string): ShapeTree {
+        const read = this.options.read!;
+        const names = this.linked!.get(path);
+        const slots = NODE_SLOTS[component] ?? [];
+        const properties: Record<string, JsonValue> = {};
+        for (const [name, raw] of Object.entries(value)) {
+            if (RESERVED.has(name) || name.startsWith(LINK_PREFIX) || slots.includes(name)) continue;
+            const linked = names?.has(name) === true ? read(`${path}.${name}`) : undefined;
+            properties[name] = linked === undefined ? raw : linked;
+        }
+        // A linked property the node object lacks: one it declares, or one with a `<-` key, is read from its target
+        if (names !== undefined) {
+            const declared = this.options.properties?.(component) ?? [];
+            for (const name of names) {
+                if (Object.hasOwn(properties, name) || RESERVED.has(name) || slots.includes(name)) continue;
+                if (!declared.includes(name) && !Object.hasOwn(value, `${LINK_PREFIX}${name}`)) continue;
+                const linked = read(`${path}.${name}`);
+                if (linked !== undefined) properties[name] = linked;
+            }
+        }
+        const childrenPath = `${path}.children`;
+        const shape: { -readonly [K in keyof ShapeTree]: ShapeTree[K] } = {
+            kind: component,
+            key,
+            path,
+            properties,
+            children: component !== 'drawGroup' ? []
+                : names?.has('children') === true ? this.readChildren(read(childrenPath), childrenPath, false)
+                : this.readChildren(value.children, childrenPath)
+        };
+        for (const slot of slots) {
+            const slotPath = `${path}.${slot}`;
+            const node = names?.has(slot) === true ? this.readShape(read(slotPath), slot, slotPath, false) : this.readShape(value[slot], slot, slotPath);
             if (node === undefined) continue;
             if (slot === 'row') shape.row = node;
             else shape.clip = node;
