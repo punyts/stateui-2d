@@ -40523,16 +40523,7 @@
                         "_label": "Vivid"
                       }
                     },
-                    "value": "{{ $.theme.active.theme }}",
-                    "on": {
-                      "change": [
-                        {
-                          "command": "set",
-                          "target": "$.theme.active.theme",
-                          "from": ".value"
-                        }
-                      ]
-                    }
+                    "<-value": "$.theme.active.theme"
                   },
                   "effect": {
                     "component": "segmented",
@@ -40683,16 +40674,7 @@
                     "_label": "Vivid"
                   }
                 },
-                "value": "{{ $.theme.active.theme }}",
-                "on": {
-                  "change": [
-                    {
-                      "command": "set",
-                      "target": "$.theme.active.theme",
-                      "from": ".value"
-                    }
-                  ]
-                }
+                "<-value": "$.theme.active.theme"
               },
               "back": {
                 "component": "link",
