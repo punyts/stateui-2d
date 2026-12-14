@@ -34,10 +34,10 @@
         "children": {
           "cuff": {
             "component": "rect",
-            "x": -41,
-            "y": -12,
+            "x": -42,
+            "y": -11,
             "width": 10,
-            "height": 30,
+            "height": 28,
             "radius": 2,
             "fill": "{diagram.actor.fill2}",
             "stroke": "{diagram.actor.stroke2}",
@@ -46,33 +46,17 @@
             "ownStroke": "#991b1b"
           },
           "outline": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": 0,
-            "children": {
-              "hand": {
-                "component": "path",
-                "d": "M -31 -9 C -25 -13 -17 -13 -9 -11.5 L 35 -11.5 A 4.5 4.5 0 0 1 35 -2.5 L 3 -2.5 A 3.6 3.6 0 0 1 3 4.7 A 3.6 3.6 0 0 1 3 11.9 A 3.6 3.6 0 0 1 1 19 C -9 21 -21 21 -31 16 Z",
-                "fill": "{diagram.actor.fill}",
-                "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5,
-                "ownFill": "#c68642",
-                "ownStroke": "#87562a"
-              },
-              "thumb": {
-                "component": "path",
-                "d": "M -22 -6 C -15 -9 -7 -8 -1 -5.5 A 3 3 0 0 1 -2 0.5 C -9 0.5 -16 0 -22 -1 Z",
-                "fill": "{diagram.actor.fill}",
-                "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5,
-                "ownFill": "#c68642",
-                "ownStroke": "#87562a"
-              }
-            }
+            "component": "path",
+            "d": "M -32 -8 C -26 -13 -18 -14 -10 -13 L 30 -13 C 35 -13 37 -10 37 -7.5 C 37 -5 35 -2 30 -2 L 3 -2 C 9.4 -2 11 0.31000000000000005 11 1.85 C 11 4.16 8.6 5.7 3 5.7 C 9.4 5.7 11 8.01 11 9.55 C 11 11.86 8.6 13.4 3 13.4 C 9.4 13.4 11 15.71 11 17.25 C 11 19.560000000000002 8.6 21.1 1 21.1 C -8 23 -22 22 -32 15 Z",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#c68642",
+            "ownStroke": "#87562a"
           },
           "folds": {
             "component": "path",
-            "d": "M -6 4.7 L 3 4.7 M -6 11.9 L 3 11.9",
+            "d": "M -3 5.7 L 11 5.7 M -3 13.4 L 11 13.4 M -22 -3 C -12 -6 -2 -5 3 -2",
             "fill": "transparent",
             "stroke": "{diagram.actor.stroke3}",
             "strokeWidth": 1.5,
@@ -141,22 +125,6 @@
       "description": "A line colour of the cuff part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
-      "path": "children.body.children.outline.children.hand.fill",
-      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.outline.children.hand.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.thumb.fill",
-      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.outline.children.thumb.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
       "path": "children.body.children.folds.stroke",
       "description": "A line colour of the folds part: a theme colour such as {color.accent.base} or a literal colour"
     },
@@ -173,19 +141,11 @@
       "description": "The own line colour of the cuff part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.outline.children.hand.ownFill",
+      "path": "children.body.children.outline.ownFill",
       "description": "The own fill of the outline, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.outline.children.hand.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.thumb.ownFill",
-      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.thumb.ownStroke",
+      "path": "children.body.children.outline.ownStroke",
       "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
     },
     {
@@ -213,7 +173,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "2.0.0",
-    "hash": "sha256:66c376d71484121cc970c6e10e5a3912a568c80e777a8f45f3cf41072ef361a6"
+    "version": "3.0.0",
+    "hash": "sha256:269523196058a6d5371a1bd2f4ba180ef086beff184a264bd2b53f7d149935d4"
   }
 }

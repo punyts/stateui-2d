@@ -53,7 +53,7 @@
               "right": {
                 "component": "rect",
                 "x": 32,
-                "y": -12,
+                "y": -13,
                 "width": 10,
                 "height": 26,
                 "radius": 2,
@@ -66,12 +66,8 @@
             }
           },
           "under": {
-            "component": "rect",
-            "x": -8,
-            "y": -12,
-            "width": 41,
-            "height": 24,
-            "radius": 7,
+            "component": "path",
+            "d": "M 32 -13 C 20 -14 6 -13 -4 -10 C -8 -9 -10 -6 -10 -2 L -10 12 L 32 12 Z",
             "fill": "{diagram.actor.fill2}",
             "stroke": "{diagram.actor.stroke2}",
             "strokeWidth": 1.5,
@@ -80,7 +76,7 @@
           },
           "outline": {
             "component": "path",
-            "d": "M -32 -5 C -20 -7 -8 -8 2 -8 L 10 -8 A 3.125 3.125 0 0 1 10 -1.75 A 3.125 3.125 0 0 1 10 4.5 A 3.125 3.125 0 0 1 10 10.75 A 3.125 3.125 0 0 1 8.5 17 C -6 18 -20 18 -32 16 Z",
+            "d": "M -32 -5 C -22 -7 -10 -8 0 -8 L 6 -8 C 10.4 -8 11.5 -6.125 11.5 -4.875 C 11.5 -3 9.85 -1.75 6 -1.75 C 10.4 -1.75 11.5 0.125 11.5 1.375 C 11.5 3.25 9.85 4.5 6 4.5 C 10.4 4.5 11.5 6.375 11.5 7.625 C 11.5 9.5 9.85 10.75 6 10.75 C 10.4 10.75 11.5 12.625 11.5 13.875 C 11.5 15.75 9.85 17 4 17 C -6 19 -20 18 -32 16 Z",
             "fill": "{diagram.actor.fill}",
             "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5,
@@ -89,7 +85,7 @@
           },
           "grip": {
             "component": "path",
-            "d": "M 15 -12 C 8 -13 0 -12.5 -6 -10.5 A 2.6 2.6 0 0 0 -5 -5.3 C 1 -6 8 -6.2 15 -6.2 Z",
+            "d": "M 20 -13 C 12 -14 2 -13 -4 -11 C -8 -10 -8 -5 -4 -5 C 4 -6 12 -6.5 20 -6.5 Z",
             "fill": "{diagram.actor.fill2}",
             "stroke": "{diagram.actor.stroke2}",
             "strokeWidth": 1.5,
@@ -98,7 +94,7 @@
           },
           "fingers": {
             "component": "path",
-            "d": "M 2 -1.75 L 10 -1.75 M 2 4.5 L 10 4.5 M 2 10.75 L 10 10.75",
+            "d": "M 0 -1.75 L 11.5 -1.75 M 0 4.5 L 11.5 4.5 M 0 10.75 L 11.5 10.75",
             "fill": "transparent",
             "stroke": "{diagram.actor.stroke3}",
             "strokeWidth": 1.5,
@@ -263,7 +259,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "2.0.0",
-    "hash": "sha256:4be2dadef2b6460031e49f17042ded86fa00db390190affd4524fb24a518e594"
+    "version": "3.0.0",
+    "hash": "sha256:609008bf536636d4a951a568a67de7847ee35bd282207b6d761dd59d6b6828da"
   }
 }
