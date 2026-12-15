@@ -1,0 +1,304 @@
+{
+  "@part": {
+    "id": "7531d57e-6ffd-52b6-8be5-ec88e48b5a05",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -47
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            47
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "dome": {
+            "component": "path",
+            "d": "M 13 -35.97 C 13 -24.63 -12.58 -18.68 -12.58 -1.65 C -12.58 4.04 -9.75 9.97 -6.92 9.97 L 32.84 9.97 C 35.67 9.97 38.53 4.04 38.53 -1.65 C 38.53 -18.68 13 -24.63 13 -35.97 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f59e0b",
+            "ownStroke": "#b45309"
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "hall": {
+                "component": "path",
+                "d": "M 44.2 40.7 C 44.2 43.82 43.45 46.37 38.53 46.37 L -12.61 46.37 C -17.52 46.37 -18.2 43.82 -18.2 40.7 L -18.2 12.29 C -18.2 9.17 -17.52 7.37 -12.58 7.37 L 38.53 7.37 C 43.45 7.37 44.2 9.17 44.2 12.29 L 44.2 40.7 Z",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#fde68a",
+                "ownStroke": "#b45309"
+              },
+              "base": {
+                "component": "path",
+                "d": "M 13 41.17 C 13 44.03 10.66 46.37 7.8 46.37 L -39 46.37 C -41.86 46.37 -44.2 44.03 -44.2 41.17 L -44.2 38.57 C -44.2 35.71 -41.86 33.37 -39 33.37 L 7.8 33.37 C 10.66 33.37 13 35.71 13 38.57 L 13 41.17 Z",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#fde68a",
+                "ownStroke": "#b45309"
+              },
+              "minaret": {
+                "component": "path",
+                "d": "M -23.4 41.17 C -23.4 44.03 -25.74 46.37 -28.6 46.37 L -33.8 46.37 C -36.66 46.37 -39 44.03 -39 41.17 L -39 -26.43 C -39 -29.29 -36.66 -31.63 -33.8 -31.63 L -28.6 -31.63 C -25.74 -31.63 -23.4 -29.29 -23.4 -26.43 L -23.4 41.17 Z",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#fde68a",
+                "ownStroke": "#b45309"
+              }
+            }
+          },
+          "trim": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "cap": {
+                "component": "path",
+                "d": "M -31.2 -46.37 C -31.2 -41.61 -38.58 -38.8 -38.58 -31.63 C -38.58 -29.24 -37.75 -26.43 -36.95 -26.43 L -25.51 -26.43 C -24.67 -26.43 -23.87 -29.24 -23.87 -31.63 C -23.87 -38.8 -31.2 -41.61 -31.2 -46.37 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f59e0b",
+                "ownStroke": "#b45309"
+              },
+              "bands": {
+                "component": "path",
+                "d": "M -20.8 -16.03 C -20.8 -14.6 -21.97 -13.43 -23.4 -13.43 L -39 -13.43 C -40.43 -13.43 -41.6 -14.6 -41.6 -16.03 S -40.43 -18.63 -39 -18.63 L -23.4 -18.63 C -21.97 -18.63 -20.8 -17.46 -20.8 -16.03 Z M -20.8 -26.43 C -20.8 -25 -21.97 -23.83 -23.4 -23.83 L -39 -23.83 C -40.43 -23.83 -41.6 -25 -41.6 -26.43 S -40.43 -29.03 -39 -29.03 L -23.4 -29.03 C -21.97 -29.03 -20.8 -27.86 -20.8 -26.43 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#fbbf24",
+                "ownStroke": "#b45309"
+              }
+            }
+          },
+          "doors": {
+            "component": "path",
+            "d": "M 20.8 28.17 C 20.8 20.37 15.86 15.17 13 15.17 S 5.2 20.37 5.2 28.17 L 5.2 46.37 L 20.8 46.37 L 20.8 28.17 Z M 0 34.23 C 0 29.03 -3.28 25.57 -5.2 25.57 S -10.4 29.03 -10.4 34.23 L -10.4 46.37 L 0 46.37 L 0 34.23 Z M 36.4 34.23 C 36.4 29.03 33.12 25.57 31.2 25.57 S 26 29.03 26 34.23 L 26 46.37 L 36.4 46.37 L 36.4 34.23 Z",
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#92400e",
+            "ownStroke": "#78350f"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Mosque",
+        "x": 0,
+        "y": 59,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 94; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.dome.fill",
+      "description": "A fill of the dome part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.dome.stroke",
+      "description": "A line colour of the dome part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.hall.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.hall.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.base.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.base.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.minaret.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.minaret.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.trim.children.cap.fill",
+      "description": "A fill of the trim part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.trim.children.cap.stroke",
+      "description": "A line colour of the trim part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.trim.children.bands.fill",
+      "description": "A fill of the trim part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.trim.children.bands.stroke",
+      "description": "A line colour of the trim part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.doors.fill",
+      "description": "A fill of the doors part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.doors.stroke",
+      "description": "A line colour of the doors part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.dome.ownFill",
+      "description": "The own fill of the dome part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.dome.ownStroke",
+      "description": "The own line colour of the dome part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.hall.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.hall.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.base.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.base.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.minaret.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.minaret.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.trim.children.cap.ownFill",
+      "description": "The own fill of the trim part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.trim.children.cap.ownStroke",
+      "description": "The own line colour of the trim part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.trim.children.bands.ownFill",
+      "description": "The own fill of the trim part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.trim.children.bands.ownStroke",
+      "description": "The own line colour of the trim part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.doors.ownFill",
+      "description": "The own fill of the doors part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.doors.ownStroke",
+      "description": "The own line colour of the doors part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Building mosque: draw a mosque for worship or a city landmark",
+  "category": "graphics",
+  "purposes": [
+    "Draw a mosque for worship or a city landmark",
+    "mark a place, venue or site on a map or plan",
+    "draw houses, offices, shops, schools and landmarks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:c4d66423804c9e1f27e310b18c3d7b48be719e73f1ebd63e0464598e9795f921"
+  }
+}

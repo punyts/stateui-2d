@@ -18,14 +18,19 @@
       "universal.sports.sportsGoal",
       "universal.sports.tennisRacket",
       "universal.sports.kettlebell",
-      "universal.sports.yogaPose"
+      "universal.sports.yogaPose",
+      "universal.sports.soccerBall",
+      "universal.sports.skier",
+      "universal.sports.golfer",
+      "universal.sports.boxingGlove",
+      "universal.sports.baseballBat"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:f039b2431a521fc983925d121641059dbbc4e08925ca4aff2eedd37e5fb37d35"
+    "version": "1.1.0",
+    "hash": "sha256:47fa0aa366ca54fa6d036379e60ee8f81dcaa33654e37d7dd3bda497314a046c"
   }
 }

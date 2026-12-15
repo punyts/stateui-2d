@@ -20,14 +20,19 @@
       "universal.decorative.crown",
       "universal.decorative.shield",
       "universal.decorative.badgeStar",
-      "universal.decorative.wreathFrame"
+      "universal.decorative.wreathFrame",
+      "universal.decorative.bunting",
+      "universal.decorative.giftBow",
+      "universal.decorative.starburst",
+      "universal.decorative.cartouche",
+      "universal.decorative.sunburst"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:e205c252ea67194eedcfc552b85f0651bea43626f2bd519a12f41476f1ac8929"
+    "version": "1.1.0",
+    "hash": "sha256:e482840cc80e949217407b425cc7aa3c0a80f354606ed39f241dc93f523856ab"
   }
 }

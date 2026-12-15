@@ -20,6 +20,8 @@
       "universal.pid.checkValve",
       "universal.pid.controlValve",
       "universal.pid.reliefValve",
+      "universal.pid.plugValve",
+      "universal.pid.needleValve",
       "universal.pid.threeWayValve",
       "universal.pid.tank",
       "universal.pid.closedTank",
@@ -32,6 +34,8 @@
       "universal.pid.filter",
       "universal.pid.mixer",
       "universal.pid.furnace",
+      "universal.pid.cyclone",
+      "universal.pid.orificePlate",
       "universal.pid.reducer",
       "universal.pid.flange",
       "universal.pid.pipe",
@@ -40,6 +44,8 @@
       "universal.pid.panelInstrument",
       "universal.pid.hiddenInstrument",
       "universal.pid.sharedDisplay",
+      "universal.pid.plcFunction",
+      "universal.pid.computerFunction",
       "universal.pid.flowArrow",
       "universal.pid.offPage",
       "universal.pid.steamTrap"
@@ -49,7 +55,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:378c76e28a1bf6bff141aeb5f9e5d4e5878da97ed85e36f9bf180ee96e625df6"
+    "version": "1.1.0",
+    "hash": "sha256:2180341889afea04d324a6d27759bfb6516f59ff48ddb5b9757358a6e353a380"
   }
 }

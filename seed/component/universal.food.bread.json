@@ -34,31 +34,30 @@
         "children": {
           "outline": {
             "component": "path",
-            "d": "M -40 24 L -40 -2 C -48 -6 -46 -24 -30 -24 L 30 -24 C 46 -24 48 -6 40 -2 L 40 24 Z",
+            "d": "M 0.87 -24.8 L 0 -24.8 C 2.11 -24.8 4.28 -24.74 6.39 -24.55 C 11.78 -18.97 15.25 -14.38 16.8 -10.73 C 17.98 -8.06 19.16 -4.46 20.52 0.12 C 20.65 0.68 21.14 1.12 21.7 1.18 C 22.57 1.36 23.37 0.81 23.5 -0.06 C 24.37 -4.53 24.8 -8.06 24.8 -10.73 C 24.8 -13.95 23.5 -17.86 20.89 -22.44 C 23.31 -21.95 25.67 -21.33 28.09 -20.58 L 31.19 -19.59 C 33.05 -19.03 34.72 -17.98 36.02 -16.62 L 41.04 -11.66 C 44.52 -8.18 46.5 -3.41 46.5 1.49 L 46.5 16.31 C 46.5 19.41 44.14 22.07 41.04 22.44 C 28.15 23.99 14.45 24.8 0 24.8 C -12.65 24.8 -24.74 24.18 -36.15 23 L -41.04 22.44 C -44.14 22.07 -46.5 19.41 -46.5 16.31 L -46.5 1.49 C -46.5 -3.04 -44.83 -7.38 -41.91 -10.73 L -41.04 -11.66 L -36.02 -16.62 C -34.72 -17.98 -33.05 -19.03 -31.19 -19.59 C -29.88 -20.03 -28.64 -20.46 -27.34 -20.83 C -23.87 -16.86 -21.58 -13.52 -20.4 -10.73 C -19.22 -8.06 -18.04 -4.46 -16.68 0.12 C -16.55 0.68 -16.06 1.12 -15.5 1.18 C -14.63 1.36 -13.83 0.81 -13.7 -0.06 C -12.83 -4.53 -12.4 -8.06 -12.4 -10.73 C -12.4 -14.45 -14.2 -19.16 -17.73 -24.8 L -15.62 -23.5 C -14.32 -23.75 -13.02 -23.93 -11.72 -24.06 C -6.57 -18.72 -3.29 -14.26 -1.8 -10.73 C -0.62 -8.06 0.56 -4.46 1.92 0.12 C 2.05 0.68 2.54 1.12 3.1 1.18 C 3.97 1.36 4.77 0.81 4.9 -0.06 C 5.77 -4.53 6.2 -8.06 6.2 -10.73 C 6.2 -14.45 4.4 -19.16 0.87 -24.8 L 0.87 -24.8 Z",
             "fill": "{diagram.fixture.fill}",
             "stroke": "{diagram.fixture.stroke}",
-            "strokeWidth": 1.5,
-            "ownFill": "#fcd34d",
-            "ownStroke": "#b45309"
-          },
-          "crust": {
-            "component": "path",
-            "d": "M -40 -2 C -48 -6 -46 -24 -30 -24 L 30 -24 C 46 -24 48 -6 40 -2 Z",
-            "fill": "{diagram.fixture.fill2}",
-            "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.5,
             "ownFill": "#d97706",
             "ownStroke": "#92400e"
           },
-          "cuts": {
+          "base": {
             "component": "path",
-            "d": "M -24 -19 L -16 -8 M -4 -19 L 4 -8 M 16 -19 L 24 -8",
-            "fill": "transparent",
+            "d": "M -46.5 13.02 L 46.5 13.02 L 46.5 16.31 C 46.5 19.41 44.14 22.07 41.04 22.44 C 28.15 23.99 14.45 24.8 0 24.8 C -12.65 24.8 -24.74 24.18 -36.15 23 L -41.04 22.44 C -44.14 22.07 -46.5 19.41 -46.5 16.31 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#b45309",
+            "ownStroke": "#92400e"
+          },
+          "scores": {
+            "component": "path",
+            "d": "M -27.34 -20.83 C -23.87 -16.86 -21.58 -13.52 -20.4 -10.73 C -19.22 -8.06 -18.04 -4.46 -16.68 0.12 C -16.55 0.68 -16.06 1.12 -15.5 1.18 C -14.63 1.36 -13.83 0.81 -13.7 -0.06 C -12.83 -4.53 -12.4 -8.06 -12.4 -10.73 C -12.4 -14.45 -14.2 -19.16 -17.73 -24.8 L -15.62 -23.5 Z M -11.72 -24.06 C -6.57 -18.72 -3.29 -14.26 -1.8 -10.73 C -0.62 -8.06 0.56 -4.46 1.92 0.12 C 2.05 0.68 2.54 1.12 3.1 1.18 C 3.97 1.36 4.77 0.81 4.9 -0.06 C 5.77 -4.53 6.2 -8.06 6.2 -10.73 C 6.2 -14.45 4.4 -19.16 0.87 -24.8 Z M 6.39 -24.55 C 11.78 -18.97 15.25 -14.38 16.8 -10.73 C 17.98 -8.06 19.16 -4.46 20.52 0.12 C 20.65 0.68 21.14 1.12 21.7 1.18 C 22.57 1.36 23.37 0.81 23.5 -0.06 C 24.37 -4.53 24.8 -8.06 24.8 -10.73 C 24.8 -13.95 23.5 -17.86 20.89 -22.44 Z",
+            "fill": "{diagram.fixture.fill3}",
             "stroke": "{diagram.fixture.stroke3}",
-            "strokeWidth": 2,
-            "cap": "round",
-            "join": "round",
-            "ownStroke": "#fde68a"
+            "strokeWidth": 1.5,
+            "ownFill": "#fde68a",
+            "ownStroke": "#92400e"
           }
         }
       },
@@ -113,16 +112,20 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.crust.fill",
-      "description": "A fill of the crust part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+      "path": "children.body.children.base.fill",
+      "description": "A fill of the base part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
-      "path": "children.body.children.crust.stroke",
-      "description": "A line colour of the crust part: a theme colour such as {color.accent.base} or a literal colour"
+      "path": "children.body.children.base.stroke",
+      "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
-      "path": "children.body.children.cuts.stroke",
-      "description": "A line colour of the cuts part: a theme colour such as {color.accent.base} or a literal colour"
+      "path": "children.body.children.scores.fill",
+      "description": "A fill of the scores part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.scores.stroke",
+      "description": "A line colour of the scores part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
       "path": "colors",
@@ -137,16 +140,20 @@
       "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.crust.ownFill",
-      "description": "The own fill of the crust part, drawn under colors: own: a literal colour"
+      "path": "children.body.children.base.ownFill",
+      "description": "The own fill of the base part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.crust.ownStroke",
-      "description": "The own line colour of the crust part, drawn under colors: own: a literal colour"
+      "path": "children.body.children.base.ownStroke",
+      "description": "The own line colour of the base part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.cuts.ownStroke",
-      "description": "The own line colour of the cuts part, drawn under colors: own: a literal colour"
+      "path": "children.body.children.scores.ownFill",
+      "description": "The own fill of the scores part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.scores.ownStroke",
+      "description": "The own line colour of the scores part, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.shading",
@@ -169,7 +176,7 @@
     "draw fruit, vegetables, snacks and drinks"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:510e0d5f710a709f76887c8d73f9065286047263f0499527ccf7c75b61e586d7"
+    "version": "2.0.0",
+    "hash": "sha256:efd877c027f3710b920822133582c86b778e465fbecd3ab841c12e187e78bc68"
   }
 }

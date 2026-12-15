@@ -20,14 +20,19 @@
       "universal.business.scalesOfJustice",
       "universal.business.signedContract",
       "universal.business.coinPile",
-      "universal.business.priceTag"
+      "universal.business.priceTag",
+      "universal.business.shoppingCart",
+      "universal.business.calculator",
+      "universal.business.banknoteStack",
+      "universal.business.currencyExchange",
+      "universal.business.moneyWithWings"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:3267e9e9914424dd3c131418228a529b30c3b7bb37d90931f4e66227130ae47a"
+    "version": "1.1.0",
+    "hash": "sha256:2d07d2a68142bbeb31195edc769d7369075780ce24fd4ff2de4a61d8755c604c"
   }
 }

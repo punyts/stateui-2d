@@ -1,0 +1,150 @@
+{
+  "@part": {
+    "id": "31613ce9-fe24-5caf-99d2-29806c413d50",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -35
+          ],
+          "e": [
+            35,
+            0
+          ],
+          "s": [
+            0,
+            35
+          ],
+          "w": [
+            -35,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -27.83 34.5 L -13.57 16.01 L -2.71 34.22 L 2.3 25.3 L 23.69 29.9 L 21.94 25.02 C 21.67 24.33 21.99 23.6 22.63 23.28 L 34.5 17.25 L 24.2 10.58 C 23.64 10.21 23.41 9.48 23.64 8.83 L 25.9 3.36 L 13.8 2.3 L 34.5 -12.33 L 24.66 -14.77 L 32.02 -32.02 L 14.77 -24.66 L 12.33 -34.5 L -2.3 -13.8 L -3.31 -25.9 L -8.83 -23.69 C -9.48 -23.46 -10.17 -23.69 -10.58 -24.24 L -17.25 -34.5 L -23.28 -22.68 C -23.64 -22.03 -24.38 -21.71 -25.07 -21.99 L -29.95 -23.74 L -25.3 -2.3 L -34.5 2.53 L -16.01 13.57 L -34.13 28.2 C -33.95 29.76 -33.3 31.1 -32.2 32.2 C -31.1 33.3 -29.62 34.09 -27.83 34.5 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#ea580c",
+            "ownStroke": "#9a3412"
+          },
+          "veins": {
+            "component": "path",
+            "d": "M -22.54 28.06 L -0.46 4.14 L 26.22 -26.22 M -0.46 4.14 L 27.14 15.18 M -0.46 4.14 L -24.38 -23.46 M -0.46 4.14 L 13.34 -27.14 M -0.46 4.14 L -28.06 1.38",
+            "fill": "transparent",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.2,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#fdba74"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Maple leaf",
+        "x": 0,
+        "y": 47,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 70 × 70; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.veins.stroke",
+      "description": "A line colour of the veins part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.veins.ownStroke",
+      "description": "The own line colour of the veins part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Nature maple leaf: draw a maple leaf for autumn or Canada",
+  "category": "graphics",
+  "purposes": [
+    "Draw a maple leaf for autumn or Canada",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:8381afe6c2d0126d46208c2035cc7d5b8ad7d32de45bafc7b9f03b3b509f2e14"
+  }
+}

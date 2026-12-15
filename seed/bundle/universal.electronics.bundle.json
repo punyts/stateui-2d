@@ -17,6 +17,10 @@
       "universal.electronics.schottky",
       "universal.electronics.photodiode",
       "universal.electronics.phototransistor",
+      "universal.electronics.thyristor",
+      "universal.electronics.triac",
+      "universal.electronics.igbt",
+      "universal.electronics.photoresistor",
       "universal.electronics.thermistor",
       "universal.electronics.varistor",
       "universal.electronics.potentiometer",
@@ -24,6 +28,7 @@
       "universal.electronics.contactNO",
       "universal.electronics.contactNC",
       "universal.electronics.ironTransformer",
+      "universal.electronics.optocoupler",
       "universal.electronics.integratedCircuit",
       "universal.electronics.voltageRegulator",
       "universal.electronics.pinHeader",
@@ -34,7 +39,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:a3d2a857ed4101dc55ac561749535e98409cc1e06e0d963eea2305872b1b4837"
+    "version": "1.1.0",
+    "hash": "sha256:bf7fd2a0f1ef4c50c5088ae2f6624407fc2616ab1705a3b19ec12530b1fe2584"
   }
 }

@@ -53,12 +53,47 @@
             "strokeWidth": 2.5,
             "join": "round"
           },
-          "step": {
+          "person": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "head": {
+                "component": "circle",
+                "cx": 9,
+                "cy": -1,
+                "r": 2.6,
+                "fill": "{diagram.note.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "body": {
+                "component": "path",
+                "d": "M 6 2 L -2 7 L -8 15 M -2 7 L 1 11 L 0 15.5 M 4 3 L 11 8 M 4 3 L 1 -2",
+                "fill": "transparent",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 2.2,
+                "cap": "round",
+                "join": "round"
+              }
+            }
+          },
+          "obstacle": {
+            "component": "rect",
+            "x": -7,
+            "y": 11,
+            "width": 6,
+            "height": 5,
+            "fill": "{diagram.note.stroke2}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          },
+          "floor": {
             "component": "path",
-            "d": "M -12 14 L -2 14 L -2 6 L 12 6",
+            "d": "M -14 16.5 L 14 16.5",
             "fill": "transparent",
             "stroke": "{diagram.note.stroke2}",
-            "strokeWidth": 2.5,
+            "strokeWidth": 1.6,
             "cap": "round",
             "join": "round"
           }
@@ -115,8 +150,20 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.step.stroke",
-      "description": "A line colour of the step part: a theme colour such as {color.accent.base} or a literal colour"
+      "path": "children.body.children.person.children.head.fill",
+      "description": "A fill of the person part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.person.children.body.stroke",
+      "description": "A line colour of the person part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.obstacle.fill",
+      "description": "A fill of the obstacle part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.floor.stroke",
+      "description": "A line colour of the floor part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
       "path": "children.body.shading",
@@ -139,7 +186,7 @@
     "mark hazards and safety equipment on a plan"
   ],
   "@version": {
-    "version": "1.3.0",
-    "hash": "sha256:775d124c15953fe3c0ca06dbc3ea43d47b895b3fe660cb1820d0b49187015935"
+    "version": "2.0.0",
+    "hash": "sha256:4640109d2af3745d84e6c9d1db9530a31af08f3269f4940cd3380a32a6a0f58b"
   }
 }

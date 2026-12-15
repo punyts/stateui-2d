@@ -27,14 +27,19 @@
       "universal.medical.hospitalBed",
       "universal.medical.bloodDrop",
       "universal.medical.virus",
-      "universal.medical.faceMask"
+      "universal.medical.faceMask",
+      "universal.medical.lungs",
+      "universal.medical.bone",
+      "universal.medical.toothbrush",
+      "universal.medical.mortarAndPestle",
+      "universal.medical.brain"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:af63f4c73fed695cee271407b7c38a81fc58b5bc02b77bc0b291a1c8d6978b4c"
+    "version": "1.2.0",
+    "hash": "sha256:5ccc33418574f23f44591b0d3b8f2c7ac91e35fb1b2e5ccd38e25e8cc4c11604"
   }
 }

@@ -1,0 +1,182 @@
+{
+  "@part": {
+    "id": "702119a6-2d32-50ee-9ce2-6f22bb4e8c52",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -45
+          ],
+          "e": [
+            45,
+            0
+          ],
+          "s": [
+            0,
+            45
+          ],
+          "w": [
+            -45,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 38.4 -0.32 C 38.4 12.67 31.94 24.13 22.08 31.1 L 28.8 44.48 L -28.8 44.48 L -22.08 31.1 C -31.94 24.13 -38.4 12.67 -38.4 -0.32 C -38.4 -21.5 -21.18 -38.72 0 -38.72 C 21.18 -38.72 38.4 -21.5 38.4 -0.32 Z M 30.72 0.51 L 9.54 0.51 C 9.41 2.56 8.58 4.42 7.36 5.89 L 22.27 20.8 C 27.33 15.49 30.53 8.38 30.72 0.51 Z M 21.12 21.95 L 6.21 7.04 C 5.31 7.74 4.29 8.32 3.2 8.7 L 3.2 30.21 C 10.11 29.5 16.38 26.5 21.12 21.95 Z M -9.54 0.51 L -30.72 0.51 C -30.53 8.38 -27.33 15.49 -22.27 20.8 L -7.36 5.89 C -8.58 4.42 -9.41 2.56 -9.54 0.51 Z M -21.12 21.95 C -16.38 26.5 -10.11 29.5 -3.2 30.21 L -3.2 8.7 C -4.29 8.32 -5.31 7.74 -6.21 7.04 L -21.12 21.95 Z M 30.72 -1.09 C 30.53 -9.02 27.33 -16.13 22.27 -21.44 L 7.36 -6.53 C 8.58 -5.06 9.41 -3.2 9.54 -1.09 L 30.72 -1.09 Z M 21.12 -22.59 C 15.81 -27.65 8.7 -30.85 0.83 -31.04 L 0.83 -9.86 C 2.88 -9.73 4.74 -8.9 6.21 -7.68 L 21.12 -22.59 Z M -0.77 -9.86 L -0.77 -31.04 C -8.7 -30.85 -15.81 -27.65 -21.12 -22.59 L -6.21 -7.68 C -4.74 -8.9 -2.88 -9.73 -0.77 -9.86 Z M -7.36 -6.53 L -22.27 -21.44 C -27.33 -16.13 -30.53 -9.02 -30.72 -1.09 L -9.54 -1.09 C -9.41 -3.2 -8.58 -5.06 -7.36 -6.53 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#2563eb",
+            "ownStroke": "#1e3a8a"
+          },
+          "cabins": {
+            "component": "path",
+            "d": "M 11.52 -40.9 L 17.92 -40.9 A 1.92 1.92 0 0 1 19.84 -38.98 L 19.84 -32.58 A 1.92 1.92 0 0 1 17.92 -30.66 L 11.52 -30.66 A 1.92 1.92 0 0 1 9.6 -32.58 L 9.6 -38.98 A 1.92 1.92 0 0 1 11.52 -40.9 Z M 32.26 -20.16 L 38.66 -20.16 A 1.92 1.92 0 0 1 40.58 -18.24 L 40.58 -11.84 A 1.92 1.92 0 0 1 38.66 -9.92 L 32.26 -9.92 A 1.92 1.92 0 0 1 30.34 -11.84 L 30.34 -18.24 A 1.92 1.92 0 0 1 32.26 -20.16 Z M 32.26 9.28 L 38.66 9.28 A 1.92 1.92 0 0 1 40.58 11.2 L 40.58 17.6 A 1.92 1.92 0 0 1 38.66 19.52 L 32.26 19.52 A 1.92 1.92 0 0 1 30.34 17.6 L 30.34 11.2 A 1.92 1.92 0 0 1 32.26 9.28 Z M 11.52 30.02 L 17.92 30.02 A 1.92 1.92 0 0 1 19.84 31.94 L 19.84 38.34 A 1.92 1.92 0 0 1 17.92 40.26 L 11.52 40.26 A 1.92 1.92 0 0 1 9.6 38.34 L 9.6 31.94 A 1.92 1.92 0 0 1 11.52 30.02 Z M -17.92 30.02 L -11.52 30.02 A 1.92 1.92 0 0 1 -9.6 31.94 L -9.6 38.34 A 1.92 1.92 0 0 1 -11.52 40.26 L -17.92 40.26 A 1.92 1.92 0 0 1 -19.84 38.34 L -19.84 31.94 A 1.92 1.92 0 0 1 -17.92 30.02 Z M -38.66 9.28 L -32.26 9.28 A 1.92 1.92 0 0 1 -30.34 11.2 L -30.34 17.6 A 1.92 1.92 0 0 1 -32.26 19.52 L -38.66 19.52 A 1.92 1.92 0 0 1 -40.58 17.6 L -40.58 11.2 A 1.92 1.92 0 0 1 -38.66 9.28 Z M -38.66 -20.16 L -32.26 -20.16 A 1.92 1.92 0 0 1 -30.34 -18.24 L -30.34 -11.84 A 1.92 1.92 0 0 1 -32.26 -9.92 L -38.66 -9.92 A 1.92 1.92 0 0 1 -40.58 -11.84 L -40.58 -18.24 A 1.92 1.92 0 0 1 -38.66 -20.16 Z M -17.92 -40.9 L -11.52 -40.9 A 1.92 1.92 0 0 1 -9.6 -38.98 L -9.6 -32.58 A 1.92 1.92 0 0 1 -11.52 -30.66 L -17.92 -30.66 A 1.92 1.92 0 0 1 -19.84 -32.58 L -19.84 -38.98 A 1.92 1.92 0 0 1 -17.92 -40.9 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f43f5e",
+            "ownStroke": "#9f1239"
+          },
+          "hub": {
+            "component": "path",
+            "d": "M -7.04 -0.32 A 7.04 7.04 0 1 0 7.04 -0.32 A 7.04 7.04 0 1 0 -7.04 -0.32 Z",
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#facc15",
+            "ownStroke": "#a16207"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Ferris wheel",
+        "x": 0,
+        "y": 57,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 90 × 90; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.cabins.fill",
+      "description": "A fill of the cabins part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.cabins.stroke",
+      "description": "A line colour of the cabins part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hub.fill",
+      "description": "A fill of the hub part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.hub.stroke",
+      "description": "A line colour of the hub part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cabins.ownFill",
+      "description": "The own fill of the cabins part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cabins.ownStroke",
+      "description": "The own line colour of the cabins part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hub.ownFill",
+      "description": "The own fill of the hub part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hub.ownStroke",
+      "description": "The own line colour of the hub part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Building ferris wheel: draw a Ferris wheel for a fair, a park or fun",
+  "category": "graphics",
+  "purposes": [
+    "Draw a Ferris wheel for a fair, a park or fun",
+    "mark a place, venue or site on a map or plan",
+    "draw houses, offices, shops, schools and landmarks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:bda469916a335905b1131b4b81288c1c6d21b031027ffe35637d9caf5201bb8e"
+  }
+}

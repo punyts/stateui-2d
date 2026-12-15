@@ -18,14 +18,19 @@
       "universal.games.football",
       "universal.games.basketball",
       "universal.games.tennisBall",
-      "universal.games.podium"
+      "universal.games.podium",
+      "universal.games.dartboard",
+      "universal.games.billiardBall",
+      "universal.games.kite",
+      "universal.games.joystick",
+      "universal.games.slotMachine"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:78ffa948fec0be09bb048966ba0a3c5853828b5ad5f5fb96f31e3ac50bb5e410"
+    "version": "1.1.0",
+    "hash": "sha256:5abdb11800651c3ce8926b7556894524d20ae576de14480f2d03ed1ca7c5d76f"
   }
 }

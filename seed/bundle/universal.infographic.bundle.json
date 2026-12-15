@@ -28,14 +28,19 @@
       "universal.infographic.medal",
       "universal.infographic.rosette",
       "universal.infographic.seal",
-      "universal.infographic.laurel"
+      "universal.infographic.laurel",
+      "universal.infographic.iceberg",
+      "universal.infographic.mountainGoal",
+      "universal.infographic.trafficLight",
+      "universal.infographic.strategyHouse",
+      "universal.infographic.targetHit"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:72823036d52fea572f5b19cea6a448b90dd20a34d4a3303725d299c52f17475b"
+    "version": "1.2.0",
+    "hash": "sha256:092cfab9767541cbce3c92335a0bc3b2b7c776ce7b2b5486e4591f622646fa4f"
   }
 }

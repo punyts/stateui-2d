@@ -75,7 +75,7 @@ shapes' edges and centres within `ALIGN_DISTANCE` (6 CSS pixels), else rounded t
 the release calls the renderer option `onConnect(ConnectorDrop)` and raises `connect`.
 
 ## seed/
-The shapes org's seed (owner 6, docs/design/library-seeds.md): 841 shapes in 45 notations, each a composed
+The shapes org's seed (owner 6, docs/design/library-seeds.md): 1091 shapes in 45 notations, each a composed
 component a `drawing` places by name (`universal.flowchart.process`), one free bundle per notation, and the showcase
 board (`shape-showcase-board`), every shape on one pannable, zoomable drawing, with a screen of the drawing controls. It ships in the package (`seed/` and `./package.json` are exported for finding it);
 `@punyts/statenet` installs it for owner 6 (`seedDirOf`). It is built, never edited: `npm run shapes:build -w
@@ -84,7 +84,8 @@ is stale. The four hands in the people notation are traced from Twemoji under CC
 they are shown; `NOTICE` gives it. The ten figures in the people notation are traced from Pinhead's map icons, which
 are in the public domain (CC0 1.0) and need no credit; `NOTICE` names them as well. The animals and sports notations are
 traced the same way: the cow, turtle, stopwatch, goal and yoga pose from Twemoji (credited in `NOTICE`), the rest
-but the kettlebell from Pinhead.
+but the kettlebell from Pinhead. More clip art across the notations is traced from both; `NOTICE` lists
+the Twemoji shapes.
 
 ## Tests
 `npm test` runs the Node tests (happy-dom); `npm run test:browser` runs `src/**/*.browser.test.ts` in Chromium.

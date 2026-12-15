@@ -1,0 +1,173 @@
+{
+  "@part": {
+    "id": "55ef5bcb-806c-55a0-a78b-149321b97a92",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 0 -36 C 19.87 -36 36 -19.87 36 0 C 36 19.87 19.87 36 0 36 C -19.87 36 -36 19.87 -36 0 C -36 -19.87 -19.87 -36 0 -36 Z M 0 -11.09 C -6.1 -11.09 -11.09 -6.1 -11.09 0 C -11.09 6.14 -6.1 11.09 0 11.09 C 6.14 11.09 11.09 6.14 11.09 0 C 11.09 -6.1 6.14 -11.09 0 -11.09 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#d97706",
+            "ownStroke": "#92400e"
+          },
+          "icing": {
+            "component": "path",
+            "d": "M 28.32 0 Q 32.45 8.69 24.53 14.16 Q 23.76 23.76 14.16 24.53 Q 8.69 32.45 0 28.32 Q -8.69 32.45 -14.16 24.53 Q -23.76 23.76 -24.53 14.16 Q -32.45 8.69 -28.32 0 Q -32.45 -8.69 -24.53 -14.16 Q -23.76 -23.76 -14.16 -24.53 Q -8.69 -32.45 0 -28.32 Q 8.69 -32.45 14.16 -24.53 Q 23.76 -23.76 24.53 -14.16 Q 32.45 -8.69 28.32 0 Z M 0 -13.2 A 13.2 13.2 0 0 0 0 13.2 A 13.2 13.2 0 0 0 0 -13.2 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f472b6",
+            "ownStroke": "#be185d"
+          },
+          "sprinkles": {
+            "component": "path",
+            "d": "M -1.39 17.38 C -1.82 16.22 -5.52 17.57 -5.18 18.62 C -4.9 19.73 -3.22 25.34 -2.74 26.59 C -2.3 27.84 1.58 26.59 1.2 25.34 C 0.82 24.14 -0.96 18.48 -1.39 17.38 Z M -19.15 18.29 C -20.45 17.86 -21.6 21.89 -20.5 22.37 C -19.34 22.9 -13.58 24.72 -12.58 24.96 C -11.57 25.2 -10.13 21.5 -11.28 21.02 C -12.05 20.64 -17.9 18.72 -19.15 18.29 Z M 10.56 16.7 C 9.46 16.27 7.78 19.97 9.07 20.59 C 10.51 21.22 15.6 23.18 16.8 23.57 C 18 23.9 19.73 20.3 18.29 19.68 C 16.9 19.06 11.66 17.14 10.56 16.7 Z M 18.34 8.3 C 17.04 8.11 16.37 12.19 17.76 12.43 C 19.1 12.67 24.82 13.54 25.97 13.58 C 27.17 13.63 27.79 9.65 26.54 9.46 C 25.34 9.31 19.63 8.54 18.34 8.3 Z M -23.33 5.52 C -24.38 5.47 -24.91 9.55 -23.76 9.7 C -22.56 9.84 -16.85 10.46 -15.5 10.56 C -14.11 10.66 -13.97 6.53 -15.02 6.43 C -16.13 6.29 -22.27 5.62 -23.33 5.52 Z M 25.15 -5.42 C 24.72 -4.13 22.56 1.73 22.18 2.74 C 21.84 3.74 25.73 4.99 26.16 3.89 C 26.64 2.78 28.42 -2.69 28.8 -3.98 C 29.18 -5.23 25.58 -6.67 25.15 -5.42 Z M -22.85 -9.26 C -23.81 -8.5 -28.32 -4.27 -29.18 -3.5 C -30 -2.74 -27.36 0.38 -26.54 -0.29 C -25.73 -0.96 -21.46 -4.99 -20.45 -5.95 C -19.49 -6.91 -21.94 -10.03 -22.85 -9.26 Z M 20.21 -19.06 C 19.63 -19.92 16.13 -18.29 16.75 -17.09 C 17.42 -15.89 20.21 -10.8 20.78 -9.84 C 21.36 -8.83 25.01 -10.85 24.43 -11.86 C 23.86 -12.82 20.83 -18.14 20.21 -19.06 Z M 2.21 -19.34 C 1.3 -19.63 -0.19 -15.84 0.91 -15.41 C 2.02 -14.93 7.58 -13.2 8.83 -12.82 C 10.03 -12.43 11.23 -16.37 10.13 -16.75 C 9.02 -17.18 3.12 -19.01 2.21 -19.34 Z M -23.23 -19.06 C -25.06 -19.1 -24.91 -14.93 -23.66 -14.83 C -22.42 -14.78 -16.46 -14.3 -15.36 -14.26 C -14.11 -14.26 -13.49 -18.53 -14.83 -18.58 C -15.79 -18.67 -21.46 -18.96 -23.23 -19.06 Z M -11.57 -28.9 C -12.29 -29.38 -15.17 -26.45 -14.16 -25.63 C -13.1 -24.82 -8.59 -21.17 -7.58 -20.54 C -6.58 -19.87 -4.08 -22.94 -5.04 -23.81 C -6 -24.67 -10.8 -28.37 -11.57 -28.9 Z M 9.31 -30.43 C 8.11 -30.29 2.26 -29.33 1.1 -29.14 C -0.1 -28.94 0.53 -24.91 1.73 -25.06 C 2.93 -25.2 8.83 -26.06 9.94 -26.35 C 11.04 -26.64 10.46 -30.58 9.31 -30.43 Z",
+            "fill": "{diagram.fixture.stroke3}",
+            "stroke": "transparent",
+            "strokeWidth": 0,
+            "ownFill": "#ffffff"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Donut",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.icing.fill",
+      "description": "A fill of the icing part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.icing.stroke",
+      "description": "A line colour of the icing part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.sprinkles.fill",
+      "description": "A fill of the sprinkles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.icing.ownFill",
+      "description": "The own fill of the icing part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.icing.ownStroke",
+      "description": "The own line colour of the icing part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sprinkles.ownFill",
+      "description": "The own fill of the sprinkles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Food donut: draw a donut with icing for a treat or a bakery",
+  "category": "graphics",
+  "purposes": [
+    "Draw a donut with icing for a treat or a bakery",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:cf54c60091af05dcf9d8f5a8a937b64a67baa8ce31dbb0556a4bd451ac0ce777"
+  }
+}

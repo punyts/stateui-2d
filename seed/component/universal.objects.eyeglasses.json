@@ -1,0 +1,207 @@
+{
+  "@part": {
+    "id": "ca737403-1549-5bce-a256-41015eeba942",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -27
+          ],
+          "e": [
+            45,
+            0
+          ],
+          "s": [
+            0,
+            27
+          ],
+          "w": [
+            -45,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -34.32 -22.14 C -32.82 -25.14 -29.76 -27 -26.4 -27 C -24.06 -27 -21.84 -26.1 -20.16 -24.42 L -15.9 -20.1 C -14.7 -18.96 -14.7 -17.04 -15.9 -15.9 C -17.04 -14.7 -18.96 -14.7 -20.1 -15.9 L -24.42 -20.16 C -24.96 -20.7 -25.68 -21 -26.4 -21 C -27.48 -21 -28.44 -20.4 -28.92 -19.44 L -37.14 -3 L -13.5 -3 C -8.58 -3 -4.5 0.42 -3.36 4.92 C -2.34 4.68 -1.2 4.5 0 4.5 C 1.2 4.5 2.34 4.68 3.36 4.92 C 4.5 0.42 8.58 -3 13.5 -3 L 37.14 -3 L 28.92 -19.44 C 28.44 -20.4 27.48 -21 26.4 -21 C 25.68 -21 24.96 -20.7 24.42 -20.16 L 20.1 -15.9 C 18.96 -14.7 17.04 -14.7 15.9 -15.9 C 14.7 -17.04 14.7 -18.96 15.9 -20.1 L 20.16 -24.42 C 21.84 -26.1 24.06 -27 26.4 -27 C 29.76 -27 32.82 -25.14 34.32 -22.14 L 44.64 -1.44 L 44.64 -1.44 C 44.88 -1.02 45 -0.54 45 0 L 45 6 C 45 7.68 43.68 9 42 9 L 39 9 L 39 12 C 39 21.54 33 27 22.5 27 L 19.5 27 C 9 27 3 21.54 3 12 L 3 11.04 C 2.1 10.74 1.02 10.5 0 10.5 C -1.02 10.5 -2.1 10.74 -3 11.04 L -3 12 C -3 21.54 -9 27 -19.5 27 L -22.5 27 C -33 27 -39 21.54 -39 12 L -39 9 L -42 9 C -43.68 9 -45 7.68 -45 6 L -45 0 C -45 -0.54 -44.88 -1.02 -44.64 -1.44 L -44.64 -1.44 L -34.32 -22.14 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#1e293b",
+            "ownStroke": "#0f172a"
+          },
+          "lenses": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "path",
+                "d": "M -28.5 3 C -30.96 3 -33 5.04 -33 7.5 L -33 12 C -33 16.2 -31.8 21 -22.5 21 L -19.5 21 C -10.2 21 -9 16.2 -9 12 L -9 7.5 C -9 5.04 -11.04 3 -13.5 3 L -28.5 3 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#bae6fd",
+                "ownStroke": "#0f172a"
+              },
+              "right": {
+                "component": "path",
+                "d": "M 13.5 3 C 11.04 3 9 5.04 9 7.5 L 9 12 C 9 16.2 10.2 21 19.5 21 L 22.5 21 C 31.8 21 33 16.2 33 12 L 33 7.5 C 33 5.04 30.96 3 28.5 3 L 13.5 3 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#bae6fd",
+                "ownStroke": "#0f172a"
+              }
+            }
+          },
+          "glare": {
+            "component": "path",
+            "d": "M -27.6 16.2 L -19.2 7.8 M 14.4 16.2 L 22.8 7.8",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#ffffff"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Eyeglasses",
+        "x": 0,
+        "y": 39,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 90 × 54; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.lenses.children.left.fill",
+      "description": "A fill of the lenses part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.lenses.children.left.stroke",
+      "description": "A line colour of the lenses part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.lenses.children.right.fill",
+      "description": "A fill of the lenses part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.lenses.children.right.stroke",
+      "description": "A line colour of the lenses part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.glare.stroke",
+      "description": "A line colour of the glare part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lenses.children.left.ownFill",
+      "description": "The own fill of the lenses part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lenses.children.left.ownStroke",
+      "description": "The own line colour of the lenses part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lenses.children.right.ownFill",
+      "description": "The own fill of the lenses part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lenses.children.right.ownStroke",
+      "description": "The own line colour of the lenses part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.glare.ownStroke",
+      "description": "The own line colour of the glare part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Object eyeglasses: draw a pair of glasses for reading, sight or an optician",
+  "category": "graphics",
+  "purposes": [
+    "Draw a pair of glasses for reading, sight or an optician",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:5c2e1a8d3d3d3f152d0575e688de6e30d5dae74ee66abc527c1e1557b29fd299"
+  }
+}

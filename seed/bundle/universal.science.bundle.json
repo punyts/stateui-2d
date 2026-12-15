@@ -20,14 +20,19 @@
       "universal.science.telescope",
       "universal.science.petriDish",
       "universal.science.burner",
-      "universal.science.pipette"
+      "universal.science.pipette",
+      "universal.science.roundFlask",
+      "universal.science.ringedPlanet",
+      "universal.science.satellite",
+      "universal.science.alembic",
+      "universal.science.microbe"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:21b17de9da5cf4429bbd165556429682a29aacf2b1b97fe30ebd37b46e79cf9a"
+    "version": "1.1.0",
+    "hash": "sha256:82dabc75f4cd609743856bf49efee5034935e8dde41e76a328f6f69f6a9b99bc"
   }
 }

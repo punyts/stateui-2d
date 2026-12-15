@@ -27,8 +27,11 @@
       "universal.electrical.ammeter",
       "universal.electrical.voltmeter",
       "universal.electrical.dcSource",
+      "universal.electrical.currentSource",
       "universal.electrical.acSource",
       "universal.electrical.battery",
+      "universal.electrical.cell",
+      "universal.electrical.variableCapacitor",
       "universal.electrical.ground",
       "universal.electrical.chassis",
       "universal.electrical.junction",
@@ -40,6 +43,8 @@
       "universal.electrical.busbar",
       "universal.electrical.antenna",
       "universal.electrical.speaker",
+      "universal.electrical.bell",
+      "universal.electrical.socketOutlet",
       "universal.electrical.wire",
       "universal.electrical.crossing"
     ]
@@ -48,7 +53,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:e4a8cf70cd8e3a9e0330e69690f8eb4c027ed430348b09c33b690b74b093e661"
+    "version": "1.1.0",
+    "hash": "sha256:741850176b29bacac11a4ee38eab0768651beda8fa42e8ccb60617c3aaa666de"
   }
 }

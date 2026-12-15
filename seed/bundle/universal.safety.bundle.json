@@ -25,6 +25,11 @@
       "universal.safety.extinguisher",
       "universal.safety.fireAlarm",
       "universal.safety.fireHose",
+      "universal.safety.flammableMaterial",
+      "universal.safety.laserBeam",
+      "universal.safety.wearSafetyFootwear",
+      "universal.safety.doNotTouch",
+      "universal.safety.defibrillator",
       "universal.safety.youAreHere",
       "universal.safety.escapeRoute",
       "universal.safety.wetFloor",
@@ -43,7 +48,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:25be3855bfd1b4f69deaa57a4007be054dbe4a17b8ef44c0b3083607984454c5"
+    "version": "1.2.0",
+    "hash": "sha256:0f2af76501e51f634f366fba9946b8f0713166b811b1fc2e7dcae7a9a24fbe2f"
   }
 }

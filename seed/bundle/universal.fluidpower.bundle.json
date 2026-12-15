@@ -21,8 +21,12 @@
       "universal.fluidpower.valve32",
       "universal.fluidpower.valve42",
       "universal.fluidpower.valve43",
+      "universal.fluidpower.valve52",
       "universal.fluidpower.checkValve",
       "universal.fluidpower.reliefValve",
+      "universal.fluidpower.reducingValve",
+      "universal.fluidpower.shuttleValve",
+      "universal.fluidpower.throttleCheck",
       "universal.fluidpower.flowControl",
       "universal.fluidpower.filter",
       "universal.fluidpower.accumulator",
@@ -31,6 +35,7 @@
       "universal.fluidpower.cooler",
       "universal.fluidpower.heater",
       "universal.fluidpower.quickCoupling",
+      "universal.fluidpower.silencer",
       "universal.fluidpower.workingLine",
       "universal.fluidpower.pilotLine",
       "universal.fluidpower.drainLine",
@@ -41,7 +46,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:f1f0f6eee65df8c49d46185cb8fcdb0ed9a2161fcc3738a7cb99363615be58e8"
+    "version": "1.1.0",
+    "hash": "sha256:98351a2c5df9dfe559ab06d929c35a5a9e8ed531239eeb2517daa97593143d79"
   }
 }

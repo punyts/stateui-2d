@@ -26,3 +26,13 @@ dumbbell.json, racingBike.json, swimmer.json, whistle.json and tennisRacket.json
 (https://github.com/waysidemapping/pinhead), its icons dedicated to the public domain under CC0 1.0
 (https://creativecommons.org/publicdomain/zero/1.0/). Changed: split into parts, recoloured, outlined and fitted to the
 shape's units, with eyes, spots and hubs added. No credit is required.
+
+More of the shapes seed's clip art is traced from Twemoji under CC-BY 4.0, changed in the same ways (split into parts,
+recoloured, outlined and fitted to the shape's units): in seed/component, universal.medical.heartOrgan and brain;
+universal.science.ringedPlanet, satellite, alembic and microbe; universal.devices.videoCamera, electricPlug and battery;
+universal.music.trumpet, saxophone, violin, banjo and accordion; universal.buildings.mosque and circusTent;
+universal.games.dartboard, billiardBall, kite, joystick and slotMachine; universal.objects.umbrella;
+universal.nature.tornado, seedling and fourLeafClover; universal.food.strawberry; universal.business.moneyWithWings;
+universal.education.abacus, crayon, spiralNotebook and paintPalette; universal.maps.footprints; and
+universal.construction.hammer, shovel and screwdriver. Anyone showing these shapes must credit Twemoji under CC-BY 4.0.
+Other traced clip art is from Pinhead (CC0 1.0); each notation's source in stateui-mcp's scripts/shapes names its icons.

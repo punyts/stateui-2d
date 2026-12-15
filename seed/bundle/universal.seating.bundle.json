@@ -16,8 +16,13 @@
       "universal.seating.roundTable8",
       "universal.seating.roundTable10",
       "universal.seating.cocktailTable",
+      "universal.seating.squareTable",
+      "universal.seating.sweetheartTable",
+      "universal.seating.cabaretTable",
       "universal.seating.banquetTable",
       "universal.seating.headTable",
+      "universal.seating.curvedRow",
+      "universal.seating.buffetTable",
       "universal.seating.stage",
       "universal.seating.podium",
       "universal.seating.screen",
@@ -33,7 +38,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:b715ef1474294e4447b4dc3895d3a455a8f354a762d434da4769c72171a7c8ee"
+    "version": "1.1.0",
+    "hash": "sha256:81b62b2cfaf90acd316bb5a6155a4bcadc01e9e34d3929cc154a95a9f66e3c7e"
   }
 }

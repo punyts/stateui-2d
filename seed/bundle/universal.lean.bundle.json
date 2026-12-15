@@ -28,6 +28,11 @@
       "universal.lean.loadLeveling",
       "universal.lean.goSee",
       "universal.lean.kaizenBurst",
+      "universal.lean.sharedProcess",
+      "universal.lean.workcell",
+      "universal.lean.sequencedPull",
+      "universal.lean.mrpErp",
+      "universal.lean.railShipment",
       "universal.lean.timeline",
       "universal.lean.electronicInfo",
       "universal.lean.manualInfo",
@@ -38,7 +43,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:59eb6fe0d1398858663b16fa3dc34272684a64b4a3e9bc606f4f8abc8eb18a24"
+    "version": "1.1.0",
+    "hash": "sha256:e962bb5ddafdec9d02e7bfdeafb3d4ce503131d6a3af6c16729d18b6c3f6588b"
   }
 }

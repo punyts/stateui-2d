@@ -18,14 +18,20 @@
       "universal.construction.ladder",
       "universal.construction.towerCrane",
       "universal.construction.brickWall",
-      "universal.construction.toolbox"
+      "universal.construction.toolbox",
+      "universal.construction.bulldozer",
+      "universal.construction.paintRoller",
+      "universal.construction.shovel",
+      "universal.construction.axe",
+      "universal.construction.brickTrowel",
+      "universal.construction.screwdriver"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:848899fdf4e4711ae086014bc79bee6c34bc54a6516e3d9b0e595eebe5545d56"
+    "version": "1.1.0",
+    "hash": "sha256:1cb68caf6cd90debd34a8976f4cdfbb004b31afc1263679de52dcfa2360da2ff"
   }
 }

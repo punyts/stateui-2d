@@ -16,34 +16,25 @@
         "anchors": {
           "n": [
             0,
-            -28
+            -36
           ],
           "e": [
-            52,
+            53,
             0
           ],
           "s": [
             0,
-            28
+            36
           ],
           "w": [
-            -52,
+            -53,
             0
           ]
         },
         "children": {
-          "tail": {
-            "component": "path",
-            "d": "M -18 -6 L -48 -10 L -48 -2 L -18 4 Z",
-            "fill": "{diagram.system.fill}",
-            "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 1.5,
-            "ownFill": "#dc2626",
-            "ownStroke": "#991b1b"
-          },
           "outline": {
             "component": "path",
-            "d": "M -16 -14 L 10 -14 C 26 -14 32 0 30 8 C 29 12 26 14 20 14 L -14 14 C -20 14 -22 8 -22 0 C -22 -8 -20 -14 -16 -14 Z",
+            "d": "M -24.5 -35 C -31.5 -35 -31.5 -28 -24.5 -28 L 3.5 -28 L 3.5 -21 C 1.54 -21 0 -19.46 0 -17.5 L 0 -14 L -17.5 -14 L -24.71 -14 L -24.99 -14 C -26.6 -20.16 -32.13 -24.5 -38.5 -24.5 C -46.2 -24.5 -52.5 -18.2 -52.5 -10.5 S -46.2 3.5 -38.5 3.5 C -35.91 3.5 -33.32 2.73 -31.15 1.4 L -14 24.5 C -6.93 34.65 5.74 35 10.5 35 L 45.5 35 C 45.5 35 52.5 35 52.5 28 L 52.5 21.07 C 52.5 15.89 51.59 13.09 49 10.5 L 28 -10.5 C 28 -10.5 23.87 -14 19.11 -14 L 14 -14 L 14 -17.5 C 14 -19.46 12.46 -21 10.5 -21 L 10.5 -28 L 38.5 -28 C 45.5 -28 45.5 -35 38.5 -35 C 38.5 -35 -24.5 -35 -24.5 -35 Z M -38.5 -17.5 C -34.65 -17.5 -31.5 -14.35 -31.5 -10.5 S -34.65 -3.5 -38.5 -3.5 S -45.5 -6.65 -45.5 -10.5 C -45.5 -14.35 -42.35 -17.5 -38.5 -17.5 Z M 17.5 -7 C 21 -7 23.03 -4.76 24.5 -3.5 L 42 14 L 17.5 14 C 17.5 14 10.5 14 10.5 7 L 10.5 0 C 10.5 0 10.5 -7 17.5 -7 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
@@ -52,7 +43,7 @@
           },
           "window": {
             "component": "path",
-            "d": "M 8 -10 C 19 -10 25 -3 26 4 L 8 4 Z",
+            "d": "M 17.5 -7 C 21 -7 23.03 -4.76 24.5 -3.5 L 42 14 L 17.5 14 C 17.5 14 10.5 14 10.5 7 L 10.5 0 C 10.5 0 10.5 -7 17.5 -7 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
@@ -60,24 +51,29 @@
             "ownStroke": "#0369a1"
           },
           "rotor": {
-            "component": "path",
-            "d": "M -40 -24 L 40 -24 M 0 -24 L 0 -14 M -51 -16 L -45 4",
-            "fill": "transparent",
-            "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 2.5,
-            "cap": "round",
-            "join": "round",
-            "ownStroke": "#334155"
-          },
-          "skids": {
-            "component": "path",
-            "d": "M -18 24 L 28 24 M -10 14 L -12 24 M 16 14 L 18 24",
-            "fill": "transparent",
-            "stroke": "{diagram.system.stroke3}",
-            "strokeWidth": 2.5,
-            "cap": "round",
-            "join": "round",
-            "ownStroke": "#334155"
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "blades": {
+                "component": "path",
+                "d": "M -24.5 -35 L 38.5 -35 A 3.5 3.5 0 0 1 38.5 -28 L -24.5 -28 A 3.5 3.5 0 0 1 -24.5 -35 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
+              },
+              "tail": {
+                "component": "path",
+                "d": "M -45.5 -10.5 A 7 7 0 1 0 -31.5 -10.5 A 7 7 0 1 0 -45.5 -10.5 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
+              }
+            }
           }
         }
       },
@@ -85,7 +81,7 @@
         "component": "drawText",
         "_text": "Helicopter",
         "x": 0,
-        "y": 40,
+        "y": 48,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -109,7 +105,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 104 × 56; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 106 × 72; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -132,14 +128,6 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.tail.fill",
-      "description": "A fill of the tail part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.tail.stroke",
-      "description": "A line colour of the tail part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
       "path": "children.body.children.window.fill",
       "description": "A fill of the window part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
@@ -148,24 +136,24 @@
       "description": "A line colour of the window part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
-      "path": "children.body.children.rotor.stroke",
+      "path": "children.body.children.rotor.children.blades.fill",
+      "description": "A fill of the rotor part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.rotor.children.blades.stroke",
       "description": "A line colour of the rotor part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
-      "path": "children.body.children.skids.stroke",
-      "description": "A line colour of the skids part: a theme colour such as {color.accent.base} or a literal colour"
+      "path": "children.body.children.rotor.children.tail.fill",
+      "description": "A fill of the rotor part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.rotor.children.tail.stroke",
+      "description": "A line colour of the rotor part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
       "path": "colors",
       "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
-    },
-    {
-      "path": "children.body.children.tail.ownFill",
-      "description": "The own fill of the tail part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.tail.ownStroke",
-      "description": "The own line colour of the tail part, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.children.outline.ownFill",
@@ -184,12 +172,20 @@
       "description": "The own line colour of the window part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.rotor.ownStroke",
+      "path": "children.body.children.rotor.children.blades.ownFill",
+      "description": "The own fill of the rotor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rotor.children.blades.ownStroke",
       "description": "The own line colour of the rotor part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.skids.ownStroke",
-      "description": "The own line colour of the skids part, drawn under colors: own: a literal colour"
+      "path": "children.body.children.rotor.children.tail.ownFill",
+      "description": "The own fill of the rotor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rotor.children.tail.ownStroke",
+      "description": "The own line colour of the rotor part, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.shading",
@@ -212,7 +208,7 @@
     "draw cars, trucks, trains, planes and boats"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:d68f3cc840b2d09f4ea13567b469847f0ba576abe2afb981a356401af0edce86"
+    "version": "2.0.0",
+    "hash": "sha256:e41bad36b5f1e1728a150f1ff122b111305ba9302758fa908e3728dfb57befa7"
   }
 }

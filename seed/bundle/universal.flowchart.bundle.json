@@ -27,6 +27,14 @@
       "universal.flowchart.extract",
       "universal.flowchart.connector",
       "universal.flowchart.offPage",
+      "universal.flowchart.loopLimit",
+      "universal.flowchart.internalStorage",
+      "universal.flowchart.punchedCard",
+      "universal.flowchart.punchedTape",
+      "universal.flowchart.sort",
+      "universal.flowchart.collate",
+      "universal.flowchart.summingJunction",
+      "universal.flowchart.orJunction",
       "universal.flowchart.annotation"
     ]
   },
@@ -34,7 +42,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:0c1ec77c5e25b735b21f2e0afc2830248dac68133a8421862ccdcf0ac4386a65"
+    "version": "1.1.0",
+    "hash": "sha256:2cbc04e4491e8017e05fdce0c2ff3b0354fd8ed8014a9a69631cf0548f3b7b44"
   }
 }

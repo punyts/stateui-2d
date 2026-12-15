@@ -23,6 +23,13 @@
       "universal.er.primaryKey",
       "universal.er.foreignKey",
       "universal.er.cardinality",
+      "universal.er.partialKey",
+      "universal.er.compositeAttribute",
+      "universal.er.exactlyOne",
+      "universal.er.zeroOrOne",
+      "universal.er.oneOrMany",
+      "universal.er.zeroOrMany",
+      "universal.er.specialization",
       "universal.er.subtype"
     ]
   },
@@ -30,7 +37,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:4de59428452ad2ef8432ed13d05873f83ecbe02f7bf7ba8f190f3217519287cb"
+    "version": "1.1.0",
+    "hash": "sha256:cd4067bf9815bd18a347ed56289c8f7bf2736ac4cf0f316c849c18b5ba6a75ca"
   }
 }

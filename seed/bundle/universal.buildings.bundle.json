@@ -29,14 +29,19 @@
       "universal.buildings.museum",
       "universal.buildings.hotel",
       "universal.buildings.fuelStation",
-      "universal.buildings.windmill"
+      "universal.buildings.windmill",
+      "universal.buildings.mosque",
+      "universal.buildings.ferrisWheel",
+      "universal.buildings.waterTower",
+      "universal.buildings.greenhouse",
+      "universal.buildings.circusTent"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:d90d75c6ddf2943151f667804e5a573d064c201940e15f190aa60fc8a289bed8"
+    "version": "1.2.0",
+    "hash": "sha256:c1479ff09dfc1d828552ed12c260276cbc021807ed2c13ffa4e74a512fdc3a07"
   }
 }

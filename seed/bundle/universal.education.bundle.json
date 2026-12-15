@@ -18,14 +18,19 @@
       "universal.education.globeStand",
       "universal.education.schoolBus",
       "universal.education.appleOnBooks",
-      "universal.education.pencilCup"
+      "universal.education.pencilCup",
+      "universal.education.abacus",
+      "universal.education.crayon",
+      "universal.education.spiralNotebook",
+      "universal.education.schoolBell",
+      "universal.education.paintPalette"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:e08d04758676c1c7d62f7f4a8d3e7daba32dec966ff0f108a315a43d57667434"
+    "version": "1.1.0",
+    "hash": "sha256:a39f629323c3415d78ed75afd5ac51479cdbe21328069087fcda231255a3bf73"
   }
 }

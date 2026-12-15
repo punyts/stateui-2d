@@ -16,101 +16,48 @@
         "anchors": {
           "n": [
             0,
-            -40
+            -38.5
           ],
           "e": [
-            36,
+            38.5,
             0
           ],
           "s": [
             0,
-            40
+            38.5
           ],
           "w": [
-            -36,
+            -38.5,
             0
           ]
         },
         "children": {
           "handle": {
-            "component": "drawGroup",
-            "x": -5,
-            "y": 0,
-            "rotate": 30,
-            "origin": [
-              0,
-              0
-            ],
-            "children": {
-              "shaft": {
-                "component": "rect",
-                "x": -4,
-                "y": -20,
-                "width": 8,
-                "height": 60,
-                "radius": 3,
-                "fill": "{diagram.system.fill2}",
-                "stroke": "{diagram.system.stroke2}",
-                "strokeWidth": 1.5,
-                "ownFill": "#b45309",
-                "ownStroke": "#78350f"
-              }
-            }
-          },
-          "outline": {
-            "component": "drawGroup",
-            "x": -5,
-            "y": 0,
-            "rotate": 30,
-            "origin": [
-              0,
-              0
-            ],
-            "children": {
-              "head": {
-                "component": "path",
-                "d": "M -10 -30 L 16 -30 L 16 -28 L 22 -28 L 22 -18 L 16 -18 L 16 -16 L -10 -16 Z",
-                "fill": "{diagram.system.fill}",
-                "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5,
-                "ownFill": "#9ca3af",
-                "ownStroke": "#4b5563"
-              },
-              "claw": {
-                "component": "path",
-                "d": "M -10 -29 C -18 -30 -24 -26 -28 -18 C -22 -21 -16 -22 -10 -19 Z",
-                "fill": "{diagram.system.fill}",
-                "stroke": "{diagram.system.stroke}",
-                "strokeWidth": 1.5,
-                "ownFill": "#9ca3af",
-                "ownStroke": "#4b5563"
-              }
-            }
+            "component": "path",
+            "d": "M 27.18 35.93 C 29.76 38.5 33.83 38.61 36.25 36.19 S 38.56 29.7 35.98 27.13 L -11.89 -20.75 C -14.44 -23.3 -18.53 -23.43 -20.95 -21.01 S -23.24 -14.5 -20.69 -11.95 L 27.18 35.93 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#b45309",
+            "ownStroke": "#78350f"
           },
           "grip": {
-            "component": "drawGroup",
-            "x": -5,
-            "y": 0,
-            "rotate": 30,
-            "origin": [
-              0,
-              0
-            ],
-            "children": {
-              "grip": {
-                "component": "rect",
-                "x": -5,
-                "y": 17,
-                "width": 10,
-                "height": 22,
-                "radius": 3,
-                "fill": "{diagram.system.fill3}",
-                "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5,
-                "ownFill": "#f97316",
-                "ownStroke": "#c2410c"
-              }
-            }
+            "component": "path",
+            "d": "M 13.15 21.89 L 27.18 35.93 C 29.76 38.5 33.83 38.61 36.25 36.19 S 38.56 29.7 35.98 27.13 L 21.95 13.09 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f97316",
+            "ownStroke": "#c2410c"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M 9.85 -32.01 S -3.35 -38.61 -14.35 -27.61 L -29.75 -12.21 S -31.95 -14.41 -34.15 -12.21 L -36.35 -10.01 S -38.55 -7.81 -36.35 -5.61 L -27.55 3.19 S -25.35 5.39 -23.15 3.19 L -20.95 0.99 S -18.75 -1.21 -20.95 -3.41 L -21.13 -3.59 C -19.44 -5.21 -16.91 -6.89 -14.35 -5.61 L -5.55 -14.41 S -7.75 -21.01 -3.35 -25.41 S 3.25 -29.81 7.65 -29.81 S 9.85 -32.01 9.85 -32.01 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#9ca3af",
+            "ownStroke": "#4b5563"
           }
         }
       },
@@ -118,7 +65,7 @@
         "component": "drawText",
         "_text": "Hammer",
         "x": 0,
-        "y": 52,
+        "y": 50.5,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -142,7 +89,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 72 × 80; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 77 × 77; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -165,35 +112,19 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.handle.children.shaft.fill",
+      "path": "children.body.children.handle.fill",
       "description": "A fill of the handle part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
-      "path": "children.body.children.handle.children.shaft.stroke",
+      "path": "children.body.children.handle.stroke",
       "description": "A line colour of the handle part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
-      "path": "children.body.children.outline.children.head.fill",
-      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.outline.children.head.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.claw.fill",
-      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.outline.children.claw.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.grip.children.grip.fill",
+      "path": "children.body.children.grip.fill",
       "description": "A fill of the grip part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
-      "path": "children.body.children.grip.children.grip.stroke",
+      "path": "children.body.children.grip.stroke",
       "description": "A line colour of the grip part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
@@ -201,36 +132,28 @@
       "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
     },
     {
-      "path": "children.body.children.handle.children.shaft.ownFill",
+      "path": "children.body.children.handle.ownFill",
       "description": "The own fill of the handle part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.handle.children.shaft.ownStroke",
+      "path": "children.body.children.handle.ownStroke",
       "description": "The own line colour of the handle part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.outline.children.head.ownFill",
-      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.head.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.claw.ownFill",
-      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.claw.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.grip.children.grip.ownFill",
+      "path": "children.body.children.grip.ownFill",
       "description": "The own fill of the grip part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.grip.children.grip.ownStroke",
+      "path": "children.body.children.grip.ownStroke",
       "description": "The own line colour of the grip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.shading",
@@ -253,7 +176,7 @@
     "draw hand tools, power tools and site equipment"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:b299ce9200fca14b827f481f80ebedeea05ffa62179140beff27884de913131e"
+    "version": "2.0.0",
+    "hash": "sha256:e1ee84d0d98c308b29421491ac2c7dca396761011a8c29f09cc529a30b132e24"
   }
 }

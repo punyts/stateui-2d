@@ -29,14 +29,19 @@
       "universal.transport.patrolCar",
       "universal.transport.forklift",
       "universal.transport.cargoContainer",
-      "universal.transport.subwayCar"
+      "universal.transport.subwayCar",
+      "universal.transport.tram",
+      "universal.transport.kickScooter",
+      "universal.transport.canoe",
+      "universal.transport.pickupTruck",
+      "universal.transport.towTruck"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:5a36c47cb515438c1c5484d3728560af81e21b948e370f932b3879542727ba97"
+    "version": "1.2.0",
+    "hash": "sha256:9fba8ea9810bb719ae6926bbb3e880142a2df225eaca3b8e6c24e26a684e9244"
   }
 }

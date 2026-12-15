@@ -17,6 +17,9 @@
       "universal.network.tablet",
       "universal.network.router",
       "universal.network.switch",
+      "universal.network.hub",
+      "universal.network.modem",
+      "universal.network.vpnGateway",
       "universal.network.firewall",
       "universal.network.loadBalancer",
       "universal.network.accessPoint",
@@ -34,6 +37,8 @@
       "universal.network.apiGateway",
       "universal.network.user",
       "universal.network.users",
+      "universal.network.ipCamera",
+      "universal.network.ipPhone",
       "universal.network.iotDevice",
       "universal.network.key",
       "universal.network.lock",
@@ -47,7 +52,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:88d20e97a57499dceb57f9e23dcbb451d4e9d4be39b5c3b03056d381cad0d72d"
+    "version": "1.1.0",
+    "hash": "sha256:4b5e0762418f280d7f0603f6c316eaf66c427fbfb8a6558a36befdb17e2e4496"
   }
 }

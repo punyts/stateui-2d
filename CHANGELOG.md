@@ -1,6 +1,15 @@
 # Changelog
 
 ## Unreleased
+- **The shapes seed grows to 1091 shapes, its clip art traced from Pinhead and Twemoji.** 98 new clip art
+  shapes, five or more in each clip art notation, traced from Pinhead (CC0) and Twemoji (CC-BY 4.0), and 152 new
+  standard symbols across the diagram notations (ISO 5807 flowchart, BPMN 2.0, UML 2.5, C4, crow's foot ER, IEC 60617,
+  IEEE 91, ISA 5.1, ISO 1219, ISO 7010, NSGC genogram, value stream mapping and others). Redrawn: the motorbike,
+  helicopter, heart, bread and hammer from the sources; the UML actor and class header, the BPMN error marker, the lean
+  pull arrow and go see, the electrical push button and battery, the JFET and photodiode, the flip-flop's pins, the P&ID
+  compressor, check valve and relief valve, the bevel gear, the fluid power relief valve (normally closed), four safety
+  signs, the sofa, the accessible seat and exit, and the cycle layouts' arrows. `NOTICE` credits the Twemoji shapes.
+  Covered by stateui-mcp's `test/shapes.test.ts`.
 - **The shapes seed's animals and sports are traced from Pinhead and Twemoji.** The dog, cat, bird, fish, horse, bee,
   butterfly, paw print, runner, dumbbell, bike, swimmer, whistle and racket and ball are Pinhead's public-domain map
   icons; the cow, turtle, stopwatch, goal and yoga pose are Twemoji's emoji under CC-BY 4.0, the yoga pose without a

@@ -22,14 +22,19 @@
       "universal.pictogram.pieSlices",
       "universal.pictogram.lineChartBadge",
       "universal.pictogram.personRow",
-      "universal.pictogram.percentageRing"
+      "universal.pictogram.percentageRing",
+      "universal.pictogram.calendarDay",
+      "universal.pictogram.upTrendArrow",
+      "universal.pictogram.discountTag",
+      "universal.pictogram.timerDial",
+      "universal.pictogram.worldGlobe"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:4f76d1528f1b41c41969be4b852ace8b4218e7d7e6339af6947039bd9206002c"
+    "version": "1.2.0",
+    "hash": "sha256:4ba0c256dca521ebb09584eb1a78f358c3f24e18fe219c3d8110bde089aeb5e0"
   }
 }

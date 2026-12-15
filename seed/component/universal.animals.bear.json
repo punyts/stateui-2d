@@ -1,0 +1,171 @@
+{
+  "@part": {
+    "id": "d770f938-e246-5039-9dfe-2fa66c254f6e",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            48,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -48,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -37.7 1.38 C -39.1 -0.67 -39.74 -3.42 -40.45 -6.18 C -40.45 -6.18 -41.15 -6.18 -41.15 -6.18 C -43.2 -6.18 -45.25 -8.22 -45.25 -10.27 C -45.25 -11.68 -44.54 -13.02 -43.2 -13.73 L -31.55 -21.92 C -28.8 -23.33 -26.05 -24.67 -23.3 -24.67 L 5.5 -24.67 L 26.75 -28.13 C 26.75 -28.13 26.75 -28.13 26.75 -28.13 C 26.75 -30.18 28.1 -32.22 30.85 -32.22 C 33.6 -32.22 34.3 -30.18 34.3 -27.42 C 34.3 -27.42 34.3 -26.72 34.3 -26.72 L 36.35 -26.72 C 38.4 -26.08 40.45 -24.03 40.45 -21.92 C 40.45 -21.92 40.45 -21.92 40.45 -21.28 L 46.66 -17.82 C 47.3 -17.12 48 -16.48 48 -15.78 C 48 -15.07 48 -15.07 48 -14.43 L 46.66 -10.98 C 45.95 -9.63 44.54 -8.93 43.2 -8.93 L 28.8 -6.88 L 15.1 8.22 L 25.34 24.67 L 30.14 26.72 C 30.85 27.42 31.55 28.13 31.55 29.47 C 31.55 30.88 30.14 32.22 28.8 32.22 L 19.2 32.22 C 16.45 32.22 14.4 30.88 13.7 28.77 L 2.75 10.98 L -15.1 10.98 L -8.9 24.67 L -4.1 26.72 C -3.46 27.42 -2.75 28.13 -2.75 29.47 C -2.75 30.88 -4.1 32.22 -5.5 32.22 L -15.1 32.22 C -17.15 32.22 -19.2 30.88 -20.54 29.47 L -29.5 11.68 L -37.7 21.28 L -38.4 25.38 L -36.35 26.72 C -35.65 26.72 -35.65 27.42 -35.65 27.42 C -34.3 28.77 -34.3 30.18 -35.65 31.52 C -36.35 32.22 -37.06 32.22 -37.7 32.22 L -39.74 32.22 C -41.15 32.22 -41.86 31.52 -42.5 30.88 L -47.3 22.62 C -48 21.28 -48 20.58 -48 19.17 C -48 17.82 -47.3 15.78 -46.66 15.07 L -37.7 1.38 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#7c4a1e",
+            "ownStroke": "#4a2c12"
+          },
+          "face": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "eye": {
+                "component": "path",
+                "d": "M 33.28 -19.94 A 1.92 1.92 0 1 0 37.12 -19.94 A 1.92 1.92 0 1 0 33.28 -19.94 Z",
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#f9fafb"
+              },
+              "nose": {
+                "component": "path",
+                "d": "M 45.12 -15.78 A 1.92 1.92 0 1 0 48.96 -15.78 A 1.92 1.92 0 1 0 45.12 -15.78 Z",
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#111827"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Bear",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.face.children.eye.fill",
+      "description": "A fill of the face part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.face.children.nose.fill",
+      "description": "A fill of the face part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.children.eye.ownFill",
+      "description": "The own fill of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.children.nose.ownFill",
+      "description": "The own fill of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Animals bear: show a bear for strength, the woods or a market falling",
+  "category": "graphics",
+  "purposes": [
+    "Show a bear for strength, the woods or a market falling",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:1173a5e1d18d2f6312684f43bf55d9eb38aa70b68fb3b1b84232a9e03369aaa0"
+  }
+}

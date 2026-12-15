@@ -1,0 +1,311 @@
+{
+  "@part": {
+    "id": "3a7abe40-e88f-5e50-8a0a-87baf52f9a7e",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -39
+          ],
+          "e": [
+            37,
+            0
+          ],
+          "s": [
+            0,
+            39
+          ],
+          "w": [
+            -37,
+            0
+          ]
+        },
+        "children": {
+          "stick": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "shaft": {
+                "component": "path",
+                "d": "M -4.6 -23 L 4.6 -23 L 4.6 16.1 L -4.6 16.1 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#94a3b8",
+                "ownStroke": "#475569"
+              },
+              "fire": {
+                "component": "path",
+                "d": "M -18.4 12.65 C -18.4 14.56 -19.94 16.1 -21.85 16.1 L -28.75 16.1 C -30.66 16.1 -32.2 14.56 -32.2 12.65 S -30.66 9.2 -28.75 9.2 L -21.85 9.2 C -19.94 9.2 -18.4 10.74 -18.4 12.65 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#dc2626",
+                "ownStroke": "#991b1b"
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "base": {
+                "component": "path",
+                "d": "M 36.8 32.2 C 36.8 34.73 34.73 36.8 32.2 36.8 L -32.2 36.8 C -34.73 36.8 -36.8 34.73 -36.8 32.2 L -36.8 18.4 C -36.8 15.87 -34.73 13.8 -32.2 13.8 L 32.2 13.8 C 34.73 13.8 36.8 15.87 36.8 18.4 L 36.8 32.2 Z",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
+              },
+              "feet": {
+                "component": "path",
+                "d": "M -18.4 35.65 C -18.4 37.56 -19.94 39.1 -21.85 39.1 L -28.75 39.1 C -30.66 39.1 -32.2 37.56 -32.2 35.65 S -30.66 32.2 -28.75 32.2 L -21.85 32.2 C -19.94 32.2 -18.4 33.74 -18.4 35.65 Z M 32.2 35.65 C 32.2 37.56 30.66 39.1 28.75 39.1 L 21.85 39.1 C 19.94 39.1 18.4 37.56 18.4 35.65 S 19.94 32.2 21.85 32.2 L 28.75 32.2 C 30.66 32.2 32.2 33.74 32.2 35.65 Z",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
+              },
+              "boot": {
+                "component": "path",
+                "d": "M 16.1 16.1 C 16.1 18.63 14.03 20.7 11.5 20.7 L -11.5 20.7 C -14.03 20.7 -16.1 18.63 -16.1 16.1 L -16.1 13.8 C -16.1 11.27 -7.13 0 -4.6 0 L 4.6 0 C 7.13 0 16.1 11.27 16.1 13.8 L 16.1 16.1 Z",
+                "fill": "{diagram.fixture.fill}",
+                "stroke": "{diagram.fixture.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
+              }
+            }
+          },
+          "knob": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stripe": {
+                "component": "path",
+                "d": "M 34.5 20.7 C 34.5 21.96 33.46 23 32.2 23 L -32.2 23 C -33.46 23 -34.5 21.96 -34.5 20.7 C -34.5 19.43 -33.46 18.4 -32.2 18.4 L 32.2 18.4 C 33.46 18.4 34.5 19.43 34.5 20.7 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#64748b",
+                "ownStroke": "#475569"
+              },
+              "ball": {
+                "component": "path",
+                "d": "M -11.5 -27.6 A 11.5 11.5 0 1 0 11.5 -27.6 A 11.5 11.5 0 1 0 -11.5 -27.6 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#dc2626",
+                "ownStroke": "#991b1b"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Joystick",
+        "x": 0,
+        "y": 51,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 74 × 78; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.stick.children.shaft.fill",
+      "description": "A fill of the stick part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.stick.children.shaft.stroke",
+      "description": "A line colour of the stick part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.stick.children.fire.fill",
+      "description": "A fill of the stick part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.stick.children.fire.stroke",
+      "description": "A line colour of the stick part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.base.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.base.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.feet.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.feet.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.boot.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.boot.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.knob.children.stripe.fill",
+      "description": "A fill of the knob part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.knob.children.stripe.stroke",
+      "description": "A line colour of the knob part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.knob.children.ball.fill",
+      "description": "A fill of the knob part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.knob.children.ball.stroke",
+      "description": "A line colour of the knob part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.stick.children.shaft.ownFill",
+      "description": "The own fill of the stick part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stick.children.shaft.ownStroke",
+      "description": "The own line colour of the stick part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stick.children.fire.ownFill",
+      "description": "The own fill of the stick part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stick.children.fire.ownStroke",
+      "description": "The own line colour of the stick part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.base.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.base.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.feet.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.feet.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.boot.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.boot.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.knob.children.stripe.ownFill",
+      "description": "The own fill of the knob part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.knob.children.stripe.ownStroke",
+      "description": "The own line colour of the knob part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.knob.children.ball.ownFill",
+      "description": "The own fill of the knob part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.knob.children.ball.ownStroke",
+      "description": "The own line colour of the knob part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Game joystick: show a joystick for video games or an arcade",
+  "category": "graphics",
+  "purposes": [
+    "Show a joystick for video games or an arcade",
+    "illustrate a game, tournament or sports event",
+    "draw dice, cards, chess pieces and balls"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:a8a4abfb1dde6f3f1e1b04dced7e1ba7e4b1f36f856f48157fa33d61d5097f60"
+  }
+}

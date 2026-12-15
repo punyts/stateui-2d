@@ -15,8 +15,10 @@
       "universal.floorplan.doubleDoor",
       "universal.floorplan.slidingDoor",
       "universal.floorplan.window",
+      "universal.floorplan.bifoldDoor",
       "universal.floorplan.opening",
       "universal.floorplan.stairs",
+      "universal.floorplan.liftShaft",
       "universal.floorplan.column",
       "universal.floorplan.desk",
       "universal.floorplan.chair",
@@ -32,6 +34,9 @@
       "universal.floorplan.bath",
       "universal.floorplan.shower",
       "universal.floorplan.counter",
+      "universal.floorplan.kitchenSink",
+      "universal.floorplan.washingMachine",
+      "universal.floorplan.dishwasher",
       "universal.floorplan.stove",
       "universal.floorplan.fridge",
       "universal.floorplan.plant",
@@ -44,7 +49,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:4e2d479fb61c98ce3f67b4a1da5ca95115d729304490ffd477fbd497e752f3f8"
+    "version": "1.1.0",
+    "hash": "sha256:c41ffc945cfc0959bdfeb2a101b50254b9961d3cb7377faa766153d266a2843d"
   }
 }

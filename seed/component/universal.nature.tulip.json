@@ -1,0 +1,175 @@
+{
+  "@part": {
+    "id": "0fc5f69e-9f64-5581-baa4-9a02d20e82a9",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -37
+          ],
+          "e": [
+            31,
+            0
+          ],
+          "s": [
+            0,
+            37
+          ],
+          "w": [
+            -31,
+            0
+          ]
+        },
+        "children": {
+          "leaves": {
+            "component": "path",
+            "d": "M 30.8 3.08 C 30.8 21.62 18.54 36.68 0 36.68 S -30.8 21.62 -30.8 3.08 C -18.14 3.19 -6.89 11.31 -2.8 23.3 L -2.8 -2.52 L 2.8 -2.52 L 2.8 23.3 C 6.89 11.31 18.14 3.19 30.8 3.08 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -16.8 -2.52 C -21.45 -2.52 -25.2 -6.27 -25.2 -10.92 L -25.2 -27.72 C -25.2 -29.29 -23.97 -30.52 -22.4 -30.52 C -21.5 -30.52 -20.66 -30.13 -20.16 -29.4 L -11.59 -18.2 L -2.35 -35 C -1.51 -36.29 0.22 -36.68 1.51 -35.84 C 1.85 -35.62 2.13 -35.34 2.35 -35 L 11.59 -18.2 L 20.16 -29.4 C 21.11 -30.63 22.85 -30.91 24.08 -29.96 C 24.81 -29.46 25.2 -28.62 25.2 -27.72 L 25.2 -10.92 C 25.2 -6.27 21.45 -2.52 16.8 -2.52 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#e11d48",
+            "ownStroke": "#9f1239"
+          },
+          "petals": {
+            "component": "path",
+            "d": "M -11.59 -18.2 L -7.28 -3.08 M 11.59 -18.2 L 7.28 -3.08",
+            "fill": "transparent",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#9f1239"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Tulip",
+        "x": 0,
+        "y": 49,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 62 × 74; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.leaves.fill",
+      "description": "A fill of the leaves part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.leaves.stroke",
+      "description": "A line colour of the leaves part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.petals.stroke",
+      "description": "A line colour of the petals part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.leaves.ownFill",
+      "description": "The own fill of the leaves part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.leaves.ownStroke",
+      "description": "The own line colour of the leaves part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.petals.ownStroke",
+      "description": "The own line colour of the petals part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Nature tulip: draw a tulip for spring, a garden or a gift",
+  "category": "graphics",
+  "purposes": [
+    "Draw a tulip for spring, a garden or a gift",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:2bbe43ab17b5fa78dcfaee22907acd4f0576d30c7b66e707ad386e446a9e4570"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "@part": {
+    "id": "02895118-36f1-5946-a2c6-9dde1a0d1d2b",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -31
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            31
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 42 -25.2 C 42 -25.2 30.8 -28.56 22.4 -22.4 L -1.68 -5.6 C -6.16 -8.96 -12.88 -12.88 -19.6 -15.12 L -19.6 -19.6 C -19.6 -25.76 -24.64 -30.8 -30.8 -30.8 C -36.96 -30.8 -42 -25.76 -42 -19.6 L -42 -11.2 C -42 -8.4 -39.2 -8.4 -39.2 -8.4 L -30.8 -8.4 L -28 -8.4 C -16.8 -8.4 -8.4 0 -8.4 0 S -16.8 8.4 -28 8.4 L -30.8 8.4 L -39.2 8.4 C -39.2 8.4 -42 8.4 -42 11.2 L -42 19.6 C -42 25.76 -36.96 30.8 -30.8 30.8 C -24.64 30.8 -19.6 25.76 -19.6 19.6 L -19.6 15.12 C -12.88 12.88 -6.16 8.96 -1.68 5.6 L 22.4 22.4 C 30.8 28.56 42 25.2 42 25.2 L 5.6 0 L 42 -25.2 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
+          },
+          "grips": {
+            "component": "path",
+            "d": "M -25.2 -14 L -30.8 -14 L -36.4 -14 L -36.4 -19.6 C -36.4 -22.96 -34.16 -25.2 -30.8 -25.2 C -27.44 -25.2 -25.2 -22.96 -25.2 -19.6 L -25.2 -14 Z M -25.2 19.6 C -25.2 22.96 -27.44 25.2 -30.8 25.2 C -34.16 25.2 -36.4 22.96 -36.4 19.6 L -36.4 14 L -30.8 14 L -25.2 14 L -25.2 19.6 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#991b1b"
+          },
+          "pivot": {
+            "component": "path",
+            "d": "M -1.4 2.8 C -2.97 2.8 -4.2 1.57 -4.2 0 S -2.97 -2.8 -1.4 -2.8 S 1.4 -1.57 1.4 0 S 0.17 2.8 -1.4 2.8 Z",
+            "fill": "{diagram.system.stroke3}",
+            "stroke": "transparent",
+            "strokeWidth": 0,
+            "ownFill": "#1e293b"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Scissors",
+        "x": 0,
+        "y": 43,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 62; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.grips.fill",
+      "description": "A fill of the grips part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.grips.stroke",
+      "description": "A line colour of the grips part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.pivot.fill",
+      "description": "A fill of the pivot part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grips.ownFill",
+      "description": "The own fill of the grips part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grips.ownStroke",
+      "description": "The own line colour of the grips part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pivot.ownFill",
+      "description": "The own fill of the pivot part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Object scissors: draw scissors for cutting, crafts or a haircut",
+  "category": "graphics",
+  "purposes": [
+    "Draw scissors for cutting, crafts or a haircut",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:3e82ea8c6f7578340d076c11c6df54939a1a60fec2607fb8726f0a06c9ff762b"
+  }
+}

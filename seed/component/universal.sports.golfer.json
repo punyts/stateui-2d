@@ -1,0 +1,182 @@
+{
+  "@part": {
+    "id": "7fa9b02f-779a-5c2d-8a83-933d63280be9",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -41
+          ],
+          "e": [
+            28,
+            0
+          ],
+          "s": [
+            0,
+            41
+          ],
+          "w": [
+            -28,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -23.78 -34.51 C -23.78 -33.93 -23.78 -33.35 -23.78 -33.35 C -23.78 -31.03 -22.04 -29.29 -19.72 -29.29 C -17.98 -29.29 -16.82 -30.45 -16.24 -32.19 L -16.24 -32.19 L -15.08 -35.09 L 17.4 -21.75 L -5.22 -6.09 C -7.54 -4.35 -7.54 -2.03 -6.96 0.29 L -1.74 12.47 L -9.28 35.09 C -10.44 37.99 -8.12 40.31 -5.8 40.31 C -4.06 40.31 -2.9 39.73 -2.32 37.41 L 5.8 14.21 L 6.38 15.95 L 6.38 36.25 C 6.38 36.25 6.38 40.31 10.44 40.31 S 14.5 36.25 14.5 36.25 L 14.5 17.11 C 14.5 15.95 14.5 15.37 13.92 14.21 L 5.8 -5.51 L 21.46 -16.53 C 22.62 -17.69 23.78 -18.27 23.78 -20.01 S 22.62 -22.91 21.46 -23.49 L -20.3 -40.31 C -20.82 -40.31 -21 -40.19 -21.46 -39.73 L -23.78 -34.51 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#16a34a",
+            "ownStroke": "#14532d"
+          },
+          "head": {
+            "component": "path",
+            "d": "M -11.6 -23.49 C -16.24 -23.49 -20.3 -19.43 -20.3 -14.79 S -16.24 -6.09 -11.6 -6.09 S -2.9 -10.15 -2.9 -14.79 S -6.96 -23.49 -11.6 -23.49 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#fdba74",
+            "ownStroke": "#c2410c"
+          },
+          "ball": {
+            "component": "path",
+            "d": "M 20.59 36.83 A 3.19 3.19 0 1 0 26.97 36.83 A 3.19 3.19 0 1 0 20.59 36.83 Z",
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f9fafb",
+            "ownStroke": "#6b7280"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Golfer",
+        "x": 0,
+        "y": 53,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 56 × 82; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.head.stroke",
+      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.ball.fill",
+      "description": "A fill of the ball part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.ball.stroke",
+      "description": "A line colour of the ball part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownFill",
+      "description": "The own fill of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownStroke",
+      "description": "The own line colour of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ball.ownFill",
+      "description": "The own fill of the ball part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ball.ownStroke",
+      "description": "The own line colour of the ball part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Sports golfer: draw a golfer swinging a club for golf or a tee time",
+  "category": "graphics",
+  "purposes": [
+    "Draw a golfer swinging a club for golf or a tee time",
+    "add clip art of a sport or workout to a slide",
+    "illustrate fitness, training or a game"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:9e86fe7020d46363ea2ae1dd4e6db8b04d6ab2e6c243f6d4655a2d3cb1f1057f"
+  }
+}

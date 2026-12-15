@@ -22,14 +22,19 @@
       "universal.people.handshake",
       "universal.people.personSpeaking",
       "universal.people.personAtDesk",
-      "universal.people.personWithIdea"
+      "universal.people.personWithIdea",
+      "universal.people.personInWheelchair",
+      "universal.people.personWithCane",
+      "universal.people.personShopping",
+      "universal.people.personReading",
+      "universal.people.baby"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:e2ae90e8972acfd3c2122984d73b9083f8113db1fe8f6970d19d485103dc33bb"
+    "version": "1.1.0",
+    "hash": "sha256:37a70d608e57295c1a7de3a088b33c6d85d7b28d9b527e0e96f48ff7609d5607"
   }
 }

@@ -18,14 +18,20 @@
       "universal.office.deskChair",
       "universal.office.inboxTray",
       "universal.office.deskBell",
-      "universal.office.wallClock"
+      "universal.office.wallClock",
+      "universal.office.paperClip",
+      "universal.office.thumbtack",
+      "universal.office.postageStamp",
+      "universal.office.wastebasket",
+      "universal.office.deskLamp",
+      "universal.office.idBadge"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:388fc7737bc7b9cf290026385901a9236bedbf8c3bb0030be45f45a9b2c9a14e"
+    "version": "1.1.0",
+    "hash": "sha256:f5bef74a3c63caf61e177d9a095ffabb47a531aa0f8823517508832d5ac81b3d"
   }
 }

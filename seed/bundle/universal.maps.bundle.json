@@ -18,14 +18,19 @@
       "universal.maps.regionBlob",
       "universal.maps.locationCluster",
       "universal.maps.contourMap",
-      "universal.maps.mapLegend"
+      "universal.maps.mapLegend",
+      "universal.maps.treasureMap",
+      "universal.maps.binoculars",
+      "universal.maps.magneticCompass",
+      "universal.maps.anchor",
+      "universal.maps.footprints"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:28f86ceee4bd4dd894c10822c5f9db9f5398574245f5d875607d330ed60f17fd"
+    "version": "1.1.0",
+    "hash": "sha256:8f68c6017c404bb812959a1dd2081f24bc95ac36bd40aeb3cab22b6f5af59d30"
   }
 }

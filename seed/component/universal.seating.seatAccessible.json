@@ -44,13 +44,29 @@
             "strokeWidth": 1.5
           },
           "mark": {
-            "component": "path",
-            "d": "M -2 -6 L -2 2 L 4 2 M -6 0 A 6 6 0 1 0 4 6",
-            "fill": "transparent",
-            "stroke": "{color.info.base}",
-            "strokeWidth": 1.2,
-            "cap": "round",
-            "join": "round"
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "head": {
+                "component": "circle",
+                "cx": -1,
+                "cy": -7,
+                "r": 1.6,
+                "fill": "{color.info.base}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "body": {
+                "component": "path",
+                "d": "M -1 -4 L -1 2 L 4 2 L 6 7 M -1 -1 L 3 -1 M -4 -1 A 5 5 0 1 0 3 6",
+                "fill": "transparent",
+                "stroke": "{color.info.base}",
+                "strokeWidth": 1.3,
+                "cap": "round",
+                "join": "round"
+              }
+            }
           }
         }
       },
@@ -105,7 +121,11 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.mark.stroke",
+      "path": "children.body.children.mark.children.head.fill",
+      "description": "A fill of the mark part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.mark.children.body.stroke",
       "description": "A line colour of the mark part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
@@ -121,7 +141,7 @@
       "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
-  "summary": "Seating accessible seat: show a wheelchair space in a seating plan",
+  "summary": "Seating accessible seat: a wheelchair space marked with the access symbol",
   "category": "graphics",
   "purposes": [
     "Show a wheelchair space in a seating plan",
@@ -129,7 +149,7 @@
     "lay out a venue, hall or exhibition"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:fb515f98826a7e7fc644300b1de86481d1f8ce43bb05eb314121128ad4955970"
+    "version": "2.0.0",
+    "hash": "sha256:3a0c573fd68fb95b8683187e329769986687c7d0e6cad156d29d3c8954e0d9f7"
   }
 }

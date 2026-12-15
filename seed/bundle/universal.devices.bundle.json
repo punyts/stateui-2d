@@ -25,14 +25,20 @@
       "universal.devices.rackServer",
       "universal.devices.vrHeadset",
       "universal.devices.smartSpeaker",
-      "universal.devices.television"
+      "universal.devices.television",
+      "universal.devices.floppyDisk",
+      "universal.devices.keypadPhone",
+      "universal.devices.portableRadio",
+      "universal.devices.videoCamera",
+      "universal.devices.electricPlug",
+      "universal.devices.battery"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:3e0be10277f34e54f1a4b1fe6a8d8d3e7f08df67c87f8c8be9a4aba9096ec7d4"
+    "version": "1.2.0",
+    "hash": "sha256:c69f5b50ac3901aea69407b91bb8c31e41139e50c1c83581bd9cce654a7c1efa"
   }
 }

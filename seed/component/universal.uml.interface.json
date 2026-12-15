@@ -47,11 +47,11 @@
             "points": [
               [
                 -80,
-                -25
+                -20
               ],
               [
                 80,
-                -25
+                -20
               ]
             ],
             "fill": "transparent",
@@ -82,11 +82,11 @@
             "component": "drawText",
             "_text": "«interface»",
             "x": 0,
-            "y": -45,
+            "y": -46,
             "anchor": "middle",
             "baseline": "middle",
             "font": "{font.family.sans}",
-            "fontSize": 10,
+            "fontSize": 9,
             "weight": 400,
             "fill": "{diagram.data.text}"
           }
@@ -96,7 +96,7 @@
         "component": "drawText",
         "_text": "Interface",
         "x": 0,
-        "y": -33,
+        "y": -31,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -175,7 +175,7 @@
     "model classes, states or use cases in UML"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:a84ea3eee09fcb5e1b7b01174a808a2b4d5894ab6c30a2533c5cf97a2be9a200"
+    "version": "1.3.0",
+    "hash": "sha256:5dda6077209067b8425b98b00410b77ac11104478ade23a4be473c55885f9504"
   }
 }

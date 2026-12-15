@@ -17,10 +17,15 @@
       "universal.logic.xor",
       "universal.logic.xnor",
       "universal.logic.buffer",
+      "universal.logic.triStateBuffer",
+      "universal.logic.schmittTrigger",
       "universal.logic.input",
       "universal.logic.output",
       "universal.logic.clock",
       "universal.logic.flipFlop",
+      "universal.logic.jkFlipFlop",
+      "universal.logic.srLatch",
+      "universal.logic.multiplexer",
       "universal.logic.wire"
     ]
   },
@@ -28,7 +33,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:a6674222e5886d435a79367014a12615b60daa98df6514c0de25aeee08c54b58"
+    "version": "1.1.0",
+    "hash": "sha256:94c327937918185b2e26cf9aad1431cec8cb3f2121764d02e22f94c185cb45eb"
   }
 }

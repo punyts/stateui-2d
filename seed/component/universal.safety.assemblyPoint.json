@@ -48,38 +48,16 @@
             "x": 0,
             "y": 0,
             "children": {
-              "a": {
-                "component": "circle",
-                "cx": -9,
-                "cy": -9,
-                "r": 3.5,
+              "heads": {
+                "component": "path",
+                "d": "M -5 -4 m -2.2 0 a 2.2 2.2 0 1 0 4.4 0 a 2.2 2.2 0 1 0 -4.4 0 M 5 -4 m -2.2 0 a 2.2 2.2 0 1 0 4.4 0 a 2.2 2.2 0 1 0 -4.4 0 M 0 -6 m -2.4 0 a 2.4 2.4 0 1 0 4.8 0 a 2.4 2.4 0 1 0 -4.8 0",
                 "fill": "{color.success.on}",
                 "stroke": "transparent",
                 "strokeWidth": 0
               },
-              "b": {
-                "component": "circle",
-                "cx": 9,
-                "cy": -9,
-                "r": 3.5,
-                "fill": "{color.success.on}",
-                "stroke": "transparent",
-                "strokeWidth": 0
-              },
-              "c": {
-                "component": "circle",
-                "cx": -9,
-                "cy": 9,
-                "r": 3.5,
-                "fill": "{color.success.on}",
-                "stroke": "transparent",
-                "strokeWidth": 0
-              },
-              "d": {
-                "component": "circle",
-                "cx": 9,
-                "cy": 9,
-                "r": 3.5,
+              "bodies": {
+                "component": "path",
+                "d": "M -9 7 C -9 0 -1 0 -1 7 Z M 1 7 C 1 0 9 0 9 7 Z M -4 6 C -4 -3 4 -3 4 6 Z",
                 "fill": "{color.success.on}",
                 "stroke": "transparent",
                 "strokeWidth": 0
@@ -88,7 +66,7 @@
           },
           "arrows": {
             "component": "path",
-            "d": "M -3 -3 L 3 3 M 3 -3 L -3 3",
+            "d": "M -19 -19 L -12 -12 M -12 -16 L -12 -12 L -16 -12 M 19 -19 L 12 -12 M 12 -16 L 12 -12 L 16 -12 M -19 19 L -12 12 M -12 16 L -12 12 L -16 12 M 19 19 L 12 12 M 12 16 L 12 12 L 16 12",
             "fill": "transparent",
             "stroke": "{color.success.on}",
             "strokeWidth": 2,
@@ -148,19 +126,11 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.people.children.a.fill",
+      "path": "children.body.children.people.children.heads.fill",
       "description": "A fill of the people part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
-      "path": "children.body.children.people.children.b.fill",
-      "description": "A fill of the people part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.people.children.c.fill",
-      "description": "A fill of the people part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.people.children.d.fill",
+      "path": "children.body.children.people.children.bodies.fill",
       "description": "A fill of the people part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
@@ -188,7 +158,7 @@
     "mark hazards and safety equipment on a plan"
   ],
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:16a8f50d5bc2d6d055f4f426288c682f68612eabcd3da60b5f14850658a19cbc"
+    "version": "2.0.0",
+    "hash": "sha256:0644ebc96b0c8717f0d43cb79b837d07443b5b6de2fc883ff6563d32962bd6f4"
   }
 }

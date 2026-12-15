@@ -23,6 +23,9 @@
       "universal.mechanical.pulley",
       "universal.mechanical.beltDrive",
       "universal.mechanical.sprocket",
+      "universal.mechanical.chainDrive",
+      "universal.mechanical.flywheel",
+      "universal.mechanical.ratchet",
       "universal.mechanical.cam",
       "universal.mechanical.pistonCrank",
       "universal.mechanical.coupling",
@@ -36,6 +39,8 @@
       "universal.mechanical.lever",
       "universal.mechanical.fixedSupport",
       "universal.mechanical.pinJoint",
+      "universal.mechanical.sliderJoint",
+      "universal.mechanical.universalJoint",
       "universal.mechanical.weldSymbol",
       "universal.mechanical.surfaceFinish",
       "universal.mechanical.datumFeature",
@@ -46,7 +51,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:b628f2c62eb31482ab7f8a8b43db1934a8173f41887a2ef5d8ead4af866d7f97"
+    "version": "1.1.0",
+    "hash": "sha256:8a11d3dd5b6e80f58abe5bf9bb239c39e91482a3ff7a28608c53dc7b707b7dd2"
   }
 }

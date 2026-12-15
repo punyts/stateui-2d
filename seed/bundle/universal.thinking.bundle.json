@@ -36,6 +36,11 @@
       "universal.thinking.quadrant",
       "universal.thinking.vote",
       "universal.thinking.star",
+      "universal.thinking.ideaBulb",
+      "universal.thinking.questionMarker",
+      "universal.thinking.todoItem",
+      "universal.thinking.personaCard",
+      "universal.thinking.empathyMap",
       "universal.thinking.frame"
     ]
   },
@@ -43,7 +48,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:ba94c21a41f4bf121b4692e23fbd725fff716f7ee3b29c1180908ae124165de3"
+    "version": "1.1.0",
+    "hash": "sha256:236af7cd9da6e870fb6017d48d60fbfddc249c3a64d8603fd6cc45c7727035df"
   }
 }

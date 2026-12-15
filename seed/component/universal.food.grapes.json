@@ -1,0 +1,205 @@
+{
+  "@part": {
+    "id": "f35e76ed-6e05-563b-9a7b-06201a112d3e",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -38
+          ],
+          "e": [
+            33,
+            0
+          ],
+          "s": [
+            0,
+            38
+          ],
+          "w": [
+            -33,
+            0
+          ]
+        },
+        "children": {
+          "stem": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "leaf": {
+                "component": "path",
+                "d": "M 9.5 -25.12 C 3.5 -36.12 -11.5 -37.12 -18.5 -31.12 C -12.5 -22.12 0.5 -19.12 9.5 -25.12 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#22c55e",
+                "ownStroke": "#15803d"
+              },
+              "stalk": {
+                "component": "path",
+                "d": "M 28.75 -36.87 C 23.75 -36.87 15 -30.62 8.75 -24.37 C 6.25 -21.87 8.75 -19.37 11.25 -21.87 C 18.75 -29.37 22.5 -31.87 30 -34.37 C 32.5 -35.62 32.5 -36.87 28.75 -36.87 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#78350f",
+                "ownStroke": "#451a03"
+              }
+            }
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -22.5 25.63 C -22.5 28.13 -22.5 30.63 -20 33.13 C -20 35.63 -22.5 36.88 -26.25 36.88 C -30 36.88 -32.5 34.38 -32.5 30.63 C -32.5 26.88 -30 24.38 -26.25 24.38 C -23.75 24.38 -22.5 25.63 -22.5 25.63 Z M -15 -6.87 C -13.75 -9.37 -12.5 -10.62 -10 -11.87 C -10 -16.87 -12.5 -19.37 -16.25 -19.37 C -20 -19.37 -22.5 -16.87 -22.5 -13.12 C -22.5 -11.87 -22.5 -9.37 -20 -8.12 C -17.5 -8.12 -16.25 -8.12 -15 -6.87 Z M -15 20.63 C -17.5 20.63 -20 23.13 -20 26.88 C -20 30.63 -17.5 33.13 -13.75 33.13 C -10 33.13 -7.5 30.63 -7.5 29.38 C -10 26.88 -10 24.38 -10 21.88 C -12.5 21.88 -13.75 21.88 -15 20.63 Z M -20 11.88 C -20 11.88 -21.25 9.38 -23.75 9.38 C -27.5 9.38 -30 11.88 -30 15.63 C -30 19.38 -27.5 21.88 -23.75 21.88 C -20 21.88 -18.75 19.38 -18.75 18.13 C -20 16.88 -21.25 15.63 -20 11.88 Z M -11.25 19.38 C -8.75 19.38 -8.75 16.88 -6.25 15.63 C -6.25 15.63 -8.75 13.13 -7.5 9.38 C -7.5 9.38 -7.5 6.88 -11.25 6.88 C -15 6.88 -17.5 9.38 -17.5 13.13 C -17.5 16.88 -15 19.38 -11.25 19.38 Z M -1.25 -10.62 C 2.5 -10.62 5 -13.12 5 -16.87 C 5 -20.62 2.5 -23.12 -1.25 -23.12 C -5 -23.12 -7.5 -20.62 -7.5 -16.87 C -7.5 -14.37 -6.25 -13.12 -5 -11.87 C -3.75 -11.87 -1.25 -10.62 -1.25 -10.62 Z M 13.75 19.38 C 17.5 19.38 20 16.88 20 13.13 C 20 11.88 20 10.63 18.75 9.38 C 16.25 9.38 15 8.13 13.75 6.88 C 11.25 6.88 10 8.13 10 8.13 C 11.25 10.63 10 13.13 8.75 15.63 C 8.75 16.88 10 19.38 13.75 19.38 Z M 16.25 -8.12 C 19.7 -8.12 22.5 -10.62 22.5 -14.37 C 22.5 -18.12 20 -20.62 16.25 -20.62 C 12.5 -20.62 10 -18.12 10 -14.37 C 10 -11.87 11.25 -10.62 11.25 -10.62 C 12.5 -10.12 13.75 -9.37 14.7 -8.32 C 15 -8.12 15.75 -8.12 16.25 -8.12 Z M 21.25 6.88 C 25 6.88 27.5 4.38 27.5 0.63 C 27.5 -3.12 25 -5.62 21.25 -5.62 C 18.75 -5.62 17.5 -4.37 17.5 -4.37 C 17.5 -4.37 18.75 0.63 16.25 3.13 C 16.25 5.63 18.75 6.88 21.25 6.88 Z M -1.25 29.38 C 2.5 29.38 5 26.88 5 23.13 C 5 21.88 5 20.63 3.75 19.38 C 0 20.63 -1.25 19.38 -3.75 18.13 C -5 18.13 -7.5 19.38 -7.5 23.13 C -7.5 26.88 -5 29.38 -1.25 29.38 Z M 8.75 4.38 C 12.5 4.38 15 1.88 15 -1.87 C 15 -5.62 12.5 -8.12 8.75 -8.12 C 5 -8.12 2.5 -5.62 2.5 -1.87 C 2.5 0.63 3.75 1.88 3.75 1.88 C 6.25 1.88 7.5 3.13 8.75 4.38 Z M -21.25 6.88 C -17.5 6.88 -15 4.38 -15 0.63 C -15 -3.12 -17.5 -5.62 -21.25 -5.62 C -25 -5.62 -27.5 -3.12 -27.5 0.63 C -27.5 4.38 -25 6.88 -21.25 6.88 Z M -6.25 3.13 C -2.5 3.13 0 0.63 0 -3.12 C 0 -6.87 -2.5 -9.37 -6.25 -9.37 C -10 -9.37 -12.5 -6.87 -12.5 -3.12 C -12.5 0.63 -10 3.13 -6.25 3.13 Z M 1.25 16.88 C 5 16.88 7.5 14.38 7.5 10.63 C 7.5 6.88 5 4.38 1.25 4.38 C -2.5 4.38 -5 6.88 -5 10.63 C -5 14.38 -2.5 16.88 1.25 16.88 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#7c3aed",
+            "ownStroke": "#4c1d95"
+          },
+          "shine": {
+            "component": "path",
+            "d": "M -19.75 -15.12 A 1.75 1.75 0 1 0 -16.25 -15.12 A 1.75 1.75 0 1 0 -19.75 -15.12 Z M -4.75 -18.62 A 1.75 1.75 0 1 0 -1.25 -18.62 A 1.75 1.75 0 1 0 -4.75 -18.62 Z M -9.75 -5.12 A 1.75 1.75 0 1 0 -6.25 -5.12 A 1.75 1.75 0 1 0 -9.75 -5.12 Z M 5.25 -3.62 A 1.75 1.75 0 1 0 8.75 -3.62 A 1.75 1.75 0 1 0 5.25 -3.62 Z M -14.75 11.38 A 1.75 1.75 0 1 0 -11.25 11.38 A 1.75 1.75 0 1 0 -14.75 11.38 Z M -2.25 8.88 A 1.75 1.75 0 1 0 1.25 8.88 A 1.75 1.75 0 1 0 -2.25 8.88 Z",
+            "fill": "{diagram.fixture.stroke3}",
+            "stroke": "transparent",
+            "strokeWidth": 0,
+            "ownFill": "#ddd6fe"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Grapes",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 66 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.stem.children.leaf.fill",
+      "description": "A fill of the stem part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.stem.children.leaf.stroke",
+      "description": "A line colour of the stem part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.stem.children.stalk.fill",
+      "description": "A fill of the stem part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.stem.children.stalk.stroke",
+      "description": "A line colour of the stem part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.fill",
+      "description": "A fill of the shine part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.stem.children.leaf.ownFill",
+      "description": "The own fill of the stem part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stem.children.leaf.ownStroke",
+      "description": "The own line colour of the stem part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stem.children.stalk.ownFill",
+      "description": "The own fill of the stem part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.stem.children.stalk.ownStroke",
+      "description": "The own line colour of the stem part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.ownFill",
+      "description": "The own fill of the shine part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Food grapes: draw a bunch of grapes for fruit or a vineyard",
+  "category": "graphics",
+  "purposes": [
+    "Draw a bunch of grapes for fruit or a vineyard",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:811a93318f167881719fa743dda616586cba97222b19d2feefc9f5a204b87c75"
+  }
+}

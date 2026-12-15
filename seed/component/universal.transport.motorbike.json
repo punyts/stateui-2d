@@ -16,35 +16,25 @@
         "anchors": {
           "n": [
             0,
-            -32
+            -31
           ],
           "e": [
-            52,
+            49,
             0
           ],
           "s": [
             0,
-            32
+            31
           ],
           "w": [
-            -52,
+            -49,
             0
           ]
         },
         "children": {
-          "frame": {
-            "component": "path",
-            "d": "M 20 -14 L 34 16 M -4 6 L -32 16 M 20 -14 L 16 -28 M 10 -29 L 23 -27",
-            "fill": "transparent",
-            "stroke": "{diagram.system.stroke}",
-            "strokeWidth": 3,
-            "cap": "round",
-            "join": "round",
-            "ownStroke": "#334155"
-          },
           "outline": {
             "component": "path",
-            "d": "M -46 -10 L -40 -14 L -8 -14 L -4 -22 L 14 -22 Q 21 -22 22 -14 L 19 -6 L -40 -6 Q -46 -6 -46 -10 Z",
+            "d": "M 12.28 -22.2 L 0 -22.2 C -2.07 -22.2 -3.7 -23.83 -3.7 -25.9 C -3.7 -27.97 -2.07 -29.6 0 -29.6 L 14.73 -29.6 C 14.95 -29.6 15.17 -29.6 15.39 -29.53 C 15.98 -29.45 16.58 -29.23 17.02 -28.86 C 17.39 -28.56 17.69 -28.27 17.98 -27.82 C 18.06 -27.6 18.2 -27.38 18.28 -27.16 L 26.2 -7.4 L 29.6 -7.4 C 39.81 -7.4 48.1 0.89 48.1 11.1 C 48.1 21.31 39.81 29.6 29.6 29.6 C 19.39 29.6 11.1 21.31 11.1 11.1 C 11.1 9.84 11.25 8.58 11.47 7.4 L 3.7 7.4 C 3.7 11.47 0.37 14.8 -3.7 14.8 L -11.47 14.8 C -13.17 23.24 -20.65 29.6 -29.6 29.6 C -39.81 29.6 -48.1 21.31 -48.1 11.1 C -48.1 2.15 -41.74 -5.33 -33.3 -7.03 L -33.3 -7.4 L -11.1 -7.4 L 15.54 -14.06 L 12.28 -22.2 Z M -19.17 14.8 L -25.9 14.8 C -29.97 14.8 -33.3 11.47 -33.3 7.4 L -33.3 0.67 C -37.59 2.15 -40.7 6.29 -40.7 11.1 C -40.7 17.24 -35.74 22.2 -29.6 22.2 C -24.79 22.2 -20.65 19.09 -19.17 14.8 L -19.17 14.8 Z M 22.27 2.74 C 19.98 4.81 18.5 7.77 18.5 11.1 C 18.5 17.24 23.46 22.2 29.6 22.2 C 35.74 22.2 40.7 17.24 40.7 11.1 C 40.7 4.96 35.74 0 29.6 0 C 29.45 0 29.3 0 29.16 0 L 33 9.69 C 33.82 11.62 32.86 13.76 31.01 14.5 C 29.08 15.32 26.94 14.36 26.2 12.51 L 22.27 2.74 L 22.27 2.74 Z",
             "fill": "{diagram.system.fill}",
             "stroke": "{diagram.system.stroke}",
             "strokeWidth": 1.5,
@@ -53,43 +43,12 @@
           },
           "seat": {
             "component": "path",
-            "d": "M -40 -14 L -8 -14 L -10 -19 L -36 -19 Q -40 -19 -40 -14 Z",
+            "d": "M -18.5 -11.1 L -40.7 -11.1 L -40.7 -22.2 L -25.9 -22.2 C -21.83 -22.2 -18.5 -18.87 -18.5 -14.8 L -18.5 -11.1 Z",
             "fill": "{diagram.system.fill2}",
             "stroke": "{diagram.system.stroke2}",
             "strokeWidth": 1.5,
             "ownFill": "#334155",
             "ownStroke": "#1e293b"
-          },
-          "engine": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": 0,
-            "children": {
-              "block": {
-                "component": "rect",
-                "x": -9,
-                "y": -4.5,
-                "width": 22,
-                "height": 15,
-                "radius": 3,
-                "fill": "{diagram.system.fill3}",
-                "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5,
-                "ownFill": "#94a3b8",
-                "ownStroke": "#475569"
-              },
-              "lamp": {
-                "component": "circle",
-                "cx": 24,
-                "cy": -18,
-                "r": 4,
-                "fill": "{diagram.system.fill3}",
-                "stroke": "{diagram.system.stroke3}",
-                "strokeWidth": 1.5,
-                "ownFill": "#fde047",
-                "ownStroke": "#ca8a04"
-              }
-            }
           },
           "wheels": {
             "component": "drawGroup",
@@ -97,10 +56,8 @@
             "y": 0,
             "children": {
               "tyreA": {
-                "component": "circle",
-                "cx": -32,
-                "cy": 16,
-                "r": 13,
+                "component": "path",
+                "d": "M -48.1 11.1 A 18.5 18.5 0 1 0 -11.1 11.1 A 18.5 18.5 0 1 0 -48.1 11.1 Z",
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
@@ -108,10 +65,8 @@
                 "ownStroke": "#1e293b"
               },
               "hubA": {
-                "component": "circle",
-                "cx": -32,
-                "cy": 16,
-                "r": 5,
+                "component": "path",
+                "d": "M -37.74 11.1 A 8.14 8.14 0 1 0 -21.46 11.1 A 8.14 8.14 0 1 0 -37.74 11.1 Z",
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
@@ -119,10 +74,8 @@
                 "ownStroke": "#64748b"
               },
               "tyreB": {
-                "component": "circle",
-                "cx": 34,
-                "cy": 16,
-                "r": 13,
+                "component": "path",
+                "d": "M 11.1 11.1 A 18.5 18.5 0 1 0 48.1 11.1 A 18.5 18.5 0 1 0 11.1 11.1 Z",
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
@@ -130,10 +83,8 @@
                 "ownStroke": "#1e293b"
               },
               "hubB": {
-                "component": "circle",
-                "cx": 34,
-                "cy": 16,
-                "r": 5,
+                "component": "path",
+                "d": "M 21.46 11.1 A 8.14 8.14 0 1 0 37.74 11.1 A 8.14 8.14 0 1 0 21.46 11.1 Z",
                 "fill": "{diagram.system.fill3}",
                 "stroke": "{diagram.system.stroke3}",
                 "strokeWidth": 1.5,
@@ -148,7 +99,7 @@
         "component": "drawText",
         "_text": "Motorbike",
         "x": 0,
-        "y": 44,
+        "y": 43,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -172,7 +123,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 104 × 64; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 98 × 62; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -195,32 +146,12 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.frame.stroke",
-      "description": "A line colour of the frame part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
       "path": "children.body.children.seat.fill",
       "description": "A fill of the seat part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
       "path": "children.body.children.seat.stroke",
       "description": "A line colour of the seat part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.engine.children.block.fill",
-      "description": "A fill of the engine part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.engine.children.block.stroke",
-      "description": "A line colour of the engine part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.engine.children.lamp.fill",
-      "description": "A fill of the engine part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.engine.children.lamp.stroke",
-      "description": "A line colour of the engine part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
       "path": "children.body.children.wheels.children.tyreA.fill",
@@ -259,10 +190,6 @@
       "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
     },
     {
-      "path": "children.body.children.frame.ownStroke",
-      "description": "The own line colour of the frame part, drawn under colors: own: a literal colour"
-    },
-    {
       "path": "children.body.children.outline.ownFill",
       "description": "The own fill of the outline, drawn under colors: own: a literal colour"
     },
@@ -277,22 +204,6 @@
     {
       "path": "children.body.children.seat.ownStroke",
       "description": "The own line colour of the seat part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.engine.children.block.ownFill",
-      "description": "The own fill of the engine part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.engine.children.block.ownStroke",
-      "description": "The own line colour of the engine part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.engine.children.lamp.ownFill",
-      "description": "The own fill of the engine part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.engine.children.lamp.ownStroke",
-      "description": "The own line colour of the engine part, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.children.wheels.children.tyreA.ownFill",
@@ -347,7 +258,7 @@
     "draw cars, trucks, trains, planes and boats"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:bac68f97e3956e42d495df298fc2c8773e9ba26ace9a41d440cef8388c139749"
+    "version": "2.0.0",
+    "hash": "sha256:200bd6c81c6a9cffa62ddbe1f8788e6835636cb21ee858c2258e567e5aa0bbb6"
   }
 }

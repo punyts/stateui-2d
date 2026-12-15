@@ -1,0 +1,239 @@
+{
+  "@part": {
+    "id": "b1ffc9a1-2c37-523b-8850-d4d6c30c5774",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -41
+          ],
+          "e": [
+            41,
+            0
+          ],
+          "s": [
+            0,
+            41
+          ],
+          "w": [
+            -41,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 35.72 -35.93 C 33.59 -38.06 31.2 -39.52 28.76 -40.14 C 26.31 -40.82 23.4 -40.66 21.32 -38.58 C 19.24 -36.5 19.08 -33.64 19.71 -31.2 C 8.01 -9.83 -11.34 -29.28 -29.02 -13 C -40.61 -1.35 -40.61 17.58 -29.02 29.22 C -17.47 40.82 2.91 39.62 12.95 29.22 C 28.6 11.02 8.01 3.38 31.04 -19.81 C 33.49 -19.19 36.35 -19.34 38.38 -21.42 C 40.46 -23.5 40.61 -26.42 39.94 -28.91 C 39.31 -31.36 37.86 -33.8 35.72 -35.93 Z M 31.72 -31.88 C 33.28 -30.32 34.32 -28.5 34.68 -27.14 C 35.05 -25.74 34.74 -25.22 34.68 -25.17 C 34.58 -25.06 34.06 -24.75 32.71 -25.12 C 31.36 -25.48 29.54 -26.52 27.98 -28.08 C 26.36 -29.69 25.38 -31.51 25.01 -32.86 C 24.65 -34.22 24.96 -34.79 25.01 -34.84 C 25.12 -34.89 25.64 -35.2 26.99 -34.84 C 28.34 -34.48 30.16 -33.49 31.72 -31.88 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#e0f2fe",
+            "ownStroke": "#0369a1"
+          },
+          "liquid": {
+            "component": "path",
+            "d": "M 12.01 -0.05 C 10.56 9.98 4.63 -2.96 0.21 0.47 C -5.72 5.25 -10.97 7.02 -17.16 3.38 C -25.74 2.7 -30.89 10.61 -28.13 -0.05 C -31.98 9.41 -30.94 20.33 -24.7 26.05 C -14.82 35.41 0.78 34.89 9.62 25.53 C 15.86 18.25 15.34 7.85 12.01 -0.05 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f97316",
+            "ownStroke": "#c2410c"
+          },
+          "bubbles": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "big": {
+                "component": "path",
+                "d": "M -18.98 18.77 A 4.16 4.16 0 1 0 -10.66 18.77 A 4.16 4.16 0 1 0 -18.98 18.77 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ffedd5",
+                "ownStroke": "#ea580c"
+              },
+              "small": {
+                "component": "path",
+                "d": "M -4.68 13.57 A 2.86 2.86 0 1 0 1.04 13.57 A 2.86 2.86 0 1 0 -4.68 13.57 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ffedd5",
+                "ownStroke": "#ea580c"
+              },
+              "tiny": {
+                "component": "path",
+                "d": "M -8.58 25.01 A 2.08 2.08 0 1 0 -4.42 25.01 A 2.08 2.08 0 1 0 -8.58 25.01 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ffedd5",
+                "ownStroke": "#ea580c"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Round-bottomed flask",
+        "x": 0,
+        "y": 53,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 82 × 82; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.liquid.fill",
+      "description": "A fill of the liquid part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.liquid.stroke",
+      "description": "A line colour of the liquid part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.big.fill",
+      "description": "A fill of the bubbles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bubbles.children.big.stroke",
+      "description": "A line colour of the bubbles part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.small.fill",
+      "description": "A fill of the bubbles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bubbles.children.small.stroke",
+      "description": "A line colour of the bubbles part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.tiny.fill",
+      "description": "A fill of the bubbles part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bubbles.children.tiny.stroke",
+      "description": "A line colour of the bubbles part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.liquid.ownFill",
+      "description": "The own fill of the liquid part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.liquid.ownStroke",
+      "description": "The own line colour of the liquid part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.big.ownFill",
+      "description": "The own fill of the bubbles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.big.ownStroke",
+      "description": "The own line colour of the bubbles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.small.ownFill",
+      "description": "The own fill of the bubbles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.small.ownStroke",
+      "description": "The own line colour of the bubbles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.tiny.ownFill",
+      "description": "The own fill of the bubbles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bubbles.children.tiny.ownStroke",
+      "description": "The own line colour of the bubbles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Science round-bottomed flask: show a round-bottomed flask heating a liquid",
+  "category": "graphics",
+  "purposes": [
+    "Show a round-bottomed flask heating a liquid",
+    "illustrate a science lesson or lab procedure",
+    "draw lab glassware, instruments and models"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:15669d4bc1b68657680e33dbfe92d76c30f48d6597e27f17865067438d908ae3"
+  }
+}

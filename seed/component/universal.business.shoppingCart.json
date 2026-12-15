@@ -1,0 +1,175 @@
+{
+  "@part": {
+    "id": "f39acdfb-ad42-54fa-b9d3-5f51e5d2d2e4",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -28.25 -33.75 L -27.1 -33.75 C -25.1 -33.7 -20.45 -33.35 -18.25 -31.25 C -15.6 -28.65 -14.5 -26.65 -14.5 -21.25 L 32 -21.25 L 25.05 2.8 L 24.95 2.95 C 23.8 6.2 20.75 8.6 17.05 8.7 C 17.05 8.75 17 8.75 17 8.75 L -15.5 8.75 L -15.5 9.9 C -15.45 10.3 -15.35 11.35 -14.75 12.65 L -14.5 13.25 C -13.5 15.25 -13 16.25 -9 16.25 L 23.5 16.25 C 28.5 16.25 28.5 23.75 23.5 23.75 L -8.5 23.75 C -14.5 23.75 -19 20.25 -20.5 16.75 C -22 13.25 -22 10.25 -22 10.25 L -22 -21.25 C -22 -23.85 -23.15 -26.25 -25.5 -26.25 L -28.25 -26.25 C -30.3 -26.25 -32 -27.95 -32 -30 C -32 -32.05 -30.3 -33.75 -28.25 -33.75 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#334155"
+          },
+          "slats": {
+            "component": "path",
+            "d": "M -7 -17.25 L -7 4.75 M 5.5 -17.25 L 5.5 4.75 M 18 -17.25 L 18 4.75 M -18 -7.25 L 27 -7.25",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#475569"
+          },
+          "wheels": {
+            "component": "path",
+            "d": "M -8 23.75 C -5 23.75 -3 25.75 -3 28.75 C -3 31.75 -5 33.75 -8 33.75 C -11 33.75 -13 31.75 -13 28.75 C -13 25.75 -11 23.75 -8 23.75 Z M 17 23.75 C 20 23.75 22 25.75 22 28.75 C 22 31.75 20 33.75 17 33.75 C 14 33.75 12 31.75 12 28.75 C 12 25.75 14 23.75 17 23.75 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#334155",
+            "ownStroke": "#1e293b"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Shopping cart",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.slats.stroke",
+      "description": "A line colour of the slats part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.fill",
+      "description": "A fill of the wheels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.wheels.stroke",
+      "description": "A line colour of the wheels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.slats.ownStroke",
+      "description": "The own line colour of the slats part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.ownFill",
+      "description": "The own fill of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wheels.ownStroke",
+      "description": "The own line colour of the wheels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Business shopping cart: show a shopping cart for buying, a basket or checkout",
+  "category": "graphics",
+  "purposes": [
+    "Show a shopping cart for buying, a basket or checkout",
+    "illustrate money, payments or a business deal",
+    "draw finance clip art for a slide or report"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:491caa2f1aa6d8c8eacaf1bc8a67224a0d30864fc92f817a4cdcb8b68e279460"
+  }
+}

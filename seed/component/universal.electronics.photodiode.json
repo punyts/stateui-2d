@@ -86,7 +86,7 @@
         "component": "drawText",
         "_text": "Photodiode",
         "x": 0,
-        "y": -26,
+        "y": -30,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -165,7 +165,7 @@
     "show transistors, amplifiers and chips in a circuit"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:be1015194077536e494bdc7780af5af8a921d5de8f6a4c46b701a820be22a25a"
+    "version": "1.2.1",
+    "hash": "sha256:4cf3c502f9a7a3a04e9131d9acd487959e34815918e2a143207ab9b6933b3b36"
   }
 }

@@ -22,14 +22,19 @@
       "universal.layouts.swotGrid",
       "universal.layouts.comparisonScale",
       "universal.layouts.roadmapRoad",
-      "universal.layouts.mindMapNode"
+      "universal.layouts.mindMapNode",
+      "universal.layouts.petalDiagram",
+      "universal.layouts.versusColumns",
+      "universal.layouts.chainSteps",
+      "universal.layouts.hexCluster",
+      "universal.layouts.treeBreakdown"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:d0998700bfce213c59cfb931338225df1c89d5eec41f170543883eaace549674"
+    "version": "1.1.0",
+    "hash": "sha256:6edbc4fc9e0726e3304b65d15d420049bebf912dd7b27f26b3d56c8fa8d0a9d9"
   }
 }

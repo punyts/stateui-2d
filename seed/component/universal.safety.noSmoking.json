@@ -42,14 +42,40 @@
             "strokeWidth": 5
           },
           "cigarette": {
-            "component": "rect",
-            "x": -13,
-            "y": -2.5,
-            "width": 22,
-            "height": 5,
-            "fill": "{diagram.note.stroke2}",
-            "stroke": "transparent",
-            "strokeWidth": 0
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stick": {
+                "component": "rect",
+                "x": -14,
+                "y": 1.5,
+                "width": 20,
+                "height": 5,
+                "fill": "{diagram.note.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "tip": {
+                "component": "rect",
+                "x": 7.5,
+                "y": 1.5,
+                "width": 3,
+                "height": 5,
+                "fill": "{diagram.note.stroke2}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "smoke": {
+                "component": "path",
+                "d": "M 9 -2 C 6 -5 12 -8 9 -12 M 13 -2 C 10 -5 16 -8 13 -12",
+                "fill": "transparent",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.4,
+                "cap": "round",
+                "join": "round"
+              }
+            }
           },
           "bar": {
             "component": "line",
@@ -122,8 +148,16 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.cigarette.fill",
+      "path": "children.body.children.cigarette.children.stick.fill",
       "description": "A fill of the cigarette part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.cigarette.children.tip.fill",
+      "description": "A fill of the cigarette part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.cigarette.children.smoke.stroke",
+      "description": "A line colour of the cigarette part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
       "path": "children.body.children.bar.stroke",
@@ -150,7 +184,7 @@
     "mark hazards and safety equipment on a plan"
   ],
   "@version": {
-    "version": "1.3.0",
-    "hash": "sha256:677f4edac645e6e97f1b488e6ba2a30366290a2c6d3b05bb3f7e0e6e15d628c0"
+    "version": "2.0.0",
+    "hash": "sha256:c6cb641a6423683843079061994a2eb18e019536da7e5ffa3c08a09623d7127e"
   }
 }

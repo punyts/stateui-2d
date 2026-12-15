@@ -19,14 +19,19 @@
       "universal.music.playButton",
       "universal.music.vinylRecord",
       "universal.music.ticketStub",
-      "universal.music.speakerCabinet"
+      "universal.music.speakerCabinet",
+      "universal.music.trumpet",
+      "universal.music.saxophone",
+      "universal.music.violin",
+      "universal.music.banjo",
+      "universal.music.accordion"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:f5f44e9522af36b960c82ff9ec9cbb4e712f7f7ad47dea842a9a0b9e38dc0e8d"
+    "version": "1.1.0",
+    "hash": "sha256:62ce160eddcec967aa3d741befddc8230875e7bd269e1d6161e3ee96435049f3"
   }
 }

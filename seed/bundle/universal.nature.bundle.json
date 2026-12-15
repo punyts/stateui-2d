@@ -32,14 +32,19 @@
       "universal.nature.desertDunes",
       "universal.nature.campfire",
       "universal.nature.lightningBolt",
-      "universal.nature.fogBank"
+      "universal.nature.fogBank",
+      "universal.nature.mapleLeaf",
+      "universal.nature.tulip",
+      "universal.nature.tornado",
+      "universal.nature.seedling",
+      "universal.nature.fourLeafClover"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:385442df9f54fd5989587d69f252a73cb9a8eb58a66378cf6026b34c205e3634"
+    "version": "1.2.0",
+    "hash": "sha256:d7c76cba105599e54e72b85ff13e2d689e693bc27fbb58726e8f14cd5498c7fd"
   }
 }

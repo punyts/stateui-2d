@@ -17,6 +17,10 @@
       "universal.org.team",
       "universal.org.externalPartner",
       "universal.org.advisor",
+      "universal.org.department",
+      "universal.org.committee",
+      "universal.org.interimRole",
+      "universal.org.profileCard",
       "universal.org.headcount"
     ]
   },
@@ -24,7 +28,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:0a902d60c112e28fbab80376f336a5cafa6dbdd28819ec9dc89c4050da1a7656"
+    "version": "1.1.0",
+    "hash": "sha256:ce79c212572ba64b84c58fd0c6ccc10567cc1e70448a93797637f2aa1c1cee5d"
   }
 }

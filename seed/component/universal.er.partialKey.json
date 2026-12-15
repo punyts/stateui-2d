@@ -1,0 +1,147 @@
+{
+  "@part": {
+    "id": "0331a71c-ee48-51cc-9a4e-0f1ce5f446a2",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -23
+          ],
+          "e": [
+            55,
+            0
+          ],
+          "s": [
+            0,
+            23
+          ],
+          "w": [
+            -55,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "ellipse",
+            "cx": 0,
+            "cy": 0,
+            "rx": 55,
+            "ry": 23,
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5
+          },
+          "underline": {
+            "component": "line",
+            "points": [
+              [
+                -24,
+                10
+              ],
+              [
+                24,
+                10
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.data.stroke2}",
+            "strokeWidth": 1.2,
+            "cap": "round",
+            "join": "round",
+            "dash": [
+              4,
+              3
+            ]
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Partial key",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 9,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 110 × 46; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.underline.stroke",
+      "description": "A line colour of the underline part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "ER partial key: an attribute underlined with dashes",
+  "category": "graphics",
+  "purposes": [
+    "Show the attribute that names a weak entity within its owner",
+    "draw an entity relationship diagram",
+    "model the tables and keys of a database"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ec050a6ddfce55abc7015d9b44e1b6ad7ae58930c4620e438749e9d38b62cd3b"
+  }
+}

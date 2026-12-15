@@ -19,6 +19,12 @@
       "universal.c4.queue",
       "universal.c4.webApp",
       "universal.c4.mobileApp",
+      "universal.c4.externalContainer",
+      "universal.c4.externalComponent",
+      "universal.c4.externalDatabase",
+      "universal.c4.externalQueue",
+      "universal.c4.deploymentNode",
+      "universal.c4.infrastructureNode",
       "universal.c4.boundary"
     ]
   },
@@ -26,7 +32,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:b6c086222a3acdad710b8612daba27230dbec8d3937e02cd69df171547d7fd00"
+    "version": "1.1.0",
+    "hash": "sha256:361e7c03fa8e1e03701eafba74f6a5df6618520099403bb2a701ad2578983fa5"
   }
 }

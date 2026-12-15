@@ -1,0 +1,214 @@
+{
+  "@part": {
+    "id": "9b732bdd-895b-5fba-b8f6-fa09e474104e",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -43
+          ],
+          "e": [
+            49,
+            0
+          ],
+          "s": [
+            0,
+            43
+          ],
+          "w": [
+            -49,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 11.25 0.81 C 11.25 0.81 17.25 35.61 17.25 35.61 C 17.25 35.61 26.25 35.61 26.25 35.61 C 29.25 35.61 29.25 41.61 26.25 41.61 C 26.25 41.61 -21.75 41.61 -21.75 41.61 C -24.75 41.61 -24.75 35.61 -21.75 35.61 C -21.75 35.61 -12.75 35.61 -12.75 35.61 C -12.75 35.61 -6.75 0.81 -6.75 0.81 C -0.75 4.89 5.25 4.89 11.25 0.81 Z M 7.65 23.61 L -3.15 23.61 L -4.95 35.61 L 9.45 35.61 L 7.65 23.61 Z M 5.25 7.11 C 5.25 7.11 -0.75 7.11 -0.75 7.11 L -2.25 17.61 L 6.75 17.61 C 6.75 17.61 5.25 7.11 5.25 7.11 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
+          },
+          "beam": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "head": {
+                "component": "path",
+                "d": "M -21.75 -42.39 C -42.75 -42.39 -48.75 8.61 -35.25 8.61 C -30.75 8.61 -23.31 -14.79 -23.31 -14.79 C -23.31 -14.79 -11.25 -10.29 -11.25 -10.29 C -11.25 -12.75 -9.75 -16.11 -8.13 -17.85 C -8.13 -17.85 -20.49 -22.53 -20.49 -22.53 C -20.49 -22.53 -15.75 -37.29 -15.75 -39.39 C -15.75 -40.89 -18.75 -42.39 -21.75 -42.39 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f59e0b",
+                "ownStroke": "#b45309"
+              },
+              "arm": {
+                "component": "path",
+                "d": "M 15.75 -8.61 C 15.63 -6.39 14.61 -2.85 12.75 -0.99 C 12.75 -0.99 35.25 7.89 35.25 7.89 L 35.25 39.39 C 35.25 42.39 41.25 42.39 41.25 39.39 L 41.25 10.11 C 45.75 11.61 48.75 3.81 44.25 2.31 C 44.25 2.31 15.75 -8.61 15.75 -8.61 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
+              }
+            }
+          },
+          "pivot": {
+            "component": "path",
+            "d": "M 2.25 -0.39 C 7.53 -0.39 11.25 -4.11 11.25 -9.39 C 11.25 -14.61 7.53 -18.39 2.25 -18.39 C -2.97 -18.39 -6.75 -14.55 -6.75 -9.27 C -6.75 -4.05 -2.97 -0.39 2.25 -0.39 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#facc15",
+            "ownStroke": "#a16207"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Pumpjack",
+        "x": 0,
+        "y": 55,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 98 × 86; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.beam.children.head.fill",
+      "description": "A fill of the beam part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.beam.children.head.stroke",
+      "description": "A line colour of the beam part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.beam.children.arm.fill",
+      "description": "A fill of the beam part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.beam.children.arm.stroke",
+      "description": "A line colour of the beam part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.pivot.fill",
+      "description": "A fill of the pivot part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.pivot.stroke",
+      "description": "A line colour of the pivot part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.beam.children.head.ownFill",
+      "description": "The own fill of the beam part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.beam.children.head.ownStroke",
+      "description": "The own line colour of the beam part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.beam.children.arm.ownFill",
+      "description": "The own fill of the beam part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.beam.children.arm.ownStroke",
+      "description": "The own line colour of the beam part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pivot.ownFill",
+      "description": "The own fill of the pivot part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pivot.ownStroke",
+      "description": "The own line colour of the pivot part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Energy pumpjack: show an oil well pumpjack for oil and gas",
+  "category": "graphics",
+  "purposes": [
+    "Show an oil well pumpjack for oil and gas",
+    "draw power generation, storage and the grid",
+    "illustrate renewable energy and recycling"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:f6e501472f380e46a9df941c616c92742be657e0b7213a4d0fa78fdfb356a058"
+  }
+}

@@ -12,6 +12,7 @@
       "universal.geometry.star5",
       "universal.geometry.star6",
       "universal.geometry.burst",
+      "universal.geometry.star4",
       "universal.geometry.triangle",
       "universal.geometry.pentagon",
       "universal.geometry.hexagon",
@@ -20,6 +21,8 @@
       "universal.geometry.arrowRight",
       "universal.geometry.arrowBoth",
       "universal.geometry.arrowUp",
+      "universal.geometry.arrowNotched",
+      "universal.geometry.arrowQuad",
       "universal.geometry.chevron",
       "universal.geometry.callout",
       "universal.geometry.roundCallout",
@@ -31,6 +34,9 @@
       "universal.geometry.cross",
       "universal.geometry.crescent",
       "universal.geometry.lightning",
+      "universal.geometry.pie",
+      "universal.geometry.blockArc",
+      "universal.geometry.wave",
       "universal.geometry.ring",
       "universal.geometry.plaque",
       "universal.geometry.cube",
@@ -52,7 +58,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:4456b66aba060f6d051d10d163da6d0fa24baf5f25adaa37ba3b66f4f8289fa5"
+    "version": "1.2.0",
+    "hash": "sha256:b5921f26617ba73bddd4672a3c00bf6923eac3632e1288463d60d9acde6c4ce5"
   }
 }

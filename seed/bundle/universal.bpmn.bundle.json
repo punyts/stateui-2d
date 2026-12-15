@@ -13,16 +13,21 @@
       "universal.bpmn.startMessageEvent",
       "universal.bpmn.startTimerEvent",
       "universal.bpmn.startSignalEvent",
+      "universal.bpmn.startConditionalEvent",
       "universal.bpmn.intermediateEvent",
       "universal.bpmn.intermediateMessageEvent",
       "universal.bpmn.intermediateTimerEvent",
       "universal.bpmn.intermediateSignalEvent",
       "universal.bpmn.intermediateEscalationEvent",
+      "universal.bpmn.intermediateConditionalEvent",
+      "universal.bpmn.intermediateLinkEvent",
+      "universal.bpmn.intermediateCompensationEvent",
       "universal.bpmn.endEvent",
       "universal.bpmn.endMessageEvent",
       "universal.bpmn.endErrorEvent",
       "universal.bpmn.endSignalEvent",
       "universal.bpmn.endEscalationEvent",
+      "universal.bpmn.endCompensationEvent",
       "universal.bpmn.endTerminateEvent",
       "universal.bpmn.task",
       "universal.bpmn.userTask",
@@ -33,6 +38,10 @@
       "universal.bpmn.receiveTask",
       "universal.bpmn.businessRuleTask",
       "universal.bpmn.subProcess",
+      "universal.bpmn.eventSubProcess",
+      "universal.bpmn.transaction",
+      "universal.bpmn.loopTask",
+      "universal.bpmn.multiInstanceTask",
       "universal.bpmn.callActivity",
       "universal.bpmn.exclusiveGateway",
       "universal.bpmn.parallelGateway",
@@ -41,6 +50,8 @@
       "universal.bpmn.complexGateway",
       "universal.bpmn.gateway",
       "universal.bpmn.dataObject",
+      "universal.bpmn.dataInput",
+      "universal.bpmn.dataOutput",
       "universal.bpmn.dataStore",
       "universal.bpmn.pool",
       "universal.bpmn.lane",
@@ -52,7 +63,7 @@
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:9231b0b58d7864f77fbc1b7a1dfc9727c40a15a68d11156b12184ff1e67ac144"
+    "version": "1.1.0",
+    "hash": "sha256:5914ea836eb4bf378d970ebb80cf50599e5d781cbe4205e7dcb489079b7c3659"
   }
 }

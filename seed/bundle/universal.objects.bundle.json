@@ -29,14 +29,19 @@
       "universal.objects.shoppingBag",
       "universal.objects.envelope",
       "universal.objects.calendarPage",
-      "universal.objects.targetArrow"
+      "universal.objects.targetArrow",
+      "universal.objects.handBell",
+      "universal.objects.scissors",
+      "universal.objects.eyeglasses",
+      "universal.objects.balloon",
+      "universal.objects.umbrella"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:1ba5086c0a28db1a4caf001aa9170ac211956ef68852e480c038d86fea521030"
+    "version": "1.1.0",
+    "hash": "sha256:1404533bcba02ca0ed9f6deb265e164a9d0faa5def636df2aab9866a5e7a6689"
   }
 }

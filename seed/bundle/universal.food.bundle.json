@@ -27,14 +27,19 @@
       "universal.food.sushi",
       "universal.food.cakeSlice",
       "universal.food.teapot",
-      "universal.food.chefHat"
+      "universal.food.chefHat",
+      "universal.food.banana",
+      "universal.food.grapes",
+      "universal.food.donut",
+      "universal.food.croissant",
+      "universal.food.strawberry"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.1.0",
-    "hash": "sha256:12b9422e5b84ac4e8c3e3ce40a85c94fc97024dd8445f1eace6731032ba7ef2c"
+    "version": "1.2.0",
+    "hash": "sha256:f054256082ceaa225e2bc54a68105d19b2b9270adc525e02e66891e0c2c42789"
   }
 }

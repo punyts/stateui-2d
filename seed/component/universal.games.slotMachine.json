@@ -1,0 +1,271 @@
+{
+  "@part": {
+    "id": "35e8ea0f-ad56-50e0-baf0-acce2ba8e6fe",
+    "kind": "components",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            47,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -47,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 46.8 23.4 C 46.8 29.15 42.15 33.8 36.4 33.8 L -36.4 33.8 C -42.15 33.8 -46.8 29.15 -46.8 23.4 L -46.8 -23.4 C -46.8 -29.15 -42.15 -33.8 -36.4 -33.8 L 36.4 -33.8 C 42.15 -33.8 46.8 -29.15 46.8 -23.4 L 46.8 23.4 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#334155",
+            "ownStroke": "#1e293b"
+          },
+          "reels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "drums": {
+                "component": "path",
+                "d": "M -18.2 15.6 C -18.2 21.35 -20.25 23.4 -26 23.4 L -36.4 23.4 C -42.15 23.4 -44.2 21.35 -44.2 15.6 L -44.2 -15.6 C -44.2 -21.35 -42.15 -23.4 -36.4 -23.4 L -26 -23.4 C -20.25 -23.4 -18.2 -21.35 -18.2 -15.6 L -18.2 15.6 Z M 13 15.6 C 13 21.35 10.95 23.4 5.2 23.4 L -5.2 23.4 C -10.95 23.4 -13 21.35 -13 15.6 L -13 -15.6 C -13 -21.35 -10.95 -23.4 -5.2 -23.4 L 5.2 -23.4 C 10.95 -23.4 13 -21.35 13 -15.6 L 13 15.6 Z M 44.2 15.6 C 44.2 21.35 42.15 23.4 36.4 23.4 L 26 23.4 C 20.25 23.4 18.2 21.35 18.2 15.6 L 18.2 -15.6 C 18.2 -21.35 20.25 -23.4 26 -23.4 L 36.4 -23.4 C 42.15 -23.4 44.2 -21.35 44.2 -15.6 L 44.2 15.6 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#cbd5e1",
+                "ownStroke": "#64748b"
+              },
+              "band": {
+                "component": "path",
+                "d": "M -44.2 -13 L -18.2 -13 L -18.2 13 L -44.2 13 Z M -13 -13 L 13 -13 L 13 13 L -13 13 Z M 18.2 -13 L 44.2 -13 L 44.2 13 L 18.2 13 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#94a3b8"
+              }
+            }
+          },
+          "symbols": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "sevens": {
+                "component": "path",
+                "d": "M 33.28 -6.01 L 25.95 -6.01 C 24.41 -6.01 23.84 -7.02 23.84 -7.98 C 23.84 -9 24.39 -9.96 25.95 -9.96 L 36.3 -9.96 C 37.75 -9.96 38.35 -8.66 38.35 -7.9 C 38.35 -7.33 38.04 -6.73 37.7 -6.03 L 30.6 8.4 C 29.8 9.98 29.48 10.58 28.21 10.58 C 26.62 10.58 25.84 9.36 25.84 8.53 C 25.84 8.19 25.92 7.93 26.1 7.54 L 33.28 -6.03 Z M 2.08 -6.01 L -5.25 -6.01 C -6.79 -6.01 -7.36 -7.02 -7.36 -7.98 C -7.36 -9 -6.84 -9.96 -5.25 -9.96 L 5.1 -9.96 C 6.55 -9.96 7.15 -8.66 7.15 -7.9 C 7.15 -7.33 6.84 -6.73 6.5 -6.03 L -0.6 8.4 C -1.4 9.98 -1.72 10.58 -2.99 10.58 C -4.58 10.58 -5.36 9.36 -5.36 8.53 C -5.36 8.19 -5.28 7.93 -5.07 7.54 L 2.08 -6.03 Z M -29.12 -6.01 L -36.45 -6.01 C -37.99 -6.01 -38.56 -7.02 -38.56 -7.98 C -38.56 -9 -38.04 -9.96 -36.45 -9.96 L -26.1 -9.96 C -24.65 -9.96 -24.05 -8.66 -24.05 -7.9 C -24.05 -7.33 -24.36 -6.73 -24.7 -6.03 L -31.8 8.4 C -32.6 10.01 -32.92 10.58 -34.19 10.58 C -35.78 10.58 -36.58 9.36 -36.58 8.55 C -36.58 8.19 -36.48 7.93 -36.27 7.54 L -29.12 -6.03 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#be123c",
+                "ownStroke": "#9f1239"
+              },
+              "tops": {
+                "component": "path",
+                "d": "M -38.84 -23.4 C -38.95 -22.98 -39 -22.54 -39 -22.1 C -39 -18.51 -35.52 -15.6 -31.2 -15.6 S -23.4 -18.51 -23.4 -22.1 C -23.4 -22.54 -23.45 -22.98 -23.56 -23.4 L -38.84 -23.4 Z M -7.64 -23.4 C -7.75 -22.98 -7.8 -22.54 -7.8 -22.1 C -7.8 -18.51 -4.32 -15.6 0 -15.6 C 4.32 -15.6 7.8 -18.51 7.8 -22.1 C 7.8 -22.54 7.75 -22.98 7.64 -23.4 L -7.64 -23.4 Z M 23.56 -23.4 C 23.45 -22.98 23.4 -22.54 23.4 -22.1 C 23.4 -18.51 26.88 -15.6 31.2 -15.6 S 39 -18.51 39 -22.1 C 39 -22.54 38.95 -22.98 38.84 -23.4 L 23.56 -23.4 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#a855f7",
+                "ownStroke": "#7e22ce"
+              },
+              "bottoms": {
+                "component": "path",
+                "d": "M -23.87 23.4 C -23.58 22.98 -23.4 22.57 -23.4 22.1 C -23.4 19.94 -26.88 18.2 -31.2 18.2 S -39 19.94 -39 22.1 C -39 22.57 -38.82 22.98 -38.53 23.4 L -23.87 23.4 Z M 7.33 23.4 C 7.62 22.98 7.8 22.57 7.8 22.1 C 7.8 19.94 4.32 18.2 0 18.2 C -4.32 18.2 -7.8 19.94 -7.8 22.1 C -7.8 22.57 -7.62 22.98 -7.33 23.4 L 7.33 23.4 Z M 38.53 23.4 C 38.82 22.98 39 22.57 39 22.1 C 39 19.94 35.52 18.2 31.2 18.2 S 23.4 19.94 23.4 22.1 C 23.4 22.57 23.58 22.98 23.87 23.4 L 38.53 23.4 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f59e0b",
+                "ownStroke": "#b45309"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Slot machine",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 94 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.reels.children.drums.fill",
+      "description": "A fill of the reels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.reels.children.drums.stroke",
+      "description": "A line colour of the reels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.reels.children.band.fill",
+      "description": "A fill of the reels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.reels.children.band.stroke",
+      "description": "A line colour of the reels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.symbols.children.sevens.fill",
+      "description": "A fill of the symbols part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.symbols.children.sevens.stroke",
+      "description": "A line colour of the symbols part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.symbols.children.tops.fill",
+      "description": "A fill of the symbols part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.symbols.children.tops.stroke",
+      "description": "A line colour of the symbols part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.symbols.children.bottoms.fill",
+      "description": "A fill of the symbols part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.symbols.children.bottoms.stroke",
+      "description": "A line colour of the symbols part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.reels.children.drums.ownFill",
+      "description": "The own fill of the reels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.reels.children.drums.ownStroke",
+      "description": "The own line colour of the reels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.reels.children.band.ownFill",
+      "description": "The own fill of the reels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.reels.children.band.ownStroke",
+      "description": "The own line colour of the reels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.symbols.children.sevens.ownFill",
+      "description": "The own fill of the symbols part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.symbols.children.sevens.ownStroke",
+      "description": "The own line colour of the symbols part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.symbols.children.tops.ownFill",
+      "description": "The own fill of the symbols part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.symbols.children.tops.ownStroke",
+      "description": "The own line colour of the symbols part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.symbols.children.bottoms.ownFill",
+      "description": "The own fill of the symbols part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.symbols.children.bottoms.ownStroke",
+      "description": "The own line colour of the symbols part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "summary": "Game slot machine: show a slot machine for a casino, luck or a jackpot",
+  "category": "graphics",
+  "purposes": [
+    "Show a slot machine for a casino, luck or a jackpot",
+    "illustrate a game, tournament or sports event",
+    "draw dice, cards, chess pieces and balls"
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:7f9be6113a6d6cb2b4a0cfd6db66e01d82760a78d78c00914caf78eb22608b05"
+  }
+}

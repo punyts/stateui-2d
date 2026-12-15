@@ -14,14 +14,20 @@
       "universal.dataflow.externalEntity",
       "universal.dataflow.externalEntityShadow",
       "universal.dataflow.dataStore",
-      "universal.dataflow.dataStoreOpen"
+      "universal.dataflow.dataStoreOpen",
+      "universal.dataflow.dataFlow",
+      "universal.dataflow.controlFlow",
+      "universal.dataflow.continuousFlow",
+      "universal.dataflow.controlProcess",
+      "universal.dataflow.duplicateEntity",
+      "universal.dataflow.duplicateDataStore"
     ]
   },
   "terms": {
     "licence": "free"
   },
   "@version": {
-    "version": "1.0.0",
-    "hash": "sha256:dd63ba7ff6f331371054a51626bff7d52a0b30dbcfa5f660ce284883aeb3d26b"
+    "version": "1.1.0",
+    "hash": "sha256:3e1f3e793aea11a2d7baf1c973ed638e0e55c61ef4f928d583fdad785bdf82f9"
   }
 }

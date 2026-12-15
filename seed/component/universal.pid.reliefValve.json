@@ -14,9 +14,9 @@
         "scale": 1,
         "shading": "depth",
         "anchors": {
-          "w": [
-            -24,
-            0
+          "s": [
+            0,
+            28
           ],
           "e": [
             24,
@@ -26,7 +26,7 @@
         "children": {
           "leads": {
             "component": "path",
-            "d": "M -24 0 L -14 0 M 14 0 L 24 0",
+            "d": "M 0 14 L 0 28 M 14 0 L 24 0",
             "fill": "transparent",
             "stroke": "{diagram.fixture.stroke}",
             "strokeWidth": 1.5,
@@ -37,19 +37,35 @@
             "component": "polygon",
             "points": [
               [
-                -14,
+                0,
+                0
+              ],
+              [
+                -9,
+                14
+              ],
+              [
+                9,
+                14
+              ]
+            ],
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "outlet": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                14,
                 -9
               ],
               [
                 14,
-                9
-              ],
-              [
-                14,
-                -9
-              ],
-              [
-                -14,
                 9
               ]
             ],
@@ -59,7 +75,7 @@
           },
           "spring": {
             "component": "path",
-            "d": "M 0 0 L 0 -6 L -5 -9 L 5 -13 L -5 -17 L 5 -21 L 0 -24",
+            "d": "M 0 0 L 0 -6 L -5 -9 L 5 -13 L -5 -17 L 5 -21 L 0 -24 L 0 -28",
             "fill": "transparent",
             "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1,
@@ -72,7 +88,7 @@
         "component": "drawText",
         "_text": "Relief valve",
         "x": 0,
-        "y": 27,
+        "y": 40,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -96,7 +112,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 48 × 30; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 48 × 56; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -123,6 +139,14 @@
       "description": "A line colour of the leads part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
+      "path": "children.body.children.outlet.fill",
+      "description": "A fill of the outlet part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outlet.stroke",
+      "description": "A line colour of the outlet part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
       "path": "children.body.children.spring.stroke",
       "description": "A line colour of the spring part: a theme colour such as {color.accent.base} or a literal colour"
     },
@@ -147,7 +171,7 @@
     "show the pumps, valves and tanks of a plant"
   ],
   "@version": {
-    "version": "1.3.0",
-    "hash": "sha256:cd1156c67b7448c785313e13ed37751a071b77aee02a77212ed5263b9ec4b6f7"
+    "version": "2.0.0",
+    "hash": "sha256:b46077bf537505f1061a439b28d0c466c4715a317c1a824db4eececee62465a5"
   }
 }
