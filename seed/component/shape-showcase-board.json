@@ -38501,7 +38501,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Show a dog for pets, walks or a vet.\n\nColour slot **event**, drawn 92 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Show a dog for pets, walks or a vet.\n\nColour slot **event**, drawn 70 × 66 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -38534,7 +38534,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Show a cat for pets or a home.\n\nColour slot **event**, drawn 88 × 70 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Show a cat for pets or a home.\n\nColour slot **event**, drawn 60 × 70 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -38567,7 +38567,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Show a bird for nature, song or freedom.\n\nColour slot **event**, drawn 80 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Show a bird for nature, song or freedom.\n\nColour slot **event**, drawn 52 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -38600,7 +38600,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Show a fish for the sea, fishing or a pet.\n\nColour slot **event**, drawn 88 × 52 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Show a fish for the sea, fishing or a pet.\n\nColour slot **event**, drawn 88 × 36 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -38633,16 +38633,13 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Show a horse for riding, a farm or strength.\n\nColour slot **event**, drawn 96 × 88 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Show a horse for riding, a farm or strength.\n\nColour slot **event**, drawn 96 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
                                   "children": {
                                     "label": {
                                       "_text": ""
-                                    },
-                                    "body": {
-                                      "scale": 0.955
                                     }
                                   }
                                 },
@@ -38669,7 +38666,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Show a cow for a farm, dairy or the countryside.\n\nColour slot **event**, drawn 100 × 72 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Show a cow for a farm, dairy or the countryside.\n\nColour slot **event**, drawn 100 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -38702,7 +38699,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Show a bee for work, gardens or honey.\n\nColour slot **event**, drawn 84 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Show a bee for work, gardens or honey.\n\nColour slot **event**, drawn 56 × 66 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -38735,7 +38732,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Show a butterfly for change, spring or growth.\n\nColour slot **event**, drawn 84 × 68 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Show a butterfly for change, spring or growth.\n\nColour slot **event**, drawn 84 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -38768,7 +38765,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Show a paw print for pets or a trail.\n\nColour slot **event**, drawn 64 × 64 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Show a paw print for pets or a trail.\n\nColour slot **event**, drawn 58 × 66 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -38801,7 +38798,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Show a turtle for patience or a slow pace.\n\nColour slot **event**, drawn 96 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Show a turtle for patience or a slow pace.\n\nColour slot **event**, drawn 98 × 58 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -39486,7 +39483,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a running person for speed or a race.\n\nColour slot **fixture**, drawn 88 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a running person for speed or a race.\n\nColour slot **fixture**, drawn 68 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -39519,7 +39516,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a dumbbell for strength training.\n\nColour slot **fixture**, drawn 88 × 40 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a dumbbell for strength training.\n\nColour slot **fixture**, drawn 90 × 36 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -39534,7 +39531,7 @@
                                   "x": 399,
                                   "y": 118,
                                   "interactive": true,
-                                  "_label": "Racing bike",
+                                  "_label": "Bike",
                                   "<-effect": "#effects.value",
                                   "<-colors": "#colours.value",
                                   "on": {
@@ -39542,7 +39539,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details._title",
-                                        "value": "Racing bike"
+                                        "value": "Bike"
                                       },
                                       {
                                         "command": "set",
@@ -39552,7 +39549,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a bike for cycling or a ride.\n\nColour slot **fixture**, drawn 92 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a bike for cycling or a ride.\n\nColour slot **fixture**, drawn 92 × 68 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -39585,7 +39582,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a swimmer for swimming or a pool.\n\nColour slot **fixture**, drawn 88 × 48 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a swimmer for swimming or a pool.\n\nColour slot **fixture**, drawn 90 × 60 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -39651,7 +39648,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a whistle for a coach, a referee or a start.\n\nColour slot **fixture**, drawn 72 × 44 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a whistle for a coach, a referee or a start.\n\nColour slot **fixture**, drawn 72 × 40 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -39684,7 +39681,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a goal with a net for scoring.\n\nColour slot **fixture**, drawn 92 × 60 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a goal with a net for scoring.\n\nColour slot **fixture**, drawn 90 × 78 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -39783,7 +39780,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a person in a yoga pose on a mat.\n\nColour slot **fixture**, drawn 80 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a person in a yoga pose on a mat.\n\nColour slot **fixture**, drawn 80 × 84 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -39822,7 +39819,7 @@
                                 },
                                 "racingBike": {
                                   "component": "drawText",
-                                  "_text": "Racing bike",
+                                  "_text": "Bike",
                                   "x": 399,
                                   "y": 182,
                                   "font": "{font.family.sans}",

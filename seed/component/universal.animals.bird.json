@@ -19,7 +19,7 @@
             -32
           ],
           "e": [
-            40,
+            26,
             0
           ],
           "s": [
@@ -27,136 +27,32 @@
             32
           ],
           "w": [
-            -40,
+            -26,
             0
           ]
         },
         "children": {
           "outline": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": -2,
-            "children": {
-              "tail": {
-                "component": "polygon",
-                "points": [
-                  [
-                    -20,
-                    0
-                  ],
-                  [
-                    -38,
-                    -10
-                  ],
-                  [
-                    -36,
-                    4
-                  ],
-                  [
-                    -20,
-                    8
-                  ]
-                ],
-                "fill": "{diagram.event.fill}",
-                "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5,
-                "ownFill": "#3b82f6",
-                "ownStroke": "#1d4ed8"
-              },
-              "body": {
-                "component": "ellipse",
-                "cx": -2,
-                "cy": 4,
-                "rx": 23,
-                "ry": 17,
-                "fill": "{diagram.event.fill}",
-                "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5,
-                "ownFill": "#3b82f6",
-                "ownStroke": "#1d4ed8"
-              },
-              "head": {
-                "component": "circle",
-                "cx": 16,
-                "cy": -12,
-                "r": 13,
-                "fill": "{diagram.event.fill}",
-                "stroke": "{diagram.event.stroke}",
-                "strokeWidth": 1.5,
-                "ownFill": "#3b82f6",
-                "ownStroke": "#1d4ed8"
-              }
-            }
-          },
-          "wing": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": -2,
-            "children": {
-              "wing": {
-                "component": "path",
-                "d": "M -16 0 C -6 -8 10 -4 10 6 C 2 14 -12 12 -16 0 Z",
-                "fill": "{diagram.event.fill2}",
-                "stroke": "{diagram.event.stroke2}",
-                "strokeWidth": 1.5,
-                "ownFill": "#2563eb",
-                "ownStroke": "#1e40af"
-              }
-            }
+            "component": "path",
+            "d": "M -6.3 31.67 L -14.15 23.02 L -25.2 27.72 L -16.72 15.37 C -14.62 12.26 -13.86 8.36 -14.7 4.7 L -15.41 1.55 C -15.79 -0.17 -16 -2.02 -16 -3.78 C -16 -5.63 -15.75 -7.39 -15.2 -9.11 L -15.08 -9.45 C -14.49 -11.3 -13.19 -12.89 -11.47 -13.73 L -6.3 -16.34 L -6.3 -21.92 C -6.3 -26 -3.53 -29.53 0.38 -30.45 L 3.49 -31.21 C 5.46 -31.67 7.52 -30.95 8.74 -29.36 L 9.07 -28.9 C 10.29 -26.96 12.43 -25.75 14.7 -25.75 L 25.2 -25.75 L 11.05 -17.89 L 10.5 -16.8 C 9.91 -15.67 10.29 -14.2 11.42 -13.57 C 12.68 -12.81 13.65 -11.59 14.15 -10.21 L 14.45 -9.45 C 15.12 -7.52 15.2 -5.5 14.62 -3.53 L 14.36 -2.6 C 13.73 -0.29 12.68 1.85 11.3 3.82 C 9.91 5.71 8.06 7.22 5.92 8.19 L 5 8.57 C 2.6 9.62 0.38 11 -1.68 12.64 L -2.77 13.57 C -5 15.58 -6.3 18.44 -6.3 21.46 L -6.3 31.67 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1d4ed8"
           },
           "beak": {
             "component": "drawGroup",
             "x": 0,
-            "y": -2,
+            "y": 0,
             "children": {
-              "beak": {
-                "component": "polygon",
-                "points": [
-                  [
-                    27,
-                    -15
-                  ],
-                  [
-                    38,
-                    -11
-                  ],
-                  [
-                    27,
-                    -7
-                  ]
-                ],
-                "fill": "{diagram.event.fill3}",
-                "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 1.5,
-                "ownFill": "#f59e0b",
-                "ownStroke": "#b45309"
-              },
               "eye": {
-                "component": "circle",
-                "cx": 19,
-                "cy": -15,
-                "r": 2,
+                "component": "path",
+                "d": "M 6.72 -20.41 A 2.1 2.1 0 1 0 10.92 -20.41 A 2.1 2.1 0 1 0 6.72 -20.41 Z",
                 "fill": "{diagram.event.stroke3}",
                 "stroke": "transparent",
                 "strokeWidth": 0,
-                "ownFill": "#111827"
-              }
-            }
-          },
-          "legs": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": -2,
-            "children": {
-              "legs": {
-                "component": "path",
-                "d": "M -6 20 L -8 32 M -12 32 L -3 32 M 4 20 L 4 32 M 0 32 L 9 32",
-                "fill": "transparent",
-                "stroke": "{diagram.event.stroke3}",
-                "strokeWidth": 2,
-                "cap": "round",
-                "join": "round",
-                "ownStroke": "#d97706"
+                "ownFill": "#ffffff"
               }
             }
           }
@@ -190,7 +86,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 80 × 64; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 52 × 64; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -213,104 +109,24 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.outline.children.tail.fill",
-      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.outline.children.tail.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.body.fill",
-      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.outline.children.body.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.head.fill",
-      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.outline.children.head.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.wing.children.wing.fill",
-      "description": "A fill of the wing part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.wing.children.wing.stroke",
-      "description": "A line colour of the wing part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.beak.children.beak.fill",
-      "description": "A fill of the beak part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.beak.children.beak.stroke",
-      "description": "A line colour of the beak part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
       "path": "children.body.children.beak.children.eye.fill",
       "description": "A fill of the beak part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.legs.children.legs.stroke",
-      "description": "A line colour of the legs part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
       "path": "colors",
       "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
     },
     {
-      "path": "children.body.children.outline.children.tail.ownFill",
+      "path": "children.body.children.outline.ownFill",
       "description": "The own fill of the outline, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.outline.children.tail.ownStroke",
+      "path": "children.body.children.outline.ownStroke",
       "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.body.ownFill",
-      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.body.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.head.ownFill",
-      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.head.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.wing.children.wing.ownFill",
-      "description": "The own fill of the wing part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.wing.children.wing.ownStroke",
-      "description": "The own line colour of the wing part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.beak.children.beak.ownFill",
-      "description": "The own fill of the beak part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.beak.children.beak.ownStroke",
-      "description": "The own line colour of the beak part, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.children.beak.children.eye.ownFill",
       "description": "The own fill of the beak part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.legs.children.legs.ownStroke",
-      "description": "The own line colour of the legs part, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.shading",
@@ -333,7 +149,7 @@
     "add a friendly animal picture to a page"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:0b0636192cc3ee7cc1310874d3b6eccecfbf896c6b11eda608222d9d39d6ece2"
+    "version": "2.0.0",
+    "hash": "sha256:5f6a1d2097b3fadcf24d66b64c32058000790c7b20560857b3ee478d27e7ff7f"
   }
 }

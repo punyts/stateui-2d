@@ -1,6 +1,10 @@
 # Changelog
 
 ## Unreleased
+- **The shapes seed's animals and sports are traced from Pinhead and Twemoji.** The dog, cat, bird, fish, horse, bee,
+  butterfly, paw print, runner, dumbbell, bike, swimmer, whistle and racket and ball are Pinhead's public-domain map
+  icons; the cow, turtle, stopwatch, goal and yoga pose are Twemoji's emoji under CC-BY 4.0, the yoga pose without a
+  face. The kettlebell keeps its drawing. `NOTICE` credits both. Covered by stateui-mcp's `test/shapes.test.ts`.
 - **The shapes seed's people are traced from Pinhead.** The ten figures of the people notation (standing, sitting,
   walking, presenting, waving, a team of three, a family, speaking, at a desk, with an idea) are Pinhead's public-domain
   map icons split into a head, a body and props; `NOTICE` names the source. Covered by stateui-mcp's `test/shapes.test.ts`.

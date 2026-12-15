@@ -19,7 +19,7 @@
             -40
           ],
           "e": [
-            44,
+            34,
             0
           ],
           "s": [
@@ -27,302 +27,28 @@
             40
           ],
           "w": [
-            -44,
+            -34,
             0
           ]
         },
         "children": {
-          "back": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": 0,
-            "children": {
-              "leg": {
-                "component": "drawGroup",
-                "x": 0,
-                "y": 0,
-                "children": {
-                  "edge": {
-                    "component": "polyline",
-                    "points": [
-                      [
-                        2,
-                        8
-                      ],
-                      [
-                        -10,
-                        22
-                      ],
-                      [
-                        -27,
-                        15
-                      ]
-                    ],
-                    "fill": "transparent",
-                    "stroke": "{diagram.fixture.stroke}",
-                    "strokeWidth": 9,
-                    "cap": "round",
-                    "join": "round",
-                    "ownStroke": "#1e40af"
-                  },
-                  "core": {
-                    "component": "polyline",
-                    "points": [
-                      [
-                        2,
-                        8
-                      ],
-                      [
-                        -10,
-                        22
-                      ],
-                      [
-                        -27,
-                        15
-                      ]
-                    ],
-                    "fill": "transparent",
-                    "stroke": "{diagram.fixture.fill}",
-                    "strokeWidth": 6,
-                    "cap": "round",
-                    "join": "round",
-                    "ownStroke": "#93c5fd"
-                  }
-                }
-              },
-              "arm": {
-                "component": "drawGroup",
-                "x": 0,
-                "y": 0,
-                "children": {
-                  "edge": {
-                    "component": "polyline",
-                    "points": [
-                      [
-                        9,
-                        -14
-                      ],
-                      [
-                        -3,
-                        -5
-                      ],
-                      [
-                        -11,
-                        -15
-                      ]
-                    ],
-                    "fill": "transparent",
-                    "stroke": "{diagram.fixture.stroke}",
-                    "strokeWidth": 7.5,
-                    "cap": "round",
-                    "join": "round",
-                    "ownStroke": "#1e40af"
-                  },
-                  "core": {
-                    "component": "polyline",
-                    "points": [
-                      [
-                        9,
-                        -14
-                      ],
-                      [
-                        -3,
-                        -5
-                      ],
-                      [
-                        -11,
-                        -15
-                      ]
-                    ],
-                    "fill": "transparent",
-                    "stroke": "{diagram.fixture.fill}",
-                    "strokeWidth": 4.5,
-                    "cap": "round",
-                    "join": "round",
-                    "ownStroke": "#93c5fd"
-                  }
-                }
-              }
-            }
-          },
           "outline": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": 0,
-            "children": {
-              "edge": {
-                "component": "polyline",
-                "points": [
-                  [
-                    2,
-                    6
-                  ],
-                  [
-                    9,
-                    -13
-                  ]
-                ],
-                "fill": "transparent",
-                "stroke": "{diagram.fixture.stroke}",
-                "strokeWidth": 16,
-                "cap": "round",
-                "join": "round",
-                "ownStroke": "#991b1b"
-              },
-              "core": {
-                "component": "polyline",
-                "points": [
-                  [
-                    2,
-                    6
-                  ],
-                  [
-                    9,
-                    -13
-                  ]
-                ],
-                "fill": "transparent",
-                "stroke": "{diagram.fixture.fill}",
-                "strokeWidth": 13,
-                "cap": "round",
-                "join": "round",
-                "ownStroke": "#ef4444"
-              }
-            }
-          },
-          "front": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": 0,
-            "children": {
-              "leg": {
-                "component": "drawGroup",
-                "x": 0,
-                "y": 0,
-                "children": {
-                  "edge": {
-                    "component": "polyline",
-                    "points": [
-                      [
-                        2,
-                        8
-                      ],
-                      [
-                        21,
-                        14
-                      ],
-                      [
-                        13,
-                        34
-                      ]
-                    ],
-                    "fill": "transparent",
-                    "stroke": "{diagram.fixture.stroke}",
-                    "strokeWidth": 9,
-                    "cap": "round",
-                    "join": "round",
-                    "ownStroke": "#1e40af"
-                  },
-                  "core": {
-                    "component": "polyline",
-                    "points": [
-                      [
-                        2,
-                        8
-                      ],
-                      [
-                        21,
-                        14
-                      ],
-                      [
-                        13,
-                        34
-                      ]
-                    ],
-                    "fill": "transparent",
-                    "stroke": "{diagram.fixture.fill}",
-                    "strokeWidth": 6,
-                    "cap": "round",
-                    "join": "round",
-                    "ownStroke": "#3b82f6"
-                  }
-                }
-              },
-              "arm": {
-                "component": "drawGroup",
-                "x": 0,
-                "y": 0,
-                "children": {
-                  "edge": {
-                    "component": "polyline",
-                    "points": [
-                      [
-                        9,
-                        -14
-                      ],
-                      [
-                        20,
-                        -5
-                      ],
-                      [
-                        28,
-                        -17
-                      ]
-                    ],
-                    "fill": "transparent",
-                    "stroke": "{diagram.fixture.stroke}",
-                    "strokeWidth": 7.5,
-                    "cap": "round",
-                    "join": "round",
-                    "ownStroke": "#1e40af"
-                  },
-                  "core": {
-                    "component": "polyline",
-                    "points": [
-                      [
-                        9,
-                        -14
-                      ],
-                      [
-                        20,
-                        -5
-                      ],
-                      [
-                        28,
-                        -17
-                      ]
-                    ],
-                    "fill": "transparent",
-                    "stroke": "{diagram.fixture.fill}",
-                    "strokeWidth": 4.5,
-                    "cap": "round",
-                    "join": "round",
-                    "ownStroke": "#3b82f6"
-                  }
-                }
-              }
-            }
+            "component": "path",
+            "d": "M -30.55 15.26 L -15.29 15.26 L -9.14 -3.07 L -3.05 -13.78 L -9.14 -15.26 L -23.24 -9.17 C -24.94 -8.48 -26.84 -9.28 -27.53 -11.02 C -28.12 -12.51 -27.53 -14.2 -26.21 -15 L -25.68 -15.26 L -9.14 -21.41 L 3.05 -21.41 L 15.29 -15.26 L 21.39 -9.17 L 30.61 -9.17 C 32.3 -9.17 33.63 -7.84 33.63 -6.1 C 33.63 -4.4 32.3 -3.07 30.61 -3.07 L 15.29 -3.07 L 9.2 -9.17 L 3.05 3.07 L 15.29 15.26 L 15.29 36.68 C 15.29 38.42 13.97 39.75 12.22 39.75 C 10.52 39.75 9.2 38.42 9.2 36.68 L 9.2 17.65 L -3.05 9.17 L -9.14 21.41 L -30.55 21.41 C -32.3 21.41 -33.63 20.03 -33.63 18.34 C -33.63 16.64 -32.3 15.26 -30.55 15.26 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#2563eb",
+            "ownStroke": "#1e3a8a"
           },
           "head": {
-            "component": "circle",
-            "cx": 15,
-            "cy": -29,
-            "r": 9,
+            "component": "path",
+            "d": "M 15.29 -27.51 C 18.68 -27.51 21.39 -30.26 21.39 -33.65 C 21.39 -36.99 18.68 -39.75 15.29 -39.75 C 11.95 -39.75 9.2 -36.99 9.2 -33.65 C 9.2 -30.26 11.95 -27.51 15.29 -27.51 Z",
             "fill": "{diagram.fixture.fill2}",
             "stroke": "{diagram.fixture.stroke2}",
             "strokeWidth": 1.5,
             "ownFill": "#fdba74",
             "ownStroke": "#c2410c"
-          },
-          "speed": {
-            "component": "path",
-            "d": "M -40 -10 L -28 -10 M -44 0 L -26 0 M -40 10 L -30 10",
-            "fill": "transparent",
-            "stroke": "{diagram.fixture.stroke3}",
-            "strokeWidth": 1.5,
-            "cap": "round",
-            "join": "round",
-            "ownStroke": "#9ca3af"
           }
         }
       },
@@ -354,7 +80,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 88 × 80; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 68 × 80; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -377,46 +103,6 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.back.children.leg.children.edge.stroke",
-      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.back.children.leg.children.core.stroke",
-      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.back.children.arm.children.edge.stroke",
-      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.back.children.arm.children.core.stroke",
-      "description": "A line colour of the back part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.edge.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.core.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.front.children.leg.children.edge.stroke",
-      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.front.children.leg.children.core.stroke",
-      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.front.children.arm.children.edge.stroke",
-      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.front.children.arm.children.core.stroke",
-      "description": "A line colour of the front part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
       "path": "children.body.children.head.fill",
       "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
@@ -425,52 +111,16 @@
       "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
-      "path": "children.body.children.speed.stroke",
-      "description": "A line colour of the speed part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
       "path": "colors",
       "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
     },
     {
-      "path": "children.body.children.back.children.leg.children.edge.ownStroke",
-      "description": "The own line colour of the back part, drawn under colors: own: a literal colour"
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.back.children.leg.children.core.ownStroke",
-      "description": "The own line colour of the back part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.back.children.arm.children.edge.ownStroke",
-      "description": "The own line colour of the back part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.back.children.arm.children.core.ownStroke",
-      "description": "The own line colour of the back part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.edge.ownStroke",
+      "path": "children.body.children.outline.ownStroke",
       "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.core.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.front.children.leg.children.edge.ownStroke",
-      "description": "The own line colour of the front part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.front.children.leg.children.core.ownStroke",
-      "description": "The own line colour of the front part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.front.children.arm.children.edge.ownStroke",
-      "description": "The own line colour of the front part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.front.children.arm.children.core.ownStroke",
-      "description": "The own line colour of the front part, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.children.head.ownFill",
@@ -479,10 +129,6 @@
     {
       "path": "children.body.children.head.ownStroke",
       "description": "The own line colour of the head part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.speed.ownStroke",
-      "description": "The own line colour of the speed part, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.shading",
@@ -505,7 +151,7 @@
     "illustrate fitness, training or a game"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:779ce9eb08f412b5658000370f4ac798fe1a7f34560dbe4c565915388bde3021"
+    "version": "2.0.0",
+    "hash": "sha256:8228c0511f9fbfa7ad5d804d9f59efb567e160e6d3de373a6457bf9f16180c0f"
   }
 }

@@ -12,3 +12,17 @@ personWalking.json, personPresenting.json, personWaving.json, teamOfThree.json, 
 personAtDesk.json and personWithIdea.json) are traced from Pinhead (https://github.com/waysidemapping/pinhead), its
 icons dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Changed:
 split into parts, recoloured, outlined and fitted to the shape's units. No credit is required.
+
+The shapes seed's cow, turtle, stopwatch, goal and yoga pose (seed/component/universal.animals.cow.json,
+universal.animals.turtle.json, universal.sports.stopwatch.json, universal.sports.sportsGoal.json and
+universal.sports.yogaPose.json) are traced from Twemoji (https://github.com/jdecked/twemoji), its graphics copyright
+2019 Twitter, Inc and other contributors, licensed under CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changed: split into parts, recoloured, outlined and fitted to the shape's units; the yoga pose has no face. Anyone
+showing these shapes must credit Twemoji under CC-BY 4.0.
+
+The shapes seed's dog, cat, bird, fish, horse, bee, butterfly and paw print (seed/component/universal.animals.*.json)
+and its runner, dumbbell, bike, swimmer, whistle and racket and ball (seed/component/universal.sports.runner.json,
+dumbbell.json, racingBike.json, swimmer.json, whistle.json and tennisRacket.json) are traced from Pinhead
+(https://github.com/waysidemapping/pinhead), its icons dedicated to the public domain under CC0 1.0
+(https://creativecommons.org/publicdomain/zero/1.0/). Changed: split into parts, recoloured, outlined and fitted to the
+shape's units, with eyes, spots and hubs added. No credit is required.

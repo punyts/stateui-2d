@@ -16,25 +16,25 @@
         "anchors": {
           "n": [
             0,
-            -32
+            -33
           ],
           "e": [
-            32,
+            29,
             0
           ],
           "s": [
             0,
-            32
+            33
           ],
           "w": [
-            -32,
+            -29,
             0
           ]
         },
         "children": {
           "outline": {
             "component": "path",
-            "d": "M 0 6 C 12 6 22 18 20 24 C 18 31 8 30 0 28 C -8 30 -18 31 -20 24 C -22 18 -12 6 0 6 Z",
+            "d": "M 13.92 13.88 C 8.88 11.36 9.05 6.53 7.92 2.16 C 7.03 -1.36 3.8 -3.97 -0.02 -3.97 C -3.76 -3.97 -6.91 -1.49 -7.92 1.91 C -9.13 6.11 -8.42 11.07 -13.88 13.88 C -18.29 15.31 -20.1 17.45 -20.1 22.49 C -20.1 26.52 -16.61 30.93 -12.07 31.44 C -7.08 32.19 -3.17 31.19 0.02 29.42 C 3.17 31.19 7.08 32.19 12.12 31.44 C 16.57 30.89 20.06 26.52 20.06 22.49 C 20.06 17.37 18.38 15.44 13.92 13.88 L 13.92 13.88 Z",
             "fill": "{diagram.event.fill}",
             "stroke": "{diagram.event.stroke}",
             "strokeWidth": 1.5,
@@ -42,107 +42,13 @@
             "ownStroke": "#7c4a1e"
           },
           "toes": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": 0,
-            "children": {
-              "a": {
-                "component": "drawGroup",
-                "x": -21,
-                "y": -2,
-                "rotate": -25,
-                "origin": [
-                  0,
-                  0
-                ],
-                "children": {
-                  "toe": {
-                    "component": "ellipse",
-                    "cx": 0,
-                    "cy": 0,
-                    "rx": 5.5,
-                    "ry": 7.5,
-                    "fill": "{diagram.event.fill2}",
-                    "stroke": "{diagram.event.stroke2}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#b7793f",
-                    "ownStroke": "#7c4a1e"
-                  }
-                }
-              },
-              "b": {
-                "component": "drawGroup",
-                "x": -8,
-                "y": -18,
-                "rotate": -8,
-                "origin": [
-                  0,
-                  0
-                ],
-                "children": {
-                  "toe": {
-                    "component": "ellipse",
-                    "cx": 0,
-                    "cy": 0,
-                    "rx": 6,
-                    "ry": 8,
-                    "fill": "{diagram.event.fill2}",
-                    "stroke": "{diagram.event.stroke2}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#b7793f",
-                    "ownStroke": "#7c4a1e"
-                  }
-                }
-              },
-              "c": {
-                "component": "drawGroup",
-                "x": 8,
-                "y": -18,
-                "rotate": 8,
-                "origin": [
-                  0,
-                  0
-                ],
-                "children": {
-                  "toe": {
-                    "component": "ellipse",
-                    "cx": 0,
-                    "cy": 0,
-                    "rx": 6,
-                    "ry": 8,
-                    "fill": "{diagram.event.fill2}",
-                    "stroke": "{diagram.event.stroke2}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#b7793f",
-                    "ownStroke": "#7c4a1e"
-                  }
-                }
-              },
-              "d": {
-                "component": "drawGroup",
-                "x": 21,
-                "y": -2,
-                "rotate": 25,
-                "origin": [
-                  0,
-                  0
-                ],
-                "children": {
-                  "toe": {
-                    "component": "ellipse",
-                    "cx": 0,
-                    "cy": 0,
-                    "rx": 5.5,
-                    "ry": 7.5,
-                    "fill": "{diagram.event.fill2}",
-                    "stroke": "{diagram.event.stroke2}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#b7793f",
-                    "ownStroke": "#7c4a1e"
-                  }
-                }
-              }
-            }
+            "component": "path",
+            "d": "M -9.09 -7.58 C -5.9 -8.13 -3.55 -10.98 -3.17 -14.47 C -2.79 -18 -1.99 -32.19 -7.33 -31.27 C -21.06 -28.96 -20.1 -5.65 -9.09 -7.58 L -9.09 -7.58 Z M 9.05 -7.58 C 20.06 -5.65 21.02 -28.96 7.29 -31.27 C 1.95 -32.19 2.79 -18 3.17 -14.47 C 3.51 -10.98 5.86 -8.08 9.05 -7.58 Z M -14.72 3.42 C -14.72 1.58 -15.35 -0.06 -16.44 -1.32 C -18.21 -3.59 -23.75 -8.21 -25.05 -7.03 C -27.91 -4.56 -27.82 1.53 -26.1 5.94 C -25.22 8.42 -23.08 10.14 -20.64 10.14 C -17.37 10.14 -14.72 7.12 -14.72 3.42 L -14.72 3.42 Z M 25.05 -7.03 C 23.67 -8.21 18.17 -3.59 16.44 -1.32 C 15.35 -0.06 14.72 1.58 14.72 3.42 C 14.72 7.12 17.33 10.14 20.6 10.14 C 23.08 10.14 25.22 8.42 26.06 5.94 C 27.78 1.53 27.91 -4.56 25.05 -7.03 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#b7793f",
+            "ownStroke": "#7c4a1e"
           }
         }
       },
@@ -150,7 +56,7 @@
         "component": "drawText",
         "_text": "Paw print",
         "x": 0,
-        "y": 44,
+        "y": 45,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -174,7 +80,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 64 × 64; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 58 × 66; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -197,35 +103,11 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.toes.children.a.children.toe.fill",
+      "path": "children.body.children.toes.fill",
       "description": "A fill of the toes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
-      "path": "children.body.children.toes.children.a.children.toe.stroke",
-      "description": "A line colour of the toes part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.toes.children.b.children.toe.fill",
-      "description": "A fill of the toes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.toes.children.b.children.toe.stroke",
-      "description": "A line colour of the toes part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.toes.children.c.children.toe.fill",
-      "description": "A fill of the toes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.toes.children.c.children.toe.stroke",
-      "description": "A line colour of the toes part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.toes.children.d.children.toe.fill",
-      "description": "A fill of the toes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.toes.children.d.children.toe.stroke",
+      "path": "children.body.children.toes.stroke",
       "description": "A line colour of the toes part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
@@ -241,35 +123,11 @@
       "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.toes.children.a.children.toe.ownFill",
+      "path": "children.body.children.toes.ownFill",
       "description": "The own fill of the toes part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.toes.children.a.children.toe.ownStroke",
-      "description": "The own line colour of the toes part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.toes.children.b.children.toe.ownFill",
-      "description": "The own fill of the toes part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.toes.children.b.children.toe.ownStroke",
-      "description": "The own line colour of the toes part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.toes.children.c.children.toe.ownFill",
-      "description": "The own fill of the toes part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.toes.children.c.children.toe.ownStroke",
-      "description": "The own line colour of the toes part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.toes.children.d.children.toe.ownFill",
-      "description": "The own fill of the toes part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.toes.children.d.children.toe.ownStroke",
+      "path": "children.body.children.toes.ownStroke",
       "description": "The own line colour of the toes part, drawn under colors: own: a literal colour"
     },
     {
@@ -293,7 +151,7 @@
     "add a friendly animal picture to a page"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:2586f0a2f5b84814e11ad6944952ac482f06364720f81386686590e6c410ec0c"
+    "version": "2.0.0",
+    "hash": "sha256:4d927fa3c2ebd97d22145b15d42262666503564750e2c6d8e363564ff2801e84"
   }
 }
