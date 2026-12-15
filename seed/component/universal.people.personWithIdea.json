@@ -16,63 +16,57 @@
         "anchors": {
           "n": [
             0,
-            -40
+            -45
           ],
           "e": [
-            38,
+            44,
             0
           ],
           "s": [
             0,
-            40
+            45
           ],
           "w": [
-            -38,
+            -44,
             0
           ]
         },
         "children": {
           "outline": {
             "component": "path",
-            "d": "M -28.9 36.8 L -28.9 24.2 Q -28.9 13.7 -18.4 13.7 L -1.5999999999999996 13.7 Q 8.899999999999999 13.7 8.899999999999999 24.2 L 8.899999999999999 36.8 Z",
+            "d": "M -34.78 25.86 L -34.78 44 L -9.66 44 L -9.66 35.54 C -9.98 35.5 -10.3 35.47 -10.63 35.43 C -13.72 35.18 -17.18 34.57 -19.84 33.27 C -20.96 32.7 -21.39 31.36 -20.85 30.25 C -20.28 29.13 -18.94 28.66 -17.83 29.24 C -15.96 30.18 -13.22 30.68 -10.2 30.97 C -7.32 31.22 -4.47 31.22 -2.42 31.22 L -2.28 31.22 L -2.28 31.26 L -0.15 31.26 C 1.54 31.26 2.87 29.92 2.87 28.27 L 2.87 21.1 L 4.85 21.1 C 7.08 21.1 8.52 18.76 7.59 16.78 C 5.32 12.07 1.79 4.54 -0.15 -0.6 C -0.69 -2.01 -1.7 -2.91 -3 -4.1 C -3.14 -4.24 -3.28 -4.35 -3.43 -4.49 C -6.99 -7.77 -11.06 -10 -20.2 -10 C -37.99 -10 -42.52 1.77 -42.52 7.89 C -42.52 16.5 -37.38 23.19 -34.78 25.86 Z",
             "fill": "{diagram.actor.fill}",
             "stroke": "{diagram.actor.stroke}",
-            "strokeWidth": 1.5,
-            "ownFill": "#7c3aed",
-            "ownStroke": "#4c1d95"
-          },
-          "head": {
-            "component": "circle",
-            "cx": -10,
-            "cy": 0,
-            "r": 10.5,
-            "fill": "{diagram.actor.fill2}",
-            "stroke": "{diagram.actor.stroke2}",
             "strokeWidth": 1.5,
             "ownFill": "#f5c9a0",
             "ownStroke": "#b9805a"
           },
           "bulb": {
             "component": "drawGroup",
-            "x": 22,
-            "y": -22,
+            "x": 0,
+            "y": 0,
             "children": {
               "glass": {
                 "component": "path",
-                "d": "M -5 8 L -5 5 C -5 2 -11 -1 -11 -7 A 11 11 0 1 1 11 -7 C 11 -1 5 2 5 5 L 5 8 Z",
+                "d": "M 21 -36.2 C 15.8 -36.2 9.3 -33.6 9.3 -27.1 C 9.3 -21.9 11.9 -18 14.5 -15.4 C 17.1 -12.8 17.1 -7.6 18.4 -7.6 C 18.4 -7.6 23.6 -7.6 23.6 -7.6 C 24.9 -7.6 24.9 -12.8 27.5 -15.4 C 30.1 -18 32.7 -21.9 32.7 -27.1 C 32.7 -33.6 26.2 -36.2 21 -36.2 Z",
                 "fill": "{diagram.actor.fill2}",
                 "stroke": "{diagram.actor.stroke2}",
                 "strokeWidth": 1.5,
                 "ownFill": "#fde047",
                 "ownStroke": "#a16207"
               },
+              "filament": {
+                "component": "path",
+                "d": "M 21 -27.1 C 22.95 -23.85 24.25 -23.85 26.85 -26.45 C 26.85 -26.45 24.25 -15.4 24.25 -15.4 C 24.25 -14.75 22.95 -14.75 22.95 -15.4 C 22.95 -15.4 24.9 -23.85 24.9 -23.85 C 23.6 -23.2 22.95 -23.2 21 -25.15 C 19.05 -23.2 18.4 -23.2 17.1 -23.85 L 19.05 -15.4 C 19.05 -14.75 17.75 -14.75 17.75 -15.4 C 17.75 -15.4 15.15 -26.45 15.15 -26.45 C 17.75 -23.85 19.05 -23.85 21 -27.1 Z",
+                "fill": "{diagram.actor.fill2}",
+                "stroke": "{diagram.actor.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#a16207",
+                "ownStroke": "#a16207"
+              },
               "cap": {
-                "component": "rect",
-                "x": -5.5,
-                "y": 7,
-                "width": 11,
-                "height": 8,
-                "radius": 2,
+                "component": "path",
+                "d": "M 23.6 -6.95 L 18.4 -6.95 C 17.75 -6.95 17.1 -6.3 17.1 -5.65 C 17.1 -5 17.75 -4.35 18.4 -4.35 L 23.6 -4.35 C 24.25 -4.35 24.9 -5 24.9 -5.65 C 24.9 -6.3 24.25 -6.95 23.6 -6.95 Z M 23.6 -3.7 C 24.25 -3.7 24.9 -3.05 24.9 -2.4 C 24.9 -1.75 24.25 -1.1 23.6 -1.1 L 22.95 -1.1 C 22.95 -1.1 22.3 0.2 21 0.2 C 19.7 0.2 19.05 -1.1 19.05 -1.1 L 18.4 -1.1 C 17.75 -1.1 17.1 -1.75 17.1 -2.4 C 17.1 -3.05 17.75 -3.7 18.4 -3.7 L 23.6 -3.7 Z",
                 "fill": "{diagram.actor.fill2}",
                 "stroke": "{diagram.actor.stroke2}",
                 "strokeWidth": 1.5,
@@ -83,7 +77,7 @@
           },
           "rays": {
             "component": "path",
-            "d": "M 22 -46 L 22 -52 M 6 -38 L 1 -42 M 38 -38 L 43 -42 M 4 -24 L -2 -24 M 40 -24 L 46 -24",
+            "d": "M 21 -37.9 L 21 -43.9 M 9.7 -33.2 L 5.4 -37.5 M 32.3 -33.2 L 36.6 -37.5 M 5 -21.9 L -1 -21.9 M 37 -21.9 L 43 -21.9",
             "fill": "transparent",
             "stroke": "{diagram.actor.stroke3}",
             "strokeWidth": 1.5,
@@ -97,7 +91,7 @@
         "component": "drawText",
         "_text": "Person with an idea",
         "x": 0,
-        "y": 52,
+        "y": 57,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -121,7 +115,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 76 × 80; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 88 × 90; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -144,19 +138,19 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.head.fill",
-      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.head.stroke",
-      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
       "path": "children.body.children.bulb.children.glass.fill",
       "description": "A fill of the bulb part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
     {
       "path": "children.body.children.bulb.children.glass.stroke",
+      "description": "A line colour of the bulb part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bulb.children.filament.fill",
+      "description": "A fill of the bulb part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.bulb.children.filament.stroke",
       "description": "A line colour of the bulb part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
@@ -184,19 +178,19 @@
       "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.head.ownFill",
-      "description": "The own fill of the head part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.head.ownStroke",
-      "description": "The own line colour of the head part, drawn under colors: own: a literal colour"
-    },
-    {
       "path": "children.body.children.bulb.children.glass.ownFill",
       "description": "The own fill of the bulb part, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.children.bulb.children.glass.ownStroke",
+      "description": "The own line colour of the bulb part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bulb.children.filament.ownFill",
+      "description": "The own fill of the bulb part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bulb.children.filament.ownStroke",
       "description": "The own line colour of the bulb part, drawn under colors: own: a literal colour"
     },
     {
@@ -232,7 +226,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:0aaf5d44ececca28f68570f20f0dd155cd28ad1097176a82dc96de4d46e2c4fa"
+    "version": "2.0.0",
+    "hash": "sha256:7cebc3a6374963f8328a06ca1124ea6ab91082ec1a65983b7ca0f450cfd8f7b4"
   }
 }

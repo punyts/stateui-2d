@@ -16,263 +16,59 @@
         "anchors": {
           "n": [
             0,
-            -38
+            -39
           ],
           "e": [
-            50,
+            46,
             0
           ],
           "s": [
             0,
-            38
+            39
           ],
           "w": [
-            -50,
+            -46,
             0
           ]
         },
         "children": {
-          "chair": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": 0,
-            "children": {
-              "back": {
-                "component": "rect",
-                "x": -46.5,
-                "y": -23,
-                "width": 5,
-                "height": 34,
-                "radius": 2,
-                "fill": "{diagram.actor.fill3}",
-                "stroke": "{diagram.actor.stroke3}",
-                "strokeWidth": 1.5,
-                "ownFill": "#475569",
-                "ownStroke": "#1e293b"
-              },
-              "seat": {
-                "component": "rect",
-                "x": -45,
-                "y": 9.5,
-                "width": 30,
-                "height": 5,
-                "radius": 2,
-                "fill": "{diagram.actor.fill3}",
-                "stroke": "{diagram.actor.stroke3}",
-                "strokeWidth": 1.5,
-                "ownFill": "#475569",
-                "ownStroke": "#1e293b"
-              },
-              "legs": {
-                "component": "path",
-                "d": "M -40 14 L -40 38 M -20 14 L -20 38",
-                "fill": "transparent",
-                "stroke": "{diagram.actor.stroke3}",
-                "strokeWidth": 3,
-                "cap": "round",
-                "join": "round",
-                "ownStroke": "#1e293b"
-              }
-            }
-          },
-          "outline": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": 0,
-            "children": {
-              "shin": {
-                "component": "drawGroup",
-                "x": -8,
-                "y": 6,
-                "children": {
-                  "limb": {
-                    "component": "rect",
-                    "x": -4.25,
-                    "y": -2.12,
-                    "width": 8.5,
-                    "height": 30,
-                    "radius": 4.25,
-                    "fill": "{diagram.actor.fill}",
-                    "stroke": "{diagram.actor.stroke}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#334155",
-                    "ownStroke": "#1e293b"
-                  }
-                }
-              },
-              "thigh": {
-                "component": "drawGroup",
-                "x": -30,
-                "y": 6,
-                "rotate": -90,
-                "origin": [
-                  0,
-                  0
-                ],
-                "children": {
-                  "limb": {
-                    "component": "rect",
-                    "x": -4.5,
-                    "y": -2.25,
-                    "width": 9,
-                    "height": 24,
-                    "radius": 4.5,
-                    "fill": "{diagram.actor.fill}",
-                    "stroke": "{diagram.actor.stroke}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#334155",
-                    "ownStroke": "#1e293b"
-                  }
-                }
-              },
-              "torso": {
-                "component": "rect",
-                "x": -39,
-                "y": -23,
-                "width": 16,
-                "height": 30,
-                "radius": 7,
-                "fill": "{diagram.actor.fill}",
-                "stroke": "{diagram.actor.stroke}",
-                "strokeWidth": 1.5,
-                "ownFill": "#ea580c",
-                "ownStroke": "#9a3412"
-              },
-              "arm": {
-                "component": "drawGroup",
-                "x": 0,
-                "y": 0,
-                "children": {
-                  "edge": {
-                    "component": "polyline",
-                    "points": [
-                      [
-                        -30,
-                        -15
-                      ],
-                      [
-                        -20,
-                        -4
-                      ],
-                      [
-                        2,
-                        -4
-                      ]
-                    ],
-                    "fill": "transparent",
-                    "stroke": "{diagram.actor.stroke}",
-                    "strokeWidth": 7.5,
-                    "cap": "round",
-                    "join": "round",
-                    "ownStroke": "#9a3412"
-                  },
-                  "core": {
-                    "component": "polyline",
-                    "points": [
-                      [
-                        -30,
-                        -15
-                      ],
-                      [
-                        -20,
-                        -4
-                      ],
-                      [
-                        2,
-                        -4
-                      ]
-                    ],
-                    "fill": "transparent",
-                    "stroke": "{diagram.actor.fill}",
-                    "strokeWidth": 4.5,
-                    "cap": "round",
-                    "join": "round",
-                    "ownStroke": "#ea580c"
-                  }
-                }
-              }
-            }
-          },
           "desk": {
             "component": "drawGroup",
             "x": 0,
             "y": 0,
             "children": {
               "top": {
-                "component": "rect",
-                "x": 0,
-                "y": 4,
-                "width": 50,
-                "height": 6,
-                "radius": 1.5,
-                "fill": "{diagram.actor.fill2}",
-                "stroke": "{diagram.actor.stroke2}",
+                "component": "path",
+                "d": "M -42.48 -10.14 L 42.48 -10.14 C 43.86 -10.14 45 -8.58 45 -7.2 C 45 -5.82 43.86 -4.2 42.48 -4.2 L -42.48 -4.2 C -43.86 -4.2 -45 -5.82 -45 -7.2 C -45 -8.58 -43.86 -10.14 -42.48 -10.14 Z",
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
                 "strokeWidth": 1.5,
                 "ownFill": "#b45309",
                 "ownStroke": "#78350f"
               },
-              "legs": {
+              "front": {
                 "component": "path",
-                "d": "M 4 10 L 4 38 M 46 10 L 46 38",
-                "fill": "transparent",
-                "stroke": "{diagram.actor.stroke2}",
-                "strokeWidth": 3,
-                "cap": "round",
-                "join": "round",
+                "d": "M -37.5 1.8 C -39.6 1.8 -41.28 3.48 -41.28 5.58 L -41.28 34.08 C -41.28 36.18 -39.6 37.8 -37.5 37.8 L 38.76 37.8 C 40.86 37.8 42.54 36.12 42.54 34.02 L 42.48 5.58 C 42.48 3.48 40.8 1.8 38.7 1.8 Z",
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#b45309",
                 "ownStroke": "#78350f"
               }
             }
           },
-          "laptop": {
-            "component": "drawGroup",
-            "x": 0,
-            "y": 0,
-            "children": {
-              "base": {
-                "component": "rect",
-                "x": 4,
-                "y": 0,
-                "width": 24,
-                "height": 4,
-                "radius": 1,
-                "fill": "{diagram.actor.fill3}",
-                "stroke": "{diagram.actor.stroke3}",
-                "strokeWidth": 1.5,
-                "ownFill": "#94a3b8",
-                "ownStroke": "#475569"
-              },
-              "screen": {
-                "component": "drawGroup",
-                "x": 28,
-                "y": 2,
-                "rotate": 18,
-                "origin": [
-                  0,
-                  0
-                ],
-                "children": {
-                  "panel": {
-                    "component": "rect",
-                    "x": -2,
-                    "y": -26,
-                    "width": 4,
-                    "height": 26,
-                    "radius": 1.5,
-                    "fill": "{diagram.actor.fill3}",
-                    "stroke": "{diagram.actor.stroke3}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#94a3b8",
-                    "ownStroke": "#475569"
-                  }
-                }
-              }
-            }
+          "outline": {
+            "component": "path",
+            "d": "M -7.86 -23.76 C -9.54 -23.7 -10.92 -22.26 -10.98 -20.52 L -14.28 -10.14 L 14.4 -10.14 L 11.16 -20.52 C 11.1 -22.26 9.72 -23.7 7.98 -23.76 Z M -8.28 -12.66 L -8.22 -12.66 C -7.98 -12.66 -7.8 -12.54 -7.8 -12.3 L -7.86 -10.14 L -9.24 -10.14 L -8.64 -12.3 C -8.64 -12.48 -8.52 -12.66 -8.28 -12.66 Z M 8.28 -12.66 L 8.4 -12.66 C 8.64 -12.66 8.82 -12.54 8.82 -12.3 L 9.42 -10.14 L 7.98 -10.14 L 7.98 -12.3 C 7.98 -12.48 8.1 -12.66 8.28 -12.66 Z",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#ea580c",
+            "ownStroke": "#9a3412"
           },
           "head": {
-            "component": "circle",
-            "cx": -29,
-            "cy": -30,
-            "r": 9,
+            "component": "path",
+            "d": "M 0 -37.8 C -3.48 -37.8 -6.3 -34.92 -6.3 -31.44 C -6.3 -27.96 -3.48 -25.14 0 -25.14 C 3.48 -25.14 6.3 -27.96 6.3 -31.44 C 6.3 -34.92 3.48 -37.8 0 -37.8 Z",
             "fill": "{diagram.actor.fill2}",
             "stroke": "{diagram.actor.stroke2}",
             "strokeWidth": 1.5,
@@ -285,7 +81,7 @@
         "component": "drawText",
         "_text": "Person at a desk",
         "x": 0,
-        "y": 50,
+        "y": 51,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -309,7 +105,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 100 × 76; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 92 × 78; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -332,58 +128,6 @@
       "description": "The outline's line colour: a theme colour such as {color.accent.base}"
     },
     {
-      "path": "children.body.children.chair.children.back.fill",
-      "description": "A fill of the chair part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.chair.children.back.stroke",
-      "description": "A line colour of the chair part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.chair.children.seat.fill",
-      "description": "A fill of the chair part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.chair.children.seat.stroke",
-      "description": "A line colour of the chair part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.chair.children.legs.stroke",
-      "description": "A line colour of the chair part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.shin.children.limb.fill",
-      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.outline.children.shin.children.limb.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.thigh.children.limb.fill",
-      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.outline.children.thigh.children.limb.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.torso.fill",
-      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.outline.children.torso.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.arm.children.edge.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.arm.children.core.stroke",
-      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
       "path": "children.body.children.desk.children.top.fill",
       "description": "A fill of the desk part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
@@ -392,24 +136,12 @@
       "description": "A line colour of the desk part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
-      "path": "children.body.children.desk.children.legs.stroke",
+      "path": "children.body.children.desk.children.front.fill",
+      "description": "A fill of the desk part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.desk.children.front.stroke",
       "description": "A line colour of the desk part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.laptop.children.base.fill",
-      "description": "A fill of the laptop part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.laptop.children.base.stroke",
-      "description": "A line colour of the laptop part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.laptop.children.screen.children.panel.fill",
-      "description": "A fill of the laptop part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.laptop.children.screen.children.panel.stroke",
-      "description": "A line colour of the laptop part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
       "path": "children.body.children.head.fill",
@@ -424,58 +156,6 @@
       "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
     },
     {
-      "path": "children.body.children.chair.children.back.ownFill",
-      "description": "The own fill of the chair part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.chair.children.back.ownStroke",
-      "description": "The own line colour of the chair part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.chair.children.seat.ownFill",
-      "description": "The own fill of the chair part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.chair.children.seat.ownStroke",
-      "description": "The own line colour of the chair part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.chair.children.legs.ownStroke",
-      "description": "The own line colour of the chair part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.shin.children.limb.ownFill",
-      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.shin.children.limb.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.thigh.children.limb.ownFill",
-      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.thigh.children.limb.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.torso.ownFill",
-      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.torso.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.arm.children.edge.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.outline.children.arm.children.core.ownStroke",
-      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
       "path": "children.body.children.desk.children.top.ownFill",
       "description": "The own fill of the desk part, drawn under colors: own: a literal colour"
     },
@@ -484,24 +164,20 @@
       "description": "The own line colour of the desk part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.desk.children.legs.ownStroke",
+      "path": "children.body.children.desk.children.front.ownFill",
+      "description": "The own fill of the desk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.desk.children.front.ownStroke",
       "description": "The own line colour of the desk part, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.laptop.children.base.ownFill",
-      "description": "The own fill of the laptop part, drawn under colors: own: a literal colour"
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
     },
     {
-      "path": "children.body.children.laptop.children.base.ownStroke",
-      "description": "The own line colour of the laptop part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.laptop.children.screen.children.panel.ownFill",
-      "description": "The own fill of the laptop part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.laptop.children.screen.children.panel.ownStroke",
-      "description": "The own line colour of the laptop part, drawn under colors: own: a literal colour"
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.children.head.ownFill",
@@ -524,15 +200,15 @@
       "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
     }
   ],
-  "summary": "People person at a desk: draw a person working at a desk with a laptop",
+  "summary": "People person at a desk: draw a person working behind a desk",
   "category": "graphics",
   "purposes": [
-    "Draw a person working at a desk with a laptop",
+    "Draw a person working behind a desk",
     "add a simple figure of a person to a slide",
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:a7631b5bcb6bdffca377556ef7106f6efdff48dbf920076e54070de7e2a9866e"
+    "version": "2.0.0",
+    "hash": "sha256:0647cc004c2eb1f07b471e4af4165b6d59be1f70122f1f7b5608b63c09a2ee42"
   }
 }

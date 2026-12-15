@@ -16,18 +16,18 @@
         "anchors": {
           "n": [
             0,
-            -28
+            -25
           ],
           "e": [
-            42,
+            45,
             0
           ],
           "s": [
             0,
-            28
+            25
           ],
           "w": [
-            -42,
+            -45,
             0
           ]
         },
@@ -39,7 +39,7 @@
             "children": {
               "left": {
                 "component": "path",
-                "d": "M -37.3 19.6 L -37.3 9.4 Q -37.3 0.9000000000000004 -28.8 0.9000000000000004 L -15.2 0.9000000000000004 Q -6.699999999999999 0.9000000000000004 -6.699999999999999 9.4 L -6.699999999999999 19.6 Z",
+                "d": "M -6.15 15.1 L -6.15 18 L -43.85 18 L -43.85 15.1 C -43.85 7.1 -37.35 0.6 -29.35 0.6 L -20.65 0.6 C -12.65 0.6 -6.15 7.1 -6.15 15.1 Z",
                 "fill": "{diagram.actor.fill3}",
                 "stroke": "{diagram.actor.stroke3}",
                 "strokeWidth": 1.5,
@@ -48,7 +48,7 @@
               },
               "right": {
                 "component": "path",
-                "d": "M 6.699999999999999 19.6 L 6.699999999999999 9.4 Q 6.699999999999999 0.9000000000000004 15.2 0.9000000000000004 L 28.8 0.9000000000000004 Q 37.3 0.9000000000000004 37.3 9.4 L 37.3 19.6 Z",
+                "d": "M 43.85 15.1 L 43.85 18 L 6.15 18 L 6.15 15.1 C 6.15 7.1 12.65 0.6 20.65 0.6 L 29.35 0.6 C 37.35 0.6 43.85 7.1 43.85 15.1 Z",
                 "fill": "{diagram.actor.fill3}",
                 "stroke": "{diagram.actor.stroke3}",
                 "strokeWidth": 1.5,
@@ -56,10 +56,8 @@
                 "ownStroke": "#4c1d95"
               },
               "headL": {
-                "component": "circle",
-                "cx": -22,
-                "cy": -10.2,
-                "r": 8.5,
+                "component": "path",
+                "d": "M -14.85 -12.45 C -14.85 -6.85 -19.4 -2.3 -25 -2.3 C -30.6 -2.3 -35.15 -6.85 -35.15 -12.45 C -35.15 -18.05 -30.6 -22.6 -25 -22.6 C -19.4 -22.6 -14.85 -18.05 -14.85 -12.45 Z",
                 "fill": "{diagram.actor.fill3}",
                 "stroke": "{diagram.actor.stroke3}",
                 "strokeWidth": 1.5,
@@ -67,10 +65,8 @@
                 "ownStroke": "#b9805a"
               },
               "headR": {
-                "component": "circle",
-                "cx": 22,
-                "cy": -10.2,
-                "r": 8.5,
+                "component": "path",
+                "d": "M 35.15 -12.45 C 35.15 -6.85 30.6 -2.3 25 -2.3 C 19.4 -2.3 14.85 -6.85 14.85 -12.45 C 14.85 -18.05 19.4 -22.6 25 -22.6 C 30.6 -22.6 35.15 -18.05 35.15 -12.45 Z",
                 "fill": "{diagram.actor.fill3}",
                 "stroke": "{diagram.actor.stroke3}",
                 "strokeWidth": 1.5,
@@ -81,7 +77,7 @@
           },
           "outline": {
             "component": "path",
-            "d": "M -18 28 L -18 16 Q -18 6 -8 6 L 8 6 Q 18 6 18 16 L 18 28 Z",
+            "d": "M 22.1 20.6 L 22.1 24 L -22.1 24 L -22.1 20.6 C -22.1 11.22 -14.48 3.6 -5.1 3.6 L 5.1 3.6 C 14.48 3.6 22.1 11.22 22.1 20.6 Z",
             "fill": "{diagram.actor.fill}",
             "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5,
@@ -89,10 +85,8 @@
             "ownStroke": "#1e3a8a"
           },
           "head": {
-            "component": "circle",
-            "cx": 0,
-            "cy": -7,
-            "r": 10,
+            "component": "path",
+            "d": "M 11.9 -11.7 C 11.9 -5.14 6.56 0.2 0 0.2 C -6.56 0.2 -11.9 -5.14 -11.9 -11.7 C -11.9 -18.26 -6.56 -23.6 0 -23.6 C 6.56 -23.6 11.9 -18.26 11.9 -11.7 Z",
             "fill": "{diagram.actor.fill2}",
             "stroke": "{diagram.actor.stroke2}",
             "strokeWidth": 1.5,
@@ -105,7 +99,7 @@
         "component": "drawText",
         "_text": "Team of three",
         "x": 0,
-        "y": 40,
+        "y": 37,
         "anchor": "middle",
         "baseline": "middle",
         "font": "{font.family.sans}",
@@ -129,7 +123,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 84 × 56; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 90 × 50; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -264,7 +258,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:0772bd6d9f70a3f2b037aa93849635850ec1d0ffee1a49e0543b2525429f6c23"
+    "version": "2.0.0",
+    "hash": "sha256:c68fa3c18c3573d9e0d4e6a10bc2ec2d042bd7e64efe950fcaf9a75c2d1a0a24"
   }
 }

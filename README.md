@@ -81,7 +81,8 @@ board (`shape-showcase-board`), every shape on one pannable, zoomable drawing, w
 `@punyts/statenet` installs it for owner 6 (`seedDirOf`). It is built, never edited: `npm run shapes:build -w
 @punyts/stateui-mcp` makes it through the tools from stateui-mcp's `scripts/shapes/`, and its test there fails when it
 is stale. The four hands in the people notation are traced from Twemoji under CC-BY 4.0, which asks for credit wherever
-they are shown; `NOTICE` gives it.
+they are shown; `NOTICE` gives it. The ten figures in the people notation are traced from Pinhead's map icons, which
+are in the public domain (CC0 1.0) and need no credit; `NOTICE` names them as well.
 
 ## Tests
 `npm test` runs the Node tests (happy-dom); `npm run test:browser` runs `src/**/*.browser.test.ts` in Chromium.

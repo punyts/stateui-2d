@@ -35503,7 +35503,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a standing person for a role or a user.\n\nColour slot **actor**, drawn 36 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a standing person for a role or a user.\n\nColour slot **actor**, drawn 52 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -35536,7 +35536,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a person sitting on a chair.\n\nColour slot **actor**, drawn 56 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a person sitting on a chair.\n\nColour slot **actor**, drawn 50 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -35569,7 +35569,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a walking person for a journey or progress.\n\nColour slot **actor**, drawn 48 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a walking person for a journey or progress.\n\nColour slot **actor**, drawn 58 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -35602,7 +35602,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a person presenting at a board.\n\nColour slot **actor**, drawn 100 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `board` on the board. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
+                                        "value": "Draw a person presenting at a board.\n\nColour slot **actor**, drawn 104 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text.\n\nText slots: `board` on the board. `children.body.children.texts.children.<key>._text` sets one's text and `place` where it sits: `center`, or beside its part at `top`, `bottom`, `left` or `right`."
                                       }
                                     ]
                                   },
@@ -35646,13 +35646,16 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a person waving hello or goodbye.\n\nColour slot **actor**, drawn 56 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a person waving hello or goodbye.\n\nColour slot **actor**, drawn 74 × 86 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
                                   "children": {
                                     "label": {
                                       "_text": ""
+                                    },
+                                    "body": {
+                                      "scale": 0.977
                                     }
                                   }
                                 },
@@ -35679,7 +35682,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a small team of three people.\n\nColour slot **actor**, drawn 84 × 56 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a small team of three people.\n\nColour slot **actor**, drawn 90 × 50 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -35712,7 +35715,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a family of two adults and a child.\n\nColour slot **actor**, drawn 84 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a family of two adults and a child.\n\nColour slot **actor**, drawn 88 × 68 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -35921,7 +35924,7 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a person working at a desk with a laptop.\n\nColour slot **actor**, drawn 100 × 76 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a person working behind a desk.\n\nColour slot **actor**, drawn 92 × 78 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
@@ -35954,13 +35957,16 @@
                                       {
                                         "command": "set",
                                         "target": "$.screens.home.children.details.children.about._text",
-                                        "value": "Draw a person with a lightbulb idea.\n\nColour slot **actor**, drawn 76 × 80 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
+                                        "value": "Draw a person with a lightbulb idea.\n\nColour slot **actor**, drawn 88 × 90 units, anchors `n`, `e`, `s`, `w`. A drawing places it by its name at an `x` and `y`; `children.body.scale` resizes it and `children.label._text` sets its text."
                                       }
                                     ]
                                   },
                                   "children": {
                                     "label": {
                                       "_text": ""
+                                    },
+                                    "body": {
+                                      "scale": 0.933
                                     }
                                   }
                                 }

@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- **The shapes seed's people are traced from Pinhead.** The ten figures of the people notation (standing, sitting,
+  walking, presenting, waving, a team of three, a family, speaking, at a desk, with an idea) are Pinhead's public-domain
+  map icons split into a head, a body and props; `NOTICE` names the source. Covered by stateui-mcp's `test/shapes.test.ts`.
 - **The shapes seed's hands are traced from Twemoji.** The four people hands are Twemoji's emoji under CC-BY 4.0; `NOTICE` credits them.
 - **The shapes seed's hands, bevel gear and heart are redrawn.** Rebuilt from stateui-mcp's shapes.
 - **The shapes seed's board names the active scheme in its select.** Rebuilt from stateui-mcp's showcase.

@@ -19,7 +19,7 @@
             -40
           ],
           "e": [
-            50,
+            52,
             0
           ],
           "s": [
@@ -27,7 +27,7 @@
             40
           ],
           "w": [
-            -50,
+            -52,
             0
           ]
         },
@@ -39,7 +39,7 @@
             "children": {
               "legs": {
                 "component": "path",
-                "d": "M 26 5 L 14 40 M 26 5 L 38 40",
+                "d": "M 28 5 L 16 40 M 28 5 L 40 40",
                 "fill": "transparent",
                 "stroke": "{diagram.actor.stroke3}",
                 "strokeWidth": 2.5,
@@ -49,9 +49,9 @@
               },
               "panel": {
                 "component": "rect",
-                "x": -1,
+                "x": 4,
                 "y": -33,
-                "width": 54,
+                "width": 48,
                 "height": 38,
                 "radius": 2,
                 "fill": "{diagram.actor.fill3}",
@@ -63,130 +63,17 @@
             }
           },
           "outline": {
-            "component": "rect",
-            "x": -42,
-            "y": -21,
-            "width": 24,
-            "height": 30,
-            "radius": 8,
+            "component": "path",
+            "d": "M -3.67 -14.2 C -3.67 -14.2 -11.83 -14.2 -13.6 -14.2 C -14.64 -15.24 -21.03 -20.9 -22.44 -22.67 C -22.44 -22.67 -23.17 -23.4 -23.17 -23.4 C -24.57 -24.13 -26.34 -24.8 -28.47 -24.8 L -41.57 -24.8 C -46.57 -24.8 -50.83 -20.9 -50.83 -16.64 L -50.83 2.86 C -50.83 6.76 -45.84 6.76 -45.84 2.86 L -45.84 -16.33 L -42.3 -16.33 L -42.3 35.46 C -42.3 37.6 -40.9 39 -38.77 39 C -36.63 39 -35.23 37.23 -35.23 35.46 L -35.23 7.07 L -31.64 7.07 L -31.64 35.46 C -31.64 37.6 -29.87 39 -28.11 39 C -25.97 39 -24.57 37.23 -24.57 35.46 L -24.57 -17.73 L -16.41 -9.93 C -16.04 -9.57 -15.37 -9.2 -14.64 -9.2 L -3.67 -9.2 C -2.21 -9.2 -1.17 -10.3 -1.17 -11.7 C -1.17 -13.1 -2.21 -14.2 -3.67 -14.2 Z",
             "fill": "{diagram.actor.fill}",
             "stroke": "{diagram.actor.stroke}",
             "strokeWidth": 1.5,
             "ownFill": "#7c3aed",
             "ownStroke": "#4c1d95"
           },
-          "limbs": {
-            "component": "drawGroup",
-            "x": -30,
-            "y": 0,
-            "children": {
-              "legL": {
-                "component": "drawGroup",
-                "x": -5.5,
-                "y": 4,
-                "rotate": 3,
-                "origin": [
-                  0,
-                  0
-                ],
-                "children": {
-                  "limb": {
-                    "component": "rect",
-                    "x": -4.25,
-                    "y": -2.12,
-                    "width": 8.5,
-                    "height": 36,
-                    "radius": 4.25,
-                    "fill": "{diagram.actor.fill}",
-                    "stroke": "{diagram.actor.stroke}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#1e293b",
-                    "ownStroke": "#0f172a"
-                  }
-                }
-              },
-              "legR": {
-                "component": "drawGroup",
-                "x": 5.5,
-                "y": 4,
-                "rotate": -3,
-                "origin": [
-                  0,
-                  0
-                ],
-                "children": {
-                  "limb": {
-                    "component": "rect",
-                    "x": -4.25,
-                    "y": -2.12,
-                    "width": 8.5,
-                    "height": 36,
-                    "radius": 4.25,
-                    "fill": "{diagram.actor.fill}",
-                    "stroke": "{diagram.actor.stroke}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#1e293b",
-                    "ownStroke": "#0f172a"
-                  }
-                }
-              },
-              "armL": {
-                "component": "drawGroup",
-                "x": -12,
-                "y": -16,
-                "rotate": 8,
-                "origin": [
-                  0,
-                  0
-                ],
-                "children": {
-                  "limb": {
-                    "component": "rect",
-                    "x": -3.25,
-                    "y": -1.62,
-                    "width": 6.5,
-                    "height": 25,
-                    "radius": 3.25,
-                    "fill": "{diagram.actor.fill}",
-                    "stroke": "{diagram.actor.stroke}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#7c3aed",
-                    "ownStroke": "#4c1d95"
-                  }
-                }
-              },
-              "armR": {
-                "component": "drawGroup",
-                "x": 12,
-                "y": -16,
-                "rotate": -128,
-                "origin": [
-                  0,
-                  0
-                ],
-                "children": {
-                  "limb": {
-                    "component": "rect",
-                    "x": -3.25,
-                    "y": -1.62,
-                    "width": 6.5,
-                    "height": 25,
-                    "radius": 3.25,
-                    "fill": "{diagram.actor.fill}",
-                    "stroke": "{diagram.actor.stroke}",
-                    "strokeWidth": 1.5,
-                    "ownFill": "#7c3aed",
-                    "ownStroke": "#4c1d95"
-                  }
-                }
-              }
-            }
-          },
           "head": {
-            "component": "circle",
-            "cx": -30,
-            "cy": -31,
-            "r": 9,
+            "component": "path",
+            "d": "M -33.41 -26.26 C -37 -26.26 -39.81 -29.07 -39.81 -32.6 C -39.81 -36.14 -37 -39 -33.41 -39 C -29.87 -39 -27.07 -36.14 -27.07 -32.6 C -27.07 -29.07 -29.87 -26.26 -33.41 -26.26 Z",
             "fill": "{diagram.actor.fill2}",
             "stroke": "{diagram.actor.stroke2}",
             "strokeWidth": 1.5,
@@ -201,11 +88,11 @@
                 "_text": "",
                 "box": [
                   [
-                    1,
+                    6,
                     -31
                   ],
                   [
-                    51,
+                    50,
                     3
                   ]
                 ],
@@ -246,7 +133,7 @@
     },
     {
       "path": "children.body.scale",
-      "description": "The outline's size, 1 for 100 × 80; [sx, sy] stretches it, the label stays as it is"
+      "description": "The outline's size, 1 for 104 × 80; [sx, sy] stretches it, the label stays as it is"
     },
     {
       "path": "children.label._text",
@@ -281,38 +168,6 @@
       "description": "A line colour of the board part: a theme colour such as {color.accent.base} or a literal colour"
     },
     {
-      "path": "children.body.children.limbs.children.legL.children.limb.fill",
-      "description": "A fill of the limbs part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.limbs.children.legL.children.limb.stroke",
-      "description": "A line colour of the limbs part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.legR.children.limb.fill",
-      "description": "A fill of the limbs part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.limbs.children.legR.children.limb.stroke",
-      "description": "A line colour of the limbs part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.armL.children.limb.fill",
-      "description": "A fill of the limbs part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.limbs.children.armL.children.limb.stroke",
-      "description": "A line colour of the limbs part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.armR.children.limb.fill",
-      "description": "A fill of the limbs part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
-    },
-    {
-      "path": "children.body.children.limbs.children.armR.children.limb.stroke",
-      "description": "A line colour of the limbs part: a theme colour such as {color.accent.base} or a literal colour"
-    },
-    {
       "path": "children.body.children.head.fill",
       "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
     },
@@ -343,38 +198,6 @@
     {
       "path": "children.body.children.outline.ownStroke",
       "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.legL.children.limb.ownFill",
-      "description": "The own fill of the limbs part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.legL.children.limb.ownStroke",
-      "description": "The own line colour of the limbs part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.legR.children.limb.ownFill",
-      "description": "The own fill of the limbs part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.legR.children.limb.ownStroke",
-      "description": "The own line colour of the limbs part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.armL.children.limb.ownFill",
-      "description": "The own fill of the limbs part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.armL.children.limb.ownStroke",
-      "description": "The own line colour of the limbs part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.armR.children.limb.ownFill",
-      "description": "The own fill of the limbs part, drawn under colors: own: a literal colour"
-    },
-    {
-      "path": "children.body.children.limbs.children.armR.children.limb.ownStroke",
-      "description": "The own line colour of the limbs part, drawn under colors: own: a literal colour"
     },
     {
       "path": "children.body.children.head.ownFill",
@@ -413,7 +236,7 @@
     "illustrate a team, a role or a gesture"
   ],
   "@version": {
-    "version": "1.2.0",
-    "hash": "sha256:2f8cd6f78f6895fbf1ab428b763283af193d7b511f601b4f5a7d60edcd8ff63c"
+    "version": "2.0.0",
+    "hash": "sha256:e72f7bb004f2321bd7d5326e82614ac52e9d716f7097a1ad4c4bd17c5c422cf3"
   }
 }
