@@ -9,8 +9,11 @@ export const RENDERERS = ['svg', 'canvas'] as const;
 
 export type RendererKind = (typeof RENDERERS)[number];
 
-/** The events a shape raises (`events` of every shape, as the `interaction` partial declares them) */
-export type ShapeEventName = 'press' | 'hover' | 'dragEnd' | 'connect';
+/**
+ * The events a shape raises (`events` of every shape, as the `interaction` partial declares them). `drop` is a pointer
+ * let go over an interactive shape after a press that began outside the drawing: a drag from elsewhere on the page
+ */
+export type ShapeEventName = 'press' | 'hover' | 'dragEnd' | 'connect' | 'drop';
 
 /** What a renderer tells its feeder about a user action on a shape */
 export interface ShapeEvent {

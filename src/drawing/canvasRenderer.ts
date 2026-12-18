@@ -804,8 +804,20 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
         }
     });
 
+    /** True from a press on the canvas until it is let go: a pointer let go with none is a drop from elsewhere */
+    let pressedHere = false;
+    /** A pointer let go over an interactive shape after a press that began outside the drawing is a `drop` there */
+    const onUp = (event: PointerEvent): void => {
+        const was = pressedHere;
+        pressedHere = false;
+        if (was) return;
+        const found = atPointer(event);
+        if (found !== undefined) raise('drop', found.shape, found);
+    };
+
     /** A press on a draggable interactive shape under the pointer may start a drag (the pointer is captured on the canvas) */
     const onDown = (event: PointerEvent): void => {
+        pressedHere = true;
         const found = atPointer(event);
         if (found !== undefined) drag.pointerDown(event, found.shape, canvas, canvas);
     };
@@ -857,6 +869,7 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
     };
 
     canvas.addEventListener('pointerdown', onDown);
+    canvas.addEventListener('pointerup', onUp);
     canvas.addEventListener('click', onCanvasClick);
     canvas.addEventListener('pointermove', onMove);
     canvas.addEventListener('pointerleave', onLeave);
@@ -941,6 +954,7 @@ export function createCanvasRenderer(target: Element, options: DrawingRendererOp
             animations.dispose();
             images.dispose();
             canvas.removeEventListener('pointerdown', onDown);
+            canvas.removeEventListener('pointerup', onUp);
             canvas.removeEventListener('click', onCanvasClick);
             canvas.removeEventListener('pointermove', onMove);
             canvas.removeEventListener('pointerleave', onLeave);

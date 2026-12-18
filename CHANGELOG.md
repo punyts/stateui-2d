@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- **A drawing shape raises `drop`.** A pointer let go over an interactive shape whose press began outside the drawing
+  raises `drop` at that shape, in the SVG and the canvas renderer, so a drag from elsewhere on the page lands on it.
+  Checked in Magnetic's editor.
 - **The shapes seed grows to 1091 shapes, its clip art traced from Pinhead and Twemoji.** 98 new clip art
   shapes, five or more in each clip art notation, traced from Pinhead (CC0) and Twemoji (CC-BY 4.0), and 152 new
   standard symbols across the diagram notations (ISO 5807 flowchart, BPMN 2.0, UML 2.5, C4, crow's foot ER, IEC 60617,

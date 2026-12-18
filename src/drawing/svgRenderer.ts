@@ -787,8 +787,20 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
         }
     });
 
+    /** True from a press in the drawing until it is let go: a pointer let go with none is a drop from elsewhere */
+    let pressedHere = false;
+    /** A pointer let go over an interactive shape after a press that began outside the drawing is a `drop` there */
+    const onUp = (event: PointerEvent): void => {
+        const was = pressedHere;
+        pressedHere = false;
+        if (was) return;
+        const shape = shapeAt(event.target);
+        if (shape !== undefined) raise('drop', shape, toDrawing(event));
+    };
+
     /** A press on a draggable interactive shape may start a drag (the pointer is captured on its element) */
     const onDown = (event: PointerEvent): void => {
+        pressedHere = true;
         const shape = shapeAt(event.target);
         const element = shape === undefined ? undefined : drawn.get(shape.path)?.element;
         if (shape !== undefined && element !== undefined) drag.pointerDown(event, shape, element, svg);
@@ -826,6 +838,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
     };
 
     svg.addEventListener('pointerdown', onDown);
+    svg.addEventListener('pointerup', onUp);
     svg.addEventListener('click', onClick);
     svg.addEventListener('keydown', onKey);
     svg.addEventListener('pointerover', onOver);
@@ -873,6 +886,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             animations.dispose();
             images.dispose();
             svg.removeEventListener('pointerdown', onDown);
+            svg.removeEventListener('pointerup', onUp);
             svg.removeEventListener('click', onClick);
             svg.removeEventListener('keydown', onKey);
             svg.removeEventListener('pointerover', onOver);
