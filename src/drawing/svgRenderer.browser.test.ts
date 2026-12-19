@@ -271,4 +271,20 @@ describe('createSvgRenderer in Chromium', () => {
         expect(target.querySelector('svg')?.getAttribute('viewBox')).toBe('0 0 300 150');
         expect(target.querySelector('svg')?.getAttribute('preserveAspectRatio')).toBe('xMidYMid meet');
     });
+
+    it('should not focus an interactive shape on a mouse press, which takes the focus from what had it', () => {
+        // Arrange
+        const { target, renderer } = make();
+        renderer.update(treeOf({ pick: { component: 'rect', x: 0, y: 0, width: 50, height: 50, interactive: true } }));
+        const element = renderer.elementOf(`${ROOT}.pick`) as SVGElement;
+        const before = target.appendChild(document.createElement('button'));
+        before.focus();
+
+        // Act
+        const press = new MouseEvent('mousedown', { bubbles: true, cancelable: true });
+        element.dispatchEvent(press);
+
+        // Assert
+        expect([press.defaultPrevented, element.getAttribute('tabindex'), document.activeElement]).toEqual([true, '0', document.body]);
+    });
 });

@@ -806,6 +806,17 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
         if (shape !== undefined && element !== undefined) drag.pointerDown(event, shape, element, svg);
     };
 
+    /**
+     * A mouse press on an interactive shape does not focus it, so no focus ring is left round what was clicked: focus
+     * leaves what had it, as a press on plain content does (a field there commits). The keyboard still reaches it with Tab
+     */
+    const onMouseDown = (event: MouseEvent): void => {
+        if (shapeAt(event.target) === undefined) return;
+        event.preventDefault();
+        const active = document.activeElement;
+        if (active instanceof HTMLElement || active instanceof SVGElement) active.blur();
+    };
+
     /** A click on an interactive shape is a press; one with no pointer (`detail` 0, as `element.click()`) is at its centre */
     const onClick = (event: MouseEvent): void => {
         if (drag.swallowClick()) return;
@@ -843,6 +854,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
     svg.addEventListener('keydown', onKey);
     svg.addEventListener('pointerover', onOver);
     svg.addEventListener('pointerout', onOut);
+    svg.addEventListener('mousedown', onMouseDown);
 
     return {
         update(next: readonly ShapeTree[]): void {
@@ -888,6 +900,7 @@ export function createSvgRenderer(target: Element, options: DrawingRendererOptio
             svg.removeEventListener('pointerdown', onDown);
             svg.removeEventListener('pointerup', onUp);
             svg.removeEventListener('click', onClick);
+            svg.removeEventListener('mousedown', onMouseDown);
             svg.removeEventListener('keydown', onKey);
             svg.removeEventListener('pointerover', onOver);
             svg.removeEventListener('pointerout', onOut);

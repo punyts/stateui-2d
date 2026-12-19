@@ -1,6 +1,10 @@
 # Changelog
 
 ## Unreleased
+- **A mouse press on an interactive shape leaves no focus ring.** The SVG renderer prevents the press's default focus
+  and blurs what had focus, as a press on plain content does; Tab still reaches the shape. Test:
+  `src/drawing/svgRenderer.browser.test.ts`, "should not focus an interactive shape on a mouse press, which takes the
+  focus from what had it".
 - **A drawing shape raises `drop`.** A pointer let go over an interactive shape whose press began outside the drawing
   raises `drop` at that shape, in the SVG and the canvas renderer, so a drag from elsewhere on the page lands on it.
   Checked in Magnetic's editor.
