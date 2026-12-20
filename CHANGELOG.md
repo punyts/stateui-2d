@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- **The universal org's seed ships its vectors.** `seed.embeddings.json` holds the vectors of the seed's parts
+  (statenet's `seed-embeddings`), so a server on an empty database copies them instead of embedding the seed at start.
+  Test: a start on an empty database that embeds nothing.
 - **A mouse press on an interactive shape leaves no focus ring.** The SVG renderer prevents the press's default focus
   and blurs what had focus, as a press on plain content does; Tab still reaches the shape. Test:
   `src/drawing/svgRenderer.browser.test.ts`, "should not focus an interactive shape on a mouse press, which takes the
