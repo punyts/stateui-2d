@@ -51900,9 +51900,18 @@
           },
           "content": {
             "component": "panel",
-            "_title": "Drawing controls",
-            "_description": "What a drawing does with the shapes it holds: connectors that follow them, arrangement and snapping.",
             "children": {
+              "heading": {
+                "component": "text",
+                "textRole": "heading",
+                "_text": "Drawing controls"
+              },
+              "description": {
+                "component": "text",
+                "textRole": "caption",
+                "muted": true,
+                "_text": "What a drawing does with the shapes it holds: connectors that follow them, arrangement and snapping."
+              },
               "routes": {
                 "component": "card",
                 "_title": "Routes",
