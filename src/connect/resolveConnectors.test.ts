@@ -6,7 +6,7 @@ const ROOT = '$.app.children.map.children';
 
 const node = (kind: ShapeKind, key: string, properties: ShapeTree['properties'], children: ShapeTree[] = [], path = `${ROOT}.${key}`): ShapeTree => ({ kind, key, path, properties, children });
 
-/** A diagram shape as the shapes org builds it: a 40 × 20 box centred on its origin, anchors on its body */
+/** A diagram shape as the universal org builds it: a 40 × 20 box centred on its origin, anchors on its body */
 const box = (key: string, x: number, y: number, scale: number | [number, number] = 1, path = `${ROOT}.${key}`): ShapeTree =>
     node('drawGroup', key, { x, y }, [
         node('drawGroup', 'body', { scale, anchors: { n: [0, -10], e: [20, 0], s: [0, 10], w: [-20, 0], slant: [20, 10, 45] } }, [node('rect', 'outline', { x: -20, y: -10, width: 40, height: 20 }, [], `${path}.children.body.children.outline`)], `${path}.children.body`)
