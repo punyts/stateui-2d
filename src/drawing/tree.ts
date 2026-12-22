@@ -107,13 +107,15 @@ const SHARED_PROPERTIES = [
     'draggable',
     'bounds',
     'step',
+    'velocity',
+    'body',
     'transition',
     'animate',
     'hidden'
 ] as const;
 
 /** The shared properties a connector declares: the paint and interaction partials and `hidden`; a connector has no transform or motion */
-const CONNECTOR_SHARED = ['fill', 'stroke', 'ownFill', 'ownStroke', 'pattern', 'patternColor', 'ownPatternColor', 'patternSize', 'strokeWidth', 'opacity', 'dash', 'cap', 'join', 'interactive', '_label', 'draggable', 'bounds', 'step', 'hidden'] as const;
+const CONNECTOR_SHARED = ['fill', 'stroke', 'ownFill', 'ownStroke', 'pattern', 'patternColor', 'ownPatternColor', 'patternSize', 'strokeWidth', 'opacity', 'dash', 'cap', 'join', 'interactive', '_label', 'draggable', 'bounds', 'step', 'velocity', 'body', 'hidden'] as const;
 
 /**
  * The properties each 2D shape declares (its own and the partials'), node slots (`clip`, `row`) left out. A test

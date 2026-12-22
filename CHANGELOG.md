@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- **A shape's `velocity` and `body` are read through links.** `SHAPE_PROPERTIES` lists them, so a game reads a
+  linked speed or body as it reads `x`. Test: stateui-components' `test/graphics.test.ts`.
 - **The universal org's seed ships its vectors.** `seed.embeddings.json` holds the vectors of the seed's parts
   (statenet's `seed-embeddings`), so a server on an empty database copies them instead of embedding the seed at start.
   Test: a start on an empty database that embeds nothing.
