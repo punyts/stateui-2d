@@ -1,0 +1,319 @@
+{
+  "@part": {
+    "id": "db57c8c0-9012-54d6-80ba-1430b18b94be",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.medical",
+  "summary": "Medical heart: show the human heart for cardiology",
+  "purposes": [
+    "Show the human heart for cardiology",
+    "illustrate health care, medicine or a clinic",
+    "draw medicines, instruments and care equipment"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -44
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            44
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "vena": {
+                "component": "path",
+                "d": "M -15.38 -12.92 C -15.12 -18.01 -14.83 -20.03 -15.14 -23.8 C -15.5 -27.25 -16.1 -29.8 -16.94 -32.27 S -24.91 -33.76 -24.05 -29.53 C -23.21 -25.28 -22.63 -13.19 -22.97 -9.25 C -19.25 -11.6 -15.38 -12.92 -15.38 -12.92 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f4abba",
+                "ownStroke": "#be1931"
+              },
+              "body": {
+                "component": "path",
+                "d": "M -19.25 -11.6 C -24.38 -9.04 -29.52 -3.9 -29.52 3.8 C -29.52 24.76 -10.73 29.58 4.68 34.72 C 20.06 39.85 21.91 38.51 26.95 34.6 C 29.52 29.46 27.94 1.79 20.23 -8.48 C 14.69 -15.88 -7.56 -17.46 -19.27 -11.6 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#be1931",
+                "ownStroke": "#7f1d1d"
+              },
+              "shade": {
+                "component": "path",
+                "d": "M -19.25 -11.6 C -24.38 -9.04 -29.52 -3.9 -29.52 3.8 C -29.52 24.76 -5.93 36.4 2.52 38.39 C 17.59 41.96 24.38 39.73 26.95 34.6 C 22.66 37.26 4.58 33.13 -4.99 24.59 C -15.05 15.64 -19.58 0.01 -13.1 -7.93 C -12.94 -10.43 -13.39 -11.75 -13.39 -13.74 C -15.53 -13.19 -17.52 -12.49 -19.25 -11.6 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#a0041e",
+                "ownStroke": "#7f1d1d"
+              }
+            }
+          },
+          "vessels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "aorta": {
+                "component": "path",
+                "d": "M -13.1 -7.93 C -16.51 -13.07 -18.29 -22.45 -11.57 -29.58 C -5.21 -36.3 7.08 -36.4 12.98 -27.25 C 17.98 -19.45 14.11 -3.9 14.11 -3.9 S 2.59 -15.85 -0.89 -10.26 C -4.34 -4.67 -12.58 -7.14 -13.1 -7.93 Z M -7.32 -27.78 C -9.1 -31.86 -11.14 -33.71 -13.78 -36.25 S -11.98 -41.96 -9.12 -39.23 S -3.6 -31.26 -3.19 -29.99 S -6.24 -25.33 -7.32 -27.78 Z M -4.99 -33.64 C -2.28 -35.05 -1.37 -39.01 -1.18 -40.28 C -0.96 -41.56 2.98 -41.65 2.54 -38.89 S 2.57 -34.28 2.57 -34.28 S 4.66 -37.86 6.77 -39.66 S 11.33 -38.6 10.15 -36.92 S 8.78 -32.17 9.31 -31.07 C 9.86 -29.99 3.94 -28.62 0.17 -29.36 C -3.6 -30.11 -4.99 -33.64 -4.99 -33.64 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ea596e",
+                "ownStroke": "#9f1239"
+              },
+              "pulmonary": {
+                "component": "path",
+                "d": "M 13.56 -1.6 C 16.34 -5.51 16.34 -11.6 16.34 -11.6 S 17.11 -15.18 25.22 -12.9 C 26.02 -12.66 28.44 -16.43 26.93 -17 C 21.41 -19.09 17.5 -17.75 17.5 -17.75 S 20.18 -19.76 24.14 -20.24 C 25.7 -20.41 24.43 -23.53 22.87 -23.48 C 21.19 -23.46 19.68 -23.05 17.86 -22.26 C 17.02 -21.88 16.13 -22.52 15.82 -22.84 C 11.04 -27.56 5.69 -26.89 2.4 -25.43 C -1.08 -23.87 -2.54 -19.48 -0.38 -16.5 S -0.36 -11.29 -1.7 -8.89 C -3.86 -5.05 9.89 3.59 13.56 -1.6 Z M -13.39 -17.94 L -13.46 -17.96 C -14.14 -17.99 -14.64 -18.56 -14.59 -19.24 C -14.18 -25.84 -9.79 -31.12 -3.43 -32.7 C 4.68 -34.69 9.65 -29.94 9.86 -29.75 C 10.34 -29.27 10.34 -28.52 9.89 -28.04 C 9.43 -27.56 8.66 -27.56 8.18 -28.02 C 8.02 -28.19 3.91 -32.03 -2.86 -30.37 C -8.28 -29.03 -11.86 -24.71 -12.19 -19.07 C -12.24 -18.44 -12.77 -17.94 -13.39 -17.94 Z M -7.34 -32.68 C -7.75 -32.68 -8.16 -32.87 -8.38 -33.28 C -8.4 -33.3 -9.94 -35.94 -12.17 -37.36 C -12.72 -37.72 -12.89 -38.46 -12.53 -39.01 C -12.17 -39.56 -11.42 -39.73 -10.87 -39.37 C -8.14 -37.62 -6.38 -34.6 -6.31 -34.45 C -5.98 -33.9 -6.17 -33.16 -6.74 -32.82 C -6.94 -32.72 -7.13 -32.68 -7.34 -32.68 Z M -0.43 -34.38 C -0.55 -34.38 -0.67 -34.38 -0.79 -34.43 C -1.44 -34.62 -1.78 -35.29 -1.58 -35.94 C -1.58 -35.94 -1.15 -37.26 -0.91 -39.56 C -0.84 -40.24 -0.24 -40.69 0.41 -40.62 C 1.08 -40.55 1.54 -39.97 1.46 -39.3 C 1.2 -36.73 0.72 -35.27 0.7 -35.2 C 0.55 -34.69 0.07 -34.38 -0.43 -34.38 Z M 5.42 -33.95 C 5.21 -33.95 4.99 -34 4.8 -34.14 C 4.22 -34.48 4.06 -35.22 4.42 -35.77 C 4.46 -35.87 5.71 -37.84 7.8 -39.32 C 8.33 -39.73 9.07 -39.61 9.46 -39.06 C 9.86 -38.53 9.74 -37.79 9.19 -37.4 C 7.51 -36.18 6.46 -34.52 6.46 -34.5 C 6.22 -34.14 5.83 -33.95 5.42 -33.95 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f4abba",
+                "ownStroke": "#be1931"
+              }
+            }
+          },
+          "details": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "light": {
+                "component": "path",
+                "d": "M 13.94 -9.35 C 13.87 -9.35 13.8 -9.37 13.73 -9.37 C 13.08 -9.49 12.65 -10.12 12.74 -10.76 L 12.86 -11.39 C 13.7 -16.26 14.45 -20.46 8.02 -23.22 C 7.42 -23.48 7.13 -24.2 7.39 -24.8 C 7.66 -25.4 8.35 -25.69 8.98 -25.43 C 17.14 -21.92 16.08 -15.85 15.22 -10.98 L 15.12 -10.36 C 15.02 -9.78 14.52 -9.35 13.94 -9.35 Z M 18 -19.74 C 17.66 -19.74 17.35 -19.93 17.21 -20.24 C 16.99 -20.7 17.18 -21.23 17.62 -21.44 C 17.74 -21.49 20.54 -22.81 22.66 -22.86 C 23.14 -22.79 23.54 -22.48 23.57 -22 C 23.59 -21.49 23.18 -21.08 22.7 -21.06 C 20.98 -21.01 18.43 -19.84 18.41 -19.81 C 18.26 -19.76 18.14 -19.74 18 -19.74 Z M 25.06 -14.51 C 24.94 -14.51 24.82 -14.53 24.67 -14.58 C 21.91 -15.54 19.06 -14.84 19.03 -14.84 C 18.38 -14.68 17.74 -15.08 17.57 -15.71 C 17.42 -16.36 17.81 -17 18.46 -17.17 C 18.6 -17.2 21.98 -18.04 25.46 -16.86 C 26.09 -16.64 26.42 -15.95 26.21 -15.32 C 26.04 -14.84 25.56 -14.51 25.06 -14.51 Z M -17.76 -13.52 C -18.41 -13.52 -18.96 -14.05 -18.96 -14.72 C -18.96 -14.82 -18.98 -25.16 -20.71 -30.47 C -20.93 -31.12 -20.57 -31.79 -19.94 -31.98 C -19.32 -32.2 -18.65 -31.86 -18.43 -31.21 C -16.58 -25.52 -16.56 -15.16 -16.56 -14.72 C -16.56 -14.05 -17.09 -13.52 -17.76 -13.52 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f7dae2",
+                "ownStroke": "#e11d48"
+              },
+              "veins": {
+                "component": "path",
+                "d": "M -25.08 17.48 C -25.63 17.48 -26.14 17.1 -26.26 16.52 C -26.3 16.28 -27.58 10.24 -25.8 6.3 C -24.22 2.77 -21.89 1.43 -19.82 0.23 C -17.35 -1.19 -15.58 -2.22 -15.24 -6.64 C -15.17 -7.28 -14.59 -7.76 -13.94 -7.72 C -13.27 -7.67 -12.79 -7.09 -12.84 -6.44 C -13.3 -0.78 -16.01 0.8 -18.62 2.32 C -20.54 3.42 -22.34 4.45 -23.62 7.28 C -25.08 10.5 -23.9 15.97 -23.9 16.02 C -23.76 16.67 -24.17 17.32 -24.82 17.44 C -24.91 17.46 -25.01 17.46 -25.08 17.46 Z M 4.7 25.28 C 4.3 25.28 3.89 25.07 3.67 24.68 C 3.34 24.11 3.53 23.36 4.1 23.03 C 4.15 23 8.62 20.44 10.06 17.22 C 11.57 13.88 10.87 12.4 9.79 10.16 C 8.81 8.12 7.56 5.56 7.92 1.04 C 7.97 0.4 8.57 -0.08 9.22 -0.04 C 9.89 0.01 10.37 0.59 10.32 1.26 C 10.01 5.1 10.99 7.16 11.95 9.13 C 13.13 11.56 14.23 13.84 12.26 18.2 C 10.49 22.14 5.52 25 5.3 25.12 C 5.11 25.24 4.92 25.28 4.7 25.28 Z M -15.12 9.52 C -15.58 9.52 -16.03 9.42 -16.49 9.18 C -17.09 8.89 -17.33 8.17 -17.04 7.57 C -16.73 7 -16.01 6.73 -15.43 7.04 C -14.9 7.31 -13.92 6.78 -12.96 6.25 C -11.54 5.48 -9.96 4.62 -8.3 5.32 C -7.68 5.58 -7.39 6.28 -7.66 6.9 C -7.92 7.5 -8.62 7.79 -9.22 7.55 C -9.82 7.28 -10.82 7.84 -11.81 8.36 C -12.79 8.89 -13.92 9.52 -15.12 9.52 Z M 20.52 33.08 C 20.23 33.08 19.94 32.96 19.73 32.77 C 19.22 32.32 19.18 31.57 19.63 31.07 C 19.78 30.9 19.85 30.4 19.68 29.8 C 19.49 29.1 18.96 28.26 18.02 27.97 C 17.21 27.73 16.37 27.95 15.5 28.16 C 14.42 28.45 13.2 28.76 11.95 28.14 C 11.35 27.85 11.11 27.13 11.4 26.53 C 11.71 25.93 12.43 25.69 13.01 26 C 13.44 26.2 13.99 26.08 14.9 25.84 C 15.94 25.57 17.26 25.24 18.7 25.69 C 20.3 26.15 21.53 27.44 22.01 29.15 C 22.39 30.52 22.15 31.84 21.41 32.68 C 21.17 32.94 20.86 33.08 20.52 33.08 Z M 23.28 3.06 C 22.8 3.06 22.37 2.8 22.18 2.34 C 21.36 0.37 20.23 -0.92 19.22 -1.04 C 18.41 -1.14 17.74 -0.44 17.28 0.18 C 15.48 2.65 11.04 2.68 8.93 2.34 C 8.28 2.24 7.82 1.62 7.94 0.97 S 8.66 -0.13 9.31 -0.04 C 11.52 0.32 14.47 -0.04 15.36 -1.24 C 16.85 -3.28 18.43 -3.56 19.51 -3.44 C 21.43 -3.2 23.21 -1.43 24.38 1.4 C 24.65 2.03 24.34 2.72 23.74 2.99 C 23.59 3.04 23.42 3.08 23.28 3.08 Z",
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#d84864"
+              },
+              "branches": {
+                "component": "path",
+                "d": "M 2.04 14.24 C 1.7 14.24 1.34 14.08 1.13 13.81 C 0.19 12.68 -0.02 10.81 0.62 9.28 C 1.2 7.84 2.38 6.95 3.84 6.8 C 5.86 6.61 7.61 4.72 7.68 3.59 C 7.73 2.94 8.3 2.41 8.95 2.48 C 9.62 2.51 10.13 3.08 10.08 3.76 C 9.91 6.28 6.98 8.92 4.08 9.18 C 3.5 9.25 3.07 9.59 2.83 10.19 C 2.5 10.98 2.64 11.89 2.95 12.25 C 3.38 12.78 3.31 13.52 2.81 13.96 C 2.59 14.15 2.3 14.24 2.04 14.24 Z M 20.52 24.08 C 20.42 24.08 20.35 24.06 20.26 24.04 C 19.61 23.89 19.2 23.24 19.34 22.6 C 19.44 22.21 19.25 21.4 18.72 20.65 C 18.26 19.98 17.66 19.57 17.14 19.5 C 14.28 19.16 11.09 14.12 10.58 11.72 C 10.46 11.08 10.87 10.43 11.52 10.28 C 12.17 10.16 12.79 10.57 12.94 11.22 C 13.39 13.33 16.15 16.98 17.42 17.12 C 18.65 17.27 19.82 18.01 20.69 19.26 C 21.58 20.51 21.96 22 21.7 23.15 C 21.55 23.7 21.07 24.06 20.52 24.06 Z M 13.44 35.96 C 13.15 35.96 12.84 35.84 12.62 35.63 C 12.14 35.17 12.12 34.4 12.58 33.92 C 14.21 32.2 13.22 29.6 11.62 27.9 C 10.13 26.34 7.49 22.14 8.74 19.16 C 9 18.56 9.7 18.28 10.3 18.52 C 10.92 18.78 11.21 19.48 10.94 20.1 C 10.3 21.61 11.95 24.76 13.34 26.24 C 16.22 29.29 16.63 33.11 14.3 35.58 C 14.06 35.82 13.75 35.96 13.44 35.96 Z M -11.4 15.56 C -11.54 15.56 -11.66 15.54 -11.81 15.49 C -12.43 15.25 -12.74 14.58 -12.53 13.96 C -11.93 12.3 -12.94 11.08 -16.51 9.18 C -18.53 8.1 -19.8 6.25 -20.02 4.14 C -20.18 2.29 -19.54 0.52 -18.29 -0.49 C -17.76 -0.92 -17.02 -0.83 -16.58 -0.32 C -16.18 0.18 -16.25 0.95 -16.75 1.36 C -17.38 1.86 -17.74 2.87 -17.62 3.9 C -17.54 4.67 -17.16 6.11 -15.38 7.04 C -13.08 8.29 -8.76 10.6 -10.27 14.75 C -10.44 15.25 -10.92 15.56 -11.4 15.56 Z M -13.92 26.48 C -14.02 26.48 -14.11 26.46 -14.21 26.44 C -16.92 25.76 -18.58 22.74 -17.86 19.81 C -17.45 18.23 -20.35 15.01 -21.58 14.65 C -24.89 13.69 -26.64 10.19 -26.14 7.64 C -26.02 7 -25.39 6.56 -24.72 6.68 C -24.07 6.83 -23.66 7.45 -23.78 8.1 C -24 9.23 -23.21 11.68 -20.9 12.35 C -18.7 13 -14.71 17.22 -15.53 20.41 C -15.96 22.19 -14.88 23.8 -13.63 24.11 C -12.98 24.28 -12.6 24.92 -12.77 25.57 C -12.89 26.1 -13.39 26.48 -13.92 26.48 Z M -10.94 1.43 C -12.29 1.43 -13.63 0.73 -14.62 -0.52 C -15.74 -1.91 -16.15 -3.59 -15.65 -4.91 C -15.41 -5.53 -14.71 -5.84 -14.11 -5.6 C -13.49 -5.39 -13.18 -4.69 -13.39 -4.07 C -13.58 -3.56 -13.32 -2.7 -12.77 -2.03 C -12.29 -1.45 -11.52 -0.88 -10.75 -1 C -10.06 -1.07 -9.48 -0.64 -9.38 0.01 S -9.72 1.28 -10.39 1.38 C -10.56 1.4 -10.75 1.43 -10.94 1.43 Z",
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#d84864"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Heart",
+        "x": 0,
+        "y": 56,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.outline.children.vena.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.vena.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.body.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.body.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.shade.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.shade.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.vessels.children.aorta.fill",
+      "description": "A fill of the vessels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.vessels.children.aorta.stroke",
+      "description": "A line colour of the vessels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.vessels.children.pulmonary.fill",
+      "description": "A fill of the vessels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.vessels.children.pulmonary.stroke",
+      "description": "A line colour of the vessels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.light.fill",
+      "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.details.children.light.stroke",
+      "description": "A line colour of the details part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.veins.fill",
+      "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.details.children.branches.fill",
+      "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.vena.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.vena.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.body.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.body.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.shade.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.shade.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.vessels.children.aorta.ownFill",
+      "description": "The own fill of the vessels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.vessels.children.aorta.ownStroke",
+      "description": "The own line colour of the vessels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.vessels.children.pulmonary.ownFill",
+      "description": "The own fill of the vessels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.vessels.children.pulmonary.ownStroke",
+      "description": "The own line colour of the vessels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.light.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.light.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.veins.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.branches.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "3.0.0",
+    "hash": "sha256:485c0375f79562cd3e540eb1b321a8bc503af68f7ac9d86b1095c8ccccedf833"
+  }
+}

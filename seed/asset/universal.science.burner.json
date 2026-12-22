@@ -1,0 +1,212 @@
+{
+  "@part": {
+    "id": "7ae58972-f550-565d-94cf-2efbc5ec4f3f",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.science",
+  "summary": "Science bunsen burner: show a Bunsen burner with its flame",
+  "purposes": [
+    "Show a Bunsen burner with its flame",
+    "illustrate a science lesson or lab procedure",
+    "draw lab glassware, instruments and models"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            28,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -28,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -6,
+            "y": -17,
+            "width": 12,
+            "height": 52,
+            "radius": 1.5,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
+          },
+          "base": {
+            "component": "path",
+            "d": "M -20 35 L 20 35 L 24 44 L -24 44 Z M 6 24 L 18 24 L 18 30 L 6 30 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#64748b",
+            "ownStroke": "#334155"
+          },
+          "flame": {
+            "component": "path",
+            "d": "M 0 -46 C 6 -38 15 -31 11 -22 C 9 -18 5 -17 0 -17 C -5 -17 -9 -18 -11 -22 C -15 -31 -6 -38 0 -46 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1d4ed8"
+          },
+          "core": {
+            "component": "path",
+            "d": "M 0 -34 C 4 -29 7 -25 5 -21 C 4 -19 2 -19 0 -19 C -2 -19 -4 -19 -5 -21 C -7 -25 -4 -29 0 -34 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#93c5fd",
+            "ownStroke": "#2563eb"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Bunsen burner",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 56 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.base.fill",
+      "description": "A fill of the base part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.base.stroke",
+      "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.flame.fill",
+      "description": "A fill of the flame part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.flame.stroke",
+      "description": "A line colour of the flame part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.core.fill",
+      "description": "A fill of the core part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.core.stroke",
+      "description": "A line colour of the core part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownFill",
+      "description": "The own fill of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownStroke",
+      "description": "The own line colour of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flame.ownFill",
+      "description": "The own fill of the flame part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flame.ownStroke",
+      "description": "The own line colour of the flame part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.core.ownFill",
+      "description": "The own fill of the core part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.core.ownStroke",
+      "description": "The own line colour of the core part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:c4db418939085fe90b22e736127910c95c62e2ea82c9a3cb03344c923bac582c"
+  }
+}

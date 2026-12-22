@@ -8,7 +8,7 @@
   "summary": "Infographic layouts shapes: lay out a slide as an infographic with words on it, show sets, cycles, steps or a plan as a slide figure",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.layouts.venn2",
       "universal.layouts.venn3",
       "universal.layouts.cycle3",
@@ -35,6 +35,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:6edbc4fc9e0726e3304b65d15d420049bebf912dd7b27f26b3d56c8fa8d0a9d9"
+    "hash": "sha256:6b4b108cc9c80d0edac6f9c95a97e8e9afba2f9b9002c90eb89e33d09a6337e7"
   }
 }

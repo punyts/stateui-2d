@@ -1,0 +1,166 @@
+{
+  "@part": {
+    "id": "2b61c844-df0f-5f4b-ad5b-fdc6f814e6e0",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.energy",
+  "summary": "Energy power pylon: show a transmission tower carrying power lines",
+  "purposes": [
+    "Show a transmission tower carrying power lines",
+    "draw power generation, storage and the grid",
+    "illustrate renewable energy and recycling"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            38,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -38,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -22 48 L -6 -30 L 0 -46 L 6 -30 L 22 48",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#64748b"
+          },
+          "arms": {
+            "component": "path",
+            "d": "M -36 -22 L 36 -22 M -30 -2 L 30 -2 M -34 -22 L -34 -15 M 34 -22 L 34 -15 M -28 -2 L -28 5 M 28 -2 L 28 5 M -36 -22 L -7.5 -30 M 36 -22 L 7.5 -30 M -30 -2 L -11.5 -12 M 30 -2 L 11.5 -12",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#64748b"
+          },
+          "bracing": {
+            "component": "path",
+            "d": "M -7.5 -22 L 11.5 -2 M 7.5 -22 L -11.5 -2 M -11.5 -2 L 16 20 M 11.5 -2 L -16 20 M -16 20 L 22 48 M 16 20 L -22 48 M -16 20 L 16 20",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#94a3b8"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Power pylon",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 76 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.arms.stroke",
+      "description": "A line colour of the arms part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.bracing.stroke",
+      "description": "A line colour of the bracing part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.arms.ownStroke",
+      "description": "The own line colour of the arms part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.bracing.ownStroke",
+      "description": "The own line colour of the bracing part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:cbc598c3d58c18353d73c5c601749ade733aa9ccb469723ce1a726feb768d017"
+  }
+}

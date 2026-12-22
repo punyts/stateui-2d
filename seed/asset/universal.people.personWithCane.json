@@ -1,0 +1,183 @@
+{
+  "@part": {
+    "id": "2ec05f4a-ac0b-5ad9-92a2-c7d38ea7a140",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.people",
+  "summary": "People person with a cane: draw an older person walking with a cane",
+  "purposes": [
+    "Draw an older person walking with a cane",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 0 -15.9 C 2.81 -15.85 6.41 -15.64 9.81 -14.42 C 14.36 -12.77 18.5 -9.33 19.82 -2.76 C 20.25 -0.64 18.82 1.48 16.7 1.91 C 14.52 2.33 12.45 0.95 11.98 -1.22 C 11.34 -4.61 9.49 -6.1 7.1 -6.94 C 6.73 -7.05 6.36 -7.21 5.99 -7.31 L 5.99 35.51 C 5.99 37.84 4.08 39.75 1.7 39.75 C -0.42 39.75 -2.23 38.21 -2.49 36.09 L -5.41 15.9 L -6.52 15.9 L -9.43 36.09 C -9.7 38.21 -11.5 39.75 -13.62 39.75 C -16.01 39.75 -17.86 37.84 -17.86 35.51 L -17.86 11.92 C -25.55 11.92 -31.8 5.67 -31.8 -1.96 C -31.8 -9.65 -25.55 -15.9 -17.86 -15.9 L 0 -15.9 Z M -17.86 -7.95 C -21.2 -7.95 -23.85 -5.3 -23.85 -1.96 C -23.85 1.32 -21.2 3.98 -17.86 3.98 L -17.86 -7.95 Z",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#64748b",
+            "ownStroke": "#334155"
+          },
+          "head": {
+            "component": "path",
+            "d": "M 3.98 -29.79 C 3.98 -24.33 -0.48 -19.87 -5.94 -19.87 C -11.45 -19.87 -15.9 -24.33 -15.9 -29.79 C -15.9 -35.3 -11.45 -39.75 -5.94 -39.75 C -0.48 -39.75 3.98 -35.3 3.98 -29.79 Z",
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f5c9a0",
+            "ownStroke": "#b9805a"
+          },
+          "cane": {
+            "component": "path",
+            "d": "M 22.84 1.01 C 24.86 1.01 27.03 1.64 28.73 3.02 C 30.53 4.5 31.8 6.73 31.8 9.54 L 31.8 35.77 C 31.8 37.42 30.47 38.74 28.83 38.74 C 27.19 38.74 25.86 37.42 25.86 35.77 L 25.86 9.54 C 25.86 8.64 25.49 8.11 24.96 7.68 C 24.43 7.21 23.58 6.94 22.84 6.94 C 22.1 6.94 21.31 7.21 20.72 7.68 C 20.3 8 20.03 8.43 19.93 9.06 L 19.88 9.54 C 19.88 11.18 18.55 12.51 16.91 12.51 C 15.26 12.51 13.94 11.18 13.94 9.54 C 13.94 6.73 15.16 4.5 16.96 3.02 C 18.71 1.64 20.88 1.01 22.84 1.01 Z",
+            "fill": "{diagram.actor.fill3}",
+            "stroke": "{diagram.actor.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#92400e",
+            "ownStroke": "#78350f"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Person with a cane",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.head.stroke",
+      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.cane.fill",
+      "description": "A fill of the cane part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.cane.stroke",
+      "description": "A line colour of the cane part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownFill",
+      "description": "The own fill of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownStroke",
+      "description": "The own line colour of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cane.ownFill",
+      "description": "The own fill of the cane part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cane.ownStroke",
+      "description": "The own line colour of the cane part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:068717da4c1bac3d0837e3e24eb05b33004e652025b9982c9f91882cfc43fd2b"
+  }
+}

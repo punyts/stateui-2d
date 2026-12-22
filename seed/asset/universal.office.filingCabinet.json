@@ -1,0 +1,469 @@
+{
+  "@part": {
+    "id": "983a5a80-a507-5c45-9d01-3855214771fb",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.office",
+  "summary": "Office filing cabinet: show stored records or an archive of files",
+  "purposes": [
+    "Show stored records or an archive of files",
+    "illustrate office work, paperwork or a workplace",
+    "draw office clip art for a guide or slide"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            30,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -30,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -28,
+            "y": -44,
+            "width": 56,
+            "height": 88,
+            "radius": 3,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#64748b",
+            "ownStroke": "#334155"
+          },
+          "drawers": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "da": {
+                "component": "rect",
+                "x": -24,
+                "y": -40,
+                "width": 48,
+                "height": 24,
+                "radius": 2,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#94a3b8",
+                "ownStroke": "#334155"
+              },
+              "db": {
+                "component": "rect",
+                "x": -24,
+                "y": -12,
+                "width": 48,
+                "height": 24,
+                "radius": 2,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#94a3b8",
+                "ownStroke": "#334155"
+              },
+              "dc": {
+                "component": "rect",
+                "x": -24,
+                "y": 16,
+                "width": 48,
+                "height": 24,
+                "radius": 2,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#94a3b8",
+                "ownStroke": "#334155"
+              }
+            }
+          },
+          "holders": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "ha": {
+                "component": "rect",
+                "x": -16,
+                "y": -38,
+                "width": 32,
+                "height": 9,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#475569"
+              },
+              "hb": {
+                "component": "rect",
+                "x": -16,
+                "y": -10,
+                "width": 32,
+                "height": 9,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#475569"
+              },
+              "hc": {
+                "component": "rect",
+                "x": -16,
+                "y": 18,
+                "width": 32,
+                "height": 9,
+                "radius": 1,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#475569"
+              }
+            }
+          },
+          "handles": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "pa": {
+                "component": "path",
+                "d": "M -8 -23 L 8 -23",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round",
+                "ownStroke": "#334155"
+              },
+              "pb": {
+                "component": "path",
+                "d": "M -8 5 L 8 5",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round",
+                "ownStroke": "#334155"
+              },
+              "pc": {
+                "component": "path",
+                "d": "M -8 33 L 8 33",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3,
+                "cap": "round",
+                "join": "round",
+                "ownStroke": "#334155"
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "topDrawer": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -15,
+                    -38
+                  ],
+                  [
+                    15,
+                    -29
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              },
+              "middleDrawer": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -15,
+                    -10
+                  ],
+                  [
+                    15,
+                    -1
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              },
+              "bottomDrawer": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -15,
+                    18
+                  ],
+                  [
+                    15,
+                    27
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.system.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Filing cabinet",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.drawers.children.da.fill",
+      "description": "A fill of the drawers part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.drawers.children.da.stroke",
+      "description": "A line colour of the drawers part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.db.fill",
+      "description": "A fill of the drawers part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.drawers.children.db.stroke",
+      "description": "A line colour of the drawers part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.dc.fill",
+      "description": "A fill of the drawers part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.drawers.children.dc.stroke",
+      "description": "A line colour of the drawers part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.ha.fill",
+      "description": "A fill of the holders part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.holders.children.ha.stroke",
+      "description": "A line colour of the holders part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.hb.fill",
+      "description": "A fill of the holders part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.holders.children.hb.stroke",
+      "description": "A line colour of the holders part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.hc.fill",
+      "description": "A fill of the holders part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.holders.children.hc.stroke",
+      "description": "A line colour of the holders part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.handles.children.pa.stroke",
+      "description": "A line colour of the handles part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.handles.children.pb.stroke",
+      "description": "A line colour of the handles part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.handles.children.pc.stroke",
+      "description": "A line colour of the handles part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.da.ownFill",
+      "description": "The own fill of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.da.ownStroke",
+      "description": "The own line colour of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.db.ownFill",
+      "description": "The own fill of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.db.ownStroke",
+      "description": "The own line colour of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.dc.ownFill",
+      "description": "The own fill of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.drawers.children.dc.ownStroke",
+      "description": "The own line colour of the drawers part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.ha.ownFill",
+      "description": "The own fill of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.ha.ownStroke",
+      "description": "The own line colour of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.hb.ownFill",
+      "description": "The own fill of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.hb.ownStroke",
+      "description": "The own line colour of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.hc.ownFill",
+      "description": "The own fill of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holders.children.hc.ownStroke",
+      "description": "The own line colour of the holders part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handles.children.pa.ownStroke",
+      "description": "The own line colour of the handles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handles.children.pb.ownStroke",
+      "description": "The own line colour of the handles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.handles.children.pc.ownStroke",
+      "description": "The own line colour of the handles part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.topDrawer._text",
+      "description": "The text on the top drawer label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.topDrawer.place",
+      "description": "Where the text on the top drawer label sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.middleDrawer._text",
+      "description": "The text on the middle drawer label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.middleDrawer.place",
+      "description": "Where the text on the middle drawer label sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.bottomDrawer._text",
+      "description": "The text on the bottom drawer label; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.bottomDrawer.place",
+      "description": "Where the text on the bottom drawer label sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:2bfe81d77db103285204c452d6237c879dfd07129b95ff188dbf908fb8752d51"
+  }
+}

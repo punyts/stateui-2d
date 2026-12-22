@@ -8,7 +8,7 @@
   "summary": "Seating and events shapes: draw a seating plan for an event or wedding, lay out a venue, hall or exhibition",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.seating.seat",
       "universal.seating.seatTaken",
       "universal.seating.seatAccessible",
@@ -39,6 +39,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:81b62b2cfaf90acd316bb5a6155a4bcadc01e9e34d3929cc154a95a9f66e3c7e"
+    "hash": "sha256:db6776fc59f7aa544fb8b9d298f023bf421fe856eda6cee3c9231496d31e64ac"
   }
 }

@@ -1,0 +1,303 @@
+{
+  "@part": {
+    "id": "c5c52c3d-e564-548e-b463-9052a6d1af8a",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.education",
+  "summary": "Education spiral notebook: show notes, homework or a study log",
+  "purposes": [
+    "Show notes, homework or a study log",
+    "illustrate school, study or learning",
+    "draw classroom clip art for a lesson or course"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -41.5
+          ],
+          "e": [
+            41,
+            0
+          ],
+          "s": [
+            0,
+            41.5
+          ],
+          "w": [
+            -41,
+            0
+          ]
+        },
+        "children": {
+          "pages": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "back": {
+                "component": "path",
+                "d": "M 41.31 18.4 C 41.31 23.48 37.19 27.6 32.11 27.6 L -23.09 27.6 C -28.17 27.6 -32.29 23.48 -32.29 18.4 L -32.29 -26.89 C -32.29 -31.97 -18.98 -41.4 -13.89 -41.4 L 28.96 -41.4 C 36.06 -41.4 41.31 -36.09 41.31 -29.03 L 41.31 18.4 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f4900c",
+                "ownStroke": "#b45309"
+              },
+              "sheets": {
+                "component": "path",
+                "d": "M 36.71 27.6 C 36.71 32.68 32.59 36.8 27.51 36.8 L -18.49 36.8 C -23.57 36.8 -27.69 32.68 -27.69 27.6 L -27.69 -27.6 C -27.69 -37.08 -27.74 -36.8 -16.19 -36.8 L 27.51 -36.8 C 32.59 -36.8 36.71 -32.68 36.71 -27.6 L 36.71 27.6 Z M 32.11 29.9 C 32.11 33.72 29.03 36.8 25.21 36.8 L -25.39 36.8 C -29.21 36.8 -32.29 33.72 -32.29 29.9 L -32.29 -25.3 C -32.29 -29.12 -29.21 -32.2 -25.39 -32.2 L 25.21 -32.2 C 29.03 -32.2 32.11 -29.12 32.11 -25.3 L 32.11 29.9 Z",
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#e1e8ed",
+                "ownStroke": "#8899a6"
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "front": {
+                "component": "path",
+                "d": "M 32.11 32.2 C 32.11 37.28 27.99 41.4 22.91 41.4 L -20.79 41.4 C -25.87 41.4 -29.99 37.28 -29.99 32.2 L -29.99 -18.4 C -29.99 -23.48 -25.87 -27.6 -20.79 -27.6 L 22.91 -27.6 C 27.99 -27.6 32.11 -23.48 32.11 -18.4 L 32.11 32.2 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ffac33",
+                "ownStroke": "#b45309"
+              },
+              "face": {
+                "component": "path",
+                "d": "M 27.51 32.2 C 27.51 37.28 23.39 41.4 18.31 41.4 L -20.79 41.4 C -25.87 41.4 -29.99 37.28 -29.99 32.2 L -29.99 -13.8 C -29.99 -18.88 -25.87 -23 -20.79 -23 L 19.09 -23 C 24.15 -23 27.51 -19.64 27.51 -14.56 L 27.51 32.2 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ffcc4d",
+                "ownStroke": "#b45309"
+              },
+              "spine": {
+                "component": "path",
+                "d": "M -20.79 -27.6 C -24.68 -27.6 -24.77 -32.02 -23.09 -33.92 C -21.18 -36.09 -18.19 -36.8 -12.88 -36.8 L -9.29 -36.8 L -9.29 -41.4 L -15.55 -41.4 C -24.68 -41.4 -32.29 -35.65 -32.29 -29.03 L -32.29 32.2 C -32.29 37.28 -28.17 41.4 -23.09 41.4 L -18.49 41.4 L -18.49 -27.6 L -20.79 -27.6 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f4900c",
+                "ownStroke": "#b45309"
+              }
+            }
+          },
+          "rings": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "holes": {
+                "component": "path",
+                "d": "M -21.85 34.45 C -21.85 36.06 -23.37 37.37 -25.28 37.37 C -27.16 37.37 -28.7 36.06 -28.7 34.45 C -28.7 32.84 -27.16 31.53 -25.28 31.53 C -23.37 31.53 -21.85 32.84 -21.85 34.45 Z M -21.85 16.05 C -21.85 17.66 -23.37 18.97 -25.28 18.97 C -27.16 18.97 -28.7 17.66 -28.7 16.05 C -28.7 14.44 -27.16 13.13 -25.28 13.13 C -23.37 13.13 -21.85 14.44 -21.85 16.05 Z M -21.85 -2.35 C -21.85 -0.74 -23.37 0.57 -25.28 0.57 C -27.16 0.57 -28.7 -0.74 -28.7 -2.35 C -28.7 -3.96 -27.16 -5.27 -25.28 -5.27 C -23.37 -5.27 -21.85 -3.96 -21.85 -2.35 Z M -21.85 -20.75 C -21.85 -19.14 -23.37 -17.82 -25.28 -17.82 C -27.16 -17.82 -28.7 -19.14 -28.7 -20.75 C -28.7 -22.36 -27.16 -23.67 -25.28 -23.67 C -23.37 -23.67 -21.85 -22.36 -21.85 -20.75 Z",
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#662113"
+              },
+              "loops": {
+                "component": "path",
+                "d": "M -25.64 32.82 C -26.75 32.96 -27.46 33.69 -27.97 34.5 C -28.68 35.63 -30.29 36.8 -32.29 36.8 C -34.82 36.8 -36.89 35.26 -36.89 33.35 S -34.82 29.9 -32.29 29.9 L -32.29 25.3 C -37.28 25.37 -41.31 28.93 -41.31 33.35 C -41.31 37.79 -37.21 41.4 -32.2 41.4 C -27.92 41.4 -24.49 39.01 -23.23 35.49 C -22.59 33.74 -24.31 32.68 -25.64 32.82 Z M -25.64 14.42 C -26.75 14.56 -27.46 15.29 -27.97 16.1 C -28.68 17.23 -30.29 18.4 -32.29 18.4 C -34.82 18.4 -36.89 16.86 -36.89 14.95 S -34.82 11.5 -32.29 11.5 L -32.29 6.9 C -37.28 6.97 -41.31 10.53 -41.31 14.95 C -41.31 19.39 -37.21 23 -32.2 23 C -27.92 23 -24.49 20.61 -23.23 17.09 C -22.59 15.34 -24.31 14.28 -25.64 14.42 Z M -25.64 -3.98 C -26.75 -3.84 -27.46 -3.11 -27.97 -2.3 C -28.68 -1.17 -30.29 0 -32.29 0 C -34.82 0 -36.89 -1.54 -36.89 -3.45 S -34.82 -6.9 -32.29 -6.9 L -32.29 -11.5 C -37.28 -11.43 -41.31 -7.87 -41.31 -3.45 C -41.31 0.99 -37.21 4.6 -32.2 4.6 C -27.92 4.6 -24.49 2.18 -23.23 -1.31 C -22.59 -3.06 -24.31 -4.12 -25.64 -3.98 Z M -25.64 -22.38 C -26.75 -22.24 -27.46 -21.5 -27.97 -20.7 C -28.68 -19.57 -30.29 -18.4 -32.29 -18.4 C -34.82 -18.4 -36.89 -19.94 -36.89 -21.85 S -34.82 -25.3 -32.29 -25.3 L -32.29 -29.9 C -37.28 -29.85 -41.31 -26.27 -41.31 -21.85 C -41.31 -17.41 -37.21 -13.8 -32.2 -13.8 C -27.92 -13.8 -24.49 -16.19 -23.23 -19.71 C -22.59 -21.46 -24.31 -22.52 -25.64 -22.38 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#66757f",
+                "ownStroke": "#292f33"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Spiral notebook",
+        "x": 0,
+        "y": 53.5,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 82 × 83; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.pages.children.back.fill",
+      "description": "A fill of the pages part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.pages.children.back.stroke",
+      "description": "A line colour of the pages part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.pages.children.sheets.fill",
+      "description": "A fill of the pages part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.pages.children.sheets.stroke",
+      "description": "A line colour of the pages part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.front.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.front.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.face.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.face.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.spine.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.spine.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.rings.children.holes.fill",
+      "description": "A fill of the rings part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.rings.children.loops.fill",
+      "description": "A fill of the rings part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.rings.children.loops.stroke",
+      "description": "A line colour of the rings part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.pages.children.back.ownFill",
+      "description": "The own fill of the pages part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pages.children.back.ownStroke",
+      "description": "The own line colour of the pages part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pages.children.sheets.ownFill",
+      "description": "The own fill of the pages part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.pages.children.sheets.ownStroke",
+      "description": "The own line colour of the pages part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.front.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.front.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.face.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.face.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.spine.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.spine.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rings.children.holes.ownFill",
+      "description": "The own fill of the rings part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rings.children.loops.ownFill",
+      "description": "The own fill of the rings part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rings.children.loops.ownStroke",
+      "description": "The own line colour of the rings part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:555fa36268b08b285d3fb87d1aed41e8ec20ab03b3a050f2aae53d4d9d293924"
+  }
+}

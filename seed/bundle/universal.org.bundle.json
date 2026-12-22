@@ -8,7 +8,7 @@
   "summary": "Organization shapes: draw an organization chart, show who reports to whom in a team",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.org.personCard",
       "universal.org.position",
       "universal.org.vacancy",
@@ -29,6 +29,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:ce79c212572ba64b84c58fd0c6ccc10567cc1e70448a93797637f2aa1c1cee5d"
+    "hash": "sha256:bc628b59fed972df32cb608811b296ae05b2b7068bcf5fb4516c3c835bf42304"
   }
 }

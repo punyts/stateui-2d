@@ -1,0 +1,183 @@
+{
+  "@part": {
+    "id": "ee60808a-3e18-5c5f-aa9b-3586a4cf6f3f",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.people",
+  "summary": "People person sitting: draw a person sitting on a chair",
+  "purposes": [
+    "Draw a person sitting on a chair",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            25,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -25,
+            0
+          ]
+        },
+        "children": {
+          "chair": {
+            "component": "path",
+            "d": "M -22.88 -2.52 C -23.82 -7.67 -17.26 -8.87 -16.38 -3.72 L -13.47 12.35 C -12.84 15.68 -10.45 18.59 -7.02 19.63 C -6.03 19.99 -4.94 19.99 -3.9 20.1 L 5.56 20.15 C 10.61 20.1 10.56 26.96 5.51 26.91 L -4.42 26.86 C -5.98 26.86 -7.49 26.65 -9.05 26.18 C -14.92 24.36 -19.03 19.37 -20.12 13.55 L -22.88 -2.52 Z",
+            "fill": "{diagram.actor.fill3}",
+            "stroke": "{diagram.actor.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#a16207",
+            "ownStroke": "#713f12"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -12.22 -12.19 C -13.62 -21.45 -0.68 -24.21 1.35 -14.79 L 4.89 3.25 L 17.99 3.3 C 21.84 3.3 23.82 6.47 23.82 9.39 L 23.82 33.98 C 23.82 39.96 15.55 39.91 15.55 33.88 C 15.55 28.26 15.55 14.79 15.55 14.79 L -1.2 14.79 C -5.1 14.79 -7.54 11.99 -8.16 8.81 L -12.22 -12.19 Z",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#16a34a",
+            "ownStroke": "#14532d"
+          },
+          "head": {
+            "component": "path",
+            "d": "M -13.78 -30.91 C -14.04 -27.9 -12.58 -25.04 -10.14 -23.48 C -7.64 -21.87 -4.47 -21.87 -2.03 -23.48 C 0.47 -25.04 1.87 -27.9 1.66 -30.91 C 1.87 -33.93 0.47 -36.79 -2.03 -38.35 C -4.47 -39.96 -7.64 -39.96 -10.14 -38.35 C -12.58 -36.79 -14.04 -33.93 -13.78 -30.91 L -13.78 -30.91 Z",
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f5c9a0",
+            "ownStroke": "#b9805a"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Person sitting",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 50 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.chair.fill",
+      "description": "A fill of the chair part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.chair.stroke",
+      "description": "A line colour of the chair part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.head.stroke",
+      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.chair.ownFill",
+      "description": "The own fill of the chair part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.chair.ownStroke",
+      "description": "The own line colour of the chair part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownFill",
+      "description": "The own fill of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownStroke",
+      "description": "The own line colour of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "2.0.0",
+    "hash": "sha256:183efe0c2ffafc5dfceaf2654cc707e9269104fd20f90b45fb4d8e5e2ba6b83d"
+  }
+}

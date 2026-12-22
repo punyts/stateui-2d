@@ -1,0 +1,190 @@
+{
+  "@part": {
+    "id": "f478cf81-0d68-5488-8f29-503d545e878b",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.food",
+  "summary": "Food bottle: draw a bottle for a drink or a beverage",
+  "purposes": [
+    "Draw a bottle for a drink or a beverage",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            20,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -20,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -6 -41 L 6 -41 L 6 -28 C 6 -20 16 -16 16 -4 L 16 41 C 16 45 14 47 10 47 L -10 47 C -14 47 -16 45 -16 41 L -16 -4 C -16 -16 -6 -20 -6 -28 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
+          },
+          "wrapper": {
+            "component": "rect",
+            "x": -16,
+            "y": 4,
+            "width": 32,
+            "height": 24,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#fef3c7",
+            "ownStroke": "#b45309"
+          },
+          "cap": {
+            "component": "rect",
+            "x": -7.5,
+            "y": -49,
+            "width": 15,
+            "height": 8,
+            "radius": 1.5,
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Bottle",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 40 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.wrapper.fill",
+      "description": "A fill of the wrapper part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.wrapper.stroke",
+      "description": "A line colour of the wrapper part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.cap.fill",
+      "description": "A fill of the cap part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.cap.stroke",
+      "description": "A line colour of the cap part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wrapper.ownFill",
+      "description": "The own fill of the wrapper part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wrapper.ownStroke",
+      "description": "The own line colour of the wrapper part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cap.ownFill",
+      "description": "The own fill of the cap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cap.ownStroke",
+      "description": "The own line colour of the cap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:f11d0d999437c8bd25135b5307e0c1d1ab7950ff653f51bff22c0f5d93e717ab"
+  }
+}

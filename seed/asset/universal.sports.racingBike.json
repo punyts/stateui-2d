@@ -1,0 +1,149 @@
+{
+  "@part": {
+    "id": "a662b6a2-89be-5d8a-ba4e-e21326b48535",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.sports",
+  "summary": "Sports bike: draw a bike for cycling or a ride",
+  "purposes": [
+    "Draw a bike for cycling or a ride",
+    "add clip art of a sport or workout to a slide",
+    "illustrate fitness, training or a game"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 0 -33.52 C -4.15 -33.58 -4.15 -27.36 0 -27.42 L 9.15 -27.42 L 9.15 -19.67 L -7.93 -5.46 L -13.91 -21.32 L -12.2 -21.32 C -8.05 -21.26 -8.05 -27.48 -12.2 -27.42 L -24.4 -27.42 C -28.55 -27.48 -28.55 -21.26 -24.4 -21.32 L -20.43 -21.32 L -15.01 -6.8 C -17.81 -8.27 -20.98 -9.12 -24.4 -9.12 C -36.17 -9.12 -45.75 0.46 -45.75 12.23 S -36.17 33.58 -24.4 33.58 S -3.05 24 -3.05 12.23 C -3.05 8.14 -4.27 4.36 -6.28 1.13 L 10.92 -13.21 L 13.72 -6.13 C 7.38 -2.47 3.05 4.36 3.05 12.23 C 3.05 24 12.63 33.58 24.4 33.58 S 45.75 24 45.75 12.23 S 36.17 -9.12 24.4 -9.12 C 22.69 -9.12 21.04 -8.88 19.4 -8.45 L 15.25 -18.88 L 15.25 -30.47 C 15.25 -32.18 13.91 -33.52 12.2 -33.52 L 0 -33.52 Z M -24.4 -3.02 C -20.8 -3.02 -17.51 -1.74 -14.95 0.34 L -26.35 9.85 C -29.46 12.47 -25.56 17.11 -22.45 14.55 L -10.98 5.03 C -9.88 7.17 -9.15 9.61 -9.15 12.23 C -9.15 20.71 -15.92 27.48 -24.4 27.48 S -39.65 20.71 -39.65 12.23 S -32.88 -3.02 -24.4 -3.02 L -24.4 -3.02 Z M 24.4 -3.02 C 32.88 -3.02 39.65 3.75 39.65 12.23 S 32.88 27.48 24.4 27.48 S 9.15 20.71 9.15 12.23 C 9.15 6.86 11.89 2.23 16.04 -0.52 L 21.59 13.33 C 23.12 17.11 28.79 14.85 27.27 11.07 L 21.72 -2.78 C 22.57 -2.9 23.49 -3.02 24.4 -3.02 L 24.4 -3.02 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#7f1d1d"
+          },
+          "hubs": {
+            "component": "path",
+            "d": "M -28.67 12.23 A 4.27 4.27 0 1 0 -20.13 12.23 A 4.27 4.27 0 1 0 -28.67 12.23 Z M 20.13 12.23 A 4.27 4.27 0 1 0 28.67 12.23 A 4.27 4.27 0 1 0 20.13 12.23 Z",
+            "fill": "{diagram.fixture.stroke3}",
+            "stroke": "transparent",
+            "strokeWidth": 0,
+            "ownFill": "#374151"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Bike",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.hubs.fill",
+      "description": "A fill of the hubs part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hubs.ownFill",
+      "description": "The own fill of the hubs part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "2.0.0",
+    "hash": "sha256:669e4a8ce3bcbd574364e686a858dc2363953f3d41a445b10b771559b53fd669"
+  }
+}

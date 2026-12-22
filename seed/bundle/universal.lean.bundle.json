@@ -8,7 +8,7 @@
   "summary": "Lean and value stream shapes: draw a value stream map, find waste in a production or service flow",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.lean.process",
       "universal.lean.dataBox",
       "universal.lean.supplier",
@@ -44,6 +44,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:e962bb5ddafdec9d02e7bfdeafb3d4ce503131d6a3af6c16729d18b6c3f6588b"
+    "hash": "sha256:172557c38d4b3f6f02de2a41a0a1abb05d2e712627251f5a8f495703ccb24062"
   }
 }

@@ -1,0 +1,161 @@
+{
+  "@part": {
+    "id": "5a3c4a81-6c72-5b2e-9284-a23250b8e7f8",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.floorplan",
+  "summary": "Floor plan washing machine: show a washing machine on a floor plan",
+  "purposes": [
+    "Show a washing machine on a floor plan",
+    "draw a floor plan of a home or office",
+    "plan furniture and rooms from above"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            30,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -30,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -30,
+            "y": -30,
+            "width": 60,
+            "height": 60,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.2
+          },
+          "drum": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 4,
+            "r": 20,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.2
+          },
+          "panel": {
+            "component": "line",
+            "points": [
+              [
+                -30,
+                -20
+              ],
+              [
+                30,
+                -20
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.drum.fill",
+      "description": "A fill of the drum part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.drum.stroke",
+      "description": "A line colour of the drum part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.panel.stroke",
+      "description": "A line colour of the panel part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:21e447a2865d2aaccb2ed57601ffbf6289e6b4e3744f2943fd89a75381fd5b55"
+  }
+}

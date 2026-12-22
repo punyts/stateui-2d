@@ -8,7 +8,7 @@
   "summary": "People and gestures shapes: add a simple figure of a person to a slide, illustrate a team, a role or a gesture",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.people.personStanding",
       "universal.people.personSitting",
       "universal.people.personWalking",
@@ -35,6 +35,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:37a70d608e57295c1a7de3a088b33c6d85d7b28d9b527e0e96f48ff7609d5607"
+    "hash": "sha256:3bd45ae54fd0ec8199e6a989ef2fbc3fc020e7fa7c74f1ae7221a5f4fee688d9"
   }
 }

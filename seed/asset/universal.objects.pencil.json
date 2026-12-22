@@ -1,0 +1,311 @@
+{
+  "@part": {
+    "id": "6b7d62a3-8304-5fac-bb81-9b41bdb5bf2e",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.objects",
+  "summary": "Object pencil: draw a pencil for writing or editing",
+  "purposes": [
+    "Draw a pencil for writing or editing",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "eraser": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "rotate": -45,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "end": {
+                "component": "path",
+                "d": "M -28 -7 L -36 -7 Q -40 -7 -40 -3 L -40 3 Q -40 7 -36 7 L -28 7 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f472b6",
+                "ownStroke": "#be185d"
+              }
+            }
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "rotate": -45,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "shaft": {
+                "component": "rect",
+                "x": -28,
+                "y": -7,
+                "width": 54,
+                "height": 14,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#facc15",
+                "ownStroke": "#a16207"
+              },
+              "grain": {
+                "component": "line",
+                "points": [
+                  [
+                    -28,
+                    0
+                  ],
+                  [
+                    26,
+                    0
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round",
+                "ownStroke": "#ca8a04"
+              }
+            }
+          },
+          "tip": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "rotate": -45,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "wood": {
+                "component": "polygon",
+                "points": [
+                  [
+                    26,
+                    -7
+                  ],
+                  [
+                    42,
+                    0
+                  ],
+                  [
+                    26,
+                    7
+                  ]
+                ],
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#fed7aa",
+                "ownStroke": "#c2410c"
+              }
+            }
+          },
+          "lead": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "rotate": -45,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "point": {
+                "component": "polygon",
+                "points": [
+                  [
+                    36.5,
+                    -2.4
+                  ],
+                  [
+                    42,
+                    0
+                  ],
+                  [
+                    36.5,
+                    2.4
+                  ]
+                ],
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#334155"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Pencil",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.eraser.children.end.fill",
+      "description": "A fill of the eraser part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.eraser.children.end.stroke",
+      "description": "A line colour of the eraser part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.shaft.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.shaft.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.grain.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.tip.children.wood.fill",
+      "description": "A fill of the tip part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.tip.children.wood.stroke",
+      "description": "A line colour of the tip part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.lead.children.point.fill",
+      "description": "A fill of the lead part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.eraser.children.end.ownFill",
+      "description": "The own fill of the eraser part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.eraser.children.end.ownStroke",
+      "description": "The own line colour of the eraser part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.shaft.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.shaft.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.grain.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tip.children.wood.ownFill",
+      "description": "The own fill of the tip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tip.children.wood.ownStroke",
+      "description": "The own line colour of the tip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lead.children.point.ownFill",
+      "description": "The own fill of the lead part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.3.0",
+    "hash": "sha256:4b2b8e7305b1a603af08bfe2be9a7c6582dd1d760a6269500342efba1e46d969"
+  }
+}

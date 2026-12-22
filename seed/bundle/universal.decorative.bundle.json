@@ -8,7 +8,7 @@
   "summary": "Decorative shapes shapes: decorate a title, a certificate or an invitation, add frames, ribbons, crowns and ornaments",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.decorative.ornateFrame",
       "universal.decorative.cornerFlourish",
       "universal.decorative.divider",
@@ -33,6 +33,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:e482840cc80e949217407b425cc7aa3c0a80f354606ed39f241dc93f523856ab"
+    "hash": "sha256:387aea1e3690d26d8b03b2e53e3c697efbc1490866e7371534df025209ba7aa0"
   }
 }

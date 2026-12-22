@@ -1,0 +1,192 @@
+{
+  "@part": {
+    "id": "9792b650-9f98-5975-9c81-281b459409ea",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.geometry",
+  "summary": "Complex shape split arrow: draw a block arrow that splits into two ways",
+  "purposes": [
+    "Draw a block arrow that splits into two ways",
+    "draw an infographic or illustration",
+    "add stars, arrows, callouts and banners to a picture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -29
+          ],
+          "s": [
+            0,
+            29
+          ],
+          "w": [
+            -52,
+            0
+          ],
+          "e": [
+            50,
+            -22
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -52,
+                -7
+              ],
+              [
+                -22,
+                -7
+              ],
+              [
+                -22,
+                -29
+              ],
+              [
+                22,
+                -29
+              ],
+              [
+                22,
+                -38
+              ],
+              [
+                50,
+                -22
+              ],
+              [
+                22,
+                -6
+              ],
+              [
+                22,
+                -15
+              ],
+              [
+                -8,
+                -15
+              ],
+              [
+                -8,
+                15
+              ],
+              [
+                22,
+                15
+              ],
+              [
+                22,
+                6
+              ],
+              [
+                50,
+                22
+              ],
+              [
+                22,
+                38
+              ],
+              [
+                22,
+                29
+              ],
+              [
+                -22,
+                29
+              ],
+              [
+                -22,
+                7
+              ],
+              [
+                -52,
+                7
+              ]
+            ],
+            "fill": "{diagram.decision.fill}",
+            "stroke": "{diagram.decision.stroke}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Split arrow",
+        "x": 0,
+        "y": 50,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.decision.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 76; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.1.0",
+    "hash": "sha256:8cac16f2cd83e04dd38d17698687c102602f96df4bbd05fdb4f458a7f506a2e3"
+  }
+}

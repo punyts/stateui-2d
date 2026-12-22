@@ -1,0 +1,191 @@
+{
+  "@part": {
+    "id": "7f69fd5c-cdcd-5d58-b20d-4dfb801c8d52",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.devices",
+  "summary": "Device laptop: show a laptop computer",
+  "purposes": [
+    "Show a laptop computer",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -33
+          ],
+          "e": [
+            50,
+            21
+          ],
+          "s": [
+            0,
+            27
+          ],
+          "w": [
+            -50,
+            21
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -36,
+            "y": -33,
+            "width": 72,
+            "height": 48,
+            "radius": 3,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#64748b",
+            "ownStroke": "#334155"
+          },
+          "screen": {
+            "component": "rect",
+            "x": -31,
+            "y": -29,
+            "width": 62,
+            "height": 38,
+            "radius": 1,
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#1e3a8a",
+            "ownStroke": "#3b82f6"
+          },
+          "base": {
+            "component": "path",
+            "d": "M -44 15 L 44 15 L 50 25.5 Q 50 27 48.5 27 L -48.5 27 Q -50 27 -50 25.5 Z M -9 15 L -7 18.5 L 7 18.5 L 9 15",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Laptop",
+        "x": 0,
+        "y": 45,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 66; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.screen.fill",
+      "description": "A fill of the screen part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.screen.stroke",
+      "description": "A line colour of the screen part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.base.fill",
+      "description": "A fill of the base part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.base.stroke",
+      "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.screen.ownFill",
+      "description": "The own fill of the screen part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.screen.ownStroke",
+      "description": "The own line colour of the screen part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownFill",
+      "description": "The own fill of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownStroke",
+      "description": "The own line colour of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:638325b69a324e799a95083366e38a33c2d60fe2d6e9fabe2f5a81fe8bbb7a7e"
+  }
+}

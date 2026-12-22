@@ -8,7 +8,7 @@
   "summary": "Transport shapes: illustrate travel, delivery or a commute, draw cars, trucks, trains, planes and boats",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.transport.car",
       "universal.transport.bus",
       "universal.transport.truck",
@@ -42,6 +42,6 @@
   },
   "@version": {
     "version": "1.2.0",
-    "hash": "sha256:9fba8ea9810bb719ae6926bbb3e880142a2df225eaca3b8e6c24e26a684e9244"
+    "hash": "sha256:51a53c7dc10fa4ab7a68a14eb2685519c688d2521570b314237865f615ae79ef"
   }
 }

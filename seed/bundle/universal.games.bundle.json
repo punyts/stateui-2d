@@ -8,7 +8,7 @@
   "summary": "Games and sport shapes: illustrate a game, tournament or sports event, draw dice, cards, chess pieces and balls",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.games.dice",
       "universal.games.playingCard",
       "universal.games.pawn",
@@ -31,6 +31,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:5abdb11800651c3ce8926b7556894524d20ae576de14480f2d03ed1ca7c5d76f"
+    "hash": "sha256:0779bf80b94901c0e9307475f10457bdbf74fdc81b607a06d1de150072ceb12f"
   }
 }

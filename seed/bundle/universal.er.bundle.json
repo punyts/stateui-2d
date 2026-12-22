@@ -8,7 +8,7 @@
   "summary": "Entity relationship shapes: draw an entity relationship diagram, model the tables and keys of a database",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.er.entity",
       "universal.er.weakEntity",
       "universal.er.associativeEntity",
@@ -38,6 +38,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:cd4067bf9815bd18a347ed56289c8f7bf2736ac4cf0f316c849c18b5ba6a75ca"
+    "hash": "sha256:d49f38a63b04ff6aee42a1105bed6c650f5005e05ce748038896a81704760c2e"
   }
 }

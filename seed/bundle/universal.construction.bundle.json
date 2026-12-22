@@ -8,7 +8,7 @@
   "summary": "Construction and tools shapes: illustrate building work, a site or a repair, draw hand tools, power tools and site equipment",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.construction.hammer",
       "universal.construction.wrench",
       "universal.construction.handSaw",
@@ -32,6 +32,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:1cb68caf6cd90debd34a8976f4cdfbb004b31afc1263679de52dcfa2360da2ff"
+    "hash": "sha256:67d998ae3881302875c884a291d0275e597b840becd160d7f5cdd422a3b98895"
   }
 }

@@ -8,7 +8,7 @@
   "summary": "Hydraulics and pneumatics shapes: draw a hydraulic or pneumatic circuit, show the pumps, cylinders and valves of a machine",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.fluidpower.hydraulicPump",
       "universal.fluidpower.variablePump",
       "universal.fluidpower.hydraulicMotor",
@@ -47,6 +47,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:98351a2c5df9dfe559ab06d929c35a5a9e8ed531239eeb2517daa97593143d79"
+    "hash": "sha256:b0672c77928942c06bca219deb34636e5f822d1482a76673b7d2edadaffc351b"
   }
 }

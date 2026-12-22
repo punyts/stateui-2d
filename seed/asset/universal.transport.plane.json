@@ -1,0 +1,242 @@
+{
+  "@part": {
+    "id": "1a273252-cf8b-5035-8ca5-ae6b042568f1",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.transport",
+  "summary": "Transport plane: draw a plane for a flight or air travel",
+  "purposes": [
+    "Draw a plane for a flight or air travel",
+    "illustrate travel, delivery or a commute",
+    "draw cars, trucks, trains, planes and boats"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -28
+          ],
+          "e": [
+            55,
+            0
+          ],
+          "s": [
+            0,
+            28
+          ],
+          "w": [
+            -55,
+            0
+          ]
+        },
+        "children": {
+          "tail": {
+            "component": "polygon",
+            "points": [
+              [
+                -44,
+                -6
+              ],
+              [
+                -51,
+                -26
+              ],
+              [
+                -41,
+                -26
+              ],
+              [
+                -28,
+                -8
+              ]
+            ],
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#2563eb",
+            "ownStroke": "#1e40af"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -50 2 C -50 -6 -42 -8 -32 -8 L 34 -8 C 46 -8 54 -2 54 2 C 54 6 48 8 40 8 L -40 8 C -46 8 -50 6 -50 2 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f8fafc",
+            "ownStroke": "#64748b"
+          },
+          "windows": {
+            "component": "path",
+            "d": "M 38 -5 L 46 -5 L 50 -1 L 38 -1 Z M -24 -4 L -20 -4 L -20 0 L -24 0 Z M -14 -4 L -10 -4 L -10 0 L -14 0 Z M -4 -4 L 0 -4 L 0 0 L -4 0 Z M 6 -4 L 10 -4 L 10 0 L 6 0 Z M 16 -4 L 20 -4 L 20 0 L 16 0 Z M 26 -4 L 30 -4 L 30 0 L 26 0 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#38bdf8",
+            "ownStroke": "#0369a1"
+          },
+          "wing": {
+            "component": "polygon",
+            "points": [
+              [
+                -8,
+                3
+              ],
+              [
+                12,
+                3
+              ],
+              [
+                -10,
+                26
+              ],
+              [
+                -20,
+                26
+              ]
+            ],
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1e40af"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Plane",
+        "x": 0,
+        "y": 40,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 110 × 56; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.tail.fill",
+      "description": "A fill of the tail part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.tail.stroke",
+      "description": "A line colour of the tail part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.fill",
+      "description": "A fill of the windows part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.windows.stroke",
+      "description": "A line colour of the windows part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.wing.fill",
+      "description": "A fill of the wing part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.wing.stroke",
+      "description": "A line colour of the wing part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.tail.ownFill",
+      "description": "The own fill of the tail part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tail.ownStroke",
+      "description": "The own line colour of the tail part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownFill",
+      "description": "The own fill of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.windows.ownStroke",
+      "description": "The own line colour of the windows part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wing.ownFill",
+      "description": "The own fill of the wing part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.wing.ownStroke",
+      "description": "The own line colour of the wing part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:26174dc67e4e8e941c6a91a153fbe89b36b318710da0a35973472771c84175be"
+  }
+}

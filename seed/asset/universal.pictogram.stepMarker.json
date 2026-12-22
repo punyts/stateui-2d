@@ -1,0 +1,136 @@
+{
+  "@part": {
+    "id": "68ad2e95-41e6-586e-afb5-145c8920ffd8",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.pictogram",
+  "summary": "Pictogram step marker: number a step of a process or a list",
+  "purposes": [
+    "Number a step of a process or a list",
+    "add a pictogram beside a figure or a heading",
+    "illustrate data, money, places or steps"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -28,
+            -12
+          ],
+          "e": [
+            28,
+            -12
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -11 13.5 A 28 28 0 1 1 11 13.5 L 0 42 Z",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5
+          },
+          "ring": {
+            "component": "circle",
+            "cx": 0,
+            "cy": -12,
+            "r": 21,
+            "fill": "{diagram.data.fill2}",
+            "stroke": "{diagram.data.stroke2}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Step",
+        "x": 0,
+        "y": -12,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.ring.fill",
+      "description": "A fill of the ring part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.ring.stroke",
+      "description": "A line colour of the ring part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.1.0",
+    "hash": "sha256:6ec7587db02cec18656fd7edc8d53104f211d6b19bbf3e1a4c2c4bb670310059"
+  }
+}

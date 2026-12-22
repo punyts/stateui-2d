@@ -1,0 +1,312 @@
+{
+  "@part": {
+    "id": "c52f85d0-e559-5854-a398-cb4281f29ec3",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.maps",
+  "summary": "Maps map legend: explain the marks on a map in a key",
+  "purposes": [
+    "Explain the marks on a map in a key",
+    "illustrate a place, a route or a journey",
+    "draw maps, globes and location markers"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -46,
+            "y": -36,
+            "width": 92,
+            "height": 72,
+            "radius": 4,
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#64748b"
+          },
+          "area": {
+            "component": "rect",
+            "x": -38,
+            "y": -24.5,
+            "width": 12,
+            "height": 9,
+            "radius": 1.5,
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#4ade80",
+            "ownStroke": "#15803d"
+          },
+          "marks": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "route": {
+                "component": "line",
+                "points": [
+                  [
+                    -38,
+                    0
+                  ],
+                  [
+                    -26,
+                    0
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 2,
+                "cap": "round",
+                "join": "round",
+                "dash": [
+                  4,
+                  3
+                ],
+                "ownStroke": "#2563eb"
+              },
+              "place": {
+                "component": "path",
+                "d": "M -32 26 C -34.5 22 -37 19.5 -37 16 A 5 5 0 1 1 -27 16 C -27 19.5 -29.5 22 -32 26 Z",
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#dc2626",
+                "ownStroke": "#991b1b"
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "rowA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -20,
+                    -27
+                  ],
+                  [
+                    42,
+                    -13
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.event.text}"
+              },
+              "rowB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -20,
+                    -7
+                  ],
+                  [
+                    42,
+                    7
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.event.text}"
+              },
+              "rowC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -20,
+                    13
+                  ],
+                  [
+                    42,
+                    27
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.event.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Map legend",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.area.fill",
+      "description": "A fill of the area part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.area.stroke",
+      "description": "A line colour of the area part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.route.stroke",
+      "description": "A line colour of the marks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.place.fill",
+      "description": "A fill of the marks part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.marks.children.place.stroke",
+      "description": "A line colour of the marks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.area.ownFill",
+      "description": "The own fill of the area part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.area.ownStroke",
+      "description": "The own line colour of the area part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.route.ownStroke",
+      "description": "The own line colour of the marks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.place.ownFill",
+      "description": "The own fill of the marks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.place.ownStroke",
+      "description": "The own line colour of the marks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.rowA._text",
+      "description": "The text on the first key; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.rowA.place",
+      "description": "Where the text on the first key sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.rowB._text",
+      "description": "The text on the second key; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.rowB.place",
+      "description": "Where the text on the second key sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.rowC._text",
+      "description": "The text on the third key; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.rowC.place",
+      "description": "Where the text on the third key sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:2cdbf523180dfcb23002e76302cf7e478065456b350f86f0049942860610e04d"
+  }
+}

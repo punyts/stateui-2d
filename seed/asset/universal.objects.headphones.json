@@ -1,0 +1,263 @@
+{
+  "@part": {
+    "id": "52c8e27d-e1e2-598b-9d6d-683d34455fc8",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.objects",
+  "summary": "Object headphones: draw headphones for music or support",
+  "purposes": [
+    "Draw headphones for music or support",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -31
+          ],
+          "e": [
+            35,
+            0
+          ],
+          "s": [
+            0,
+            31
+          ],
+          "w": [
+            -35,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -30 10 L -30 -2 A 30 30 0 0 1 30 -2 L 30 10 L 25 10 L 25 -2 A 25 25 0 0 0 -25 -2 L -25 10 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#6366f1",
+            "ownStroke": "#3730a3"
+          },
+          "cushions": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "rect",
+                "x": -23,
+                "y": 5,
+                "width": 8,
+                "height": 22,
+                "radius": 3,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#a5b4fc",
+                "ownStroke": "#4338ca"
+              },
+              "right": {
+                "component": "rect",
+                "x": 15,
+                "y": 5,
+                "width": 8,
+                "height": 22,
+                "radius": 3,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#a5b4fc",
+                "ownStroke": "#4338ca"
+              }
+            }
+          },
+          "cups": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "rect",
+                "x": -35,
+                "y": 2,
+                "width": 14,
+                "height": 28,
+                "radius": 5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#4f46e5",
+                "ownStroke": "#312e81"
+              },
+              "right": {
+                "component": "rect",
+                "x": 21,
+                "y": 2,
+                "width": 14,
+                "height": 28,
+                "radius": 5,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#4f46e5",
+                "ownStroke": "#312e81"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Headphones",
+        "x": 0,
+        "y": 43,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 70 × 62; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.cushions.children.left.fill",
+      "description": "A fill of the cushions part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.cushions.children.left.stroke",
+      "description": "A line colour of the cushions part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.cushions.children.right.fill",
+      "description": "A fill of the cushions part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.cushions.children.right.stroke",
+      "description": "A line colour of the cushions part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.cups.children.left.fill",
+      "description": "A fill of the cups part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.cups.children.left.stroke",
+      "description": "A line colour of the cups part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.cups.children.right.fill",
+      "description": "A fill of the cups part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.cups.children.right.stroke",
+      "description": "A line colour of the cups part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cushions.children.left.ownFill",
+      "description": "The own fill of the cushions part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cushions.children.left.ownStroke",
+      "description": "The own line colour of the cushions part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cushions.children.right.ownFill",
+      "description": "The own fill of the cushions part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cushions.children.right.ownStroke",
+      "description": "The own line colour of the cushions part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cups.children.left.ownFill",
+      "description": "The own fill of the cups part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cups.children.left.ownStroke",
+      "description": "The own line colour of the cups part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cups.children.right.ownFill",
+      "description": "The own fill of the cups part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.cups.children.right.ownStroke",
+      "description": "The own line colour of the cups part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:fb59df4732fcb32348f62aa0ed53ad27b7f6b7641bc6c9148498faaae3d722bd"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "@part": {
+    "id": "88e03186-fa8e-536b-9680-4bcaa7e25904",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.network",
+  "summary": "Network database: show a database server",
+  "purposes": [
+    "Show a database server",
+    "draw a network or IT infrastructure diagram",
+    "map servers, cloud services and devices"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -24
+          ],
+          "e": [
+            20,
+            0
+          ],
+          "s": [
+            0,
+            24
+          ],
+          "w": [
+            -20,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -20 -18 A 20 6 0 0 1 20 -18 L 20 18 A 20 6 0 0 1 -20 18 Z",
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5
+          },
+          "rims": {
+            "component": "path",
+            "d": "M -20 -18 A 20 6 0 0 0 20 -18 M -20 -6 A 20 6 0 0 0 20 -6 M -20 6 A 20 6 0 0 0 20 6",
+            "fill": "transparent",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Database",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 40 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.rims.stroke",
+      "description": "A line colour of the rims part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:fadc2613e3ca58020c141e566105d832a7494dadf9ba76dd6f2b5f272b7669eb"
+  }
+}

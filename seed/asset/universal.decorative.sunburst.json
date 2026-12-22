@@ -1,0 +1,583 @@
+{
+  "@part": {
+    "id": "f6c285cb-4bdb-5e3d-a854-5f38bae9af0b",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.decorative",
+  "summary": "Decorative sunburst: draw rays round a centre for a highlight or a new idea",
+  "purposes": [
+    "Draw rays round a centre for a highlight or a new idea",
+    "decorate a title, a certificate or an invitation",
+    "add frames, ribbons, crowns and ornaments"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -50
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            50
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "long": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "rayA": {
+                "component": "polygon",
+                "points": [
+                  [
+                    3.5,
+                    -27
+                  ],
+                  [
+                    0,
+                    -49
+                  ],
+                  [
+                    -3.5,
+                    -27
+                  ]
+                ],
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rayB": {
+                "component": "polygon",
+                "points": [
+                  [
+                    21.5,
+                    -16.5
+                  ],
+                  [
+                    34.5,
+                    -34.5
+                  ],
+                  [
+                    16.5,
+                    -21.5
+                  ]
+                ],
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rayC": {
+                "component": "polygon",
+                "points": [
+                  [
+                    27,
+                    3.5
+                  ],
+                  [
+                    49,
+                    0
+                  ],
+                  [
+                    27,
+                    -3.5
+                  ]
+                ],
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rayD": {
+                "component": "polygon",
+                "points": [
+                  [
+                    16.5,
+                    21.5
+                  ],
+                  [
+                    34.5,
+                    34.5
+                  ],
+                  [
+                    21.5,
+                    16.5
+                  ]
+                ],
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rayE": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -3.5,
+                    27
+                  ],
+                  [
+                    0,
+                    49
+                  ],
+                  [
+                    3.5,
+                    27
+                  ]
+                ],
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rayF": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -21.5,
+                    16.5
+                  ],
+                  [
+                    -34.5,
+                    34.5
+                  ],
+                  [
+                    -16.5,
+                    21.5
+                  ]
+                ],
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rayG": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -27,
+                    -3.5
+                  ],
+                  [
+                    -49,
+                    0
+                  ],
+                  [
+                    -27,
+                    3.5
+                  ]
+                ],
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "rayH": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -16.5,
+                    -21.5
+                  ],
+                  [
+                    -34.5,
+                    -34.5
+                  ],
+                  [
+                    -21.5,
+                    -16.5
+                  ]
+                ],
+                "fill": "{diagram.note.fill2}",
+                "stroke": "{diagram.note.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "short": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "rayA": {
+                "component": "polygon",
+                "points": [
+                  [
+                    13,
+                    -23.5
+                  ],
+                  [
+                    15.5,
+                    -38
+                  ],
+                  [
+                    7.5,
+                    -26
+                  ]
+                ],
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "rayB": {
+                "component": "polygon",
+                "points": [
+                  [
+                    26,
+                    -7.5
+                  ],
+                  [
+                    38,
+                    -15.5
+                  ],
+                  [
+                    23.5,
+                    -13
+                  ]
+                ],
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "rayC": {
+                "component": "polygon",
+                "points": [
+                  [
+                    23.5,
+                    13
+                  ],
+                  [
+                    38,
+                    15.5
+                  ],
+                  [
+                    26,
+                    7.5
+                  ]
+                ],
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "rayD": {
+                "component": "polygon",
+                "points": [
+                  [
+                    7.5,
+                    26
+                  ],
+                  [
+                    15.5,
+                    38
+                  ],
+                  [
+                    13,
+                    23.5
+                  ]
+                ],
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "rayE": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -13,
+                    23.5
+                  ],
+                  [
+                    -15.5,
+                    38
+                  ],
+                  [
+                    -7.5,
+                    26
+                  ]
+                ],
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "rayF": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -26,
+                    7.5
+                  ],
+                  [
+                    -38,
+                    15.5
+                  ],
+                  [
+                    -23.5,
+                    13
+                  ]
+                ],
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "rayG": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -23.5,
+                    -13
+                  ],
+                  [
+                    -38,
+                    -15.5
+                  ],
+                  [
+                    -26,
+                    -7.5
+                  ]
+                ],
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "rayH": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -7.5,
+                    -26
+                  ],
+                  [
+                    -15.5,
+                    -38
+                  ],
+                  [
+                    -13,
+                    -23.5
+                  ]
+                ],
+                "fill": "{diagram.note.fill3}",
+                "stroke": "{diagram.note.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 23,
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Sunburst",
+        "x": 0,
+        "y": 62,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 100; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.long.children.rayA.fill",
+      "description": "A fill of the long part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.long.children.rayA.stroke",
+      "description": "A line colour of the long part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.long.children.rayB.fill",
+      "description": "A fill of the long part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.long.children.rayB.stroke",
+      "description": "A line colour of the long part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.long.children.rayC.fill",
+      "description": "A fill of the long part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.long.children.rayC.stroke",
+      "description": "A line colour of the long part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.long.children.rayD.fill",
+      "description": "A fill of the long part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.long.children.rayD.stroke",
+      "description": "A line colour of the long part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.long.children.rayE.fill",
+      "description": "A fill of the long part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.long.children.rayE.stroke",
+      "description": "A line colour of the long part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.long.children.rayF.fill",
+      "description": "A fill of the long part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.long.children.rayF.stroke",
+      "description": "A line colour of the long part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.long.children.rayG.fill",
+      "description": "A fill of the long part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.long.children.rayG.stroke",
+      "description": "A line colour of the long part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.long.children.rayH.fill",
+      "description": "A fill of the long part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.long.children.rayH.stroke",
+      "description": "A line colour of the long part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.short.children.rayA.fill",
+      "description": "A fill of the short part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.short.children.rayA.stroke",
+      "description": "A line colour of the short part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.short.children.rayB.fill",
+      "description": "A fill of the short part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.short.children.rayB.stroke",
+      "description": "A line colour of the short part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.short.children.rayC.fill",
+      "description": "A fill of the short part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.short.children.rayC.stroke",
+      "description": "A line colour of the short part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.short.children.rayD.fill",
+      "description": "A fill of the short part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.short.children.rayD.stroke",
+      "description": "A line colour of the short part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.short.children.rayE.fill",
+      "description": "A fill of the short part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.short.children.rayE.stroke",
+      "description": "A line colour of the short part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.short.children.rayF.fill",
+      "description": "A fill of the short part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.short.children.rayF.stroke",
+      "description": "A line colour of the short part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.short.children.rayG.fill",
+      "description": "A fill of the short part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.short.children.rayG.stroke",
+      "description": "A line colour of the short part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.short.children.rayH.fill",
+      "description": "A fill of the short part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.short.children.rayH.stroke",
+      "description": "A line colour of the short part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:98f39ec521fcfde4dbe018f9c4f617db097a7a90494499a6f4c2ed08239524b8"
+  }
+}

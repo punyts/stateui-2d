@@ -8,7 +8,7 @@
   "summary": "Energy and environment shapes: draw power generation, storage and the grid, illustrate renewable energy and recycling",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.energy.solarPanel",
       "universal.energy.windTurbine",
       "universal.energy.carBattery",
@@ -31,6 +31,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:72d29ac08e502b72a608d3f0d8593ccfe3ccb9a9ee6ccf95c26c240d4d6d0bbf"
+    "hash": "sha256:6dc8db063f49a3694e4732e916dce430b9b4f7ee9b5ea40b9396aceda98b1a9b"
   }
 }

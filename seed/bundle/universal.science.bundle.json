@@ -8,7 +8,7 @@
   "summary": "Science and lab shapes: illustrate a science lesson or lab procedure, draw lab glassware, instruments and models",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.science.beaker",
       "universal.science.flask",
       "universal.science.testTubes",
@@ -33,6 +33,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:82dabc75f4cd609743856bf49efee5034935e8dde41e76a328f6f69f6a9b99bc"
+    "hash": "sha256:81cd6599a0a50efe7b44428ec643f2b54041510994325f09fa510e4c97af8423"
   }
 }

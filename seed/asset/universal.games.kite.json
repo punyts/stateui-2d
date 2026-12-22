@@ -1,0 +1,215 @@
+{
+  "@part": {
+    "id": "2273d057-026a-52ba-84fe-abe73a89789f",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.games",
+  "summary": "Game kite: show a kite for play outdoors, wind or a holiday",
+  "purposes": [
+    "Show a kite for play outdoors, wind or a holiday",
+    "illustrate a game, tournament or sports event",
+    "draw dice, cards, chess pieces and balls"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -43
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            43
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 8.76 33.28 L -43.7 0.78 L -29.4 -42.52 L 13.9 -28.21 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#38bdf8",
+            "ownStroke": "#0369a1"
+          },
+          "spars": {
+            "component": "path",
+            "d": "M 4.18 26.58 C 3.31 26.58 2.45 26.1 2.04 25.26 L -28.49 -35.36 C -29.09 -36.56 -28.61 -38 -27.43 -38.6 C -26.23 -39.2 -24.79 -38.72 -24.19 -37.52 L 6.34 23.1 C 6.91 24.28 6.46 25.74 5.26 26.32 C 4.92 26.51 4.54 26.58 4.18 26.58 Z M -37.63 0.13 C -38.52 0.13 -39.36 -0.35 -39.77 -1.19 C -40.37 -2.36 -39.89 -3.8 -38.71 -4.4 L 6.77 -27.3 C 7.94 -27.9 9.38 -27.42 9.98 -26.24 C 10.58 -25.07 10.1 -23.6 8.93 -23.03 L -36.55 -0.13 C -36.91 0.06 -37.27 0.13 -37.63 0.13 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#1e40af",
+            "ownStroke": "#1e3a8a"
+          },
+          "tail": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "string": {
+                "component": "path",
+                "d": "M 20.57 40.6 C 14.71 40.6 9.72 37.55 5.69 31.52 C 4.94 30.42 5.26 28.93 6.36 28.19 C 7.44 27.44 8.93 27.76 9.67 28.86 C 13.44 34.48 17.74 36.59 23.23 35.53 C 25.49 35.08 27.53 33.18 28.68 30.4 C 30.36 26.34 29.81 21.61 27.19 17.72 C 22.37 10.6 20.52 1.43 22.22 -6.78 C 23.71 -13.86 27.6 -19.6 33.5 -23.34 C 34.63 -24.06 36.12 -23.72 36.82 -22.62 C 37.54 -21.49 37.2 -20 36.07 -19.31 C 30.05 -15.47 27.77 -9.83 26.93 -5.8 C 25.49 1.16 27.07 8.96 31.18 15.04 C 34.68 20.24 35.4 26.68 33.12 32.24 C 31.34 36.49 28.01 39.49 24.14 40.24 C 22.92 40.48 21.72 40.6 20.57 40.6 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#2563eb",
+                "ownStroke": "#1e40af"
+              },
+              "bows": {
+                "component": "path",
+                "d": "M 30.55 30.16 C 28.68 24.2 23.83 19.4 20.59 25.19 C 17.35 30.92 23.09 33.47 29.5 31.76 C 31.37 37.72 36.24 42.52 39.48 36.73 C 42.7 31 36.98 28.45 30.55 30.16 Z M 27.14 13.26 C 32.83 15.83 39.65 15.37 37.49 9.11 C 35.33 2.89 29.62 5.48 26.64 11.41 C 20.93 8.87 14.14 9.32 16.3 15.56 C 18.46 21.8 24.17 19.21 27.14 13.26 Z M 24.12 -2.56 C 27.36 2.77 33.24 6.25 34.99 -0.13 C 36.74 -6.47 30.58 -7.57 24.74 -4.36 C 21.5 -9.71 15.62 -13.19 13.87 -6.8 C 12.12 -0.44 18.29 0.66 24.12 -2.56 Z M 31.06 -18.3 C 30.74 -12.06 33.65 -5.87 38.69 -10.16 C 43.7 -14.44 39.24 -18.8 32.62 -19.43 C 32.93 -25.67 30.02 -31.86 24.98 -27.56 C 19.97 -23.29 24.43 -18.92 31.06 -18.3 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#a855f7",
+                "ownStroke": "#7e22ce"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Kite",
+        "x": 0,
+        "y": 55,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 86; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.spars.fill",
+      "description": "A fill of the spars part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.spars.stroke",
+      "description": "A line colour of the spars part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.tail.children.string.fill",
+      "description": "A fill of the tail part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.tail.children.string.stroke",
+      "description": "A line colour of the tail part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.tail.children.bows.fill",
+      "description": "A fill of the tail part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.tail.children.bows.stroke",
+      "description": "A line colour of the tail part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.spars.ownFill",
+      "description": "The own fill of the spars part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.spars.ownStroke",
+      "description": "The own line colour of the spars part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tail.children.string.ownFill",
+      "description": "The own fill of the tail part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tail.children.string.ownStroke",
+      "description": "The own line colour of the tail part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tail.children.bows.ownFill",
+      "description": "The own fill of the tail part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.tail.children.bows.ownStroke",
+      "description": "The own line colour of the tail part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ab9134b414abf7632e79c9670b4d7cff4acac6bb05be98499c5d1d5b337e62cb"
+  }
+}

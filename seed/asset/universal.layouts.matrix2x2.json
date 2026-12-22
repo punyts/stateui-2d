@@ -1,0 +1,290 @@
+{
+  "@part": {
+    "id": "2e32791a-e070-519f-8b96-c029583907c5",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.layouts",
+  "summary": "Layouts two by two matrix: sort ideas into four quadrants on two axes",
+  "purposes": [
+    "Sort ideas into four quadrants on two axes",
+    "draw a 2 × 2 matrix of priorities",
+    "lay out a slide as an infographic with words on it",
+    "show sets, cycles, steps or a plan as a slide figure"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -41.5
+          ],
+          "e": [
+            49.5,
+            0
+          ],
+          "s": [
+            0,
+            41.5
+          ],
+          "w": [
+            -49.5,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -49.5,
+            "y": -41.5,
+            "width": 48,
+            "height": 40,
+            "radius": 4,
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "quadB": {
+            "component": "rect",
+            "x": 1.5,
+            "y": -41.5,
+            "width": 48,
+            "height": 40,
+            "radius": 4,
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "quadC": {
+            "component": "rect",
+            "x": -49.5,
+            "y": 1.5,
+            "width": 48,
+            "height": 40,
+            "radius": 4,
+            "fill": "{diagram.step.fill3}",
+            "stroke": "{diagram.step.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "quadD": {
+            "component": "rect",
+            "x": 1.5,
+            "y": 1.5,
+            "width": 48,
+            "height": 40,
+            "radius": 4,
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "quadA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -45.5,
+                    -30.5
+                  ],
+                  [
+                    -5.5,
+                    -12.5
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "quadB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    5.5,
+                    -30.5
+                  ],
+                  [
+                    45.5,
+                    -12.5
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "quadC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -45.5,
+                    12.5
+                  ],
+                  [
+                    -5.5,
+                    30.5
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "quadD": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    5.5,
+                    12.5
+                  ],
+                  [
+                    45.5,
+                    30.5
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Two by two matrix",
+        "x": 0,
+        "y": 53.5,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 99 × 83; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.quadB.fill",
+      "description": "A fill of the quadB part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.quadB.stroke",
+      "description": "A line colour of the quadB part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.quadC.fill",
+      "description": "A fill of the quadC part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.quadC.stroke",
+      "description": "A line colour of the quadC part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.quadD.fill",
+      "description": "A fill of the quadD part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.quadD.stroke",
+      "description": "A line colour of the quadD part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.quadA._text",
+      "description": "The text on the top left quadrant; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.quadA.place",
+      "description": "Where the text on the top left quadrant sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.quadB._text",
+      "description": "The text on the top right quadrant; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.quadB.place",
+      "description": "Where the text on the top right quadrant sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.quadC._text",
+      "description": "The text on the bottom left quadrant; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.quadC.place",
+      "description": "Where the text on the bottom left quadrant sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.quadD._text",
+      "description": "The text on the bottom right quadrant; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.quadD.place",
+      "description": "Where the text on the bottom right quadrant sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "1.1.0",
+    "hash": "sha256:328b9306ebf871be0fc0b3e0822281592477964462cfda1cf4a4fa26b618cc52"
+  }
+}

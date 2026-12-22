@@ -1,6 +1,9 @@
 # Changelog
 
 ## Unreleased
+- **The shapes are assets.** The seed's 1,091 shapes are `asset/` parts of type `shape` under `diagrams.<notation>` or
+  `illustration.<family>`, and its packs name `parts.assets`; the showcase board stays an app. Test: stateui-mcp's
+  `test/shapes.test.ts` (`shapes:check`).
 - **A shape's `velocity` and `body` are read through links.** `SHAPE_PROPERTIES` lists them, so a game reads a
   linked speed or body as it reads `x`. Test: stateui-components' `test/graphics.test.ts`.
 - **The universal org's seed ships its vectors.** `seed.embeddings.json` holds the vectors of the seed's parts

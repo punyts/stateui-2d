@@ -8,7 +8,7 @@
   "summary": "Safety and wayfinding shapes: draw an evacuation or fire safety plan, mark hazards and safety equipment on a plan",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.safety.warning",
       "universal.safety.electricalHazard",
       "universal.safety.trippingHazard",
@@ -49,6 +49,6 @@
   },
   "@version": {
     "version": "1.2.0",
-    "hash": "sha256:0f2af76501e51f634f366fba9946b8f0713166b811b1fc2e7dcae7a9a24fbe2f"
+    "hash": "sha256:eb3c93610d4602bd06d737009ca6733d0d720701e4fdcaccd2d1ca24d77588fe"
   }
 }

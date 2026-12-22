@@ -8,7 +8,7 @@
   "summary": "Devices shapes: draw a computer, phone or gadget, illustrate electronic devices and equipment",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.devices.laptop",
       "universal.devices.phone",
       "universal.devices.tablet",
@@ -39,6 +39,6 @@
   },
   "@version": {
     "version": "1.2.0",
-    "hash": "sha256:c69f5b50ac3901aea69407b91bb8c31e41139e50c1c83581bd9cce654a7c1efa"
+    "hash": "sha256:37996c4bc74b96fefa241f6537e85a8fbfcb07c5375c0e7f5b09f65096d02986"
   }
 }

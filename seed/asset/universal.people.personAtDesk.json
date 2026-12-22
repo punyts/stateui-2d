@@ -1,0 +1,215 @@
+{
+  "@part": {
+    "id": "9543a2c9-fd53-52e8-9be1-bb37d6e703ff",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.people",
+  "summary": "People person at a desk: draw a person working behind a desk",
+  "purposes": [
+    "Draw a person working behind a desk",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -39
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            39
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "desk": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "top": {
+                "component": "path",
+                "d": "M -42.48 -10.14 L 42.48 -10.14 C 43.86 -10.14 45 -8.58 45 -7.2 C 45 -5.82 43.86 -4.2 42.48 -4.2 L -42.48 -4.2 C -43.86 -4.2 -45 -5.82 -45 -7.2 C -45 -8.58 -43.86 -10.14 -42.48 -10.14 Z",
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#b45309",
+                "ownStroke": "#78350f"
+              },
+              "front": {
+                "component": "path",
+                "d": "M -37.5 1.8 C -39.6 1.8 -41.28 3.48 -41.28 5.58 L -41.28 34.08 C -41.28 36.18 -39.6 37.8 -37.5 37.8 L 38.76 37.8 C 40.86 37.8 42.54 36.12 42.54 34.02 L 42.48 5.58 C 42.48 3.48 40.8 1.8 38.7 1.8 Z",
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#b45309",
+                "ownStroke": "#78350f"
+              }
+            }
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -7.86 -23.76 C -9.54 -23.7 -10.92 -22.26 -10.98 -20.52 L -14.28 -10.14 L 14.4 -10.14 L 11.16 -20.52 C 11.1 -22.26 9.72 -23.7 7.98 -23.76 Z M -8.28 -12.66 L -8.22 -12.66 C -7.98 -12.66 -7.8 -12.54 -7.8 -12.3 L -7.86 -10.14 L -9.24 -10.14 L -8.64 -12.3 C -8.64 -12.48 -8.52 -12.66 -8.28 -12.66 Z M 8.28 -12.66 L 8.4 -12.66 C 8.64 -12.66 8.82 -12.54 8.82 -12.3 L 9.42 -10.14 L 7.98 -10.14 L 7.98 -12.3 C 7.98 -12.48 8.1 -12.66 8.28 -12.66 Z",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#ea580c",
+            "ownStroke": "#9a3412"
+          },
+          "head": {
+            "component": "path",
+            "d": "M 0 -37.8 C -3.48 -37.8 -6.3 -34.92 -6.3 -31.44 C -6.3 -27.96 -3.48 -25.14 0 -25.14 C 3.48 -25.14 6.3 -27.96 6.3 -31.44 C 6.3 -34.92 3.48 -37.8 0 -37.8 Z",
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#7a4a2a",
+            "ownStroke": "#4a2b17"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Person at a desk",
+        "x": 0,
+        "y": 51,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 78; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.desk.children.top.fill",
+      "description": "A fill of the desk part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.desk.children.top.stroke",
+      "description": "A line colour of the desk part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.desk.children.front.fill",
+      "description": "A fill of the desk part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.desk.children.front.stroke",
+      "description": "A line colour of the desk part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.head.stroke",
+      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.desk.children.top.ownFill",
+      "description": "The own fill of the desk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.desk.children.top.ownStroke",
+      "description": "The own line colour of the desk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.desk.children.front.ownFill",
+      "description": "The own fill of the desk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.desk.children.front.ownStroke",
+      "description": "The own line colour of the desk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownFill",
+      "description": "The own fill of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownStroke",
+      "description": "The own line colour of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "2.0.0",
+    "hash": "sha256:37375d9079dfe421c6d38d777b11027451b718005e7c1c3ea0ea9b21d98dbc79"
+  }
+}

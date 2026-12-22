@@ -1,0 +1,183 @@
+{
+  "@part": {
+    "id": "77ceca68-5b51-5b40-b97c-c92f259f24d3",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.buildings",
+  "summary": "Building water tower: draw a water tower for a water supply or a town",
+  "purposes": [
+    "Draw a water tower for a water supply or a town",
+    "mark a place, venue or site on a map or plan",
+    "draw houses, offices, shops, schools and landmarks"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -44
+          ],
+          "e": [
+            31,
+            0
+          ],
+          "s": [
+            0,
+            44
+          ],
+          "w": [
+            -31,
+            0
+          ]
+        },
+        "children": {
+          "roof": {
+            "component": "path",
+            "d": "M 0 -43.53 L 29.7 -30.33 L 29.7 -23.73 L -29.7 -23.73 L -29.7 -30.33 L 0 -43.53 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#991b1b",
+            "ownStroke": "#7f1d1d"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M 23.1 8.75 L 30.43 37.98 C 30.95 40.16 29.63 42.41 27.39 43 C 25.21 43.53 22.97 42.21 22.37 39.96 L 15.84 13.63 C 12.61 14.82 8.71 15.48 4.09 15.74 C 4.09 15.81 4.16 15.81 4.16 15.87 L 4.16 38.97 C 4.16 41.28 2.31 43.13 0 43.13 C -2.31 43.13 -4.09 41.28 -4.09 38.97 L -4.09 15.87 C -4.09 15.81 -4.09 15.81 -4.09 15.74 C -8.71 15.48 -12.61 14.82 -15.84 13.63 L -22.37 39.96 C -22.97 42.21 -25.21 43.53 -27.39 43 C -29.63 42.41 -30.95 40.16 -30.43 37.98 L -23.1 8.75 L -23.1 -20.43 L 23.1 -20.43 L 23.1 8.75 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
+          },
+          "band": {
+            "component": "path",
+            "d": "M -23.1 -10.53 L 23.1 -10.53 L 23.1 -3.93 L -23.1 -3.93 Z",
+            "fill": "{diagram.fixture.fill3}",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#475569"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Water tower",
+        "x": 0,
+        "y": 56,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 62 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.roof.fill",
+      "description": "A fill of the roof part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.roof.stroke",
+      "description": "A line colour of the roof part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.band.fill",
+      "description": "A fill of the band part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.band.stroke",
+      "description": "A line colour of the band part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.roof.ownFill",
+      "description": "The own fill of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.ownStroke",
+      "description": "The own line colour of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.band.ownFill",
+      "description": "The own fill of the band part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.band.ownStroke",
+      "description": "The own line colour of the band part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:fa9e95a0861985486fd8d5db8858a63ef984e957662a4efd54e1601344e37794"
+  }
+}

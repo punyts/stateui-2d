@@ -1,0 +1,586 @@
+{
+  "@part": {
+    "id": "304265c8-e776-510c-9422-2118582f9cfc",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.layouts",
+  "summary": "Layouts hexagon cluster: show a centre and six related ideas as a honeycomb",
+  "purposes": [
+    "Show a centre and six related ideas as a honeycomb",
+    "draw a honeycomb of hexagons",
+    "lay out a slide as an infographic with words on it",
+    "show sets, cycles, steps or a plan as a slide figure"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            48,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -48,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -17
+              ],
+              [
+                -14.72,
+                -8.5
+              ],
+              [
+                -14.72,
+                8.5
+              ],
+              [
+                0,
+                17
+              ],
+              [
+                14.72,
+                8.5
+              ],
+              [
+                14.72,
+                -8.5
+              ]
+            ],
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "ring": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "hexA": {
+                "component": "polygon",
+                "points": [
+                  [
+                    16.2,
+                    -45.06
+                  ],
+                  [
+                    1.48,
+                    -36.56
+                  ],
+                  [
+                    1.48,
+                    -19.56
+                  ],
+                  [
+                    16.2,
+                    -11.06
+                  ],
+                  [
+                    30.92,
+                    -19.56
+                  ],
+                  [
+                    30.92,
+                    -36.56
+                  ]
+                ],
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "hexC": {
+                "component": "polygon",
+                "points": [
+                  [
+                    16.2,
+                    11.06
+                  ],
+                  [
+                    1.48,
+                    19.56
+                  ],
+                  [
+                    1.48,
+                    36.56
+                  ],
+                  [
+                    16.2,
+                    45.06
+                  ],
+                  [
+                    30.92,
+                    36.56
+                  ],
+                  [
+                    30.92,
+                    19.56
+                  ]
+                ],
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "hexE": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -32.4,
+                    -17
+                  ],
+                  [
+                    -47.12,
+                    -8.5
+                  ],
+                  [
+                    -47.12,
+                    8.5
+                  ],
+                  [
+                    -32.4,
+                    17
+                  ],
+                  [
+                    -17.68,
+                    8.5
+                  ],
+                  [
+                    -17.68,
+                    -8.5
+                  ]
+                ],
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "more": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "hexB": {
+                "component": "polygon",
+                "points": [
+                  [
+                    32.4,
+                    -17
+                  ],
+                  [
+                    17.68,
+                    -8.5
+                  ],
+                  [
+                    17.68,
+                    8.5
+                  ],
+                  [
+                    32.4,
+                    17
+                  ],
+                  [
+                    47.12,
+                    8.5
+                  ],
+                  [
+                    47.12,
+                    -8.5
+                  ]
+                ],
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hexD": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -16.2,
+                    11.06
+                  ],
+                  [
+                    -30.92,
+                    19.56
+                  ],
+                  [
+                    -30.92,
+                    36.56
+                  ],
+                  [
+                    -16.2,
+                    45.06
+                  ],
+                  [
+                    -1.48,
+                    36.56
+                  ],
+                  [
+                    -1.48,
+                    19.56
+                  ]
+                ],
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "hexF": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -16.2,
+                    -45.06
+                  ],
+                  [
+                    -30.92,
+                    -36.56
+                  ],
+                  [
+                    -30.92,
+                    -19.56
+                  ],
+                  [
+                    -16.2,
+                    -11.06
+                  ],
+                  [
+                    -1.48,
+                    -19.56
+                  ],
+                  [
+                    -1.48,
+                    -36.56
+                  ]
+                ],
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "centre": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -12,
+                    -7
+                  ],
+                  [
+                    12,
+                    7
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "hexA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    5.2,
+                    -35.06
+                  ],
+                  [
+                    27.2,
+                    -21.06
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "hexB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    21.4,
+                    -7
+                  ],
+                  [
+                    43.4,
+                    7
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "hexC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    5.2,
+                    21.06
+                  ],
+                  [
+                    27.2,
+                    35.06
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "hexD": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -27.2,
+                    21.06
+                  ],
+                  [
+                    -5.2,
+                    35.06
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "hexE": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -43.4,
+                    -7
+                  ],
+                  [
+                    -21.4,
+                    7
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "hexF": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -27.2,
+                    -35.06
+                  ],
+                  [
+                    -5.2,
+                    -21.06
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Hexagon cluster",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 96 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.ring.children.hexA.fill",
+      "description": "A fill of the ring part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.ring.children.hexA.stroke",
+      "description": "A line colour of the ring part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.ring.children.hexC.fill",
+      "description": "A fill of the ring part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.ring.children.hexC.stroke",
+      "description": "A line colour of the ring part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.ring.children.hexE.fill",
+      "description": "A fill of the ring part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.ring.children.hexE.stroke",
+      "description": "A line colour of the ring part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.more.children.hexB.fill",
+      "description": "A fill of the more part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.more.children.hexB.stroke",
+      "description": "A line colour of the more part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.more.children.hexD.fill",
+      "description": "A fill of the more part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.more.children.hexD.stroke",
+      "description": "A line colour of the more part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.more.children.hexF.fill",
+      "description": "A fill of the more part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.more.children.hexF.stroke",
+      "description": "A line colour of the more part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.centre._text",
+      "description": "The text on the centre; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.centre.place",
+      "description": "Where the text on the centre sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.hexA._text",
+      "description": "The text on the first cell; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.hexA.place",
+      "description": "Where the text on the first cell sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.hexB._text",
+      "description": "The text on the second cell; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.hexB.place",
+      "description": "Where the text on the second cell sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.hexC._text",
+      "description": "The text on the third cell; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.hexC.place",
+      "description": "Where the text on the third cell sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.hexD._text",
+      "description": "The text on the fourth cell; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.hexD.place",
+      "description": "Where the text on the fourth cell sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.hexE._text",
+      "description": "The text on the fifth cell; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.hexE.place",
+      "description": "Where the text on the fifth cell sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.hexF._text",
+      "description": "The text on the sixth cell; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.hexF.place",
+      "description": "Where the text on the sixth cell sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:4003e333fd7351c87c9d2115ce2c3c356c7ff1245c70a476bb151e6b40727647"
+  }
+}

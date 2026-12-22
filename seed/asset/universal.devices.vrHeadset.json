@@ -1,0 +1,219 @@
+{
+  "@part": {
+    "id": "ece41e1f-65d9-5ade-982c-1e7f16d0e3fc",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.devices",
+  "summary": "Device vr headset: show a virtual reality headset",
+  "purposes": [
+    "Show a virtual reality headset",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -26
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            26
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "strap": {
+            "component": "path",
+            "d": "M -40 -2 L -48 -2 L -48 6 L -40 6 M 40 -2 L 48 -2 L 48 6 L 40 6 M -22 -16 Q 0 -30 22 -16",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#334155"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -36 -16 Q -40 -16 -40 -12 L -40 16 Q -40 22 -34 22 L -13 22 Q -9 22 -7 17 Q 0 8 7 17 Q 9 22 13 22 L 34 22 Q 40 22 40 16 L 40 -12 Q 40 -16 36 -16 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#64748b"
+          },
+          "visor": {
+            "component": "path",
+            "d": "M -32 -10 L 32 -10 Q 34 -10 34 -8 L 34 10 Q 34 12 32 12 L 12 12 Q 7 4 0 4 Q -7 4 -12 12 L -32 12 Q -34 12 -34 10 L -34 -8 Q -34 -10 -32 -10 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#1e3a8a",
+            "ownStroke": "#1e293b"
+          },
+          "sensors": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "circle",
+                "cx": -24,
+                "cy": -2,
+                "r": 2.2,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#60a5fa"
+              },
+              "right": {
+                "component": "circle",
+                "cx": 24,
+                "cy": -2,
+                "r": 2.2,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#60a5fa"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "VR headset",
+        "x": 0,
+        "y": 38,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 52; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.strap.stroke",
+      "description": "A line colour of the strap part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.visor.fill",
+      "description": "A fill of the visor part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.visor.stroke",
+      "description": "A line colour of the visor part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.sensors.children.left.fill",
+      "description": "A fill of the sensors part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.sensors.children.right.fill",
+      "description": "A fill of the sensors part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.strap.ownStroke",
+      "description": "The own line colour of the strap part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.visor.ownFill",
+      "description": "The own fill of the visor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.visor.ownStroke",
+      "description": "The own line colour of the visor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sensors.children.left.ownFill",
+      "description": "The own fill of the sensors part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sensors.children.right.ownFill",
+      "description": "The own fill of the sensors part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:563d9785d8f4e9254dca5a732773037b00a2969098bc434f656b41f78d227ebf"
+  }
+}

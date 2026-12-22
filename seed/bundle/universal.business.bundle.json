@@ -8,7 +8,7 @@
   "summary": "Business and finance shapes: illustrate money, payments or a business deal, draw finance clip art for a slide or report",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.business.moneyBag",
       "universal.business.safe",
       "universal.business.receipt",
@@ -33,6 +33,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:2d07d2a68142bbeb31195edc769d7369075780ce24fd4ff2de4a61d8755c604c"
+    "hash": "sha256:1372718ef28afb299b8052e47a31ef2cf545a83d5e8f4b2c2131c0b099252f1b"
   }
 }

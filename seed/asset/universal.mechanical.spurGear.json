@@ -1,0 +1,155 @@
+{
+  "@part": {
+    "id": "89cfa75e-70d6-5b4e-9e6e-2ed1244dbc55",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.mechanical",
+  "summary": "Mechanical spur gear: show a spur gear seen end on",
+  "purposes": [
+    "Show a spur gear seen end on",
+    "draw a mechanism or machine assembly",
+    "sketch gears, springs, bearings and fasteners"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -3.06 -25.82 L -1.88 -31.94 L 1.88 -31.94 L 3.06 -25.82 L 7.06 -25.02 L 10.48 -30.23 L 13.97 -28.79 L 12.7 -22.68 L 16.1 -20.42 L 21.26 -23.92 L 23.92 -21.26 L 20.42 -16.1 L 22.68 -12.7 L 28.79 -13.97 L 30.23 -10.48 L 25.02 -7.06 L 25.82 -3.06 L 31.94 -1.88 L 31.94 1.88 L 25.82 3.06 L 25.02 7.06 L 30.23 10.48 L 28.79 13.97 L 22.68 12.7 L 20.42 16.1 L 23.92 21.26 L 21.26 23.92 L 16.1 20.42 L 12.7 22.68 L 13.97 28.79 L 10.48 30.23 L 7.06 25.02 L 3.06 25.82 L 1.88 31.94 L -1.88 31.94 L -3.06 25.82 L -7.06 25.02 L -10.48 30.23 L -13.97 28.79 L -12.7 22.68 L -16.1 20.42 L -21.26 23.92 L -23.92 21.26 L -20.42 16.1 L -22.68 12.7 L -28.79 13.97 L -30.23 10.48 L -25.02 7.06 L -25.82 3.06 L -31.94 1.88 L -31.94 -1.88 L -25.82 -3.06 L -25.02 -7.06 L -30.23 -10.48 L -28.79 -13.97 L -22.68 -12.7 L -20.42 -16.1 L -23.92 -21.26 L -21.26 -23.92 L -16.1 -20.42 L -12.7 -22.68 L -13.97 -28.79 L -10.48 -30.23 L -7.06 -25.02 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          },
+          "hub": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 8,
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "axis": {
+            "component": "path",
+            "d": "M -12 0 L 12 0 M 0 -12 L 0 12",
+            "fill": "transparent",
+            "stroke": "{diagram.fixture.stroke3}",
+            "strokeWidth": 1,
+            "cap": "round",
+            "join": "round",
+            "dash": [
+              6,
+              2,
+              1,
+              2
+            ]
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Spur gear",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.hub.fill",
+      "description": "A fill of the hub part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.hub.stroke",
+      "description": "A line colour of the hub part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.axis.stroke",
+      "description": "A line colour of the axis part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:170626db05aec0195fde70a4f7926c40577e0f17741ed8487f0311852d4199f2"
+  }
+}

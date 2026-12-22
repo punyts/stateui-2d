@@ -1,0 +1,248 @@
+{
+  "@part": {
+    "id": "eb585c89-060a-51ee-afb7-06e729632bc5",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.construction",
+  "summary": "Construction shovel: show a shovel for digging, groundwork or gardening",
+  "purposes": [
+    "Show a shovel for digging, groundwork or gardening",
+    "illustrate building work, a site or a repair",
+    "draw hand tools, power tools and site equipment"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -41.5
+          ],
+          "e": [
+            42.5,
+            0
+          ],
+          "s": [
+            0,
+            41.5
+          ],
+          "w": [
+            -42.5,
+            0
+          ]
+        },
+        "children": {
+          "shaft": {
+            "component": "path",
+            "d": "M 22.91 -15.26 L -10.97 18.62 A 6.35 6.35 0 0 1 -19.9 18.89 A 6.35 6.35 0 0 1 -19.55 9.97 L 14.26 -23.91",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#e59438",
+            "ownStroke": "#9a5b1c"
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "blade": {
+                "component": "path",
+                "d": "M 2.32 16.59 A 43.7 43.7 0 0 1 -9.18 8.29 A 44.02 44.02 0 0 1 -17.39 -3.09 A 2.3 2.3 0 0 0 -21.04 -3.69 L -32.73 7.99 C -42.55 17.74 -40.43 29.93 -38.98 35.02 A 4.6 4.6 0 0 0 -35.81 38.19 C -30.73 39.64 -18.54 41.69 -8.79 31.94 L 2.9 20.25 A 2.3 2.3 0 0 0 2.32 16.59 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#8a97a4",
+                "ownStroke": "#475569"
+              },
+              "socket": {
+                "component": "path",
+                "d": "M -9.09 8.29 A 45.63 45.63 0 0 1 -13.2 3.58 L -20.42 10.78 A 6.32 6.32 0 0 0 -20.68 19.7 A 6.32 6.32 0 0 0 -11.78 19.42 L -4.58 12.25 A 47.82 47.82 0 0 1 -9.09 8.29 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#69757e",
+                "ownStroke": "#334155"
+              },
+              "collar": {
+                "component": "path",
+                "d": "M -0.25 7.9 L -8.9 -0.75 L -19.55 9.97 A 6.35 6.35 0 0 0 -19.83 18.89 A 6.35 6.35 0 0 0 -10.9 18.62 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#69757e",
+                "ownStroke": "#334155"
+              }
+            }
+          },
+          "grip": {
+            "component": "path",
+            "d": "M 40.82 -30.74 L 29.9 -41.69 A 5.91 5.91 0 0 0 21.85 -41.69 L 20.63 -40.47 A 13.96 13.96 0 0 0 16.91 -26.55 L 11.91 -21.56 L 20.56 -12.91 L 25.46 -17.79 A 14.1 14.1 0 0 0 28.45 -17.15 A 12.49 12.49 0 0 0 29.76 -17.15 A 13.48 13.48 0 0 0 39.31 -21.1 L 40.82 -22.64 A 5.75 5.75 0 0 0 42.55 -26.67 A 5.66 5.66 0 0 0 40.82 -30.74 M 34.71 -25.63 A 6.9 6.9 0 0 1 29.07 -23.61 A 7.08 7.08 0 0 1 23.85 -26.76 A 7.36 7.36 0 0 1 25.09 -35.96 L 25.83 -36.67 L 35.65 -26.67 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#69757e",
+            "ownStroke": "#334155"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Shovel",
+        "x": 0,
+        "y": 53.5,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 85 × 83; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.shaft.fill",
+      "description": "A fill of the shaft part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.shaft.stroke",
+      "description": "A line colour of the shaft part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.blade.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.blade.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.socket.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.socket.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.collar.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.collar.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.grip.fill",
+      "description": "A fill of the grip part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.grip.stroke",
+      "description": "A line colour of the grip part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.shaft.ownFill",
+      "description": "The own fill of the shaft part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.shaft.ownStroke",
+      "description": "The own line colour of the shaft part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.blade.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.blade.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.socket.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.socket.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.collar.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.collar.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grip.ownFill",
+      "description": "The own fill of the grip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.grip.ownStroke",
+      "description": "The own line colour of the grip part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:11c76fef4fc69c2f8ffb8f4df837e426fc3b0fadde6ee0f63c6e59abae7f8e2b"
+  }
+}

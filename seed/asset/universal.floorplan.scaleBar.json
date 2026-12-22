@@ -1,0 +1,133 @@
+{
+  "@part": {
+    "id": "74010e38-6841-5451-9b0a-f8c446b12d60",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.floorplan",
+  "summary": "Floor plan scale: show the scale of a floor plan",
+  "purposes": [
+    "Show the scale of a floor plan",
+    "draw a floor plan of a home or office",
+    "plan furniture and rooms from above"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -7
+          ],
+          "e": [
+            100,
+            0
+          ],
+          "s": [
+            0,
+            7
+          ],
+          "w": [
+            -100,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -100,
+            "y": -4,
+            "width": 200,
+            "height": 8,
+            "fill": "{diagram.note.fill}",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.2
+          },
+          "fills": {
+            "component": "path",
+            "d": "M -100 -4 L -50 -4 L -50 4 L -100 4 Z M 0 -4 L 50 -4 L 50 4 L 0 4 Z",
+            "fill": "{diagram.note.stroke2}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "0     1     2 m",
+        "x": 0,
+        "y": 19,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 200 × 14; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.fills.fill",
+      "description": "A fill of the fills part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.3.0",
+    "hash": "sha256:5da335a7cb84b97e739dd8028e336d64f03fda24d1d46525af9ce63ad078c6dd"
+  }
+}

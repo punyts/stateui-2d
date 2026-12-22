@@ -8,7 +8,7 @@
   "summary": "Animals shapes: illustrate a pet, a farm animal or wildlife, add a friendly animal picture to a page",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.animals.dog",
       "universal.animals.cat",
       "universal.animals.bird",
@@ -31,6 +31,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:654ab9cda00e9a903bef05a9e158196fc767c86f4b4aff88f22274a085e62030"
+    "hash": "sha256:e19eeb4bf0466d311b9afe02b47176228ecad441c3ea5f424d0889d3b6b9f3f8"
   }
 }

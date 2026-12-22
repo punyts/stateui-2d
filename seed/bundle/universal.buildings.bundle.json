@@ -8,7 +8,7 @@
   "summary": "Buildings and places shapes: mark a place, venue or site on a map or plan, draw houses, offices, shops, schools and landmarks",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.buildings.house",
       "universal.buildings.apartmentBlock",
       "universal.buildings.officeTower",
@@ -42,6 +42,6 @@
   },
   "@version": {
     "version": "1.2.0",
-    "hash": "sha256:c1479ff09dfc1d828552ed12c260276cbc021807ed2c13ffa4e74a512fdc3a07"
+    "hash": "sha256:ad6c92d51aa8fbf4f8a7cd14aabbf5a8bcd6f27c5571d9524478ae643851152d"
   }
 }

@@ -1,0 +1,291 @@
+{
+  "@part": {
+    "id": "802b90fa-0e7c-5efa-83dd-38223dbc3d1a",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.devices",
+  "summary": "Device game controller: show a video game controller or gamepad",
+  "purposes": [
+    "Show a video game controller or gamepad",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -28 -24 L 28 -24 C 42 -24 48 -14 49 0 L 50 12 C 51 26 38 31 30 22 L 23 14 L -23 14 L -30 22 C -38 31 -51 26 -50 12 L -49 0 C -48 -14 -42 -24 -28 -24 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
+          },
+          "dpad": {
+            "component": "path",
+            "d": "M -32 -14 L -26 -14 L -26 -8 L -20 -8 L -20 -2 L -26 -2 L -26 4 L -32 4 L -32 -2 L -38 -2 L -38 -8 L -32 -8 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#1e293b",
+            "ownStroke": "#0f172a"
+          },
+          "buttons": {
+            "component": "drawGroup",
+            "x": 29,
+            "y": -5,
+            "children": {
+              "top": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -7,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#facc15",
+                "ownStroke": "#a16207"
+              },
+              "right": {
+                "component": "circle",
+                "cx": 7,
+                "cy": 0,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ef4444",
+                "ownStroke": "#b91c1c"
+              },
+              "bottom": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 7,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#22c55e",
+                "ownStroke": "#15803d"
+              },
+              "left": {
+                "component": "circle",
+                "cx": -7,
+                "cy": 0,
+                "r": 3.5,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#3b82f6",
+                "ownStroke": "#1d4ed8"
+              }
+            }
+          },
+          "sticks": {
+            "component": "path",
+            "d": "M -6 -12 L -2 -12 M 2 -12 L 6 -12",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#94a3b8"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Game controller",
+        "x": 0,
+        "y": 42,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.dpad.fill",
+      "description": "A fill of the dpad part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.dpad.stroke",
+      "description": "A line colour of the dpad part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.top.fill",
+      "description": "A fill of the buttons part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.buttons.children.top.stroke",
+      "description": "A line colour of the buttons part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.right.fill",
+      "description": "A fill of the buttons part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.buttons.children.right.stroke",
+      "description": "A line colour of the buttons part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.bottom.fill",
+      "description": "A fill of the buttons part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.buttons.children.bottom.stroke",
+      "description": "A line colour of the buttons part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.left.fill",
+      "description": "A fill of the buttons part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.buttons.children.left.stroke",
+      "description": "A line colour of the buttons part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.sticks.stroke",
+      "description": "A line colour of the sticks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.dpad.ownFill",
+      "description": "The own fill of the dpad part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.dpad.ownStroke",
+      "description": "The own line colour of the dpad part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.top.ownFill",
+      "description": "The own fill of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.top.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.right.ownFill",
+      "description": "The own fill of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.right.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.bottom.ownFill",
+      "description": "The own fill of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.bottom.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.left.ownFill",
+      "description": "The own fill of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.left.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sticks.ownStroke",
+      "description": "The own line colour of the sticks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:6ebb59e8fe59a8b3ce2496eed609628ceae24e4589515ff2cb9283945b0b1b32"
+  }
+}

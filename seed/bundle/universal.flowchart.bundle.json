@@ -8,7 +8,7 @@
   "summary": "Flowchart shapes: draw a flowchart of a process or procedure, map the steps and decisions of a workflow",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.flowchart.process",
       "universal.flowchart.decision",
       "universal.flowchart.terminator",
@@ -43,6 +43,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:2cbc04e4491e8017e05fdce0c2ff3b0354fd8ed8014a9a69631cf0548f3b7b44"
+    "hash": "sha256:eb67affaa555664e119be62fcd1c467a6d0489e3e3701ccff4c19a1449dc24f5"
   }
 }

@@ -1,0 +1,255 @@
+{
+  "@part": {
+    "id": "cd013659-13f4-5031-b31d-9af23ec22681",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.infographic",
+  "summary": "Infographic target hit: show a goal reached as an arrow in a target",
+  "purposes": [
+    "Show a goal reached as an arrow in a target",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": -6,
+            "cy": 6,
+            "r": 38,
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "ringB": {
+            "component": "circle",
+            "cx": -6,
+            "cy": 6,
+            "r": 25,
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "centre": {
+            "component": "circle",
+            "cx": -6,
+            "cy": 6,
+            "r": 12,
+            "fill": "{diagram.step.fill3}",
+            "stroke": "{diagram.step.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "arrow": {
+            "component": "drawGroup",
+            "x": -6,
+            "y": 6,
+            "children": {
+              "shaft": {
+                "component": "line",
+                "points": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    40,
+                    -40
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 2.5,
+                "cap": "round",
+                "join": "round"
+              },
+              "fletching": {
+                "component": "polygon",
+                "points": [
+                  [
+                    34,
+                    -34
+                  ],
+                  [
+                    36,
+                    -46
+                  ],
+                  [
+                    42,
+                    -40
+                  ],
+                  [
+                    52,
+                    -42
+                  ],
+                  [
+                    46,
+                    -36
+                  ],
+                  [
+                    40,
+                    -34
+                  ]
+                ],
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "target": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -16,
+                    0
+                  ],
+                  [
+                    4,
+                    12
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Target hit",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.ringB.fill",
+      "description": "A fill of the ringB part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.ringB.stroke",
+      "description": "A line colour of the ringB part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.centre.fill",
+      "description": "A fill of the centre part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.centre.stroke",
+      "description": "A line colour of the centre part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.arrow.children.shaft.stroke",
+      "description": "A line colour of the arrow part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.arrow.children.fletching.fill",
+      "description": "A fill of the arrow part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.arrow.children.fletching.stroke",
+      "description": "A line colour of the arrow part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.target._text",
+      "description": "The text on the target; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.target.place",
+      "description": "Where the text on the target sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:98d91300c3f87a1c40da92880fb40947fe46f26063641b45ff974ebf018c77c6"
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "@part": {
+    "id": "1d1ad5fc-b922-519b-b41d-a9b0a7b09728",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.office",
+  "summary": "Office desk chair: show a swivel chair for a desk or a seat",
+  "purposes": [
+    "Show a swivel chair for a desk or a seat",
+    "illustrate office work, paperwork or a workplace",
+    "draw office clip art for a guide or slide"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            32,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -32,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "back": {
+                "component": "rect",
+                "x": -20,
+                "y": -43,
+                "width": 40,
+                "height": 38,
+                "radius": 10,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#2563eb",
+                "ownStroke": "#1e3a8a"
+              },
+              "seat": {
+                "component": "rect",
+                "x": -25,
+                "y": -1,
+                "width": 50,
+                "height": 10,
+                "radius": 5,
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#2563eb",
+                "ownStroke": "#1e3a8a"
+              }
+            }
+          },
+          "arms": {
+            "component": "path",
+            "d": "M -26 -8 L -26 2 M -31 -8 L -21 -8 M 26 -8 L 26 2 M 31 -8 L 21 -8",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 3,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#334155"
+          },
+          "base": {
+            "component": "path",
+            "d": "M 0 9 L 0 28 M -24 34 L 0 28 L 24 34 M 0 28 L 0 34",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 3.5,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#334155"
+          },
+          "casters": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "circle",
+                "cx": -24,
+                "cy": 38,
+                "r": 4,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#475569",
+                "ownStroke": "#1e293b"
+              },
+              "middle": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 38,
+                "r": 4,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#475569",
+                "ownStroke": "#1e293b"
+              },
+              "right": {
+                "component": "circle",
+                "cx": 24,
+                "cy": 38,
+                "r": 4,
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#475569",
+                "ownStroke": "#1e293b"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Desk chair",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 64 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.outline.children.back.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.back.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.seat.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.seat.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.arms.stroke",
+      "description": "A line colour of the arms part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.base.stroke",
+      "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.casters.children.left.fill",
+      "description": "A fill of the casters part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.casters.children.left.stroke",
+      "description": "A line colour of the casters part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.casters.children.middle.fill",
+      "description": "A fill of the casters part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.casters.children.middle.stroke",
+      "description": "A line colour of the casters part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.casters.children.right.fill",
+      "description": "A fill of the casters part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.casters.children.right.stroke",
+      "description": "A line colour of the casters part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.back.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.back.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.seat.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.seat.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.arms.ownStroke",
+      "description": "The own line colour of the arms part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.base.ownStroke",
+      "description": "The own line colour of the base part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.casters.children.left.ownFill",
+      "description": "The own fill of the casters part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.casters.children.left.ownStroke",
+      "description": "The own line colour of the casters part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.casters.children.middle.ownFill",
+      "description": "The own fill of the casters part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.casters.children.middle.ownStroke",
+      "description": "The own line colour of the casters part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.casters.children.right.ownFill",
+      "description": "The own fill of the casters part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.casters.children.right.ownStroke",
+      "description": "The own line colour of the casters part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:6f1cab320d7dc0d0812cf8d316f1f239e81366cca69cfdfba430bd4a4b22d2dd"
+  }
+}

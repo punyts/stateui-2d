@@ -1,0 +1,158 @@
+{
+  "@part": {
+    "id": "98851e82-5b60-5b7c-88a1-b9e11c760a70",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.lean",
+  "summary": "Lean workcell: a U-shaped cell with its flow arrow",
+  "purposes": [
+    "Show a cell where several steps flow one piece at a time",
+    "draw a value stream map",
+    "find waste in a production or service flow"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -22
+          ],
+          "e": [
+            25,
+            0
+          ],
+          "s": [
+            0,
+            22
+          ],
+          "w": [
+            -25,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -22 -20 L -22 20 L 22 20 L 22 -20",
+            "fill": "transparent",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 4,
+            "cap": "round",
+            "join": "round"
+          },
+          "arrow": {
+            "component": "path",
+            "d": "M -10 -16 L -10 8 L 10 8 L 10 -12",
+            "fill": "transparent",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "head": {
+            "component": "polygon",
+            "points": [
+              [
+                10,
+                -18
+              ],
+              [
+                5,
+                -10
+              ],
+              [
+                15,
+                -10
+              ]
+            ],
+            "fill": "{diagram.step.stroke2}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Workcell",
+        "x": 0,
+        "y": 34,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 50 × 44; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.arrow.stroke",
+      "description": "A line colour of the arrow part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:27ae7ae2d8d633f36c84cd1ae8f15e9c50835fe5ddc780469454a2139d7868de"
+  }
+}

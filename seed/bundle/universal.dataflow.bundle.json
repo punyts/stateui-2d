@@ -8,7 +8,7 @@
   "summary": "Data flow diagram shapes: draw a data flow diagram of a system, show where data comes from and where it goes",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.dataflow.process",
       "universal.dataflow.processCircle",
       "universal.dataflow.externalEntity",
@@ -28,6 +28,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:3e1f3e793aea11a2d7baf1c973ed638e0e55c61ef4f928d583fdad785bdf82f9"
+    "hash": "sha256:fd66d288db04aa4f8870c4d289ce3de84239bbe13a15e2767e3f196168bebfdd"
   }
 }

@@ -8,7 +8,7 @@
   "summary": "Food and drink shapes: illustrate a menu, recipe or meal plan, draw fruit, vegetables, snacks and drinks",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.food.apple",
       "universal.food.pizzaSlice",
       "universal.food.burger",
@@ -40,6 +40,6 @@
   },
   "@version": {
     "version": "1.2.0",
-    "hash": "sha256:f054256082ceaa225e2bc54a68105d19b2b9270adc525e02e66891e0c2c42789"
+    "hash": "sha256:9e43d1384cf0525c3c0737e5171af6f9260c3166b66c41e454e492a72d203f33"
   }
 }

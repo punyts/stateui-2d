@@ -8,7 +8,7 @@
   "summary": "Education and school shapes: illustrate school, study or learning, draw classroom clip art for a lesson or course",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.education.graduationCap",
       "universal.education.diploma",
       "universal.education.chalkboard",
@@ -31,6 +31,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:a39f629323c3415d78ed75afd5ac51479cdbe21328069087fcda231255a3bf73"
+    "hash": "sha256:cd54eb6e36ef76b0205b4cad1d5e4be4981b7f269456ac4884d8f998ca467e1f"
   }
 }

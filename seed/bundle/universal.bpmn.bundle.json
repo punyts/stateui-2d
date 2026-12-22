@@ -8,7 +8,7 @@
   "summary": "BPMN 2.0 shapes: model a business process in BPMN, document an approval or claims process",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.bpmn.startEvent",
       "universal.bpmn.startMessageEvent",
       "universal.bpmn.startTimerEvent",
@@ -64,6 +64,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:5914ea836eb4bf378d970ebb80cf50599e5d781cbe4205e7dcb489079b7c3659"
+    "hash": "sha256:928e140f1d2e36f6128bd79c78a8111b9a281780c4e27141d9c9154d2d170efc"
   }
 }

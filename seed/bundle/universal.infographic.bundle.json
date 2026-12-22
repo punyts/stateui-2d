@@ -8,7 +8,7 @@
   "summary": "Infographic figures shapes: draw an infographic figure for a slide or report, show levels, stages, scores or awards as a picture",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.infographic.pyramid3",
       "universal.infographic.pyramid4",
       "universal.infographic.pyramid5",
@@ -41,6 +41,6 @@
   },
   "@version": {
     "version": "1.2.0",
-    "hash": "sha256:092cfab9767541cbce3c92335a0bc3b2b7c776ce7b2b5486e4591f622646fa4f"
+    "hash": "sha256:0f98b04e0088b3ffdb7764a18e22e08913e61d9d66683b50d9a88d2ab81dd467"
   }
 }

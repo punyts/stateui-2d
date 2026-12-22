@@ -1,0 +1,267 @@
+{
+  "@part": {
+    "id": "6735e364-55c9-5b16-9e5f-a96c1735582e",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.infographic",
+  "summary": "Infographic funnel: show stages that narrow, such as a sales funnel",
+  "purposes": [
+    "Show stages that narrow, such as a sales funnel",
+    "draw a conversion funnel",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -45
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            45
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -50,
+                -45
+              ],
+              [
+                50,
+                -45
+              ],
+              [
+                38,
+                -21
+              ],
+              [
+                -38,
+                -21
+              ]
+            ],
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "stageB": {
+            "component": "polygon",
+            "points": [
+              [
+                -36.5,
+                -18
+              ],
+              [
+                36.5,
+                -18
+              ],
+              [
+                24.5,
+                6
+              ],
+              [
+                -24.5,
+                6
+              ]
+            ],
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "stageC": {
+            "component": "path",
+            "d": "M -23 9 L 23 9 L 14 27 L 9 30 L 9 45 L -9 45 L -9 30 L -14 27 Z",
+            "fill": "{diagram.step.fill3}",
+            "stroke": "{diagram.step.stroke3}",
+            "strokeWidth": 1.5
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "stageA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -50,
+                    -45
+                  ],
+                  [
+                    50,
+                    -21
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "stageB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -50,
+                    -18
+                  ],
+                  [
+                    50,
+                    6
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "stageC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -50,
+                    9
+                  ],
+                  [
+                    50,
+                    30
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 9,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Funnel",
+        "x": 0,
+        "y": -33,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 90; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.stageB.fill",
+      "description": "A fill of the stageB part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.stageB.stroke",
+      "description": "A line colour of the stageB part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.stageC.fill",
+      "description": "A fill of the stageC part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.stageC.stroke",
+      "description": "A line colour of the stageC part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.stageA._text",
+      "description": "The text on the first stage; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stageA.place",
+      "description": "Where the text on the first stage sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stageB._text",
+      "description": "The text on the second stage; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stageB.place",
+      "description": "Where the text on the second stage sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stageC._text",
+      "description": "The text on the last stage; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stageC.place",
+      "description": "Where the text on the last stage sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:24738c7191033b43c503e8bbce0f0b60ae8230282ee970e4f10ddd15439ef710"
+  }
+}

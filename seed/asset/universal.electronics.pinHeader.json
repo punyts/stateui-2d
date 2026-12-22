@@ -1,0 +1,211 @@
+{
+  "@part": {
+    "id": "40fc8c30-ffdd-5bfa-81df-b6bdf44480fc",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.electronics",
+  "summary": "Electronics pin header: show a connector with a row of pins",
+  "purposes": [
+    "Show a connector with a row of pins",
+    "draw an electronic circuit schematic",
+    "show transistors, amplifiers and chips in a circuit"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "p1": [
+            14,
+            -28
+          ],
+          "p2": [
+            14,
+            -14
+          ],
+          "p3": [
+            14,
+            0
+          ],
+          "p4": [
+            14,
+            14
+          ],
+          "p5": [
+            14,
+            28
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -9,
+            "y": -38,
+            "width": 18,
+            "height": 76,
+            "fill": "{diagram.data.fill}",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5
+          },
+          "pins": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "a": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -28,
+                "r": 3,
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "b": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -14,
+                "r": 3,
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "c": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 3,
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "d": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 14,
+                "r": 3,
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              },
+              "e": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 28,
+                "r": 3,
+                "fill": "{diagram.data.stroke}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          },
+          "leads": {
+            "component": "path",
+            "d": "M 9 -28 L 14 -28 M 9 -14 L 14 -14 M 9 0 L 14 0 M 9 14 L 14 14 M 9 28 L 14 28",
+            "fill": "transparent",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Pin header",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 28 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.pins.children.a.fill",
+      "description": "A fill of the pins part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.pins.children.b.fill",
+      "description": "A fill of the pins part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.pins.children.c.fill",
+      "description": "A fill of the pins part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.pins.children.d.fill",
+      "description": "A fill of the pins part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.pins.children.e.fill",
+      "description": "A fill of the pins part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.leads.stroke",
+      "description": "A line colour of the leads part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.1.0",
+    "hash": "sha256:ba14dbf325d093a3ee19adf929d577bb300a3417c259023faae878f4ac5c7899"
+  }
+}

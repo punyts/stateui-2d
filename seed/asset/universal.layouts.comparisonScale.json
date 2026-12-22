@@ -1,0 +1,359 @@
+{
+  "@part": {
+    "id": "2d41169a-873d-534b-a089-e24277ec224d",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.layouts",
+  "summary": "Layouts comparison scale: weigh two options against each other on a balance",
+  "purposes": [
+    "Weigh two options against each other on a balance",
+    "compare pros and cons on a balance",
+    "lay out a slide as an infographic with words on it",
+    "show sets, cycles, steps or a plan as a slide figure"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -44
+          ],
+          "e": [
+            60,
+            0
+          ],
+          "s": [
+            0,
+            44
+          ],
+          "w": [
+            -60,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "post": {
+                "component": "rect",
+                "x": -3,
+                "y": -29,
+                "width": 6,
+                "height": 66,
+                "fill": "{diagram.step.fill}",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5
+              },
+              "base": {
+                "component": "polygon",
+                "points": [
+                  [
+                    -22,
+                    44
+                  ],
+                  [
+                    -14,
+                    36
+                  ],
+                  [
+                    14,
+                    36
+                  ],
+                  [
+                    22,
+                    44
+                  ]
+                ],
+                "fill": "{diagram.step.fill}",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "beam": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "bar": {
+                "component": "rect",
+                "x": -52,
+                "y": -32.5,
+                "width": 104,
+                "height": 5,
+                "radius": 2.5,
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "pivot": {
+                "component": "circle",
+                "cx": 0,
+                "cy": -34,
+                "r": 5,
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "pans": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stringsLeft": {
+                "component": "polyline",
+                "points": [
+                  [
+                    -60,
+                    6
+                  ],
+                  [
+                    -40,
+                    -28
+                  ],
+                  [
+                    -20,
+                    6
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1,
+                "cap": "round",
+                "join": "round"
+              },
+              "panLeft": {
+                "component": "path",
+                "d": "M -61 6 L -19 6 A 21 10 0 0 1 -61 6 Z",
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "stringsRight": {
+                "component": "polyline",
+                "points": [
+                  [
+                    20,
+                    6
+                  ],
+                  [
+                    40,
+                    -28
+                  ],
+                  [
+                    60,
+                    6
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1,
+                "cap": "round",
+                "join": "round"
+              },
+              "panRight": {
+                "component": "path",
+                "d": "M 19 6 L 61 6 A 21 10 0 0 1 19 6 Z",
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "left": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -54,
+                    -8
+                  ],
+                  [
+                    -26,
+                    4
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "right": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    26,
+                    -8
+                  ],
+                  [
+                    54,
+                    4
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Comparison scale",
+        "x": 0,
+        "y": 56,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 120 × 88; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.outline.children.post.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.post.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.base.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.base.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.beam.children.bar.fill",
+      "description": "A fill of the beam part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.beam.children.bar.stroke",
+      "description": "A line colour of the beam part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.beam.children.pivot.fill",
+      "description": "A fill of the beam part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.beam.children.pivot.stroke",
+      "description": "A line colour of the beam part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.pans.children.stringsLeft.stroke",
+      "description": "A line colour of the pans part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.pans.children.panLeft.fill",
+      "description": "A fill of the pans part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.pans.children.panLeft.stroke",
+      "description": "A line colour of the pans part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.pans.children.stringsRight.stroke",
+      "description": "A line colour of the pans part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.pans.children.panRight.fill",
+      "description": "A fill of the pans part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.pans.children.panRight.stroke",
+      "description": "A line colour of the pans part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.left._text",
+      "description": "The text on the left pan; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.left.place",
+      "description": "Where the text on the left pan sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.right._text",
+      "description": "The text on the right pan; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.right.place",
+      "description": "Where the text on the right pan sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "1.1.0",
+    "hash": "sha256:11ac6a4e32ef6adc49f155944f47edc5a058105c8a1696788ffd9e86a95e0a53"
+  }
+}

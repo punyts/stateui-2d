@@ -1,0 +1,290 @@
+{
+  "@part": {
+    "id": "bfb0f0f4-20f1-5020-9a41-54f44bfaa117",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.food",
+  "summary": "Food cheese: draw a wedge of cheese for a deli or dairy",
+  "purposes": [
+    "Draw a wedge of cheese for a deli or dairy",
+    "illustrate a menu, recipe or meal plan",
+    "draw fruit, vegetables, snacks and drinks"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -28
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            28
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -38,
+            "y": -4,
+            "width": 76,
+            "height": 30,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#facc15",
+            "ownStroke": "#ca8a04"
+          },
+          "top": {
+            "component": "polygon",
+            "points": [
+              [
+                -38,
+                -4
+              ],
+              [
+                22,
+                -26
+              ],
+              [
+                38,
+                -4
+              ]
+            ],
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#fde047",
+            "ownStroke": "#ca8a04"
+          },
+          "holes": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "first": {
+                "component": "circle",
+                "cx": -22,
+                "cy": 11,
+                "r": 5,
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#eab308",
+                "ownStroke": "#a16207"
+              },
+              "second": {
+                "component": "circle",
+                "cx": 4,
+                "cy": 17,
+                "r": 4,
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#eab308",
+                "ownStroke": "#a16207"
+              },
+              "third": {
+                "component": "circle",
+                "cx": 24,
+                "cy": 6,
+                "r": 3,
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#eab308",
+                "ownStroke": "#a16207"
+              },
+              "fourth": {
+                "component": "ellipse",
+                "cx": 12,
+                "cy": -12,
+                "rx": 5,
+                "ry": 2,
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#eab308",
+                "ownStroke": "#a16207"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Cheese",
+        "x": 0,
+        "y": 40,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 56; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.top.fill",
+      "description": "A fill of the top part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.top.stroke",
+      "description": "A line colour of the top part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.first.fill",
+      "description": "A fill of the holes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.holes.children.first.stroke",
+      "description": "A line colour of the holes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.second.fill",
+      "description": "A fill of the holes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.holes.children.second.stroke",
+      "description": "A line colour of the holes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.third.fill",
+      "description": "A fill of the holes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.holes.children.third.stroke",
+      "description": "A line colour of the holes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.fourth.fill",
+      "description": "A fill of the holes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.holes.children.fourth.stroke",
+      "description": "A line colour of the holes part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.top.ownFill",
+      "description": "The own fill of the top part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.top.ownStroke",
+      "description": "The own line colour of the top part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.first.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.first.ownStroke",
+      "description": "The own line colour of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.second.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.second.ownStroke",
+      "description": "The own line colour of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.third.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.third.ownStroke",
+      "description": "The own line colour of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.fourth.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.fourth.ownStroke",
+      "description": "The own line colour of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:620d773a75d8a0c662a63b906e7cd67f518ae9b58b37b8ffea926cd9b8368c74"
+  }
+}

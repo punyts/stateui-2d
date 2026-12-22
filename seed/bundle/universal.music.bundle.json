@@ -8,7 +8,7 @@
   "summary": "Music and media shapes: add clip art of music, film or a show to a slide, illustrate a concert, a playlist or a film night",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.music.guitar",
       "universal.music.pianoKeys",
       "universal.music.snareDrum",
@@ -32,6 +32,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:62ce160eddcec967aa3d741befddc8230875e7bd269e1d6161e3ee96435049f3"
+    "hash": "sha256:827dc35acc7025f890369e9cd759e5f609f46dce3d21a774e2bdb14082484e62"
   }
 }

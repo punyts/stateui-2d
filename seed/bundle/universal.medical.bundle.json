@@ -8,7 +8,7 @@
   "summary": "Medical and health shapes: illustrate health care, medicine or a clinic, draw medicines, instruments and care equipment",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.medical.capsule",
       "universal.medical.tablet",
       "universal.medical.syringe",
@@ -40,6 +40,6 @@
   },
   "@version": {
     "version": "1.2.0",
-    "hash": "sha256:5ccc33418574f23f44591b0d3b8f2c7ac91e35fb1b2e5ccd38e25e8cc4c11604"
+    "hash": "sha256:f41d4237b17cb6ecc2457b1b185cf9e725d981756d937669d476c3b86742ea53"
   }
 }

@@ -1,0 +1,380 @@
+{
+  "@part": {
+    "id": "30c6f0dc-975d-5ea0-8678-4c2c16db9c0b",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.infographic",
+  "summary": "Infographic strategy house: show a vision held up by three pillars on a foundation",
+  "purposes": [
+    "Show a vision held up by three pillars on a foundation",
+    "draw a strategy house of vision, pillars and foundation",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "roof": {
+            "component": "polygon",
+            "points": [
+              [
+                -50,
+                -22
+              ],
+              [
+                0,
+                -47
+              ],
+              [
+                50,
+                -22
+              ]
+            ],
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "pillarA": {
+                "component": "rect",
+                "x": -41,
+                "y": -19,
+                "width": 20,
+                "height": 46,
+                "fill": "{diagram.step.fill}",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5
+              },
+              "pillarB": {
+                "component": "rect",
+                "x": -10,
+                "y": -19,
+                "width": 20,
+                "height": 46,
+                "fill": "{diagram.step.fill}",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5
+              },
+              "pillarC": {
+                "component": "rect",
+                "x": 21,
+                "y": -19,
+                "width": 20,
+                "height": 46,
+                "fill": "{diagram.step.fill}",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "base": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "floor": {
+                "component": "rect",
+                "x": -50,
+                "y": 27.5,
+                "width": 100,
+                "height": 9,
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              },
+              "step": {
+                "component": "rect",
+                "x": -52,
+                "y": 36.5,
+                "width": 104,
+                "height": 9,
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "vision": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -24,
+                    -36
+                  ],
+                  [
+                    24,
+                    -24
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "pillarA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -40,
+                    -14
+                  ],
+                  [
+                    -22,
+                    22
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "pillarB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -9,
+                    -14
+                  ],
+                  [
+                    9,
+                    22
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "pillarC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    22,
+                    -14
+                  ],
+                  [
+                    40,
+                    22
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              },
+              "foundation": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -46,
+                    28
+                  ],
+                  [
+                    46,
+                    36
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Strategy house",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.roof.fill",
+      "description": "A fill of the roof part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.roof.stroke",
+      "description": "A line colour of the roof part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.pillarA.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.pillarA.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.pillarB.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.pillarB.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.pillarC.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.pillarC.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.base.children.floor.fill",
+      "description": "A fill of the base part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.base.children.floor.stroke",
+      "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.base.children.step.fill",
+      "description": "A fill of the base part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.base.children.step.stroke",
+      "description": "A line colour of the base part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.vision._text",
+      "description": "The text on the vision; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.vision.place",
+      "description": "Where the text on the vision sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.pillarA._text",
+      "description": "The text on the first pillar; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.pillarA.place",
+      "description": "Where the text on the first pillar sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.pillarB._text",
+      "description": "The text on the second pillar; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.pillarB.place",
+      "description": "Where the text on the second pillar sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.pillarC._text",
+      "description": "The text on the third pillar; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.pillarC.place",
+      "description": "Where the text on the third pillar sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.foundation._text",
+      "description": "The text on the foundation; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.foundation.place",
+      "description": "Where the text on the foundation sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:0cc19206bad051335a41a1990e4a25d180d869ae570c4bfe163e3d97ca3d351c"
+  }
+}

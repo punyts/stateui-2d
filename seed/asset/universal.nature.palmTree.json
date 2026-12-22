@@ -1,0 +1,244 @@
+{
+  "@part": {
+    "id": "53d0842d-5661-549c-bb66-28abaf1b1d3c",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.nature",
+  "summary": "Nature palm tree: draw a palm tree for a beach or holiday",
+  "purposes": [
+    "Draw a palm tree for a beach or holiday",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "trunk": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stem": {
+                "component": "path",
+                "d": "M -2 -24 C 4 -4 6 18 2 42 L 12 42 C 16 18 12 -6 4 -24 Z",
+                "fill": "{diagram.event.fill2}",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#b45309",
+                "ownStroke": "#78350f"
+              },
+              "rings": {
+                "component": "path",
+                "d": "M 0 -12 L 8 -14 M 3 2 L 11 0 M 4 16 L 13 15 M 4 30 L 13 30",
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke2}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round",
+                "ownStroke": "#78350f"
+              }
+            }
+          },
+          "outline": {
+            "component": "path",
+            "d": "M 1 -26 Q -18 -41 -37 -18 Q -18 -32 1 -26 Z M 1 -26 Q -14 -22 -29 -4 Q -14 -13 1 -26 Z M 1 -26 Q 20 -41 39 -18 Q 20 -32 1 -26 Z M 1 -26 Q 16 -22 31 -4 Q 16 -13 1 -26 Z M 1 -26 Q -2 -41 -5 -42 Q -2 -32 1 -26 Z M 1 -26 Q 7 -40 13 -40 Q 7 -31 1 -26 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#22c55e",
+            "ownStroke": "#15803d"
+          },
+          "coconuts": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "ca": {
+                "component": "circle",
+                "cx": -3,
+                "cy": -21,
+                "r": 4,
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#78350f",
+                "ownStroke": "#451a03"
+              },
+              "cb": {
+                "component": "circle",
+                "cx": 5,
+                "cy": -20,
+                "r": 4,
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#78350f",
+                "ownStroke": "#451a03"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Palm tree",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.trunk.children.stem.fill",
+      "description": "A fill of the trunk part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.trunk.children.stem.stroke",
+      "description": "A line colour of the trunk part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.trunk.children.rings.stroke",
+      "description": "A line colour of the trunk part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.coconuts.children.ca.fill",
+      "description": "A fill of the coconuts part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.coconuts.children.ca.stroke",
+      "description": "A line colour of the coconuts part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.coconuts.children.cb.fill",
+      "description": "A fill of the coconuts part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.coconuts.children.cb.stroke",
+      "description": "A line colour of the coconuts part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.trunk.children.stem.ownFill",
+      "description": "The own fill of the trunk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.trunk.children.stem.ownStroke",
+      "description": "The own line colour of the trunk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.trunk.children.rings.ownStroke",
+      "description": "The own line colour of the trunk part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.coconuts.children.ca.ownFill",
+      "description": "The own fill of the coconuts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.coconuts.children.ca.ownStroke",
+      "description": "The own line colour of the coconuts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.coconuts.children.cb.ownFill",
+      "description": "The own fill of the coconuts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.coconuts.children.cb.ownStroke",
+      "description": "The own line colour of the coconuts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:7c75d522123396e632015ad714e990fbc4701fadfb336948f630bd8c43d9431a"
+  }
+}

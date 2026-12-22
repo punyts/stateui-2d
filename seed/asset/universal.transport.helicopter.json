@@ -1,0 +1,215 @@
+{
+  "@part": {
+    "id": "bedcd92b-6226-5299-9014-ff512ef33ec3",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.transport",
+  "summary": "Transport helicopter: draw a helicopter for air rescue or a flight",
+  "purposes": [
+    "Draw a helicopter for air rescue or a flight",
+    "illustrate travel, delivery or a commute",
+    "draw cars, trucks, trains, planes and boats"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            53,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -53,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -24.5 -35 C -31.5 -35 -31.5 -28 -24.5 -28 L 3.5 -28 L 3.5 -21 C 1.54 -21 0 -19.46 0 -17.5 L 0 -14 L -17.5 -14 L -24.71 -14 L -24.99 -14 C -26.6 -20.16 -32.13 -24.5 -38.5 -24.5 C -46.2 -24.5 -52.5 -18.2 -52.5 -10.5 S -46.2 3.5 -38.5 3.5 C -35.91 3.5 -33.32 2.73 -31.15 1.4 L -14 24.5 C -6.93 34.65 5.74 35 10.5 35 L 45.5 35 C 45.5 35 52.5 35 52.5 28 L 52.5 21.07 C 52.5 15.89 51.59 13.09 49 10.5 L 28 -10.5 C 28 -10.5 23.87 -14 19.11 -14 L 14 -14 L 14 -17.5 C 14 -19.46 12.46 -21 10.5 -21 L 10.5 -28 L 38.5 -28 C 45.5 -28 45.5 -35 38.5 -35 C 38.5 -35 -24.5 -35 -24.5 -35 Z M -38.5 -17.5 C -34.65 -17.5 -31.5 -14.35 -31.5 -10.5 S -34.65 -3.5 -38.5 -3.5 S -45.5 -6.65 -45.5 -10.5 C -45.5 -14.35 -42.35 -17.5 -38.5 -17.5 Z M 17.5 -7 C 21 -7 23.03 -4.76 24.5 -3.5 L 42 14 L 17.5 14 C 17.5 14 10.5 14 10.5 7 L 10.5 0 C 10.5 0 10.5 -7 17.5 -7 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#b91c1c"
+          },
+          "window": {
+            "component": "path",
+            "d": "M 17.5 -7 C 21 -7 23.03 -4.76 24.5 -3.5 L 42 14 L 17.5 14 C 17.5 14 10.5 14 10.5 7 L 10.5 0 C 10.5 0 10.5 -7 17.5 -7 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#bae6fd",
+            "ownStroke": "#0369a1"
+          },
+          "rotor": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "blades": {
+                "component": "path",
+                "d": "M -24.5 -35 L 38.5 -35 A 3.5 3.5 0 0 1 38.5 -28 L -24.5 -28 A 3.5 3.5 0 0 1 -24.5 -35 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
+              },
+              "tail": {
+                "component": "path",
+                "d": "M -45.5 -10.5 A 7 7 0 1 0 -31.5 -10.5 A 7 7 0 1 0 -45.5 -10.5 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#334155",
+                "ownStroke": "#1e293b"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Helicopter",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 106 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.window.fill",
+      "description": "A fill of the window part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.window.stroke",
+      "description": "A line colour of the window part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.rotor.children.blades.fill",
+      "description": "A fill of the rotor part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.rotor.children.blades.stroke",
+      "description": "A line colour of the rotor part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.rotor.children.tail.fill",
+      "description": "A fill of the rotor part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.rotor.children.tail.stroke",
+      "description": "A line colour of the rotor part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.window.ownFill",
+      "description": "The own fill of the window part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.window.ownStroke",
+      "description": "The own line colour of the window part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rotor.children.blades.ownFill",
+      "description": "The own fill of the rotor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rotor.children.blades.ownStroke",
+      "description": "The own line colour of the rotor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rotor.children.tail.ownFill",
+      "description": "The own fill of the rotor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.rotor.children.tail.ownStroke",
+      "description": "The own line colour of the rotor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "2.0.0",
+    "hash": "sha256:511ae302ef16da5bb40fbb593d7a3703bce47698feb7235ddf13397a5e15affc"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "@part": {
+    "id": "cab678e4-060e-500c-b1c8-871f1796c453",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.pictogram",
+  "summary": "Pictogram chart board: show a presentation or a report on an easel",
+  "purposes": [
+    "Show a presentation or a report on an easel",
+    "add a pictogram beside a figure or a heading",
+    "illustrate data, money, places or steps"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -50
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            50
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -18 16 L -30 50 M 18 16 L 30 50 M 0 16 L 0 46 M 0 -50 L 0 -44",
+            "fill": "transparent",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "board": {
+            "component": "rect",
+            "x": -42,
+            "y": -44,
+            "width": 84,
+            "height": 60,
+            "radius": 3,
+            "fill": "{diagram.data.fill2}",
+            "stroke": "{diagram.data.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "chart": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "trend": {
+                "component": "polyline",
+                "points": [
+                  [
+                    -30,
+                    4
+                  ],
+                  [
+                    -14,
+                    -10
+                  ],
+                  [
+                    2,
+                    -2
+                  ],
+                  [
+                    28,
+                    -30
+                  ]
+                ],
+                "fill": "transparent",
+                "stroke": "{diagram.data.stroke3}",
+                "strokeWidth": 2,
+                "cap": "round",
+                "join": "round"
+              },
+              "points": {
+                "component": "path",
+                "d": "M -30 4 m -2.5 0 a 2.5 2.5 0 1 0 5 0 a 2.5 2.5 0 1 0 -5 0 M -14 -10 m -2.5 0 a 2.5 2.5 0 1 0 5 0 a 2.5 2.5 0 1 0 -5 0 M 2 -2 m -2.5 0 a 2.5 2.5 0 1 0 5 0 a 2.5 2.5 0 1 0 -5 0 M 28 -30 m -2.5 0 a 2.5 2.5 0 1 0 5 0 a 2.5 2.5 0 1 0 -5 0",
+                "fill": "{diagram.data.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Chart board",
+        "x": 0,
+        "y": 62,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 100; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.board.fill",
+      "description": "A fill of the board part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.board.stroke",
+      "description": "A line colour of the board part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.chart.children.trend.stroke",
+      "description": "A line colour of the chart part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.chart.children.points.fill",
+      "description": "A fill of the chart part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.1.0",
+    "hash": "sha256:4a597c3c14fc2192111a5cd9d96c8bf90cad0b7b914a5fe17d439ea2a84d114d"
+  }
+}

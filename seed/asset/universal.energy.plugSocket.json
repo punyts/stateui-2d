@@ -1,0 +1,227 @@
+{
+  "@part": {
+    "id": "1ff40166-610f-51d5-85dc-19a81afe5aa2",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.energy",
+  "summary": "Energy power socket: show a wall power socket or outlet",
+  "purposes": [
+    "Show a wall power socket or outlet",
+    "draw power generation, storage and the grid",
+    "illustrate renewable energy and recycling"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -39,
+            "y": -39,
+            "width": 78,
+            "height": 78,
+            "radius": 12,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f8fafc",
+            "ownStroke": "#94a3b8"
+          },
+          "face": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 27,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#e2e8f0",
+            "ownStroke": "#94a3b8"
+          },
+          "holes": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "rect",
+                "x": -11,
+                "y": -12,
+                "width": 4,
+                "height": 12,
+                "radius": 2,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#334155"
+              },
+              "right": {
+                "component": "rect",
+                "x": 7,
+                "y": -12,
+                "width": 4,
+                "height": 12,
+                "radius": 2,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#334155"
+              },
+              "ground": {
+                "component": "path",
+                "d": "M -4 16 L -4 12 A 4 4 0 0 1 4 12 L 4 16 Z",
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#334155"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Power socket",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.face.fill",
+      "description": "A fill of the face part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.face.stroke",
+      "description": "A line colour of the face part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.left.fill",
+      "description": "A fill of the holes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.holes.children.right.fill",
+      "description": "A fill of the holes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.holes.children.ground.fill",
+      "description": "A fill of the holes part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.ownFill",
+      "description": "The own fill of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.ownStroke",
+      "description": "The own line colour of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.left.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.right.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.holes.children.ground.ownFill",
+      "description": "The own fill of the holes part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:8588cfbaef5a7975fe322b223c8e58dc1052f10e8981c0d1fce0d8003a3ecaf9"
+  }
+}

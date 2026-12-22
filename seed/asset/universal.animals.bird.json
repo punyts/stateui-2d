@@ -1,0 +1,156 @@
+{
+  "@part": {
+    "id": "8bfead93-9c17-501c-ab80-94df08b38d66",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.animals",
+  "summary": "Animals bird: show a bird for nature, song or freedom",
+  "purposes": [
+    "Show a bird for nature, song or freedom",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -32
+          ],
+          "e": [
+            26,
+            0
+          ],
+          "s": [
+            0,
+            32
+          ],
+          "w": [
+            -26,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -6.3 31.67 L -14.15 23.02 L -25.2 27.72 L -16.72 15.37 C -14.62 12.26 -13.86 8.36 -14.7 4.7 L -15.41 1.55 C -15.79 -0.17 -16 -2.02 -16 -3.78 C -16 -5.63 -15.75 -7.39 -15.2 -9.11 L -15.08 -9.45 C -14.49 -11.3 -13.19 -12.89 -11.47 -13.73 L -6.3 -16.34 L -6.3 -21.92 C -6.3 -26 -3.53 -29.53 0.38 -30.45 L 3.49 -31.21 C 5.46 -31.67 7.52 -30.95 8.74 -29.36 L 9.07 -28.9 C 10.29 -26.96 12.43 -25.75 14.7 -25.75 L 25.2 -25.75 L 11.05 -17.89 L 10.5 -16.8 C 9.91 -15.67 10.29 -14.2 11.42 -13.57 C 12.68 -12.81 13.65 -11.59 14.15 -10.21 L 14.45 -9.45 C 15.12 -7.52 15.2 -5.5 14.62 -3.53 L 14.36 -2.6 C 13.73 -0.29 12.68 1.85 11.3 3.82 C 9.91 5.71 8.06 7.22 5.92 8.19 L 5 8.57 C 2.6 9.62 0.38 11 -1.68 12.64 L -2.77 13.57 C -5 15.58 -6.3 18.44 -6.3 21.46 L -6.3 31.67 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#3b82f6",
+            "ownStroke": "#1d4ed8"
+          },
+          "beak": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "eye": {
+                "component": "path",
+                "d": "M 6.72 -20.41 A 2.1 2.1 0 1 0 10.92 -20.41 A 2.1 2.1 0 1 0 6.72 -20.41 Z",
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#ffffff"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Bird",
+        "x": 0,
+        "y": 44,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 52 × 64; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.beak.children.eye.fill",
+      "description": "A fill of the beak part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.beak.children.eye.ownFill",
+      "description": "The own fill of the beak part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "2.0.0",
+    "hash": "sha256:ab1c68ae03bd6534101eddb126958579d6d76580637449714045e506c19f07a8"
+  }
+}

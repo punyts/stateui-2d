@@ -8,7 +8,7 @@
   "summary": "Electrical schematic shapes: draw an electrical circuit or wiring schematic, draw a single-line diagram of a power system",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.electrical.resistor",
       "universal.electrical.variableResistor",
       "universal.electrical.capacitor",
@@ -54,6 +54,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:741850176b29bacac11a4ee38eab0768651beda8fa42e8ccb60617c3aaa666de"
+    "hash": "sha256:39da910eb27b1068cff07be1dccad90b87cb9583653c347d61e56a50878c84da"
   }
 }

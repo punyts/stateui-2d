@@ -8,7 +8,7 @@
   "summary": "Data pictograms shapes: add a pictogram beside a figure or a heading, illustrate data, money, places or steps",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.pictogram.barTrio",
       "universal.pictogram.coinStack",
       "universal.pictogram.banknote",
@@ -35,6 +35,6 @@
   },
   "@version": {
     "version": "1.2.0",
-    "hash": "sha256:4ba0c256dca521ebb09584eb1a78f358c3f24e18fe219c3d8110bde089aeb5e0"
+    "hash": "sha256:bcde0255fc89687c3adac90d34e157bca5562c1ec39c2a3308418a6a1f7c6433"
   }
 }

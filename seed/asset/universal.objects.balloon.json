@@ -1,0 +1,176 @@
+{
+  "@part": {
+    "id": "fdb9179e-32d4-56be-9c87-16fa2e5f89b5",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.objects",
+  "summary": "Object balloon: draw a balloon for a party, a birthday or fun",
+  "purposes": [
+    "Draw a balloon for a party, a birthday or fun",
+    "add clip art of an everyday object to a slide",
+    "illustrate an idea with a simple object picture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            24,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -24,
+            0
+          ]
+        },
+        "children": {
+          "string": {
+            "component": "path",
+            "d": "M 0 21.42 C -4.62 25.62 4.62 30.66 0 34.86 C -2.94 37.38 -0.84 39.9 0.42 41.58",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#64748b"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M 0 -41.58 C 12.6 -41.58 21 -31.08 21 -16.38 C 21 0.42 2.1 13.02 2.1 13.02 C 2.1 13.02 4.2 17.22 4.2 19.32 C 4.2 21.42 -4.2 21.42 -4.2 19.32 C -4.2 17.22 -2.1 13.02 -2.1 13.02 C -2.1 13.02 -21 0.42 -21 -16.38 C -21 -31.08 -12.6 -41.58 0 -41.58 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#ef4444",
+            "ownStroke": "#b91c1c"
+          },
+          "shine": {
+            "component": "path",
+            "d": "M 0 -37.38 C -12.6 -37.38 -18.9 -22.68 -16.8 -14.28 C -14.7 -22.68 -8.4 -33.18 0 -37.38 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#fecaca",
+            "ownStroke": "#fecaca"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Balloon",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 48 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.string.stroke",
+      "description": "A line colour of the string part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.fill",
+      "description": "A fill of the shine part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.shine.stroke",
+      "description": "A line colour of the shine part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.string.ownStroke",
+      "description": "The own line colour of the string part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.ownFill",
+      "description": "The own fill of the shine part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.shine.ownStroke",
+      "description": "The own line colour of the shine part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:41049e6f7e6a75f82d2ff20a34c187b667e4994402ac08578e8f0d2222f9a6e0"
+  }
+}

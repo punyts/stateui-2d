@@ -1,0 +1,255 @@
+{
+  "@part": {
+    "id": "a2eb62af-f24f-54ab-8946-bae8b06acb2b",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.music",
+  "summary": "Music trumpet: show a trumpet for brass music or a fanfare",
+  "purposes": [
+    "Show a trumpet for brass music or a fanfare",
+    "add clip art of music, film or a show to a slide",
+    "illustrate a concert, a playlist or a film night"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "bell": {
+                "component": "path",
+                "d": "M -29.59 36 L -36 29.59 L 12.94 -19.34 C 20.95 -27.38 16.13 -38.59 17.74 -40.2 C 19.34 -41.81 20.95 -40.2 20.95 -40.2 L 40.2 -20.95 C 41.81 -19.34 40.2 -17.74 40.2 -17.74 C 38.59 -16.13 26.33 -19.92 19.34 -12.94 L -29.59 36 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#fcab40",
+                "ownStroke": "#b45309"
+              },
+              "loops": {
+                "component": "path",
+                "d": "M -11.14 37.58 C -14.78 37.58 -18.19 36.17 -20.76 33.6 C -23.33 31.03 -24.74 27.6 -24.74 23.98 C -24.74 20.33 -23.33 16.92 -20.76 14.35 L 4.92 -11.33 C 7.49 -13.9 10.9 -15.31 14.54 -15.31 C 18.17 -15.31 21.6 -13.9 24.17 -11.33 C 29.47 -6.02 29.47 2.62 24.17 7.92 L -1.51 33.6 C -4.08 36.17 -7.49 37.58 -11.14 37.58 Z M 14.54 -6.24 C 13.32 -6.24 12.19 -5.76 11.33 -4.92 L -14.35 20.76 C -15.19 21.62 -15.67 22.75 -15.67 23.98 C -15.67 25.18 -15.19 26.33 -14.35 27.17 C -13.49 28.03 -12.34 28.51 -11.14 28.51 S -8.78 28.03 -7.92 27.17 L 17.74 1.51 C 19.51 -0.26 19.51 -3.14 17.74 -4.92 C 16.9 -5.76 15.74 -6.24 14.54 -6.24 Z",
+                "fill": "{diagram.system.fill}",
+                "stroke": "{diagram.system.stroke}",
+                "strokeWidth": 1.5,
+                "ownFill": "#fcab40",
+                "ownStroke": "#b45309"
+              }
+            }
+          },
+          "valves": {
+            "component": "path",
+            "d": "M 17.74 14.35 C 19.51 16.1 22.39 16.1 24.17 14.35 C 25.94 12.58 25.94 9.7 24.17 7.92 L 4.92 -11.33 C 3.14 -13.1 0.26 -13.1 -1.51 -11.33 C -3.29 -9.55 -3.29 -6.67 -1.51 -4.92 L 17.74 14.35 Z M 8.11 23.98 C 9.89 25.75 12.77 25.75 14.54 23.98 C 16.3 22.2 16.3 19.32 14.54 17.54 L -4.7 -1.7 C -6.48 -3.48 -9.36 -3.48 -11.14 -1.7 C -12.91 0.07 -12.91 2.95 -11.14 4.73 L 8.11 23.98 Z M -1.51 33.6 C 0.26 35.38 3.14 35.38 4.92 33.6 C 6.67 31.82 6.67 28.94 4.92 27.17 L -14.35 7.92 C -16.1 6.14 -18.98 6.14 -20.76 7.92 C -22.54 9.7 -22.54 12.58 -20.76 14.35 L -1.51 33.6 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#fcab40",
+            "ownStroke": "#b45309"
+          },
+          "details": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "mouthpiece": {
+                "component": "path",
+                "d": "M -29.98 38.02 C -27.77 35.81 -27.77 32.21 -29.98 29.98 C -32.21 27.77 -35.81 27.77 -38.02 29.98 L -37.82 30.19 C -38.71 29.38 -40.06 29.4 -40.92 30.24 C -41.81 31.13 -41.81 32.57 -40.92 33.46 L -33.46 40.92 C -32.57 41.81 -31.13 41.81 -30.24 40.92 C -29.4 40.06 -29.38 38.71 -30.17 37.82 L -29.98 38.02 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ccd6dd",
+                "ownStroke": "#64748b"
+              },
+              "caps": {
+                "component": "path",
+                "d": "M -7.92 -11.33 C -7.03 -10.44 -5.59 -10.44 -4.7 -11.33 L -1.51 -14.54 C -0.62 -15.43 -0.62 -16.85 -1.51 -17.74 C -2.4 -18.62 -3.84 -18.62 -4.7 -17.74 L -7.92 -14.54 C -8.81 -13.66 -8.81 -12.22 -7.92 -11.33 Z M -17.54 -1.7 C -16.66 -0.82 -15.24 -0.82 -14.35 -1.7 L -11.14 -4.92 C -10.25 -5.81 -10.25 -7.22 -11.14 -8.11 C -12.02 -9 -13.46 -9 -14.35 -8.11 L -17.54 -4.92 C -18.43 -4.03 -18.43 -2.59 -17.54 -1.7 Z M -27.17 7.92 C -26.28 8.81 -24.86 8.81 -23.98 7.92 L -20.76 4.73 C -19.87 3.84 -19.87 2.4 -20.76 1.51 C -21.65 0.62 -23.09 0.62 -23.98 1.51 L -27.17 4.73 C -28.06 5.62 -28.06 7.03 -27.17 7.92 Z",
+                "fill": "{diagram.system.fill3}",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ccd6dd",
+                "ownStroke": "#64748b"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Trumpet",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.outline.children.bell.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.bell.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.loops.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.loops.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.valves.fill",
+      "description": "A fill of the valves part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.valves.stroke",
+      "description": "A line colour of the valves part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.mouthpiece.fill",
+      "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.details.children.mouthpiece.stroke",
+      "description": "A line colour of the details part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.caps.fill",
+      "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.details.children.caps.stroke",
+      "description": "A line colour of the details part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.children.bell.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.bell.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.loops.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.loops.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.valves.ownFill",
+      "description": "The own fill of the valves part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.valves.ownStroke",
+      "description": "The own line colour of the valves part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.mouthpiece.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.mouthpiece.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.caps.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.caps.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:8031a29a17f65f009abc90f8228b9bc59b895dd2743da84030d4bc3d654151a5"
+  }
+}

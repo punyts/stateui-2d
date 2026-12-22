@@ -8,7 +8,7 @@
   "summary": "Weather and nature shapes: add weather or nature clip art to a slide, illustrate the sky, plants or landscape simply",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.nature.sun",
       "universal.nature.partlyCloudy",
       "universal.nature.rainCloud",
@@ -45,6 +45,6 @@
   },
   "@version": {
     "version": "1.2.0",
-    "hash": "sha256:d7c76cba105599e54e72b85ff13e2d689e693bc27fbb58726e8f14cd5498c7fd"
+    "hash": "sha256:7b56c779c87ed433b0850d2d92ff7f689aa8149c146acaff99b6ac4f77f13c81"
   }
 }

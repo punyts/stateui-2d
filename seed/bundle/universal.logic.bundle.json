@@ -8,7 +8,7 @@
   "summary": "Logic gates shapes: draw a digital logic circuit, teach boolean logic with gates",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.logic.and",
       "universal.logic.or",
       "universal.logic.not",
@@ -34,6 +34,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:94c327937918185b2e26cf9aad1431cec8cb3f2121764d02e22f94c185cb45eb"
+    "hash": "sha256:919bbdcc990cb94d6f854e80c6d844a3502eeb32df20b655ac8105c25d43ceaf"
   }
 }

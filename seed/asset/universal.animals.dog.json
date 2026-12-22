@@ -1,0 +1,156 @@
+{
+  "@part": {
+    "id": "ac8eb341-4672-514a-9123-f3154515b39e",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.animals",
+  "summary": "Animals dog: show a dog for pets, walks or a vet",
+  "purposes": [
+    "Show a dog for pets, walks or a vet",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -33
+          ],
+          "e": [
+            35,
+            0
+          ],
+          "s": [
+            0,
+            33
+          ],
+          "w": [
+            -35,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -23 -6.9 C -19.96 -8.42 -16.65 -9.2 -13.25 -9.2 L -3.45 -9.2 C -2.02 -9.2 -0.64 -9.89 0.23 -11.04 L 2.3 -13.8 L 10.86 -30.91 C 11.27 -31.69 12.05 -32.2 12.93 -32.2 L 13.8 -32.2 C 15.09 -32.2 16.1 -31.19 16.1 -29.9 L 16.1 -24.43 C 16.1 -23.55 16.61 -22.77 17.39 -22.36 L 32.43 -14.81 C 33.72 -14.21 34.5 -12.93 34.5 -11.5 L 34.5 -11.09 C 34.5 -9.89 33.99 -8.69 33.17 -7.87 L 29.9 -4.6 L 20.7 -4.6 L 16.1 4.6 L 16.1 22.03 C 16.1 22.68 16.33 23.23 16.79 23.69 L 20.01 26.91 C 20.47 27.37 20.7 27.92 20.7 28.57 L 20.7 29.9 C 20.7 31.19 19.69 32.2 18.4 32.2 L 12.47 32.2 C 11.82 32.2 11.27 31.97 10.81 31.51 L 7.59 28.29 C 7.13 27.83 6.9 27.28 6.9 26.63 L 6.9 16.1 C 6.9 14.81 5.89 13.8 4.6 13.8 L -10.07 13.8 C -10.95 13.8 -11.73 14.31 -12.14 15.09 L -15.36 21.53 C -15.82 22.4 -15.64 23.46 -14.95 24.15 L -12.19 26.91 C -11.73 27.37 -11.5 27.92 -11.5 28.57 L -11.5 29.9 C -11.5 31.19 -12.51 32.2 -13.8 32.2 L -19.73 32.2 C -20.38 32.2 -20.93 31.97 -21.39 31.51 L -24.61 28.29 C -25.07 27.83 -25.3 27.28 -25.3 26.63 L -25.3 5.57 C -25.3 4.92 -25.53 4.37 -25.99 3.91 L -30.45 -0.55 C -33.03 -3.13 -34.5 -6.67 -34.5 -10.3 L -34.5 -11.5 C -34.5 -15.82 -32.34 -19.83 -28.75 -22.22 L -27.6 -23 L -27.6 -14.35 C -27.6 -11.45 -26.08 -8.74 -23.64 -7.27 L -23 -6.9 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#b7793f",
+            "ownStroke": "#7c4a1e"
+          },
+          "face": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "eye": {
+                "component": "path",
+                "d": "M 19.78 -16.56 A 2.3 2.3 0 1 0 24.38 -16.56 A 2.3 2.3 0 1 0 19.78 -16.56 Z",
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#1f2937"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Dog",
+        "x": 0,
+        "y": 45,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 70 × 66; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.face.children.eye.fill",
+      "description": "A fill of the face part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.children.eye.ownFill",
+      "description": "The own fill of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "2.0.0",
+    "hash": "sha256:d5ff0a1f8c3035ba3f030cb121077aa59d2564065a8244a51da3779a20661ab7"
+  }
+}

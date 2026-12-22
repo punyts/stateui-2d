@@ -1,0 +1,740 @@
+{
+  "@part": {
+    "id": "1a5cae86-630e-5937-90a0-5704c5c0cc75",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.devices",
+  "summary": "Device keyboard: show a computer keyboard for typing",
+  "purposes": [
+    "Show a computer keyboard for typing",
+    "draw a computer, phone or gadget",
+    "illustrate electronic devices and equipment"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -22
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            22
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "rect",
+            "x": -51,
+            "y": -21,
+            "width": 102,
+            "height": 42,
+            "radius": 4,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
+          },
+          "keys": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "r0ka": {
+                "component": "rect",
+                "x": -44,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r0kb": {
+                "component": "rect",
+                "x": -35,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r0kc": {
+                "component": "rect",
+                "x": -26,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r0kd": {
+                "component": "rect",
+                "x": -17,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r0ke": {
+                "component": "rect",
+                "x": -8,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r0kf": {
+                "component": "rect",
+                "x": 1,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r0kg": {
+                "component": "rect",
+                "x": 10,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r0kh": {
+                "component": "rect",
+                "x": 19,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r0ki": {
+                "component": "rect",
+                "x": 28,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r0kj": {
+                "component": "rect",
+                "x": 37,
+                "y": -15.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r1ka": {
+                "component": "rect",
+                "x": -39.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r1kb": {
+                "component": "rect",
+                "x": -30.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r1kc": {
+                "component": "rect",
+                "x": -21.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r1kd": {
+                "component": "rect",
+                "x": -12.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r1ke": {
+                "component": "rect",
+                "x": -3.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r1kf": {
+                "component": "rect",
+                "x": 5.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r1kg": {
+                "component": "rect",
+                "x": 14.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r1kh": {
+                "component": "rect",
+                "x": 23.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r1ki": {
+                "component": "rect",
+                "x": 32.5,
+                "y": -6.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r2ka": {
+                "component": "rect",
+                "x": -35,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r2kb": {
+                "component": "rect",
+                "x": -26,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r2kc": {
+                "component": "rect",
+                "x": -17,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r2kd": {
+                "component": "rect",
+                "x": -8,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r2ke": {
+                "component": "rect",
+                "x": 1,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r2kf": {
+                "component": "rect",
+                "x": 10,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r2kg": {
+                "component": "rect",
+                "x": 19,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              },
+              "r2kh": {
+                "component": "rect",
+                "x": 28,
+                "y": 2.5,
+                "width": 7,
+                "height": 7,
+                "radius": 1,
+                "fill": "{diagram.system.fill2}",
+                "stroke": "{diagram.system.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f1f5f9",
+                "ownStroke": "#64748b"
+              }
+            }
+          },
+          "spacebar": {
+            "component": "rect",
+            "x": -23,
+            "y": 11.5,
+            "width": 46,
+            "height": 5,
+            "radius": 1,
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f1f5f9",
+            "ownStroke": "#64748b"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Keyboard",
+        "x": 0,
+        "y": 34,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 44; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.keys.children.r0ka.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r0ka.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kb.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kb.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kc.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kc.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kd.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kd.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r0ke.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r0ke.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kf.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kf.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kg.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kg.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kh.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kh.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r0ki.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r0ki.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kj.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r0kj.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r1ka.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r1ka.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kb.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kb.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kc.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kc.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kd.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kd.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r1ke.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r1ke.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kf.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kf.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kg.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kg.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kh.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r1kh.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r1ki.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r1ki.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r2ka.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r2ka.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kb.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kb.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kc.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kc.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kd.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kd.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r2ke.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r2ke.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kf.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kf.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kg.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kg.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kh.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.children.r2kh.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.spacebar.fill",
+      "description": "A fill of the spacebar part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.spacebar.stroke",
+      "description": "A line colour of the spacebar part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.spacebar.ownFill",
+      "description": "The own fill of the spacebar part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.spacebar.ownStroke",
+      "description": "The own line colour of the spacebar part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:dbc3515dfd3d46010d16e88bc16a9ffc808714e749c1425542c56af6a160ea05"
+  }
+}

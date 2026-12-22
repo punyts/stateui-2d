@@ -1,0 +1,151 @@
+{
+  "@part": {
+    "id": "6dc46c14-0b21-5f1c-a28c-5d3b1102a448",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.medical",
+  "summary": "Medical lungs: show the lungs for breathing or the chest",
+  "purposes": [
+    "Show the lungs for breathing or the chest",
+    "illustrate health care, medicine or a clinic",
+    "draw medicines, instruments and care equipment"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 7.75 3.82 L 7.75 17.76 C 7.75 22.07 10.66 25.87 14.92 26.96 L 26.88 30.08 C 34.37 32.01 40.98 24.93 38.43 17.71 L 26.31 -16.51 C 25.17 -19.79 22.26 -22.18 18.72 -22.75 C 12.95 -23.58 7.75 -19.16 7.75 -13.39 L 7.75 -6.94 L 3.85 -10.74 L 3.85 -32.01 L -3.85 -32.01 L -3.85 -10.74 L -7.75 -6.94 L -7.75 -13.39 C -7.75 -19.16 -12.95 -23.58 -18.72 -22.75 C -22.26 -22.18 -25.17 -19.79 -26.31 -16.51 L -38.43 17.71 C -40.98 24.93 -34.37 32.01 -26.88 30.08 L -14.92 26.96 C -10.66 25.87 -7.75 22.07 -7.75 17.76 L -7.75 3.82 L 0 -3.77 L 7.75 3.82 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f9a8b8",
+            "ownStroke": "#be123c"
+          },
+          "airways": {
+            "component": "path",
+            "d": "M -11.96 -1.33 L -21.32 14.27 M -16.12 5.95 L -26.52 10.11 M 11.96 -1.33 L 21.32 14.27 M 16.12 5.95 L 26.52 10.11",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#be123c"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Lungs",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.airways.stroke",
+      "description": "A line colour of the airways part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.airways.ownStroke",
+      "description": "The own line colour of the airways part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:2a12c94e3fc14b0df01e6b101e6c3aebc5de9068e2f0203cde5716f8e4439abe"
+  }
+}

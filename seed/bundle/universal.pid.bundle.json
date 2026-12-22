@@ -8,7 +8,7 @@
   "summary": "Process and instrumentation shapes: draw a piping and instrumentation diagram, show the pumps, valves and tanks of a plant",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.pid.pump",
       "universal.pid.positivePump",
       "universal.pid.compressor",
@@ -56,6 +56,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:2180341889afea04d324a6d27759bfb6516f59ff48ddb5b9757358a6e353a380"
+    "hash": "sha256:5d17af0891a7912e04531c5646a2ba2638ef4ea8a496dc70664228935a16ff3a"
   }
 }

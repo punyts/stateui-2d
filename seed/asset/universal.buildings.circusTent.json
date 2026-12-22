@@ -1,0 +1,354 @@
+{
+  "@part": {
+    "id": "13085e26-70c9-50db-8549-8ac575010abd",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.buildings",
+  "summary": "Building circus tent: draw a circus tent for a show, a fair or a festival",
+  "purposes": [
+    "Draw a circus tent for a show, a fair or a festival",
+    "mark a place, venue or site on a map or plan",
+    "draw houses, offices, shops, schools and landmarks"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            39,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -39,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 39 40.03 C 39 42.89 36.66 45.23 33.8 45.23 L -33.8 45.23 C -36.66 45.23 -39 42.89 -39 40.03 L -36.4 8.83 L 36.4 8.83 L 39 40.03 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
+          },
+          "panels": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stripes": {
+                "component": "path",
+                "d": "M -13 45.23 C -15.05 40.37 -17.55 36.67 -21.89 33.09 C -17.34 29.31 -10.06 18.78 -8.24 11.53 S -1.09 32.67 -2.91 39.17 S -13 45.23 -13 45.23 Z M 13.78 45.23 C 15.83 40.37 18.33 36.67 22.67 33.09 C 18.12 29.31 10.87 18.78 9.02 11.53 C 7.18 4.28 1.87 32.67 3.72 39.17 C 5.56 45.67 13.78 45.23 13.78 45.23 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f43f5e",
+                "ownStroke": "#be123c"
+              },
+              "door": {
+                "component": "path",
+                "d": "M 13 45.23 L -13 45.23 S -7.8 29.63 -7.8 11.43 L 7.8 11.43 C 7.8 29.63 13 45.23 13 45.23 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#1f2937",
+                "ownStroke": "#111827"
+              }
+            }
+          },
+          "flag": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "pole": {
+                "component": "path",
+                "d": "M -2.6 -40.57 L 2.6 -40.57 L 2.6 -22.37 L -2.6 -22.37 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#1f2937",
+                "ownStroke": "#111827"
+              },
+              "pennant": {
+                "component": "path",
+                "d": "M 2.18 -45.23 C -0.86 -45.67 -2.6 -44.94 -2.6 -42.08 L -2.6 -39.48 C -2.6 -36.62 -0.36 -34.93 2.39 -35.71 L 15.81 -38.05 C 20.25 -38.93 19.84 -42.18 16.02 -42.96 L 2.18 -45.23 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#38bdf8",
+                "ownStroke": "#0369a1"
+              }
+            }
+          },
+          "roof": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "scallops": {
+                "component": "path",
+                "d": "M -37.1 17.3 C -35.93 18.5 -34.29 19.23 -32.5 19.23 C -28.91 19.23 -26 16.31 -26 12.73 C -26 11.27 -26.49 9.92 -27.33 8.83 L -36.4 8.83 L -37.1 17.3 Z M 37.1 17.3 L 36.4 8.83 L 27.33 8.83 C 26.52 9.92 26 11.27 26 12.73 C 26 16.31 28.91 19.23 32.5 19.23 C 34.29 19.23 35.93 18.5 37.1 17.3 Z M -15.6 14.03 A 5.2 5.2 0 1 0 -5.2 14.03 A 5.2 5.2 0 1 0 -15.6 14.03 Z M 5.2 14.03 A 5.2 5.2 0 1 0 15.6 14.03 A 5.2 5.2 0 1 0 5.2 14.03 Z M -26 14.03 A 5.2 5.2 0 1 0 -15.6 14.03 A 5.2 5.2 0 1 0 -26 14.03 Z M 15.6 14.03 A 5.2 5.2 0 1 0 26 14.03 A 5.2 5.2 0 1 0 15.6 14.03 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#b91c1c",
+                "ownStroke": "#7f1d1d"
+              },
+              "canvas": {
+                "component": "path",
+                "d": "M 0 -30.17 L -0.21 -29.86 C -18.36 -1.62 -39 -6.72 -39 3.63 L -39 10.13 C -39 13.71 -36.09 16.63 -32.5 16.63 C -29.35 16.63 -26.73 14.39 -26.13 11.43 L -15.6 11.43 C -15.6 14.29 -13.26 16.63 -10.4 16.63 S -5.2 14.29 -5.2 11.43 L 5.2 11.43 C 5.2 14.29 7.54 16.63 10.4 16.63 S 15.6 14.29 15.6 11.43 L 26.13 11.43 C 26.73 14.39 29.35 16.63 32.5 16.63 C 36.09 16.63 39 13.71 39 10.13 L 39 3.63 C 39 -6.77 18.2 -1.57 0 -30.17 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#64748b"
+              },
+              "stripes": {
+                "component": "path",
+                "d": "M -0.13 -29.97 L -0.21 -29.86 C -2.26 -15.56 -18.69 -3.84 -26 1.03 L -26 11.43 C -26 14.29 -23.66 16.63 -20.8 16.63 S -15.6 14.29 -15.6 11.43 L -15.6 1.03 C -13.05 -1.52 -0.49 -16.63 -0.05 -29.47 C -0.08 -29.65 -0.1 -29.81 -0.13 -29.97 Z M 0.08 -28.92 C 0.83 -16.21 13.08 -1.49 15.6 1.03 L 15.6 11.43 C 15.6 14.29 17.94 16.63 20.8 16.63 S 26 14.29 26 11.43 L 26 1.03 C 18.85 -3.73 2.73 -15.07 0.08 -28.92 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#94a3b8"
+              },
+              "centre": {
+                "component": "path",
+                "d": "M -0.05 -29.47 C -0.21 -24.06 -1.01 -3.16 -5.2 1.03 L -5.2 11.43 C -5.2 14.29 -2.86 16.63 0 16.63 S 5.2 14.29 5.2 11.43 L 5.2 1.03 C 1.14 -3.03 0.26 -23 0.05 -29.03 C 0.03 -29.18 -0.03 -29.31 -0.05 -29.47 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#64748b"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Circus tent",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 78 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.panels.children.stripes.fill",
+      "description": "A fill of the panels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.panels.children.stripes.stroke",
+      "description": "A line colour of the panels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.panels.children.door.fill",
+      "description": "A fill of the panels part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.panels.children.door.stroke",
+      "description": "A line colour of the panels part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pole.fill",
+      "description": "A fill of the flag part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.flag.children.pole.stroke",
+      "description": "A line colour of the flag part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pennant.fill",
+      "description": "A fill of the flag part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.flag.children.pennant.stroke",
+      "description": "A line colour of the flag part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.scallops.fill",
+      "description": "A fill of the roof part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.roof.children.scallops.stroke",
+      "description": "A line colour of the roof part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.canvas.fill",
+      "description": "A fill of the roof part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.roof.children.canvas.stroke",
+      "description": "A line colour of the roof part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.stripes.fill",
+      "description": "A fill of the roof part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.roof.children.stripes.stroke",
+      "description": "A line colour of the roof part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.centre.fill",
+      "description": "A fill of the roof part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.roof.children.centre.stroke",
+      "description": "A line colour of the roof part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.panels.children.stripes.ownFill",
+      "description": "The own fill of the panels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.panels.children.stripes.ownStroke",
+      "description": "The own line colour of the panels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.panels.children.door.ownFill",
+      "description": "The own fill of the panels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.panels.children.door.ownStroke",
+      "description": "The own line colour of the panels part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pole.ownFill",
+      "description": "The own fill of the flag part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pole.ownStroke",
+      "description": "The own line colour of the flag part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pennant.ownFill",
+      "description": "The own fill of the flag part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.flag.children.pennant.ownStroke",
+      "description": "The own line colour of the flag part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.scallops.ownFill",
+      "description": "The own fill of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.scallops.ownStroke",
+      "description": "The own line colour of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.canvas.ownFill",
+      "description": "The own fill of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.canvas.ownStroke",
+      "description": "The own line colour of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.stripes.ownFill",
+      "description": "The own fill of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.stripes.ownStroke",
+      "description": "The own line colour of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.centre.ownFill",
+      "description": "The own fill of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.roof.children.centre.ownStroke",
+      "description": "The own line colour of the roof part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:1d4a925b34e43e6c5f67764938e88c93c8a134b904eee7434a4e04534672ed2a"
+  }
+}

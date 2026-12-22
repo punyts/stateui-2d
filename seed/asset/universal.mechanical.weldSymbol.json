@@ -1,0 +1,163 @@
+{
+  "@part": {
+    "id": "fd45a3d2-0add-55e3-b4ad-d52f2d0f6db1",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.mechanical",
+  "summary": "Mechanical weld symbol: mark a fillet weld on a drawing",
+  "purposes": [
+    "Mark a fillet weld on a drawing",
+    "draw a mechanism or machine assembly",
+    "sketch gears, springs, bearings and fasteners"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "w": [
+            -40,
+            16
+          ],
+          "e": [
+            40,
+            -12
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -40 16 L -20 -12 L 40 -12",
+            "fill": "transparent",
+            "stroke": "{diagram.note.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "head": {
+            "component": "polygon",
+            "points": [
+              [
+                -40,
+                16
+              ],
+              [
+                -33,
+                4
+              ],
+              [
+                -29,
+                9
+              ]
+            ],
+            "fill": "{diagram.note.stroke2}",
+            "stroke": "transparent",
+            "strokeWidth": 0
+          },
+          "fillet": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -12
+              ],
+              [
+                0,
+                -26
+              ],
+              [
+                14,
+                -12
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.note.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Weld symbol",
+        "x": 0,
+        "y": 36,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 48; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.fillet.stroke",
+      "description": "A line colour of the fillet part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:282e2e3e47cf6c62ed7412dfbf5c022976d237fdb20e2036dac15c60dbff4951"
+  }
+}

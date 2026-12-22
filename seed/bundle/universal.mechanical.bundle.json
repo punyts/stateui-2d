@@ -8,7 +8,7 @@
   "summary": "Mechanical parts shapes: draw a mechanism or machine assembly, sketch gears, springs, bearings and fasteners",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.mechanical.spurGear",
       "universal.mechanical.gearPair",
       "universal.mechanical.rack",
@@ -52,6 +52,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:8a11d3dd5b6e80f58abe5bf9bb239c39e91482a3ff7a28608c53dc7b707b7dd2"
+    "hash": "sha256:601363d5b6d0d336d11f4d8c530f75f062145bb777443b15f8b35df90888ae10"
   }
 }

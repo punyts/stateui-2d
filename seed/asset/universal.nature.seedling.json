@@ -1,0 +1,176 @@
+{
+  "@part": {
+    "id": "d9c9f976-86b7-548f-9fb4-decd0e386e9c",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.nature",
+  "summary": "Nature seedling: draw a young sprout for growth or a new start",
+  "purposes": [
+    "Draw a young sprout for growth or a new start",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            40,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -40,
+            0
+          ]
+        },
+        "children": {
+          "soil": {
+            "component": "path",
+            "d": "M -28.6 39.6 C -24.2 27.5 24.2 27.5 28.6 39.6 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#92400e",
+            "ownStroke": "#78350f"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M 10.8 -7.92 C 8.43 -6.34 6.29 -4.49 4.47 -2.6 C 4.18 -11.92 1.94 -24 -10.43 -29.92 C -12.87 -43.25 -41.43 -36.48 -38.87 -35.18 C -33.79 -32.6 -31.09 -26.07 -27.81 -22.62 C -21.96 -16.48 -15.47 -16.08 -12.25 -20.9 C -4.62 -15.95 -4.11 -6.53 -4.36 3.52 C -4.38 4.62 -4.4 5.65 -4.4 6.6 L -4.4 37.4 C -4.4 39.82 4.4 39.82 4.4 37.4 L 4.4 12.12 C 5.59 10.03 9.06 4.42 14.15 0.48 C 17.64 3.54 23.25 2.55 28.36 -2.82 C 31.64 -6.27 33.42 -12.8 38.5 -15.38 C 41.18 -16.74 10.34 -24.18 10.8 -7.92 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#4ade80",
+            "ownStroke": "#15803d"
+          },
+          "veins": {
+            "component": "path",
+            "d": "M -34.76 -34.32 Q -22 -30.8 -12.32 -25.08 M 34.76 -14.52 Q 22 -11 12.76 -3.52",
+            "fill": "transparent",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#15803d"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Seedling",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 80 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.soil.fill",
+      "description": "A fill of the soil part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.soil.stroke",
+      "description": "A line colour of the soil part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.veins.stroke",
+      "description": "A line colour of the veins part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.soil.ownFill",
+      "description": "The own fill of the soil part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.soil.ownStroke",
+      "description": "The own line colour of the soil part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.veins.ownStroke",
+      "description": "The own line colour of the veins part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:69fb6757c5ab60618fdf46d464945a11846991c0d5ad892159979f1202351173"
+  }
+}

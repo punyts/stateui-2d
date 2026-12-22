@@ -1,0 +1,200 @@
+{
+  "@part": {
+    "id": "8bb65ef1-1ba0-5df8-a8ff-b57395980de6",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.nature",
+  "summary": "Nature volcano: draw a volcano for an eruption or a hazard",
+  "purposes": [
+    "Draw a volcano for an eruption or a hazard",
+    "add weather or nature clip art to a slide",
+    "illustrate the sky, plants or landscape simply"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "smoke": {
+            "component": "path",
+            "d": "M -6 -22 C -18 -22 -20 -34 -10 -36 C -10 -46 6 -48 8 -38 C 18 -42 26 -32 18 -26 C 16 -20 4 -20 -6 -22 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#94a3b8",
+            "ownStroke": "#475569"
+          },
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -48,
+                40
+              ],
+              [
+                -12,
+                -14
+              ],
+              [
+                12,
+                -14
+              ],
+              [
+                48,
+                40
+              ]
+            ],
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#78716c",
+            "ownStroke": "#44403c"
+          },
+          "lava": {
+            "component": "path",
+            "d": "M -12 -14 L 12 -14 L 14 -11 C 14 -4 18 2 16 8 C 14 12 10 10 10 4 C 10 0 7 -4 4 -4 C 2 4 2 10 0 14 C -2 18 -6 16 -5 10 C -4 4 -5 -2 -8 -4 C -10 2 -14 4 -16 0 C -17 -4 -14 -8 -12 -14 Z",
+            "fill": "{diagram.event.fill3}",
+            "stroke": "{diagram.event.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f97316",
+            "ownStroke": "#c2410c"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Volcano",
+        "x": 0,
+        "y": 54,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.smoke.fill",
+      "description": "A fill of the smoke part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.smoke.stroke",
+      "description": "A line colour of the smoke part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.lava.fill",
+      "description": "A fill of the lava part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.lava.stroke",
+      "description": "A line colour of the lava part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.smoke.ownFill",
+      "description": "The own fill of the smoke part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.smoke.ownStroke",
+      "description": "The own line colour of the smoke part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lava.ownFill",
+      "description": "The own fill of the lava part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.lava.ownStroke",
+      "description": "The own line colour of the lava part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:3b59da0ba91c0454c8258544d906519a7d71ac6906ea3074df17cb9d22a1a0f1"
+  }
+}

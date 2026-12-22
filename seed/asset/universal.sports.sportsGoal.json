@@ -1,0 +1,247 @@
+{
+  "@part": {
+    "id": "13ed6f40-3404-5385-a094-2484aa5565c7",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.sports",
+  "summary": "Sports goal: draw a goal with a net for scoring",
+  "purposes": [
+    "Draw a goal with a net for scoring",
+    "add clip art of a sport or workout to a slide",
+    "illustrate fitness, training or a game"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -39
+          ],
+          "e": [
+            45,
+            0
+          ],
+          "s": [
+            0,
+            39
+          ],
+          "w": [
+            -45,
+            0
+          ]
+        },
+        "children": {
+          "net": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "left": {
+                "component": "path",
+                "d": "M 40.43 -4.19 C 40.82 -3.98 41.21 -3.9 41.6 -3.9 C 42.56 -3.9 43.47 -4.42 43.91 -5.33 C 44.56 -6.63 44.04 -8.19 42.77 -8.81 L 36.4 -12.01 L 36.4 -16.59 L 40.43 -14.59 C 40.82 -14.38 41.21 -14.3 41.6 -14.3 C 42.56 -14.3 43.47 -14.82 43.91 -15.73 C 44.56 -17.03 44.04 -18.59 42.77 -19.24 L 36.4 -22.41 L 36.4 -32.5 C 36.4 -33.93 35.23 -35.1 33.8 -35.1 S 31.2 -33.93 31.2 -32.5 L 31.2 -25.01 L 27.17 -27.01 C 26.34 -27.43 23.89 -27.3 23.4 -27.3 L 18.2 -27.3 L 18.2 -35.1 C 18.2 -36.53 17.03 -37.7 15.6 -37.7 S 13 -36.53 13 -35.1 L 13 -27.3 L 7.8 -27.3 L 7.8 -35.1 C 7.8 -36.53 6.63 -37.7 5.2 -37.7 S 2.6 -36.53 2.6 -35.1 L 2.6 -27.3 L -2.6 -27.3 L -2.6 -35.1 C -2.6 -36.53 -3.77 -37.7 -5.2 -37.7 S -7.8 -36.53 -7.8 -35.1 L -7.8 -27.3 L -13 -27.3 L -13 -35.02 C -13 -36.45 -14.17 -37.62 -15.6 -37.62 S -18.2 -36.45 -18.2 -35.02 L -18.2 -27.3 L -23.4 -27.3 C -23.89 -27.3 -26.34 -27.43 -27.17 -27.01 L -31.2 -25.01 L -31.2 -32.5 C -31.2 -33.93 -32.37 -35.1 -33.8 -35.1 S -36.4 -33.93 -36.4 -32.5 L -36.4 -22.41 L -42.77 -19.21 C -44.04 -18.59 -44.56 -17.03 -43.91 -15.73 C -43.47 -14.82 -42.56 -14.3 -41.6 -14.3 C -41.21 -14.3 -40.82 -14.38 -40.43 -14.56 L -36.4 -16.59 L -36.4 -12.01 L -42.77 -8.81 C -44.04 -8.19 -44.56 -6.63 -43.91 -5.33 C -43.47 -4.42 -42.56 -3.9 -41.6 -3.9 C -41.21 -3.9 -40.82 -3.98 -40.43 -4.19 L -36.4 -6.19 L -36.4 -1.61 L -42.77 1.59 C -44.04 2.21 -44.56 3.77 -43.91 5.07 C -43.47 5.98 -42.56 6.5 -41.6 6.5 C -41.21 6.5 -40.82 6.42 -40.43 6.21 L -36.4 4.21 L -36.4 8.79 L -42.77 11.99 C -44.04 12.61 -44.56 14.17 -43.91 15.47 C -43.47 16.38 -42.56 16.9 -41.6 16.9 C -41.21 16.9 -40.82 16.82 -40.43 16.61 L -36.4 14.61 L -36.4 19.19 L -42.77 22.39 C -44.04 23.01 -44.56 24.57 -43.91 25.87 C -43.47 26.78 -42.56 27.3 -41.6 27.3 C -41.21 27.3 -40.82 27.22 -40.43 27.01 L -36.4 25.01 L -36.4 27.3 C -36.4 28.73 -35.23 29.9 -33.8 29.9 S -31.2 28.73 -31.2 27.3 L -31.2 22.41 L -25.38 19.5 L -18.2 19.5 L -18.2 24.36 C -18.2 25.79 -17.03 26.96 -15.6 26.96 S -13 25.79 -13 24.36 L -13 19.5 L -7.8 19.5 L -7.8 24.7 C -7.8 26.13 -6.63 27.3 -5.2 27.3 S -2.6 26.13 -2.6 24.7 L -2.6 19.5 L 2.6 19.5 L 2.6 25.09 C 2.6 26.52 3.77 27.69 5.2 27.69 S 7.8 26.52 7.8 25.09 L 7.8 19.5 L 13 19.5 L 13 25.09 C 13 26.52 14.17 27.69 15.6 27.69 S 18.2 26.52 18.2 25.09 L 18.2 19.5 L 25.4 19.5 L 31.2 22.41 L 31.2 27.3 C 31.2 28.73 32.37 29.9 33.8 29.9 S 36.4 28.73 36.4 27.3 L 36.4 25.01 L 40.43 27.01 C 40.82 27.2 41.21 27.3 41.6 27.3 C 42.56 27.3 43.47 26.78 43.91 25.87 C 44.56 24.57 44.04 23.01 42.77 22.36 L 36.4 19.19 L 36.4 14.61 L 40.43 16.61 C 40.82 16.8 41.21 16.9 41.6 16.9 C 42.56 16.9 43.47 16.38 43.91 15.47 C 44.56 14.17 44.04 12.61 42.77 11.96 L 36.4 8.79 L 36.4 4.21 L 40.43 6.21 C 40.82 6.4 41.21 6.5 41.6 6.5 C 42.56 6.5 43.47 5.98 43.91 5.07 C 44.56 3.77 44.04 2.21 42.77 1.56 L 36.4 -1.61 L 36.4 -6.19 L 40.43 -4.19 Z M -18.2 14.3 L -23.4 14.3 C -23.89 14.3 -26.34 14.17 -27.17 14.59 L -31.2 16.59 L -31.2 12.01 L -25.38 9.1 L -18.2 9.1 L -18.2 14.3 Z M -18.2 3.9 L -23.4 3.9 C -23.89 3.9 -26.34 3.77 -27.17 4.19 L -31.2 6.19 L -31.2 1.61 L -25.38 -1.3 L -18.2 -1.3 L -18.2 3.9 Z M -18.2 -6.5 L -23.4 -6.5 C -23.89 -6.5 -26.34 -6.63 -27.17 -6.21 L -31.2 -4.21 L -31.2 -8.79 L -25.38 -11.7 L -18.2 -11.7 L -18.2 -6.5 Z M -18.2 -16.9 L -23.4 -16.9 C -23.89 -16.9 -26.34 -17.03 -27.17 -16.61 L -31.2 -14.61 L -31.2 -19.19 L -25.38 -22.1 L -18.2 -22.1 L -18.2 -16.9 Z M -7.8 14.3 L -13 14.3 L -13 9.1 L -7.8 9.1 L -7.8 14.3 Z M -7.8 3.9 L -13 3.9 L -13 -1.3 L -7.8 -1.3 L -7.8 3.9 Z M -7.8 -6.5 L -13 -6.5 L -13 -11.7 L -7.8 -11.7 L -7.8 -6.5 Z M -7.8 -16.9 L -13 -16.9 L -13 -22.1 L -7.8 -22.1 L -7.8 -16.9 Z M 2.6 14.3 L -2.6 14.3 L -2.6 9.1 L 2.6 9.1 L 2.6 14.3 Z M 2.6 3.9 L -2.6 3.9 L -2.6 -1.3 L 2.6 -1.3 L 2.6 3.9 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
+              },
+              "right": {
+                "component": "path",
+                "d": "M 2.6 -6.5 L -2.6 -6.5 L -2.6 -11.7 L 2.6 -11.7 L 2.6 -6.5 Z M 2.6 -16.9 L -2.6 -16.9 L -2.6 -22.1 L 2.6 -22.1 L 2.6 -16.9 Z M 13 14.3 L 7.8 14.3 L 7.8 9.1 L 13 9.1 L 13 14.3 Z M 13 3.9 L 7.8 3.9 L 7.8 -1.3 L 13 -1.3 L 13 3.9 Z M 13 -6.5 L 7.8 -6.5 L 7.8 -11.7 L 13 -11.7 L 13 -6.5 Z M 13 -16.9 L 7.8 -16.9 L 7.8 -22.1 L 13 -22.1 L 13 -16.9 Z M 31.2 16.59 L 27.17 14.59 C 26.34 14.17 23.89 14.3 23.4 14.3 L 18.2 14.3 L 18.2 9.1 L 25.4 9.1 L 31.2 12.01 L 31.2 16.59 Z M 31.2 6.19 L 27.17 4.19 C 26.34 3.77 23.89 3.9 23.4 3.9 L 18.2 3.9 L 18.2 -1.3 L 25.38 -1.3 L 31.2 1.61 L 31.2 6.19 Z M 31.2 -4.21 L 27.17 -6.21 C 26.34 -6.63 23.89 -6.5 23.4 -6.5 L 18.2 -6.5 L 18.2 -11.7 L 25.38 -11.7 L 31.2 -8.79 L 31.2 -4.21 Z M 31.2 -14.61 L 27.17 -16.61 C 26.34 -17.03 23.89 -16.9 23.4 -16.9 L 18.2 -16.9 L 18.2 -22.1 L 25.38 -22.1 L 31.2 -19.19 L 31.2 -14.61 Z",
+                "fill": "{diagram.fixture.fill3}",
+                "stroke": "{diagram.fixture.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#e2e8f0",
+                "ownStroke": "#94a3b8"
+              }
+            }
+          },
+          "posts": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "base": {
+                "component": "path",
+                "d": "M -41.6 37.7 C -42.09 37.7 -42.59 37.57 -43.03 37.26 C -44.23 36.48 -44.56 34.84 -43.76 33.67 C -39.96 27.95 -33.93 24.7 -27.17 24.7 L -26.88 24.7 L 26.91 24.7 C 33.7 24.54 39.91 27.87 43.76 33.64 C 44.56 34.84 44.23 36.45 43.03 37.26 C 41.83 38.06 40.22 37.73 39.44 36.53 C 36.53 32.19 32.19 29.74 26.94 29.9 L -26.91 29.9 C -32.08 29.87 -36.53 32.19 -39.44 36.56 C -39.94 37.28 -40.77 37.7 -41.6 37.7 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#64748b",
+                "ownStroke": "#334155"
+              },
+              "posts": {
+                "component": "path",
+                "d": "M 26 27.3 C 24.57 27.3 23.4 26.13 23.4 24.7 L 23.4 -34.27 C 23.4 -35.7 24.57 -36.87 26 -36.87 S 28.6 -35.7 28.6 -34.27 L 28.6 24.7 C 28.6 26.13 27.43 27.3 26 27.3 Z M -26 26.96 C -27.43 26.96 -28.6 25.79 -28.6 24.36 L -28.6 -35.02 C -28.6 -36.45 -27.43 -37.62 -26 -37.62 S -23.4 -36.45 -23.4 -35.02 L -23.4 24.36 C -23.4 25.79 -24.57 26.96 -26 26.96 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#64748b",
+                "ownStroke": "#334155"
+              }
+            }
+          },
+          "outline": {
+            "component": "path",
+            "d": "M 41.6 38.35 C 39.81 38.35 38.35 36.89 38.35 35.1 L 38.35 -19.5 C 38.35 -26.31 32.81 -31.85 26 -31.85 L -26 -31.85 C -32.81 -31.85 -38.35 -26.31 -38.35 -19.5 L -38.35 35.1 C -38.35 36.89 -39.81 38.35 -41.6 38.35 S -44.85 36.89 -44.85 35.1 L -44.85 -19.5 C -44.85 -29.9 -36.4 -38.35 -26 -38.35 L 26 -38.35 C 36.4 -38.35 44.85 -29.9 44.85 -19.5 L 44.85 35.1 C 44.85 36.89 43.39 38.35 41.6 38.35 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#7f1d1d"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Goal",
+        "x": 0,
+        "y": 51,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 90 × 78; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.net.children.left.fill",
+      "description": "A fill of the net part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.net.children.left.stroke",
+      "description": "A line colour of the net part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.net.children.right.fill",
+      "description": "A fill of the net part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.net.children.right.stroke",
+      "description": "A line colour of the net part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.posts.children.base.fill",
+      "description": "A fill of the posts part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.posts.children.base.stroke",
+      "description": "A line colour of the posts part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.posts.children.posts.fill",
+      "description": "A fill of the posts part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.posts.children.posts.stroke",
+      "description": "A line colour of the posts part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.net.children.left.ownFill",
+      "description": "The own fill of the net part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.net.children.left.ownStroke",
+      "description": "The own line colour of the net part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.net.children.right.ownFill",
+      "description": "The own fill of the net part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.net.children.right.ownStroke",
+      "description": "The own line colour of the net part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.posts.children.base.ownFill",
+      "description": "The own fill of the posts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.posts.children.base.ownStroke",
+      "description": "The own line colour of the posts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.posts.children.posts.ownFill",
+      "description": "The own fill of the posts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.posts.children.posts.ownStroke",
+      "description": "The own line colour of the posts part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "2.0.0",
+    "hash": "sha256:540fda6b4bfa977b1b5462499f6ab820f4b689e89a214e06d6ea6d5d3ed63dd6"
+  }
+}

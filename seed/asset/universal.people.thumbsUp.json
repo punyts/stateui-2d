@@ -1,0 +1,149 @@
+{
+  "@part": {
+    "id": "b330bd8b-e1b1-5d52-b966-837ef2915306",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.people",
+  "summary": "People thumbs up: draw a thumbs up for approval or a good job",
+  "purposes": [
+    "Draw a thumbs up for approval or a good job",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 33.91 -0.17 c 0 -1.01 -0.24 -1.95 -0.64 -2.81 -2.68 -8.65 -15.24 -8.02 -33.1 -8.44 -2.99 -0.07 -1.28 -3.6 -0.23 -11.34 0.68 -5.03 -2.56 -12.76 -8.02 -12.76 -9 0 -0.34 7.1 -8.3 24.64 -4.25 9.38 -13.75 4.12 -13.75 13.54 v 21.44 c 0 3.67 0.36 7.19 5.52 7.77 C -19.61 32.44 -20.73 36 -13.52 36 h 36.09 c 3.68 0 6.67 -2.99 6.67 -6.67 0 -1.52 -0.53 -2.91 -1.4 -4.04 2.04 -1.14 3.44 -3.3 3.44 -5.8 0 -1.52 -0.53 -2.91 -1.39 -4.03 2.05 -1.14 3.45 -3.3 3.45 -5.8 0 -1.82 -0.74 -3.47 -1.92 -4.67 1.51 -1.22 2.5 -3.07 2.5 -5.16 z",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f5c9a0",
+            "ownStroke": "#b9805a"
+          },
+          "folds": {
+            "component": "path",
+            "d": "M 10.04 6.5 h 17.21 c 2.34 0 4.54 -1.25 5.73 -3.27 0.49 -0.83 0.22 -1.9 -0.61 -2.4 -0.83 -0.49 -1.9 -0.22 -2.4 0.61 -0.57 0.96 -1.61 1.55 -2.72 1.55 h -17.62 c -1.75 0 -3.17 -1.42 -3.17 -3.17 s 1.42 -3.17 3.17 -3.17 H 21.4 c 0.97 0 1.75 -0.78 1.75 -1.75 s -0.78 -1.75 -1.75 -1.75 h -11.78 c -3.68 0 -6.67 2.99 -6.67 6.67 0 2.05 0.95 3.86 2.41 5.09 -1.23 1.21 -2 2.89 -2 4.75 0 2.06 0.96 3.88 2.42 5.1 -1.22 1.21 -1.98 2.88 -1.98 4.73 0 2.24 1.12 4.22 2.82 5.43 -1.05 1.18 -1.7 2.71 -1.7 4.41 0 3.68 2.99 6.67 6.67 6.67 h 10.97 c 2.34 0 4.54 -1.25 5.73 -3.26 0.49 -0.83 0.22 -1.9 -0.61 -2.4 -0.83 -0.49 -1.91 -0.22 -2.4 0.61 -0.57 0.96 -1.62 1.55 -2.73 1.55 h -10.97 c -1.75 0 -3.17 -1.42 -3.17 -3.17 s 1.42 -3.17 3.17 -3.17 h 13.01 c 2.34 0 4.54 -1.25 5.73 -3.27 0.49 -0.83 0.22 -1.91 -0.61 -2.4 -0.84 -0.5 -1.91 -0.22 -2.4 0.61 -0.58 0.97 -1.6 1.55 -2.73 1.55 h -14.13 c -1.75 0 -3.17 -1.42 -3.17 -3.17 s 1.42 -3.17 3.17 -3.17 h 16.18 c 2.34 0 4.54 -1.25 5.73 -3.26 0.49 -0.83 0.22 -1.9 -0.61 -2.4 -0.83 -0.49 -1.91 -0.22 -2.4 0.61 -0.58 0.97 -1.6 1.55 -2.73 1.55 H 10.04 c -1.75 0 -3.17 -1.42 -3.17 -3.17 s 1.42 -3.17 3.17 -3.17 z",
+            "fill": "{diagram.actor.stroke3}",
+            "stroke": "transparent",
+            "strokeWidth": 0,
+            "ownFill": "#d99a6c"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Thumbs up",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.folds.fill",
+      "description": "A fill of the folds part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.folds.ownFill",
+      "description": "The own fill of the folds part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "4.0.0",
+    "hash": "sha256:0259afd6e9bcdb45bd02f6af239b0d968b4ef5a1c3c197de6d1b4edc9bb0b9a2"
+  }
+}

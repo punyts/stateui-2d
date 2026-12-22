@@ -8,7 +8,7 @@
   "summary": "Sports and fitness shapes: add clip art of a sport or workout to a slide, illustrate fitness, training or a game",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.sports.runner",
       "universal.sports.dumbbell",
       "universal.sports.racingBike",
@@ -31,6 +31,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:47fa0aa366ca54fa6d036379e60ee8f81dcaa33654e37d7dd3bda497314a046c"
+    "hash": "sha256:c884f7cd553e417b8ae9fa2ef5aff3aaa4cf2c20282de8d7b8deb345d9a17552"
   }
 }

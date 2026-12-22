@@ -8,7 +8,7 @@
   "summary": "Maps and geography shapes: illustrate a place, a route or a journey, draw maps, globes and location markers",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.maps.globe",
       "universal.maps.foldedMap",
       "universal.maps.compassRose",
@@ -31,6 +31,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:8f68c6017c404bb812959a1dd2081f24bc95ac36bd40aeb3cab22b6f5af59d30"
+    "hash": "sha256:3b6b5396807b67cccdf99c225d8b5d9e452b20c33a21cdf990f350d003affb55"
   }
 }

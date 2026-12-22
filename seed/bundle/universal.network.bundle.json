@@ -8,7 +8,7 @@
   "summary": "IT and network shapes: draw a network or IT infrastructure diagram, map servers, cloud services and devices",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.network.server",
       "universal.network.rack",
       "universal.network.desktop",
@@ -53,6 +53,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:4b5e0762418f280d7f0603f6c316eaf66c427fbfb8a6558a36befdb17e2e4496"
+    "hash": "sha256:3b1724b8f71bd2ccbd66366358d701d0e016104e678a8e5ced807a8e6c6bf684"
   }
 }

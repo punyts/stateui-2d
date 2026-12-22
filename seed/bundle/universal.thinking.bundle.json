@@ -8,7 +8,7 @@
   "summary": "Thinking and planning shapes: run a brainstorm or workshop on a whiteboard, plan a strategy, journey or roadmap",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.thinking.stickyNote",
       "universal.thinking.stickyNoteBlue",
       "universal.thinking.stickyNoteGreen",
@@ -49,6 +49,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:236af7cd9da6e870fb6017d48d60fbfddc249c3a64d8603fd6cc45c7727035df"
+    "hash": "sha256:63cda54ea50f4b3f590672789c02a02c7995e696f73cb65cdd388f7dd988937a"
   }
 }

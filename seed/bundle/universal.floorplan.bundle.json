@@ -8,7 +8,7 @@
   "summary": "Floor plan shapes: draw a floor plan of a home or office, plan furniture and rooms from above",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.floorplan.wall",
       "universal.floorplan.partition",
       "universal.floorplan.door",
@@ -50,6 +50,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:c41ffc945cfc0959bdfeb2a101b50254b9961d3cb7377faa766153d266a2843d"
+    "hash": "sha256:892ee9b6d383cab8e10ade9fa01dda3bda48a8eca5ce77e44f1329cd927bbc4e"
   }
 }

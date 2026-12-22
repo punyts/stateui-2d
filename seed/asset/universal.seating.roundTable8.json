@@ -1,0 +1,364 @@
+{
+  "@part": {
+    "id": "1a511dff-d9a7-55c5-b0f5-937adc33b8cc",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.seating",
+  "summary": "Seating round table for 8: show a round table of eight guests",
+  "purposes": [
+    "Show a round table of eight guests",
+    "draw a seating plan for an event or wedding",
+    "lay out a venue, hall or exhibition"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -72
+          ],
+          "e": [
+            72,
+            0
+          ],
+          "s": [
+            0,
+            72
+          ],
+          "w": [
+            -72,
+            0
+          ]
+        },
+        "children": {
+          "seata": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": -64,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatb": {
+            "component": "drawGroup",
+            "x": 45.25,
+            "y": -45.25,
+            "rotate": 45,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatc": {
+            "component": "drawGroup",
+            "x": 64,
+            "y": 0,
+            "rotate": 90,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatd": {
+            "component": "drawGroup",
+            "x": 45.25,
+            "y": 45.25,
+            "rotate": 135,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seate": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 64,
+            "rotate": 180,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatf": {
+            "component": "drawGroup",
+            "x": -45.25,
+            "y": 45.25,
+            "rotate": 225,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatg": {
+            "component": "drawGroup",
+            "x": -64,
+            "y": 0,
+            "rotate": 270,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seath": {
+            "component": "drawGroup",
+            "x": -45.25,
+            "y": -45.25,
+            "rotate": 315,
+            "origin": [
+              0,
+              0
+            ],
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 50,
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "8",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 144 × 144; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.seata.children.chair.fill",
+      "description": "A fill of the seata part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seata.children.chair.stroke",
+      "description": "A line colour of the seata part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatb.children.chair.fill",
+      "description": "A fill of the seatb part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatb.children.chair.stroke",
+      "description": "A line colour of the seatb part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatc.children.chair.fill",
+      "description": "A fill of the seatc part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatc.children.chair.stroke",
+      "description": "A line colour of the seatc part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatd.children.chair.fill",
+      "description": "A fill of the seatd part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatd.children.chair.stroke",
+      "description": "A line colour of the seatd part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seate.children.chair.fill",
+      "description": "A fill of the seate part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seate.children.chair.stroke",
+      "description": "A line colour of the seate part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatf.children.chair.fill",
+      "description": "A fill of the seatf part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatf.children.chair.stroke",
+      "description": "A line colour of the seatf part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatg.children.chair.fill",
+      "description": "A fill of the seatg part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatg.children.chair.stroke",
+      "description": "A line colour of the seatg part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seath.children.chair.fill",
+      "description": "A fill of the seath part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seath.children.chair.stroke",
+      "description": "A line colour of the seath part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.4.0",
+    "hash": "sha256:3d3b52e108eae04367313cfc503634c236109be9b64bc07bbfea5feb1032f552"
+  }
+}

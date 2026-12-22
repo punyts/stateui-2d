@@ -1,0 +1,133 @@
+{
+  "@part": {
+    "id": "39aa4297-8f69-531b-8b92-555b84018c9b",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.people",
+  "summary": "People pointing hand: draw a hand pointing the way or at a detail",
+  "purposes": [
+    "Draw a hand pointing the way or at a detail",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -28
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            28
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -4.29 26 s 4.79 -0.42 6.14 -3.58 c 1.39 -3.28 -1.24 -4.62 -1.24 -4.62 s 3.83 0.12 5.24 -3.88 c 1.34 -3.77 -1.92 -5.5 -1.92 -5.5 s 3.74 -0.61 4.83 -4.58 C 9.68 0.49 6.43 -2 6.43 -2 h 24.42 c 1.92 0 5.15 -1.08 5.15 -5.09 0 -4 -3.32 -4.91 -5.15 -4.91 h -41 c -2 0 -2 -2 0 -2 h 5.33 c 7.58 0 12.29 -4.08 13.58 -5.5 1.3 -1.43 1.96 -3.33 1.47 -5.64 -0.83 -3.91 -3.84 -3.06 -6.39 -1.95 -6.16 2.67 -14.93 4.51 -19.08 5.07 C -26.95 -20.44 -35.99 -10.41 -36 1.74 -36.01 14.99 -25.4 25.99 -12.15 26 h 7.86 z",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#c68642",
+            "ownStroke": "#87562a"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Pointing hand",
+        "x": 0,
+        "y": 40,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 56; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "5.0.0",
+    "hash": "sha256:d57e48ea54dcd037aefb66ad5501f927eccfd8b488f209b6ed3218387f6054f6"
+  }
+}

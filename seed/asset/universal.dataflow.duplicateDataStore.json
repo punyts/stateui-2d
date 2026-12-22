@@ -1,0 +1,182 @@
+{
+  "@part": {
+    "id": "816ba3e1-8d5e-556b-9530-e6ca8af27526",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.dataflow",
+  "summary": "Data flow data store: a Gane–Sarson store with a second bar: it appears again elsewhere",
+  "purposes": [
+    "Show a data store drawn more than once (SSADM)",
+    "draw a data flow diagram of a system",
+    "show where data comes from and where it goes"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -20
+          ],
+          "s": [
+            0,
+            20
+          ],
+          "w": [
+            -70,
+            0
+          ],
+          "e": [
+            70,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polyline",
+            "points": [
+              [
+                70,
+                -20
+              ],
+              [
+                -70,
+                -20
+              ],
+              [
+                -70,
+                20
+              ],
+              [
+                70,
+                20
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.data.stroke}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "id": {
+            "component": "line",
+            "points": [
+              [
+                -48,
+                -20
+              ],
+              [
+                -48,
+                20
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.data.stroke2}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "again": {
+            "component": "line",
+            "points": [
+              [
+                -62,
+                -20
+              ],
+              [
+                -62,
+                20
+              ]
+            ],
+            "fill": "transparent",
+            "stroke": "{diagram.data.stroke2}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Data store",
+        "x": 10,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 9,
+        "fill": "{diagram.data.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 140 × 40; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.id.stroke",
+      "description": "A line colour of the id part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.again.stroke",
+      "description": "A line colour of the again part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:6c98ee7cc36b9f3348d01c8d63bcc2c9cb796fbfa97daac3c43130cb5baaea1d"
+  }
+}

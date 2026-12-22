@@ -1,0 +1,382 @@
+{
+  "@part": {
+    "id": "63ebd635-1886-5176-a389-c0c29fcd6935",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.maps",
+  "summary": "Maps compass rose: show directions or which way north is",
+  "purposes": [
+    "Show directions or which way north is",
+    "illustrate a place, a route or a journey",
+    "draw maps, globes and location markers"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -42
+          ],
+          "e": [
+            42,
+            0
+          ],
+          "s": [
+            0,
+            42
+          ],
+          "w": [
+            -42,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 28,
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#fef3c7",
+            "ownStroke": "#b45309"
+          },
+          "minor": {
+            "component": "polygon",
+            "points": [
+              [
+                10.6,
+                -10.6
+              ],
+              [
+                4.2,
+                0
+              ],
+              [
+                10.6,
+                10.6
+              ],
+              [
+                0,
+                4.2
+              ],
+              [
+                -10.6,
+                10.6
+              ],
+              [
+                -4.2,
+                0
+              ],
+              [
+                -10.6,
+                -10.6
+              ],
+              [
+                0,
+                -4.2
+              ]
+            ],
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#fbbf24",
+            "ownStroke": "#b45309"
+          },
+          "star": {
+            "component": "polygon",
+            "points": [
+              [
+                0,
+                -25
+              ],
+              [
+                5,
+                -5
+              ],
+              [
+                25,
+                0
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                0,
+                25
+              ],
+              [
+                -5,
+                5
+              ],
+              [
+                -25,
+                0
+              ],
+              [
+                -5,
+                -5
+              ]
+            ],
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f59e0b",
+            "ownStroke": "#92400e"
+          },
+          "north": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "point": {
+                "component": "polygon",
+                "points": [
+                  [
+                    0,
+                    -25
+                  ],
+                  [
+                    5,
+                    -5
+                  ],
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    -5,
+                    -5
+                  ]
+                ],
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#dc2626"
+              },
+              "letters": {
+                "component": "drawGroup",
+                "x": 0,
+                "y": 0,
+                "children": {
+                  "n": {
+                    "component": "drawText",
+                    "_text": "N",
+                    "x": 0,
+                    "y": -36,
+                    "anchor": "middle",
+                    "baseline": "middle",
+                    "font": "{font.family.sans}",
+                    "fontSize": 10,
+                    "weight": 600,
+                    "fill": "{diagram.event.text}",
+                    "ownFill": "#92400e"
+                  },
+                  "e": {
+                    "component": "drawText",
+                    "_text": "E",
+                    "x": 36,
+                    "y": 0,
+                    "anchor": "middle",
+                    "baseline": "middle",
+                    "font": "{font.family.sans}",
+                    "fontSize": 10,
+                    "weight": 600,
+                    "fill": "{diagram.event.text}",
+                    "ownFill": "#92400e"
+                  },
+                  "s": {
+                    "component": "drawText",
+                    "_text": "S",
+                    "x": 0,
+                    "y": 36,
+                    "anchor": "middle",
+                    "baseline": "middle",
+                    "font": "{font.family.sans}",
+                    "fontSize": 10,
+                    "weight": 600,
+                    "fill": "{diagram.event.text}",
+                    "ownFill": "#92400e"
+                  },
+                  "w": {
+                    "component": "drawText",
+                    "_text": "W",
+                    "x": -36,
+                    "y": 0,
+                    "anchor": "middle",
+                    "baseline": "middle",
+                    "font": "{font.family.sans}",
+                    "fontSize": 10,
+                    "weight": 600,
+                    "fill": "{diagram.event.text}",
+                    "ownFill": "#92400e"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Compass rose",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 84 × 84; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.minor.fill",
+      "description": "A fill of the minor part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.minor.stroke",
+      "description": "A line colour of the minor part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.star.fill",
+      "description": "A fill of the star part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.star.stroke",
+      "description": "A line colour of the star part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.point.fill",
+      "description": "A fill of the north part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.n.fill",
+      "description": "A fill of the north part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.e.fill",
+      "description": "A fill of the north part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.s.fill",
+      "description": "A fill of the north part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.w.fill",
+      "description": "A fill of the north part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.minor.ownFill",
+      "description": "The own fill of the minor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.minor.ownStroke",
+      "description": "The own line colour of the minor part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.star.ownFill",
+      "description": "The own fill of the star part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.star.ownStroke",
+      "description": "The own line colour of the star part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.point.ownFill",
+      "description": "The own fill of the north part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.n.ownFill",
+      "description": "The own fill of the north part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.e.ownFill",
+      "description": "The own fill of the north part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.s.ownFill",
+      "description": "The own fill of the north part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.north.children.letters.children.w.ownFill",
+      "description": "The own fill of the north part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:bfdc621cacb4c06a06e6a7637db4c7f47200b948d173bc78f34f008fe39870bd"
+  }
+}

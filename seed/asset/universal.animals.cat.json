@@ -1,0 +1,156 @@
+{
+  "@part": {
+    "id": "c4d1f6ea-43f1-5a6f-a72f-3c8d82a96a96",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.animals",
+  "summary": "Animals cat: show a cat for pets or a home",
+  "purposes": [
+    "Show a cat for pets or a home",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -35
+          ],
+          "e": [
+            30,
+            0
+          ],
+          "s": [
+            0,
+            35
+          ],
+          "w": [
+            -30,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M 0.18 -33.88 L 8.14 -28.13 L 13.57 -28.13 L 21.57 -33.88 C 22.77 -34.75 24.47 -33.92 24.47 -32.5 L 24.47 -15.02 C 24.47 -11.25 21.62 -8.86 19.04 -6.79 L 19.04 13.78 L 23.37 26.38 L 27.23 28.22 C 28.89 29 29.9 30.61 29.9 32.41 C 29.9 33.69 28.8 34.75 27.46 34.75 L -17.66 34.75 C -24.33 34.75 -29.9 29.51 -29.9 22.75 C -29.9 11.38 -27.46 2.97 -25.81 -2.69 C -25.07 -5.59 -24.24 -7.75 -23.69 -9.22 C -23.37 -10.01 -23.09 -10.79 -22.68 -11.52 C -20.24 -16.03 -13.2 -12.63 -15.36 -8.07 C -15.64 -7.48 -15.87 -6.88 -16.1 -6.37 C -16.56 -5.18 -17.25 -3.29 -17.99 -0.71 C -19.32 4.12 -20.84 11.29 -21.44 20.95 C -19.41 10.19 -8.28 -0.67 0.78 -8.4 C -1.15 -10.14 -2.71 -12.17 -2.71 -15.02 L -2.71 -32.5 C -2.71 -33.92 -1.01 -34.75 0.18 -33.88 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f97316",
+            "ownStroke": "#c2410c"
+          },
+          "face": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "eye": {
+                "component": "path",
+                "d": "M 14.95 -20.45 A 2.07 2.07 0 1 0 19.09 -20.45 A 2.07 2.07 0 1 0 14.95 -20.45 Z",
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#1f2937"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Cat",
+        "x": 0,
+        "y": 47,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 70; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.face.children.eye.fill",
+      "description": "A fill of the face part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.children.eye.ownFill",
+      "description": "The own fill of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "2.0.0",
+    "hash": "sha256:824ffcd4758fece3d64b91d92409a06480e6a4a83b002aa86bd9d6fc7375b16f"
+  }
+}

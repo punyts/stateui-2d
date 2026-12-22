@@ -1,0 +1,168 @@
+{
+  "@part": {
+    "id": "255db2b4-02f9-5b04-a744-fbe3f9b389d3",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.thinking",
+  "summary": "Planning idea: a pink sticky note",
+  "purposes": [
+    "Put a problem on a pink sticky note",
+    "run a brainstorm or workshop on a whiteboard",
+    "plan a strategy, journey or roadmap"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -80
+          ],
+          "e": [
+            80,
+            0
+          ],
+          "s": [
+            0,
+            80
+          ],
+          "w": [
+            -80,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -80,
+                -80
+              ],
+              [
+                80,
+                -80
+              ],
+              [
+                80,
+                64
+              ],
+              [
+                64,
+                80
+              ],
+              [
+                -80,
+                80
+              ]
+            ],
+            "fill": "{color.danger.soft}",
+            "stroke": "{color.danger.base}",
+            "strokeWidth": 1
+          },
+          "fold": {
+            "component": "polygon",
+            "points": [
+              [
+                80,
+                64
+              ],
+              [
+                64,
+                64
+              ],
+              [
+                64,
+                80
+              ]
+            ],
+            "fill": "{color.danger.base}",
+            "stroke": "{color.danger.base}",
+            "strokeWidth": 1
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Idea",
+        "x": 0,
+        "y": 0,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 13,
+        "fill": "{diagram.note.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 160 × 160; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.fold.fill",
+      "description": "A fill of the fold part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.fold.stroke",
+      "description": "A line colour of the fold part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.1.0",
+    "hash": "sha256:d69c636a00f3dad24b353b9aa9a3d31ea6a107175ef58797a454a0ca97158920"
+  }
+}

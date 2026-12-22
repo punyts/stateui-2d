@@ -1,0 +1,183 @@
+{
+  "@part": {
+    "id": "8674469e-b2cb-5ac0-a81d-0fa5864d7288",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.business",
+  "summary": "Business calculator: show a calculator for sums, costs or accounting",
+  "purposes": [
+    "Show a calculator for sums, costs or accounting",
+    "illustrate money, payments or a business deal",
+    "draw finance clip art for a slide or report"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            29,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -29,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -21.6 -36 C -25.2 -36 -28.8 -32.4 -28.8 -28.8 L -28.8 28.8 C -28.8 32.4 -25.2 36 -21.6 36 L 21.6 36 C 25.2 36 28.8 32.4 28.8 28.8 L 28.8 -28.8 C 28.8 -32.4 25.2 -36 21.6 -36 Z",
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#475569",
+            "ownStroke": "#1e293b"
+          },
+          "screen": {
+            "component": "path",
+            "d": "M -19.2 -28.8 L 19.2 -28.8 C 20.4 -28.8 21.6 -27.6 21.6 -26.4 L 21.6 -16.8 C 21.6 -15.6 20.4 -14.4 19.2 -14.4 L -19.2 -14.4 C -20.78 -14.4 -21.6 -15.6 -21.6 -16.8 L -21.6 -26.4 C -21.6 -27.6 -20.4 -28.8 -19.2 -28.8 Z",
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#bbf7d0",
+            "ownStroke": "#166534"
+          },
+          "keys": {
+            "component": "path",
+            "d": "M -10.8 -4.8 L -10.8 -1.2 C -10.8 2.4 -21.6 2.4 -21.6 -1.2 L -21.6 -4.8 C -21.6 -8.4 -10.8 -8.4 -10.8 -4.8 Z M 5.42 -4.8 L 5.42 -1.2 C 5.42 2.4 -5.38 2.4 -5.38 -1.2 L -5.38 -4.8 C -5.38 -8.4 5.42 -8.4 5.42 -4.8 Z M 21.65 -4.8 L 21.65 -1.2 C 21.65 2.4 10.85 2.4 10.85 -1.2 L 10.85 -4.8 C 10.85 -8.4 21.65 -8.4 21.65 -4.8 Z M -10.75 9.6 L -10.75 13.2 C -10.75 16.8 -21.55 16.8 -21.55 13.2 L -21.55 9.6 C -21.55 6 -10.75 6 -10.75 9.6 Z M 5.47 9.6 L 5.47 13.2 C 5.47 16.8 -5.33 16.8 -5.33 13.2 L -5.33 9.6 C -5.33 6 5.47 6 5.47 9.6 Z M 21.7 9.6 L 21.7 27.6 C 21.7 31.2 10.9 31.2 10.9 27.6 L 10.9 9.6 C 10.9 6 21.7 6 21.7 9.6 Z M -10.7 24 L -10.7 27.6 C -10.7 31.2 -21.5 31.2 -21.5 27.6 L -21.5 24 C -21.5 20.4 -10.7 20.4 -10.7 24 Z M 5.52 24 L 5.52 27.6 C 5.52 31.2 -5.28 31.2 -5.28 27.6 L -5.28 24 C -5.28 20.4 5.52 20.4 5.52 24 Z",
+            "fill": "{diagram.system.fill3}",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f1f5f9",
+            "ownStroke": "#94a3b8"
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Calculator",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 58 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.screen.fill",
+      "description": "A fill of the screen part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.screen.stroke",
+      "description": "A line colour of the screen part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.fill",
+      "description": "A fill of the keys part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.keys.stroke",
+      "description": "A line colour of the keys part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.screen.ownFill",
+      "description": "The own fill of the screen part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.screen.ownStroke",
+      "description": "The own line colour of the screen part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.ownFill",
+      "description": "The own fill of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.keys.ownStroke",
+      "description": "The own line colour of the keys part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:ff5cc19f16ccc07033a8f86294c586d4ee49b4031fb3c8e73f6f88dbff145cd2"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "@part": {
+    "id": "d23d27cb-48fb-5687-b0d3-ab81b2f6bb57",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.animals",
+  "summary": "Animals duck: show a duck for a pond, a farm or bath time",
+  "purposes": [
+    "Show a duck for a pond, a farm or bath time",
+    "illustrate a pet, a farm animal or wildlife",
+    "add a friendly animal picture to a page"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -34
+          ],
+          "e": [
+            44,
+            0
+          ],
+          "s": [
+            0,
+            34
+          ],
+          "w": [
+            -44,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -43.5 -24.77 L -43.5 -5.51 C -43.04 -0.35 -38.34 9.28 -26.1 13.05 L -26.1 33.35 L -7.25 33.35 C -7.37 32.89 -7.48 32.42 -7.6 31.96 C -8.24 29.35 -10.56 27.55 -13.22 27.55 C -15.6 27.55 -17.92 27.55 -20.3 27.55 L -20.3 13.05 C -19.14 13.22 -18.62 14.33 -17.4 14.5 L -17.4 24.65 L 1.45 24.65 C 1.45 24.65 1.45 24.65 1.45 24.65 C 1.45 21.46 -1.16 18.85 -4.35 18.85 C -6.79 18.85 -9.16 18.85 -11.6 18.85 L -11.6 14.5 C 2.61 13.69 8.18 7.25 12.12 -3.36 L 0.35 -15.14 L -29 -15.14 L -43.5 -24.77 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#fde047",
+            "ownStroke": "#a16207"
+          },
+          "head": {
+            "component": "path",
+            "d": "M 22.45 -33.35 C 20.71 -33.18 19.14 -32.48 17.98 -31.32 L 4.06 -17.4 L 14.27 -7.13 L 27.55 -18.85 L 38.98 -18.85 C 42.8 -18.85 43.5 -24.65 43.5 -24.65 L 30.51 -24.65 C 30.97 -26.85 30.28 -29.12 28.65 -30.8 C 27.03 -32.36 25.17 -33.23 23.2 -33.35 L 22.45 -33.35 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#16a34a",
+            "ownStroke": "#14532d"
+          },
+          "details": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "beak": {
+                "component": "path",
+                "d": "M 29 -24.65 L 43.5 -24.65 C 43.5 -24.65 42.8 -18.85 38.98 -18.85 L 27.55 -18.85 Z",
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#f97316",
+                "ownStroke": "#c2410c"
+              },
+              "wing": {
+                "component": "path",
+                "d": "M -30.74 -9.57 C -22.62 3.19 -7.54 5.51 4.06 -4.93",
+                "fill": "transparent",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5,
+                "cap": "round",
+                "join": "round",
+                "ownStroke": "#a16207"
+              },
+              "eye": {
+                "component": "path",
+                "d": "M 21.92 -26.97 A 1.86 1.86 0 1 0 25.64 -26.97 A 1.86 1.86 0 1 0 21.92 -26.97 Z",
+                "fill": "{diagram.event.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#111827"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Duck",
+        "x": 0,
+        "y": 46,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 88 × 68; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.head.stroke",
+      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.beak.fill",
+      "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.details.children.beak.stroke",
+      "description": "A line colour of the details part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.wing.stroke",
+      "description": "A line colour of the details part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.eye.fill",
+      "description": "A fill of the details part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownFill",
+      "description": "The own fill of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownStroke",
+      "description": "The own line colour of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.beak.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.beak.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.wing.ownStroke",
+      "description": "The own line colour of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.details.children.eye.ownFill",
+      "description": "The own fill of the details part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:6b8a46df2645b5d6332076e9e1f7a6101cf135401df6e329d8fc041d37cb73e7"
+  }
+}

@@ -8,7 +8,7 @@
   "summary": "C4 model shapes: draw a C4 software architecture diagram, show systems, containers and their users",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.c4.person",
       "universal.c4.externalPerson",
       "universal.c4.softwareSystem",
@@ -33,6 +33,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:361e7c03fa8e1e03701eafba74f6a5df6618520099403bb2a701ad2578983fa5"
+    "hash": "sha256:c5ea9f401fd879f6824697f207cee19ba554ebe03ee3d2b2e051661e3732d5f4"
   }
 }

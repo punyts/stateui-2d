@@ -1,0 +1,240 @@
+{
+  "@part": {
+    "id": "01daef51-ebcf-52e2-aa2a-2afa55ecbcb8",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.maps",
+  "summary": "Maps treasure map: show a treasure hunt, a quest or a hidden goal",
+  "purposes": [
+    "Show a treasure hunt, a quest or a hidden goal",
+    "illustrate a place, a route or a journey",
+    "draw maps, globes and location markers"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            39,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -39,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "path",
+            "d": "M -14.42 -40.26 C -25.65 -35.78 -32.35 -22.28 -27.59 -3.05 C -27.16 -1.27 -24.08 1.11 -23.92 2.73 C -23.76 4.35 -26.46 5.16 -26.51 6.62 C -26.57 9.53 -27 12.18 -27.65 14.5 L -33.37 13.15 C -35.37 15.47 -37.21 17.68 -38.18 20.01 C -38.88 21.73 -39.26 23.79 -38.34 25.73 C -22.73 35.56 3.78 40.37 19.44 40.53 C 21.82 40.58 22.63 40.15 23.38 38.42 C 23.71 37.83 23.98 37.07 24.35 36.1 C 25 34.1 25.81 31.4 26.41 28.11 C 27 24.81 27.38 20.98 27.27 16.87 C 27.22 14.82 22.03 13.2 22.14 10.99 C 22.25 9.42 26.51 7.16 24.95 3.97 C 21.33 -3.48 22.41 -9.21 24.52 -13.8 C 26.68 -18.39 31 -22.38 37.37 -26.7 C 39.26 -27.95 38.66 -30.86 36.4 -31.29 L -13.01 -40.42 C -13.5 -40.58 -13.99 -40.42 -14.42 -40.26 Z",
+            "fill": "{diagram.event.fill}",
+            "stroke": "{diagram.event.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#d6a35c",
+            "ownStroke": "#7c4a1e"
+          },
+          "sheet": {
+            "component": "path",
+            "d": "M -13.01 -35.24 L 30.02 -27.3 C 25.7 -23.9 21.98 -20.33 19.93 -15.96 C 17.23 -10.02 17.23 -3.97 20.2 4.67 C 20.84 6.56 15.5 9.69 15.82 11.64 C 16.15 13.53 21.92 16.17 21.98 18.01 C 22.09 21.68 21.98 24.22 21.44 27.19 C 20.9 30.21 20.36 32.75 19.55 34.37 C 18.79 35.61 16.79 34.59 16.09 32.05 C 15.28 28.81 15.66 27.08 17.39 24.71 C 4.05 23.57 -9.29 20.82 -22.63 15.69 C -21.92 13.2 -21.44 11.8 -21.38 8.45 C -21.33 6.78 -18.63 6.62 -18.79 4.72 C -19.01 2.83 -22.14 -2.19 -22.68 -4.24 C -26.95 -21.57 -21.38 -31.62 -13.01 -35.24 Z",
+            "fill": "{diagram.event.fill2}",
+            "stroke": "{diagram.event.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#fdf0d0",
+            "ownStroke": "#a16207"
+          },
+          "marks": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "star": {
+                "component": "path",
+                "d": "M -7.83 -33.51 L -11.72 -30.21 C -13.28 -30.21 -14.85 -29.46 -15.93 -28.22 L -19.44 -27.46 L -17.28 -25.08 C -17.5 -23.36 -16.85 -21.47 -15.55 -20.28 L -15.98 -15.36 L -12.47 -18.93 C -10.69 -18.77 -8.91 -19.58 -7.78 -20.93 L -4.7 -21.36 L -6.43 -24 C -6.16 -25.79 -6.8 -27.68 -8.1 -28.86 L -7.83 -33.51 Z M -11.45 -26.87 C -11.29 -26.87 -11.07 -26.81 -10.91 -26.7 C -9.67 -26.22 -9.4 -24.54 -10.04 -23.52 C -10.58 -22.38 -12.1 -21.84 -13.12 -22.6 C -14.31 -23.46 -14.15 -25.35 -13.12 -26.27 C -12.69 -26.7 -12.1 -26.92 -11.45 -26.87 Z",
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#78350f",
+                "ownStroke": "#78350f"
+              },
+              "route": {
+                "component": "path",
+                "d": "M -3.78 -12.99 L -5.35 -12.61 C -7.29 -12.02 -9.13 -11.1 -10.58 -9.69 L -8.26 -7.21 C -6.86 -8.56 -4.97 -9.32 -3.08 -9.64 L -3.78 -12.99 Z M -12.96 -6.62 L -13.66 -5.32 C -14.09 -4.24 -14.47 -3.05 -14.74 -1.92 L -15.01 0.46 L -11.66 0.84 C -11.56 -0.46 -11.45 -1.81 -10.91 -3 C -10.75 -3.7 -10.37 -4.29 -10.04 -4.94 L -12.96 -6.62 Z M -11.45 3.54 L -14.69 4.51 C -14.26 5.86 -13.93 7.26 -13.18 8.5 C -12.8 9.48 -12.2 10.29 -11.61 11.1 L -8.86 9.1 C -9.72 7.97 -10.42 6.67 -10.91 5.32 L -11.45 3.54 Z M -6.86 11.15 L -8.91 13.85 C -7.02 15.36 -4.81 16.33 -2.59 17.25 L -1.3 14.12 C -3.24 13.31 -5.24 12.5 -6.86 11.15 Z M 1.89 15.42 L 0.49 18.49 C 2.21 19.31 3.89 20.38 4.97 22.06 L 7.78 20.22 C 7.18 19.2 6.32 18.33 5.4 17.58 C 4.32 16.71 3.13 16.01 1.89 15.42 Z",
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#78350f",
+                "ownStroke": "#78350f"
+              },
+              "cross": {
+                "component": "path",
+                "d": "M 4 -19.79 L 1.13 -18.01 L 3.56 -13.96 L -0.05 -12.12 L 1.46 -9.1 L 5.35 -11.1 L 8.32 -6.13 L 11.23 -7.86 L 8.37 -12.61 L 12.96 -14.99 L 11.45 -17.96 L 6.59 -15.53 L 4 -19.79 Z",
+                "fill": "{diagram.event.fill3}",
+                "stroke": "{diagram.event.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#dc2626",
+                "ownStroke": "#991b1b"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Treasure map",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.event.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 78 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.sheet.fill",
+      "description": "A fill of the sheet part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.sheet.stroke",
+      "description": "A line colour of the sheet part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.star.fill",
+      "description": "A fill of the marks part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.marks.children.star.stroke",
+      "description": "A line colour of the marks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.route.fill",
+      "description": "A fill of the marks part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.marks.children.route.stroke",
+      "description": "A line colour of the marks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.cross.fill",
+      "description": "A fill of the marks part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.marks.children.cross.stroke",
+      "description": "A line colour of the marks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sheet.ownFill",
+      "description": "The own fill of the sheet part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.sheet.ownStroke",
+      "description": "The own line colour of the sheet part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.star.ownFill",
+      "description": "The own fill of the marks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.star.ownStroke",
+      "description": "The own line colour of the marks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.route.ownFill",
+      "description": "The own fill of the marks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.route.ownStroke",
+      "description": "The own line colour of the marks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.cross.ownFill",
+      "description": "The own fill of the marks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.marks.children.cross.ownStroke",
+      "description": "The own line colour of the marks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:8cc162d5df6c7c36b5580b1a42eea1bcbae32fd8380816b8f087516dd23332b4"
+  }
+}

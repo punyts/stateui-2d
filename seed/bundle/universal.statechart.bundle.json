@@ -8,7 +8,7 @@
   "summary": "Statechart and Petri net shapes: draw a state machine or statechart, model concurrent behaviour with a Petri net",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.statechart.state",
       "universal.statechart.compositeState",
       "universal.statechart.parallelRegion",
@@ -35,6 +35,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:3ddf733fe359e3c111ae9e4bcac2b0a37224a407aa731ea9b8d651df632105e1"
+    "hash": "sha256:dd96368e44a45e16bd0d57ab94cf94541d826cf83e509a60066f2d44b1e4a91b"
   }
 }

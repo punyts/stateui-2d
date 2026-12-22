@@ -8,7 +8,7 @@
   "summary": "UML shapes: draw a UML diagram of a software design, model classes, states or use cases in UML",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.uml.class",
       "universal.uml.interface",
       "universal.uml.enumeration",
@@ -47,6 +47,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:9d39dd1953a4560672f1ce9ab839f7024ac34f94315d687018e7acf98b43d454"
+    "hash": "sha256:92941cc489baaedfd00812225953c33dd1be5b66afe2e27a88dc5aa5359b9d2d"
   }
 }

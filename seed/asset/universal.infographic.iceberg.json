@@ -1,0 +1,259 @@
+{
+  "@part": {
+    "id": "3a22b834-091a-5553-a3aa-e8cacd54fd09",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.infographic",
+  "summary": "Infographic iceberg: show what is seen and the larger part hidden below",
+  "purposes": [
+    "Show what is seen and the larger part hidden below",
+    "draw an iceberg of visible and hidden causes",
+    "draw an infographic figure for a slide or report",
+    "show levels, stages, scores or awards as a picture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -48
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            48
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "polygon",
+            "points": [
+              [
+                -18,
+                -7
+              ],
+              [
+                -6,
+                -40
+              ],
+              [
+                2,
+                -30
+              ],
+              [
+                10,
+                -38
+              ],
+              [
+                24,
+                -7
+              ]
+            ],
+            "fill": "{diagram.step.fill}",
+            "stroke": "{diagram.step.stroke}",
+            "strokeWidth": 1.5
+          },
+          "below": {
+            "component": "polygon",
+            "points": [
+              [
+                -26,
+                -7
+              ],
+              [
+                32,
+                -7
+              ],
+              [
+                44,
+                10
+              ],
+              [
+                36,
+                30
+              ],
+              [
+                12,
+                46
+              ],
+              [
+                -16,
+                42
+              ],
+              [
+                -38,
+                24
+              ],
+              [
+                -46,
+                6
+              ]
+            ],
+            "fill": "{diagram.step.fill2}",
+            "stroke": "{diagram.step.stroke2}",
+            "strokeWidth": 1.5
+          },
+          "water": {
+            "component": "path",
+            "d": "M -50 -7 q 6.25 -4 12.5 0 t 12.5 0 t 12.5 0 t 12.5 0 t 12.5 0 t 12.5 0 t 12.5 0 t 12.5 0",
+            "fill": "transparent",
+            "stroke": "{diagram.step.stroke3}",
+            "strokeWidth": 1.5,
+            "cap": "round",
+            "join": "round"
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "above": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -14,
+                    -26
+                  ],
+                  [
+                    20,
+                    -12
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "below": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -34,
+                    6
+                  ],
+                  [
+                    34,
+                    32
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Iceberg",
+        "x": 0,
+        "y": 60,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 96; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.below.fill",
+      "description": "A fill of the below part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.below.stroke",
+      "description": "A line colour of the below part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.water.stroke",
+      "description": "A line colour of the water part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.above._text",
+      "description": "The text on what shows; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.above.place",
+      "description": "Where the text on what shows sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.below._text",
+      "description": "The text on what lies beneath; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.below.place",
+      "description": "Where the text on what lies beneath sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:45392e51327c696b8043f27200b2077194b1ceed7f80c56e70812e1025bac358"
+  }
+}

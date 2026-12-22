@@ -1,0 +1,254 @@
+{
+  "@part": {
+    "id": "4d2030ce-d24e-5d78-acc8-c7339986d8f8",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.sports",
+  "summary": "Sports stopwatch: draw a stopwatch for timing or a sprint",
+  "purposes": [
+    "Draw a stopwatch for timing or a sprint",
+    "add clip art of a sport or workout to a slide",
+    "illustrate fitness, training or a game"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            30,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -30,
+            0
+          ]
+        },
+        "children": {
+          "buttons": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "knob": {
+                "component": "path",
+                "d": "M -4.2 -27.3 L 4.2 -27.3 L 4.2 -21 L -4.2 -21 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#374151",
+                "ownStroke": "#1f2937"
+              },
+              "buttons": {
+                "component": "path",
+                "d": "M 8.4 -35.7 L -8.4 -35.7 C -10.71 -35.7 -12.6 -33.81 -12.6 -31.5 S -10.71 -27.3 -8.4 -27.3 L 8.4 -27.3 C 10.71 -27.3 12.6 -29.19 12.6 -31.5 S 10.71 -35.7 8.4 -35.7 Z M 21.38 -13.63 L 18.23 -16.4 C 16.49 -17.93 16.32 -20.6 17.83 -22.32 C 19.36 -24.07 22.03 -24.23 23.77 -22.72 L 26.92 -19.95 C 28.67 -18.44 28.83 -15.77 27.32 -14.03 C 25.79 -12.29 23.12 -12.12 21.38 -13.63 Z",
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.5,
+                "ownFill": "#9ca3af",
+                "ownStroke": "#4b5563"
+              }
+            }
+          },
+          "face": {
+            "component": "path",
+            "d": "M -23.1 6.3 A 23.1 23.1 0 1 0 23.1 6.3 A 23.1 23.1 0 1 0 -23.1 6.3 Z",
+            "fill": "{diagram.fixture.fill2}",
+            "stroke": "{diagram.fixture.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#f8fafc",
+            "ownStroke": "#94a3b8"
+          },
+          "outline": {
+            "component": "path",
+            "d": "M 0 -23.1 C -16.23 -23.1 -29.4 -9.93 -29.4 6.3 S -16.23 35.7 0 35.7 S 29.4 22.53 29.4 6.3 S 16.23 -23.1 0 -23.1 Z M 0 29.4 C -12.75 29.4 -23.1 19.05 -23.1 6.3 S -12.75 -16.8 0 -16.8 S 23.1 -6.45 23.1 6.3 S 12.75 29.4 0 29.4 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#64748b",
+            "ownStroke": "#334155"
+          },
+          "hands": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "ticks": {
+                "component": "path",
+                "d": "M -2.1 -12.6 A 2.1 2.1 0 1 0 2.1 -12.6 A 2.1 2.1 0 1 0 -2.1 -12.6 Z M -2.1 25.2 A 2.1 2.1 0 1 0 2.1 25.2 A 2.1 2.1 0 1 0 -2.1 25.2 Z M -14.7 -6.3 A 2.1 2.1 0 1 0 -10.5 -6.3 A 2.1 2.1 0 1 0 -14.7 -6.3 Z M 10.5 18.9 A 2.1 2.1 0 1 0 14.7 18.9 A 2.1 2.1 0 1 0 10.5 18.9 Z M -21 6.3 A 2.1 2.1 0 1 0 -16.8 6.3 A 2.1 2.1 0 1 0 -21 6.3 Z M 10.5 -6.3 A 2.1 2.1 0 1 0 14.7 -6.3 A 2.1 2.1 0 1 0 10.5 -6.3 Z",
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#1f2937"
+              },
+              "hand": {
+                "component": "path",
+                "d": "M 18.9 8.4 L -2.1 8.4 C -3.26 8.4 -4.2 7.45 -4.2 6.3 S -3.26 4.2 -2.1 4.2 L 18.9 4.2 C 20.06 4.2 21 5.14 21 6.3 S 20.06 8.4 18.9 8.4 Z M -12.6 21 C -13.15 21 -13.67 20.79 -14.09 20.39 C -14.91 19.57 -14.91 18.23 -14.09 17.41 L 0.61 2.71 C 1.43 1.89 2.77 1.89 3.59 2.71 S 4.41 4.87 3.59 5.69 L -11.11 20.39 C -11.53 20.79 -12.05 21 -12.6 21 Z",
+                "fill": "{diagram.fixture.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#dc2626"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Stopwatch",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 60 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.buttons.children.knob.fill",
+      "description": "A fill of the buttons part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.buttons.children.knob.stroke",
+      "description": "A line colour of the buttons part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.buttons.fill",
+      "description": "A fill of the buttons part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.buttons.children.buttons.stroke",
+      "description": "A line colour of the buttons part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.face.fill",
+      "description": "A fill of the face part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.face.stroke",
+      "description": "A line colour of the face part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.ticks.fill",
+      "description": "A fill of the hands part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.hands.children.hand.fill",
+      "description": "A fill of the hands part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.buttons.children.knob.ownFill",
+      "description": "The own fill of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.knob.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.buttons.ownFill",
+      "description": "The own fill of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.buttons.children.buttons.ownStroke",
+      "description": "The own line colour of the buttons part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.ownFill",
+      "description": "The own fill of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.ownStroke",
+      "description": "The own line colour of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.ticks.ownFill",
+      "description": "The own fill of the hands part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.hand.ownFill",
+      "description": "The own fill of the hands part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "2.0.0",
+    "hash": "sha256:c2d7efb3198296bd7f3ae3aa19b31c7fd99e853b2a6a31e9967d0b1480a777c4"
+  }
+}

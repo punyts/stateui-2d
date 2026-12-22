@@ -1,0 +1,343 @@
+{
+  "@part": {
+    "id": "84c68f97-71db-5431-b082-e6b3375fed68",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.layouts",
+  "summary": "Layouts cycle of five: show a repeating process of five steps round a ring",
+  "purposes": [
+    "Show a repeating process of five steps round a ring",
+    "lay out a slide as an infographic with words on it",
+    "show sets, cycles, steps or a plan as a slide figure"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -46
+          ],
+          "e": [
+            46,
+            0
+          ],
+          "s": [
+            0,
+            46
+          ],
+          "w": [
+            -46,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stepA": {
+                "component": "path",
+                "d": "M -24.1 -33.17 A 41 41 0 0 1 7.42 -40.32 L 8.15 -44.26 L 16.74 -27.86 L 3.62 -19.67 L 4.34 -23.6 A 24 24 0 0 0 -14.11 -19.42 L -14.62 -29.02 Z",
+                "fill": "{diagram.step.fill}",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5
+              },
+              "stepD": {
+                "component": "path",
+                "d": "M 0 41 A 41 41 0 0 1 -29.71 28.26 L -32.6 31.02 L -29.92 12.7 L -14.49 13.79 L -17.39 16.54 A 24 24 0 0 0 0 24 L -5.23 32.08 Z",
+                "fill": "{diagram.step.fill}",
+                "stroke": "{diagram.step.stroke}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "steps": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stepB": {
+                "component": "path",
+                "d": "M 24.1 -33.17 A 41 41 0 0 1 40.64 -5.4 L 44.61 -5.93 L 31.67 7.31 L 19.83 -2.64 L 23.79 -3.16 A 24 24 0 0 0 14.11 -19.42 L 23.08 -22.88 Z",
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              },
+              "stepE": {
+                "component": "path",
+                "d": "M -38.99 12.67 A 41 41 0 0 1 -36.06 -19.52 L -39.57 -21.42 L -21.32 -24.53 L -17.59 -9.52 L -21.11 -11.43 A 24 24 0 0 0 -22.83 7.42 L -32.12 4.94 Z",
+                "fill": "{diagram.step.fill2}",
+                "stroke": "{diagram.step.stroke2}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "more": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "stepC": {
+                "component": "path",
+                "d": "M 38.99 12.67 A 41 41 0 0 1 17.7 36.98 L 19.42 40.59 L 2.83 32.38 L 8.63 18.04 L 10.36 21.65 A 24 24 0 0 0 22.83 7.42 L 28.89 14.88 Z",
+                "fill": "{diagram.step.fill3}",
+                "stroke": "{diagram.step.stroke3}",
+                "strokeWidth": 1.5
+              }
+            }
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "stepA": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -18.19,
+                    -39.69
+                  ],
+                  [
+                    3.81,
+                    -23.69
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "stepB": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    16.92,
+                    -24.63
+                  ],
+                  [
+                    38.92,
+                    -8.63
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "stepC": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    13.45,
+                    13.41
+                  ],
+                  [
+                    35.45,
+                    29.41
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "stepD": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -23.81,
+                    21.87
+                  ],
+                  [
+                    -1.81,
+                    37.87
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              },
+              "stepE": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    -43.37,
+                    -10.95
+                  ],
+                  [
+                    -21.37,
+                    5.05
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 8,
+                "fill": "{diagram.step.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Cycle of five",
+        "x": 0,
+        "y": 58,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.step.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 92 × 92; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.outline.children.stepA.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.stepA.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.children.stepD.fill",
+      "description": "A fill of the outline: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.outline.children.stepD.stroke",
+      "description": "A line colour of the outline: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.steps.children.stepB.fill",
+      "description": "A fill of the steps part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.steps.children.stepB.stroke",
+      "description": "A line colour of the steps part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.steps.children.stepE.fill",
+      "description": "A fill of the steps part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.steps.children.stepE.stroke",
+      "description": "A line colour of the steps part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.more.children.stepC.fill",
+      "description": "A fill of the more part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.more.children.stepC.stroke",
+      "description": "A line colour of the more part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.stepA._text",
+      "description": "The text on the first step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepA.place",
+      "description": "Where the text on the first step sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stepB._text",
+      "description": "The text on the second step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepB.place",
+      "description": "Where the text on the second step sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stepC._text",
+      "description": "The text on the third step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepC.place",
+      "description": "Where the text on the third step sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stepD._text",
+      "description": "The text on the fourth step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepD.place",
+      "description": "Where the text on the fourth step sits: center, or just outside its top, bottom, left or right"
+    },
+    {
+      "path": "children.body.children.texts.children.stepE._text",
+      "description": "The text on the fifth step; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.stepE.place",
+      "description": "Where the text on the fifth step sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:c508f40c6a429eefa927a0dc368cf75d35764d36c539c614e13abb94e2b9dea8"
+  }
+}

@@ -8,7 +8,7 @@
   "summary": "Office and communication shapes: illustrate office work, paperwork or a workplace, draw office clip art for a guide or slide",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.office.clipboard",
       "universal.office.folder",
       "universal.office.filingCabinet",
@@ -32,6 +32,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:f5bef74a3c63caf61e177d9a095ffabb47a531aa0f8823517508832d5ac81b3d"
+    "hash": "sha256:f32f034173da2b3c553b8d6a50e3ec009969afdfb5631b61123bb81be43bc8ef"
   }
 }

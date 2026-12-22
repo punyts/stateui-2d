@@ -1,0 +1,241 @@
+{
+  "@part": {
+    "id": "be223667-8813-5a5f-bb5c-e372ced3e8bf",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.office",
+  "summary": "Office wall clock: show the time of day, hours or a deadline",
+  "purposes": [
+    "Show the time of day, hours or a deadline",
+    "illustrate office work, paperwork or a workplace",
+    "draw office clip art for a guide or slide"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -36
+          ],
+          "e": [
+            36,
+            0
+          ],
+          "s": [
+            0,
+            36
+          ],
+          "w": [
+            -36,
+            0
+          ]
+        },
+        "children": {
+          "outline": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 34,
+            "fill": "{diagram.system.fill}",
+            "stroke": "{diagram.system.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#dc2626",
+            "ownStroke": "#991b1b"
+          },
+          "face": {
+            "component": "circle",
+            "cx": 0,
+            "cy": 0,
+            "r": 28,
+            "fill": "{diagram.system.fill2}",
+            "stroke": "{diagram.system.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#ffffff",
+            "ownStroke": "#991b1b"
+          },
+          "ticks": {
+            "component": "path",
+            "d": "M 0.00 -21.00 L 0.00 -26.60 M 11.90 -20.61 L 13.30 -23.04 M 20.61 -11.90 L 23.04 -13.30 M 21.00 0.00 L 26.60 0.00 M 20.61 11.90 L 23.04 13.30 M 11.90 20.61 L 13.30 23.04 M 0.00 21.00 L 0.00 26.60 M -11.90 20.61 L -13.30 23.04 M -20.61 11.90 L -23.04 13.30 M -21.00 0.00 L -26.60 0.00 M -20.61 -11.90 L -23.04 -13.30 M -11.90 -20.61 L -13.30 -23.04",
+            "fill": "transparent",
+            "stroke": "{diagram.system.stroke3}",
+            "strokeWidth": 2,
+            "cap": "round",
+            "join": "round",
+            "ownStroke": "#334155"
+          },
+          "hands": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "hour": {
+                "component": "path",
+                "d": "M 0 0 L -10 -10",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 3.5,
+                "cap": "round",
+                "join": "round",
+                "ownStroke": "#1e293b"
+              },
+              "minute": {
+                "component": "path",
+                "d": "M 0 0 L 0 -21",
+                "fill": "transparent",
+                "stroke": "{diagram.system.stroke3}",
+                "strokeWidth": 2.5,
+                "cap": "round",
+                "join": "round",
+                "ownStroke": "#1e293b"
+              },
+              "hub": {
+                "component": "circle",
+                "cx": 0,
+                "cy": 0,
+                "r": 3,
+                "fill": "{diagram.system.stroke3}",
+                "stroke": "transparent",
+                "strokeWidth": 0,
+                "ownFill": "#dc2626"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Wall clock",
+        "x": 0,
+        "y": 48,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.system.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 72 × 72; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.face.fill",
+      "description": "A fill of the face part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.face.stroke",
+      "description": "A line colour of the face part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.ticks.stroke",
+      "description": "A line colour of the ticks part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.hour.stroke",
+      "description": "A line colour of the hands part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.minute.stroke",
+      "description": "A line colour of the hands part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.hub.fill",
+      "description": "A fill of the hands part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.ownFill",
+      "description": "The own fill of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.face.ownStroke",
+      "description": "The own line colour of the face part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.ticks.ownStroke",
+      "description": "The own line colour of the ticks part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.hour.ownStroke",
+      "description": "The own line colour of the hands part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.minute.ownStroke",
+      "description": "The own line colour of the hands part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.hands.children.hub.ownFill",
+      "description": "The own fill of the hands part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.2.0",
+    "hash": "sha256:11f8690671a153bf7a99c2ad46c1cae79393d126e3bd888e5c6fb7d5d0f53fb0"
+  }
+}

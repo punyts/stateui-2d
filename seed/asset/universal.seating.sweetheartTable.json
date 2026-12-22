@@ -1,0 +1,171 @@
+{
+  "@part": {
+    "id": "3ff33270-3b95-5960-b01d-1f7e43a79593",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "diagrams.seating",
+  "summary": "Seating sweetheart table: show a table for a couple facing the room",
+  "purposes": [
+    "Show a table for a couple facing the room",
+    "draw a seating plan for an event or wedding",
+    "lay out a venue, hall or exhibition"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -30
+          ],
+          "e": [
+            50,
+            0
+          ],
+          "s": [
+            0,
+            30
+          ],
+          "w": [
+            -50,
+            0
+          ]
+        },
+        "children": {
+          "seata": {
+            "component": "drawGroup",
+            "x": -14,
+            "y": -20,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "seatb": {
+            "component": "drawGroup",
+            "x": 14,
+            "y": -20,
+            "children": {
+              "chair": {
+                "component": "rect",
+                "x": -8,
+                "y": -7,
+                "width": 16,
+                "height": 14,
+                "radius": 4,
+                "fill": "{diagram.fixture.fill2}",
+                "stroke": "{diagram.fixture.stroke2}",
+                "strokeWidth": 1.2
+              }
+            }
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -40 -8 L 40 -8 L 40 4 A 40 22 0 0 1 -40 4 Z",
+            "fill": "{diagram.fixture.fill}",
+            "stroke": "{diagram.fixture.stroke}",
+            "strokeWidth": 1.5
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Sweetheart table",
+        "x": 0,
+        "y": 40,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 12,
+        "fill": "{diagram.fixture.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 100 × 60; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.seata.children.chair.fill",
+      "description": "A fill of the seata part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seata.children.chair.stroke",
+      "description": "A line colour of the seata part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.seatb.children.chair.fill",
+      "description": "A fill of the seatb part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.seatb.children.chair.stroke",
+      "description": "A line colour of the seatb part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    }
+  ],
+  "@version": {
+    "version": "1.0.0",
+    "hash": "sha256:25b9adb9f00628dcdc66537f42c7f8a31332f65f002e38fe1651fdb2f6ab2157"
+  }
+}

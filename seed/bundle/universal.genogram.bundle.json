@@ -8,7 +8,7 @@
   "summary": "Genogram and pedigree shapes: draw a family pedigree or genogram, record a family medical history",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.genogram.male",
       "universal.genogram.maleAffected",
       "universal.genogram.maleCarrier",
@@ -51,6 +51,6 @@
   },
   "@version": {
     "version": "1.1.0",
-    "hash": "sha256:bf2c41987002c7b6a821d352ad9dceffbdc1ff1c78cb5ff75707ae1b55a6fd36"
+    "hash": "sha256:ed27b98e35e2b9df9073b896594ff981995ab573f962010cdbe084d4cc12c230"
   }
 }

@@ -8,7 +8,7 @@
   "summary": "Complex shapes shapes: draw an infographic or illustration, add stars, arrows, callouts and banners to a picture",
   "sources": [],
   "parts": {
-    "components": [
+    "assets": [
       "universal.geometry.star5",
       "universal.geometry.star6",
       "universal.geometry.burst",
@@ -59,6 +59,6 @@
   },
   "@version": {
     "version": "1.2.0",
-    "hash": "sha256:b5921f26617ba73bddd4672a3c00bf6923eac3632e1288463d60d9acde6c4ce5"
+    "hash": "sha256:a0c1d44aadeabba51728e1ae4e1c1624e6bb0418c35fe684a1285cacfdb19d48"
   }
 }

@@ -1,0 +1,243 @@
+{
+  "@part": {
+    "id": "53afa68a-fed2-5ae3-97de-0b289ed3201e",
+    "kind": "assets",
+    "createdAt": "2026-11-06T00:00:00.000Z"
+  },
+  "type": "shape",
+  "taxonomy": "illustration.people",
+  "summary": "People person presenting: draw a person presenting at a board",
+  "purposes": [
+    "Draw a person presenting at a board",
+    "add a simple figure of a person to a slide",
+    "illustrate a team, a role or a gesture"
+  ],
+  "tree": {
+    "component": "drawGroup",
+    "x": 0,
+    "y": 0,
+    "children": {
+      "body": {
+        "component": "drawGroup",
+        "scale": 1,
+        "shading": "depth",
+        "anchors": {
+          "n": [
+            0,
+            -40
+          ],
+          "e": [
+            52,
+            0
+          ],
+          "s": [
+            0,
+            40
+          ],
+          "w": [
+            -52,
+            0
+          ]
+        },
+        "children": {
+          "board": {
+            "component": "drawGroup",
+            "x": 0,
+            "y": 0,
+            "children": {
+              "legs": {
+                "component": "path",
+                "d": "M 28 5 L 16 40 M 28 5 L 40 40",
+                "fill": "transparent",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 2.5,
+                "cap": "round",
+                "join": "round",
+                "ownStroke": "#713f12"
+              },
+              "panel": {
+                "component": "rect",
+                "x": 4,
+                "y": -33,
+                "width": 48,
+                "height": 38,
+                "radius": 2,
+                "fill": "{diagram.actor.fill3}",
+                "stroke": "{diagram.actor.stroke3}",
+                "strokeWidth": 1.5,
+                "ownFill": "#ffffff",
+                "ownStroke": "#64748b"
+              }
+            }
+          },
+          "outline": {
+            "component": "path",
+            "d": "M -3.67 -14.2 C -3.67 -14.2 -11.83 -14.2 -13.6 -14.2 C -14.64 -15.24 -21.03 -20.9 -22.44 -22.67 C -22.44 -22.67 -23.17 -23.4 -23.17 -23.4 C -24.57 -24.13 -26.34 -24.8 -28.47 -24.8 L -41.57 -24.8 C -46.57 -24.8 -50.83 -20.9 -50.83 -16.64 L -50.83 2.86 C -50.83 6.76 -45.84 6.76 -45.84 2.86 L -45.84 -16.33 L -42.3 -16.33 L -42.3 35.46 C -42.3 37.6 -40.9 39 -38.77 39 C -36.63 39 -35.23 37.23 -35.23 35.46 L -35.23 7.07 L -31.64 7.07 L -31.64 35.46 C -31.64 37.6 -29.87 39 -28.11 39 C -25.97 39 -24.57 37.23 -24.57 35.46 L -24.57 -17.73 L -16.41 -9.93 C -16.04 -9.57 -15.37 -9.2 -14.64 -9.2 L -3.67 -9.2 C -2.21 -9.2 -1.17 -10.3 -1.17 -11.7 C -1.17 -13.1 -2.21 -14.2 -3.67 -14.2 Z",
+            "fill": "{diagram.actor.fill}",
+            "stroke": "{diagram.actor.stroke}",
+            "strokeWidth": 1.5,
+            "ownFill": "#7c3aed",
+            "ownStroke": "#4c1d95"
+          },
+          "head": {
+            "component": "path",
+            "d": "M -33.41 -26.26 C -37 -26.26 -39.81 -29.07 -39.81 -32.6 C -39.81 -36.14 -37 -39 -33.41 -39 C -29.87 -39 -27.07 -36.14 -27.07 -32.6 C -27.07 -29.07 -29.87 -26.26 -33.41 -26.26 Z",
+            "fill": "{diagram.actor.fill2}",
+            "stroke": "{diagram.actor.stroke2}",
+            "strokeWidth": 1.5,
+            "ownFill": "#e0a774",
+            "ownStroke": "#9c6338"
+          },
+          "texts": {
+            "component": "drawGroup",
+            "children": {
+              "board": {
+                "component": "drawText",
+                "_text": "",
+                "box": [
+                  [
+                    6,
+                    -31
+                  ],
+                  [
+                    50,
+                    3
+                  ]
+                ],
+                "place": "center",
+                "font": "{font.family.sans}",
+                "fontSize": 11,
+                "fill": "{diagram.actor.text}"
+              }
+            }
+          }
+        }
+      },
+      "label": {
+        "component": "drawText",
+        "_text": "Person presenting",
+        "x": 0,
+        "y": 52,
+        "anchor": "middle",
+        "baseline": "middle",
+        "font": "{font.family.sans}",
+        "fontSize": 11,
+        "fill": "{diagram.actor.text}"
+      }
+    }
+  },
+  "exposes": [
+    {
+      "path": "x",
+      "description": "Where the shape's centre is across, in the drawing's units"
+    },
+    {
+      "path": "y",
+      "description": "Where the shape's centre is down, in the drawing's units"
+    },
+    {
+      "path": "rotate",
+      "description": "The turn in degrees, clockwise, about the centre"
+    },
+    {
+      "path": "children.body.scale",
+      "description": "The outline's size, 1 for 104 × 80; [sx, sy] stretches it, the label stays as it is"
+    },
+    {
+      "path": "children.label._text",
+      "description": "The text the shape shows; empty shows none"
+    },
+    {
+      "path": "children.label.x",
+      "description": "Where the label sits across from the centre; times sx when the outline is stretched"
+    },
+    {
+      "path": "children.label.y",
+      "description": "Where the label sits down from the centre; times sy when the outline is stretched"
+    },
+    {
+      "path": "children.body.children.outline.fill",
+      "description": "The outline's fill: a theme colour such as {color.accent.soft}"
+    },
+    {
+      "path": "children.body.children.outline.stroke",
+      "description": "The outline's line colour: a theme colour such as {color.accent.base}"
+    },
+    {
+      "path": "children.body.children.board.children.legs.stroke",
+      "description": "A line colour of the board part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.board.children.panel.fill",
+      "description": "A fill of the board part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.board.children.panel.stroke",
+      "description": "A line colour of the board part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "children.body.children.head.fill",
+      "description": "A fill of the head part: a theme colour such as {color.accent.soft}, a literal colour or a paint"
+    },
+    {
+      "path": "children.body.children.head.stroke",
+      "description": "A line colour of the head part: a theme colour such as {color.accent.base} or a literal colour"
+    },
+    {
+      "path": "colors",
+      "description": "theme draws the picture in the theme's diagram colours; own in its own colours; unset follows the drawing, whose default is own"
+    },
+    {
+      "path": "children.body.children.board.children.legs.ownStroke",
+      "description": "The own line colour of the board part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.board.children.panel.ownFill",
+      "description": "The own fill of the board part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.board.children.panel.ownStroke",
+      "description": "The own line colour of the board part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownFill",
+      "description": "The own fill of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.outline.ownStroke",
+      "description": "The own line colour of the outline, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownFill",
+      "description": "The own fill of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.children.head.ownStroke",
+      "description": "The own line colour of the head part, drawn under colors: own: a literal colour"
+    },
+    {
+      "path": "children.body.shading",
+      "description": "depth (the default) lays the theme's diagram depth light and shadow over the shape; none draws it flat whatever the theme"
+    },
+    {
+      "path": "children.body.effect",
+      "description": "An effect round the whole shape: none, shadow, lift or glow"
+    },
+    {
+      "path": "children.body.effectColor",
+      "description": "The colour of the effect; unset takes the theme's diagram.depth.shadow or diagram.depth.glow"
+    },
+    {
+      "path": "children.body.children.texts.children.board._text",
+      "description": "The text on the board; empty shows none"
+    },
+    {
+      "path": "children.body.children.texts.children.board.place",
+      "description": "Where the text on the board sits: center, or just outside its top, bottom, left or right"
+    }
+  ],
+  "@version": {
+    "version": "2.0.0",
+    "hash": "sha256:2302d6e39aa31a669a802499761178ddc193114039cf028a87ef9546544686df"
+  }
+}
