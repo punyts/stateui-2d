@@ -51708,7 +51708,7 @@
             "children": {
               "bar": {
                 "component": "toolbar",
-                "align": "between",
+                "justify": "between",
                 "children": {
                   "title": {
                     "component": "text",
@@ -51859,7 +51859,7 @@
         "children": {
           "header": {
             "component": "toolbar",
-            "align": "between",
+            "justify": "between",
             "children": {
               "title": {
                 "component": "text",
